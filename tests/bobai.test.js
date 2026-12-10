@@ -64,5 +64,23 @@ ok(loud.length === 0, `notes are plain: no colons or quote marks, one line break
 const told = notes.filter(([, , n]) => n && /Latinh|Hy Lạp|Anh cổ|Bắc Âu|nguồn gốc|bắt nguồn/i.test(plain(n))).map(([k, w]) => `${k}|${w}`);
 ok(told.length === 0, `no note repeats where the word comes from (${told.slice(0, 4).join(', ')})`);
 ok(ev("NOUN_ITEMS.find(n => n.noun === 'child').note").includes('<b>children</b>'), 'an irregular plural is in its note');
+// The route's word (Dec 2026, Nassim chose design 2; as Il Mazzo f44e6fb): two seals, each word under its own seal, the label under both
+const routeOf = key => ev(`ORIGINS.n.get(${JSON.stringify(key)})?.routeWord`);
+ok(routeOf('decade') === 'décade' && routeOf('chair') === 'chaiere', "the line's seventh field is the word the route's language had");
+const routeLines = ev('Object.values(ORIGINS).flatMap(m => [...m.values()]).filter(o => o.routeWord).map(o => o.marks.length === 2 && !o.en.length)');
+ok(routeLines.length >= 600 && routeLines.every(Boolean), `every route word sits on a line of two seals with no Vietnamese relatives (${routeLines.length})`);
+const band = key => { const box = d.createElement('div'); box.innerHTML = ev(`originHTML({ subject: 'nouns', noun: ${JSON.stringify(key)} })`); return box.firstElementChild; };
+const pair = band('decade'), pairWords = [...(pair?.querySelectorAll('.origin-pair > .origin-word') || [])];
+ok(pair?.classList.contains('pair') && pair.querySelectorAll('.origin-pair > .origin-seal').length === 2 && pair.querySelector('.origin-pair > .origin-via')?.textContent === '→',
+  'decade: both seals in a row, the arrow between');
+ok(pairWords.map(w => w.textContent).join(' / ') === 'dekas / décade' && pairWords[1].classList.contains('is-route'), 'dekas under the Greek seal, décade under the French');
+ok(pair?.lastElementChild?.classList.contains('origin-lbl') && pair.lastElementChild.textContent === 'Greek · via Latin and French', 'the label comes last, under both');
+const onlyRoute = band('group');
+ok(onlyRoute?.classList.contains('pair') && onlyRoute.querySelectorAll('.origin-pair > .origin-word').length === 1 && onlyRoute.querySelector('.origin-word.is-route')?.textContent === 'groupe',
+  'group: no word for the Germanic, groupe under the French seal');
+ev("ORIGINS.n.get('decade').routeWord = ''");
+const plainBand = band('decade');
+ok(plainBand?.classList.contains('compact') && !plainBand.classList.contains('pair') && plainBand.lastElementChild?.textContent === 'dekas', 'without a route word, the short band is as before');
+ev("ORIGINS.n.get('decade').routeWord = 'décade'");
 ok(errors.length === 0, 'no runtime errors');
 done();

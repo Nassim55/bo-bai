@@ -165,7 +165,8 @@ blocks.EN_GRAMMAR = grammar;
   const files = fs.readdirSync(path.join(ROOT, 'content')).filter(f => /^origins-.*\.json$/.test(f)).sort();
   const seen = new Set();
   blocks.ORIGINS_TEXT = files.flatMap(f => read(f)).filter(o => keys[o.kind] && keys[o.kind].has(o.key) && !seen.has(`${o.kind}|${o.key}`) && seen.add(`${o.kind}|${o.key}`))
-    .map(o => [o.kind, o.key, o.marks.join(' '), o.label || '', (o.vi || []).map(([w, r]) => (r ? `${w}:${r}` : w)).join(','), o.word || ''].join('|')).join('\n');
+    .map(o => [o.kind, o.key, o.marks.join(' '), o.label || '', (o.vi || []).map(([w, r]) => (r ? `${w}:${r}` : w)).join(','), o.word || '', o.route || '']
+          .join('|').replace(/\|+$/, '')).join('\n');   // the 7th field: the route's word (Dec 2026), only on two marks and no relatives
 }
 blocks.NUMERI_NOTES = {};
 

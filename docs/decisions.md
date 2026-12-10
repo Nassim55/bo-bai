@@ -80,6 +80,20 @@
 
 **How.** Nine agents reviewed the words in batches of about 240, against a checker (style, plurals, no origin words in notes). They marked what they were unsure of, and I settled each. Five fresh agents then read the finished lines cold, looking only for errors, and found 20, all fixed. For example: *coffee*'s route is disputed (Dutch or Italian), *badly* and *well* after *feel* and *look*, *teach yourself* for tự học, and *the* with *century*.
 
+## 2026-12-10 · The route's word, under its own seal
+
+**Decision.** Nassim chose design 2 on the canvas *Il Mazzo and Bộ Bài — a caption under each seal* (L3Q2UvEqDXXRaR8PXLMNDq) and had it passed here from Il Mazzo (its commit f44e6fb). A short band (two seals, no Vietnamese relatives) can now name the word the route's language had. Each word sits under its own seal, and the label sits under both. For example, *decade* shows *dekas* under the Greek seal and *décade* under the French seal. Without a route word, the band is as before.
+
+**Data.** The route word is a `route` field in `content/origins-*.json`. The build writes it as the line's 7th field, `routeWord`. `validateOrigins` flags one on a line without exactly two seals and no relatives.
+
+**Which form.** The form English took, as the dictionaries cite it:
+- Old French or Anglo-French for Middle English loans: *verai*, *chaiere*, *cité*.
+- Modern French for modern loans: *décade*.
+- Latin for Greek via Latin: *schola*.
+- A word built in English takes its base's form: *finally* → *final*.
+
+A wrong word is worse than none. Of the 877 two-seal lines, about 630 have a route word. The rest stay empty where the sources disagree, the form is only reconstructed, or the route is uncertain. Four agents wrote the route words and two more checked them independently. No note named its route word, so no note needed changing. Along the way, a dozen origins were corrected (*line*, *pine*, *title*, *offer* are Latin borrowed into Old English; *connection*, *attention* and *secret* come straight from Latin; *shop* and *shopping* are alike).
+
 ## For the native speaker to check
 
 The translators flagged these as uncertain:

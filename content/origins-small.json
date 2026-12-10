@@ -198,7 +198,8 @@
   ],
   "label": "",
   "word": "fīnālis",
-  "vi": []
+  "vi": [],
+  "route": "final"
  },
  {
   "kind": "d",
@@ -209,7 +210,8 @@
   ],
   "label": "",
   "word": "ūsuālis",
-  "vi": []
+  "vi": [],
+  "route": "usuel"
  },
  {
   "kind": "d",
@@ -341,7 +343,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "frōns",
-  "vi": []
+  "vi": [],
+  "route": "front"
  },
  {
   "kind": "d",
@@ -422,7 +425,8 @@
   ],
   "label": "",
   "word": "vērus",
-  "vi": []
+  "vi": [],
+  "route": "verai"
  },
  {
   "kind": "d",
@@ -453,7 +457,8 @@
   ],
   "label": "",
   "word": "quiētus",
-  "vi": []
+  "vi": [],
+  "route": "quite"
  },
  {
   "kind": "d",
@@ -624,7 +629,8 @@
   ],
   "label": "",
   "word": "quiētus",
-  "vi": []
+  "vi": [],
+  "route": "quiet"
  },
  {
   "kind": "d",
@@ -655,7 +661,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "prōpōnere",
-  "vi": []
+  "vi": [],
+  "route": "purpos"
  },
  {
   "kind": "d",
@@ -736,7 +743,8 @@
   ],
   "label": "",
   "word": "reālis",
-  "vi": []
+  "vi": [],
+  "route": "real"
  },
  {
   "kind": "d",
@@ -747,7 +755,8 @@
   ],
   "label": "",
   "word": "iūstus",
-  "vi": []
+  "vi": [],
+  "route": "juste"
  },
  {
   "kind": "d",
@@ -758,7 +767,8 @@
   ],
   "label": "",
   "word": "cursus",
-  "vi": []
+  "vi": [],
+  "route": "cours"
  },
  {
   "kind": "d",
@@ -819,7 +829,8 @@
   ],
   "label": "",
   "word": "probābilis",
-  "vi": []
+  "vi": [],
+  "route": "probable"
  },
  {
   "kind": "d",
@@ -900,7 +911,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "contrārius",
-  "vi": []
+  "vi": [],
+  "route": "contrarie"
  },
  {
   "kind": "d",
@@ -1131,7 +1143,8 @@
   ],
   "label": "",
   "word": "dēspectus",
-  "vi": []
+  "vi": [],
+  "route": "despit"
  },
  {
   "kind": "d",
@@ -1232,7 +1245,8 @@
   ],
   "label": "",
   "word": "complētus",
-  "vi": []
+  "vi": [],
+  "route": "complet"
  },
  {
   "kind": "d",
@@ -1243,7 +1257,8 @@
   ],
   "label": "",
   "word": "simplex",
-  "vi": []
+  "vi": [],
+  "route": "simple"
  },
  {
   "kind": "d",
@@ -1264,7 +1279,8 @@
   ],
   "label": "",
   "word": "absolūtus",
-  "vi": []
+  "vi": [],
+  "route": "absolut"
  },
  {
   "kind": "d",
@@ -1315,7 +1331,8 @@
   ],
   "label": "",
   "word": "particulāris",
-  "vi": []
+  "vi": [],
+  "route": "particuler"
  },
  {
   "kind": "d",
@@ -1346,7 +1363,8 @@
   ],
   "label": "",
   "word": "currere",
-  "vi": []
+  "vi": [],
+  "route": "corant"
  },
  {
   "kind": "d",
@@ -1367,7 +1385,8 @@
   ],
   "label": "",
   "word": "speciālis",
-  "vi": []
+  "vi": [],
+  "route": "especial"
  },
  {
   "kind": "d",
@@ -1409,7 +1428,8 @@
   ],
   "label": "",
   "word": "clārus",
-  "vi": []
+  "vi": [],
+  "route": "cler"
  },
  {
   "kind": "d",
@@ -1450,7 +1470,8 @@
   ],
   "label": "",
   "word": "nātūrālis",
-  "vi": []
+  "vi": [],
+  "route": "naturel"
  },
  {
   "kind": "d",
@@ -1471,7 +1492,8 @@
   ],
   "label": "",
   "word": "perfectus",
-  "vi": []
+  "vi": [],
+  "route": "parfit"
  },
  {
   "kind": "d",
@@ -1482,7 +1504,8 @@
   ],
   "label": "",
   "word": "extrēmus",
-  "vi": []
+  "vi": [],
+  "route": "extreme"
  },
  {
   "kind": "d",
@@ -1523,7 +1546,8 @@
   ],
   "label": "",
   "word": "generālis",
-  "vi": []
+  "vi": [],
+  "route": "general"
  },
  {
   "kind": "d",
@@ -1585,7 +1609,8 @@
   ],
   "label": "",
   "word": "tōtālis",
-  "vi": []
+  "vi": [],
+  "route": "total"
  },
  {
   "kind": "d",
@@ -1596,7 +1621,8 @@
   ],
   "label": "",
   "word": "sēriōsus",
-  "vi": []
+  "vi": [],
+  "route": "serieux"
  },
  {
   "kind": "d",
@@ -1617,7 +1643,8 @@
   ],
   "label": "",
   "word": "relātīvus",
-  "vi": []
+  "vi": [],
+  "route": "relatif"
  },
  {
   "kind": "d",
@@ -1669,7 +1696,8 @@
   ],
   "label": "",
   "word": "āctuālis",
-  "vi": []
+  "vi": [],
+  "route": "actuel"
  },
  {
   "kind": "d",
@@ -1680,7 +1708,8 @@
   ],
   "label": "",
   "word": "rapidus",
-  "vi": []
+  "vi": [],
+  "route": "rapide"
  },
  {
   "kind": "d",
@@ -1691,7 +1720,8 @@
   ],
   "label": "",
   "word": "persōnālis",
-  "vi": []
+  "vi": [],
+  "route": "personal"
  },
  {
   "kind": "d",
@@ -1712,7 +1742,8 @@
   ],
   "label": "",
   "word": "litterālis",
-  "vi": []
+  "vi": [],
+  "route": "literal"
  },
  {
   "kind": "d",
@@ -1733,7 +1764,8 @@
   ],
   "label": "",
   "word": "integer",
-  "vi": []
+  "vi": [],
+  "route": "entier"
  },
  {
   "kind": "d",
@@ -1764,7 +1796,8 @@
   ],
   "label": "",
   "word": "ēvidēns",
-  "vi": []
+  "vi": [],
+  "route": "evident"
  },
  {
   "kind": "d",
@@ -1775,7 +1808,8 @@
   ],
   "label": "",
   "word": "differēns",
-  "vi": []
+  "vi": [],
+  "route": "different"
  },
  {
   "kind": "d",
@@ -1796,7 +1830,8 @@
   ],
   "label": "",
   "word": "necessārius",
-  "vi": []
+  "vi": [],
+  "route": "necessaire"
  },
  {
   "kind": "d",
@@ -1807,7 +1842,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "honestus",
-  "vi": []
+  "vi": [],
+  "route": "honeste"
  },
  {
   "kind": "d",
@@ -1858,7 +1894,8 @@
   ],
   "label": "",
   "word": "cōnstāns",
-  "vi": []
+  "vi": [],
+  "route": "constant"
  },
  {
   "kind": "d",
@@ -1879,7 +1916,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "cāsus",
-  "vi": []
+  "vi": [],
+  "route": "cas"
  },
  {
   "kind": "d",
@@ -1920,7 +1958,8 @@
   ],
   "label": "",
   "word": "rēgulāris",
-  "vi": []
+  "vi": [],
+  "route": "reguler"
  },
  {
   "kind": "d",
@@ -1941,7 +1980,8 @@
   ],
   "label": "Frankish · via Old French",
   "word": "wardōn",
-  "vi": []
+  "vi": [],
+  "route": "regard"
  },
  {
   "kind": "d",
@@ -1992,7 +2032,8 @@
   ],
   "label": "",
   "word": "subitāneus",
-  "vi": []
+  "vi": [],
+  "route": "sodein"
  },
  {
   "kind": "d",
@@ -2171,18 +2212,20 @@
   ],
   "label": "",
   "word": "pars, partis",
-  "vi": []
+  "vi": [],
+  "route": "part"
  },
  {
   "kind": "d",
   "key": "politically",
   "marks": [
    "greek",
-   "french"
+   "latin"
   ],
-  "label": "Greek · via Latin and French",
-  "word": "polītikos",
-  "vi": []
+  "label": "Greek · via Latin",
+  "word": "politikos",
+  "vi": [],
+  "route": "politicus"
  },
  {
   "kind": "d",
@@ -2203,7 +2246,8 @@
   ],
   "label": "",
   "word": "honestus",
-  "vi": []
+  "vi": [],
+  "route": "honeste"
  },
  {
   "kind": "d",
@@ -2224,7 +2268,8 @@
   ],
   "label": "",
   "word": "commūnis",
-  "vi": []
+  "vi": [],
+  "route": "comun"
  },
  {
   "kind": "d",
@@ -2266,7 +2311,8 @@
   ],
   "label": "",
   "word": "tekhnikos",
-  "vi": []
+  "vi": [],
+  "route": "technicus"
  },
  {
   "kind": "d",
@@ -2277,7 +2323,8 @@
   ],
   "label": "",
   "word": "orīginālis",
-  "vi": []
+  "vi": [],
+  "route": "original"
  },
  {
   "kind": "d",
@@ -2288,7 +2335,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "sēcūrus",
-  "vi": []
+  "vi": [],
+  "route": "sur"
  },
  {
   "kind": "d",
@@ -2299,7 +2347,8 @@
   ],
   "label": "",
   "word": "pūblicus",
-  "vi": []
+  "vi": [],
+  "route": "public"
  },
  {
   "kind": "d",
@@ -2330,7 +2379,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "physikos",
-  "vi": []
+  "vi": [],
+  "route": "physicalis"
  },
  {
   "kind": "d",
@@ -2341,7 +2391,8 @@
   ],
   "label": "Probably Greek · via Latin, Italian and French",
   "word": "kauma",
-  "vi": []
+  "vi": [],
+  "route": "calme"
  },
  {
   "kind": "d",
@@ -2372,7 +2423,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "historia",
-  "vi": []
+  "vi": [],
+  "route": "historicus"
  },
  {
   "kind": "d",
@@ -2383,7 +2435,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "typikos",
-  "vi": []
+  "vi": [],
+  "route": "typicalis"
  },
  {
   "kind": "d",
@@ -2394,7 +2447,8 @@
   ],
   "label": "",
   "word": "pūrus",
-  "vi": []
+  "vi": [],
+  "route": "pur"
  },
  {
   "kind": "d",
@@ -2465,7 +2519,8 @@
   ],
   "label": "",
   "word": "āctīvus",
-  "vi": []
+  "vi": [],
+  "route": "actif"
  },
  {
   "kind": "d",
@@ -2486,7 +2541,8 @@
   ],
   "label": "",
   "word": "frequēns",
-  "vi": []
+  "vi": [],
+  "route": "frequent"
  },
  {
   "kind": "d",
@@ -2518,7 +2574,8 @@
   ],
   "label": "",
   "word": "praesūmere",
-  "vi": []
+  "vi": [],
+  "route": "presumer"
  },
  {
   "kind": "d",
@@ -2539,7 +2596,8 @@
   ],
   "label": "",
   "word": "largus",
-  "vi": []
+  "vi": [],
+  "route": "large"
  },
  {
   "kind": "d",
@@ -2631,7 +2689,8 @@
   ],
   "label": "",
   "word": "trāditiō",
-  "vi": []
+  "vi": [],
+  "route": "tradicion"
  },
  {
   "kind": "d",
@@ -2652,7 +2711,8 @@
   ],
   "label": "From the Franks · via Latin and French",
   "word": "",
-  "vi": []
+  "vi": [],
+  "route": "franc"
  },
  {
   "kind": "d",
@@ -2673,7 +2733,8 @@
   ],
   "label": "",
   "word": "repetere",
-  "vi": []
+  "vi": [],
+  "route": "repeter"
  },
  {
   "kind": "d",
@@ -2694,7 +2755,8 @@
   ],
   "label": "",
   "word": "brevis",
-  "vi": []
+  "vi": [],
+  "route": "brief"
  },
  {
   "kind": "d",
@@ -2726,7 +2788,8 @@
   ],
   "label": "",
   "word": "prōgressus",
-  "vi": []
+  "vi": [],
+  "route": "progressif"
  },
  {
   "kind": "d",
@@ -2758,7 +2821,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "possibilis",
-  "vi": []
+  "vi": [],
+  "route": "possible"
  },
  {
   "kind": "d",
@@ -2779,7 +2843,8 @@
   ],
   "label": "",
   "word": "positīvus",
-  "vi": []
+  "vi": [],
+  "route": "positif"
  },
  {
   "kind": "d",
@@ -2800,7 +2865,8 @@
   ],
   "label": "",
   "word": "excessīvus",
-  "vi": []
+  "vi": [],
+  "route": "excessif"
  },
  {
   "kind": "d",
@@ -2811,7 +2877,8 @@
   ],
   "label": "",
   "word": "proprius",
-  "vi": []
+  "vi": [],
+  "route": "propre"
  },
  {
   "kind": "d",
@@ -2842,7 +2909,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "in vānum",
-  "vi": []
+  "vi": [],
+  "route": "en vain"
  },
  {
   "kind": "d",
@@ -2873,7 +2941,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "dēspectus",
-  "vi": []
+  "vi": [],
+  "route": "despit"
  },
  {
   "kind": "d",
@@ -2934,7 +3003,8 @@
   ],
   "label": "",
   "word": "terribilis",
-  "vi": []
+  "vi": [],
+  "route": "terrible"
  },
  {
   "kind": "d",
@@ -2945,7 +3015,8 @@
   ],
   "label": "",
   "word": "prōmptus",
-  "vi": []
+  "vi": [],
+  "route": "prompt"
  },
  {
   "kind": "d",
@@ -2966,7 +3037,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "systēmatikos",
-  "vi": []
+  "vi": [],
+  "route": "systematicus"
  },
  {
   "kind": "d",
@@ -2977,7 +3049,8 @@
   ],
   "label": "",
   "word": "plānus",
-  "vi": []
+  "vi": [],
+  "route": "plain"
  },
  {
   "kind": "d",

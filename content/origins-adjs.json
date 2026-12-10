@@ -199,7 +199,8 @@
   ],
   "label": "",
   "word": "salvus",
-  "vi": []
+  "vi": [],
+  "route": "sauf"
  },
  {
   "kind": "a",
@@ -210,7 +211,8 @@
   ],
   "label": "",
   "word": "certus",
-  "vi": []
+  "vi": [],
+  "route": "certain"
  },
  {
   "kind": "a",
@@ -281,7 +283,8 @@
   ],
   "label": "",
   "word": "modernus",
-  "vi": []
+  "vi": [],
+  "route": "moderne"
  },
  {
   "kind": "a",
@@ -292,7 +295,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "ante",
-  "vi": []
+  "vi": [],
+  "route": "ancien"
  },
  {
   "kind": "a",
@@ -495,7 +499,8 @@
   ],
   "label": "Probably Greek · via Latin, Italian and French",
   "word": "kauma",
-  "vi": []
+  "vi": [],
+  "route": "calme"
  },
  {
   "kind": "a",
@@ -546,7 +551,8 @@
   ],
   "label": "",
   "word": "pauper",
-  "vi": []
+  "vi": [],
+  "route": "povre"
  },
  {
   "kind": "a",
@@ -598,7 +604,8 @@
   ],
   "label": "",
   "word": "claudere",
-  "vi": []
+  "vi": [],
+  "route": "clore"
  },
  {
   "kind": "a",
@@ -649,7 +656,8 @@
   ],
   "label": "",
   "word": "confortare",
-  "vi": []
+  "vi": [],
+  "route": "confortable"
  },
  {
   "kind": "a",
@@ -760,7 +768,8 @@
   ],
   "label": "Frankish · via Old French",
   "word": "blāo",
-  "vi": []
+  "vi": [],
+  "route": "bleu"
  },
  {
   "kind": "a",
@@ -791,7 +800,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "porphyra",
-  "vi": []
+  "vi": [],
+  "route": "purpura"
  },
  {
   "kind": "a",
@@ -822,7 +832,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "nescius",
-  "vi": []
+  "vi": [],
+  "route": "nice"
  },
  {
   "kind": "a",
@@ -843,7 +854,8 @@
   ],
   "label": "",
   "word": "importare",
-  "vi": []
+  "vi": [],
+  "route": "important"
  },
  {
   "kind": "a",
@@ -885,7 +897,8 @@
   ],
   "label": "",
   "word": "serius",
-  "vi": []
+  "vi": [],
+  "route": "serieux"
  },
  {
   "kind": "a",
@@ -896,7 +909,8 @@
   ],
   "label": "Probably Greek · via Latin and French",
   "word": "kara",
-  "vi": []
+  "vi": [],
+  "route": "chere"
  },
  {
   "kind": "a",
@@ -917,7 +931,8 @@
   ],
   "label": "",
   "word": "honestus",
-  "vi": []
+  "vi": [],
+  "route": "honeste"
  },
  {
   "kind": "a",
@@ -939,7 +954,8 @@
   ],
   "label": "",
   "word": "bravo",
-  "vi": []
+  "vi": [],
+  "route": "brave"
  },
  {
   "kind": "a",
@@ -1114,7 +1130,8 @@
   ],
   "label": "",
   "word": "secundus",
-  "vi": []
+  "vi": [],
+  "route": "second"
  },
  {
   "kind": "a",
@@ -1135,7 +1152,8 @@
   ],
   "label": "",
   "word": "possibilis",
-  "vi": []
+  "vi": [],
+  "route": "possible"
  },
  {
   "kind": "a",
@@ -1156,7 +1174,8 @@
   ],
   "label": "",
   "word": "differre",
-  "vi": []
+  "vi": [],
+  "route": "different"
  },
  {
   "kind": "a",
@@ -1187,7 +1206,8 @@
   ],
   "label": "",
   "word": "humanus",
-  "vi": []
+  "vi": [],
+  "route": "humain"
  },
  {
   "kind": "a",
@@ -1198,7 +1218,8 @@
   ],
   "label": "",
   "word": "perfectus",
-  "vi": []
+  "vi": [],
+  "route": "parfit"
  },
  {
   "kind": "a",
@@ -1209,7 +1230,8 @@
   ],
   "label": "",
   "word": "excellere",
-  "vi": []
+  "vi": [],
+  "route": "excellent"
  },
  {
   "kind": "a",
@@ -1220,7 +1242,8 @@
   ],
   "label": "",
   "word": "publicus",
-  "vi": []
+  "vi": [],
+  "route": "public"
  },
  {
   "kind": "a",
@@ -1231,7 +1254,8 @@
   ],
   "label": "",
   "word": "extraneus",
-  "vi": []
+  "vi": [],
+  "route": "estrange"
  },
  {
   "kind": "a",
@@ -1242,7 +1266,8 @@
   ],
   "label": "",
   "word": "simplex",
-  "vi": []
+  "vi": [],
+  "route": "simple"
  },
  {
   "kind": "a",
@@ -1253,7 +1278,8 @@
   ],
   "label": "",
   "word": "clarus",
-  "vi": []
+  "vi": [],
+  "route": "cler"
  },
  {
   "kind": "a",
@@ -1264,7 +1290,8 @@
   ],
   "label": "",
   "word": "species",
-  "vi": []
+  "vi": [],
+  "route": "especial"
  },
  {
   "kind": "a",
@@ -1275,7 +1302,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "phantastikos",
-  "vi": []
+  "vi": [],
+  "route": "fantastique"
  },
  {
   "kind": "a",
@@ -1286,7 +1314,8 @@
   ],
   "label": "",
   "word": "praesens",
-  "vi": []
+  "vi": [],
+  "route": "present"
  },
  {
   "kind": "a",
@@ -1297,7 +1326,8 @@
   ],
   "label": "",
   "word": "necessarius",
-  "vi": []
+  "vi": [],
+  "route": "necessaire"
  },
  {
   "kind": "a",
@@ -1308,7 +1338,8 @@
   ],
   "label": "",
   "word": "genus",
-  "vi": []
+  "vi": [],
+  "route": "general"
  },
  {
   "kind": "a",
@@ -1319,7 +1350,8 @@
   ],
   "label": "",
   "word": "similis",
-  "vi": []
+  "vi": [],
+  "route": "similaire"
  },
  {
   "kind": "a",
@@ -1341,7 +1373,8 @@
   ],
   "label": "",
   "word": "stupidus",
-  "vi": []
+  "vi": [],
+  "route": "stupide"
  },
  {
   "kind": "a",
@@ -1362,7 +1395,8 @@
   ],
   "label": "",
   "word": "socius",
-  "vi": []
+  "vi": [],
+  "route": "social"
  },
  {
   "kind": "a",
@@ -1373,7 +1407,8 @@
   ],
   "label": "",
   "word": "clausus",
-  "vi": []
+  "vi": [],
+  "route": "clos"
  },
  {
   "kind": "a",
@@ -1384,7 +1419,8 @@
   ],
   "label": "",
   "word": "rex, regis",
-  "vi": []
+  "vi": [],
+  "route": "roial"
  },
  {
   "kind": "a",
@@ -1425,7 +1461,8 @@
   ],
   "label": "",
   "word": "quietus",
-  "vi": []
+  "vi": [],
+  "route": "quiet"
  },
  {
   "kind": "a",
@@ -1446,7 +1483,8 @@
   ],
   "label": "",
   "word": "natio",
-  "vi": []
+  "vi": [],
+  "route": "national"
  },
  {
   "kind": "a",
@@ -1457,7 +1495,8 @@
   ],
   "label": "",
   "word": "locus",
-  "vi": []
+  "vi": [],
+  "route": "local"
  },
  {
   "kind": "a",
@@ -1488,7 +1527,8 @@
   ],
   "label": "",
   "word": "secretus",
-  "vi": []
+  "vi": [],
+  "route": "secret"
  },
  {
   "kind": "a",
@@ -1509,7 +1549,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "politikos",
-  "vi": []
+  "vi": [],
+  "route": "politicus"
  },
  {
   "kind": "a",
@@ -1550,7 +1591,8 @@
   ],
   "label": "",
   "word": "personalis",
-  "vi": []
+  "vi": [],
+  "route": "personal"
  },
  {
   "kind": "a",
@@ -1561,7 +1603,8 @@
   ],
   "label": "",
   "word": "brevis",
-  "vi": []
+  "vi": [],
+  "route": "brief"
  },
  {
   "kind": "a",
@@ -1572,7 +1615,8 @@
   ],
   "label": "",
   "word": "communis",
-  "vi": []
+  "vi": [],
+  "route": "comun"
  },
  {
   "kind": "a",
@@ -1583,7 +1627,8 @@
   ],
   "label": "",
   "word": "fama",
-  "vi": []
+  "vi": [],
+  "route": "famous"
  },
  {
   "kind": "a",
@@ -1605,7 +1650,8 @@
   ],
   "label": "",
   "word": "impossibilis",
-  "vi": []
+  "vi": [],
+  "route": "impossible"
  },
  {
   "kind": "a",
@@ -1627,7 +1673,8 @@
   ],
   "label": "",
   "word": "usus",
-  "vi": []
+  "vi": [],
+  "route": "usuel"
  },
  {
   "kind": "a",
@@ -1648,7 +1695,8 @@
   ],
   "label": "",
   "word": "naturalis",
-  "vi": []
+  "vi": [],
+  "route": "naturel"
  },
  {
   "kind": "a",
@@ -1669,7 +1717,8 @@
   ],
   "label": "",
   "word": "miles, militis",
-  "vi": []
+  "vi": [],
+  "route": "militaire"
  },
  {
   "kind": "a",
@@ -1690,7 +1739,8 @@
   ],
   "label": "",
   "word": "civis",
-  "vi": []
+  "vi": [],
+  "route": "civil"
  },
  {
   "kind": "a",
@@ -1751,7 +1801,8 @@
   ],
   "label": "",
   "word": "completus",
-  "vi": []
+  "vi": [],
+  "route": "complet"
  },
  {
   "kind": "a",
@@ -1762,7 +1813,8 @@
   ],
   "label": "",
   "word": "usus",
-  "vi": []
+  "vi": [],
+  "route": "us"
  },
  {
   "kind": "a",
@@ -1783,7 +1835,8 @@
   ],
   "label": "",
   "word": "positivus",
-  "vi": []
+  "vi": [],
+  "route": "positif"
  },
  {
   "kind": "a",
@@ -1815,7 +1868,8 @@
   ],
   "label": "Perhaps Arabic · via Italian and French",
   "word": "ʿawār",
-  "vi": []
+  "vi": [],
+  "route": "avarie"
  },
  {
   "kind": "a",
@@ -1842,7 +1896,8 @@
   ],
   "label": "",
   "word": "terrere",
-  "vi": []
+  "vi": [],
+  "route": "terrible"
  },
  {
   "kind": "a",
@@ -1896,7 +1951,8 @@
   ],
   "label": "",
   "word": "capere",
-  "vi": []
+  "vi": [],
+  "route": "capable"
  },
  {
   "kind": "a",
@@ -1907,7 +1963,8 @@
   ],
   "label": "",
   "word": "singulus",
-  "vi": []
+  "vi": [],
+  "route": "sengle"
  },
  {
   "kind": "a",
@@ -1959,7 +2016,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "tekhnikos",
-  "vi": []
+  "vi": [],
+  "route": "technicus"
  },
  {
   "kind": "a",
@@ -1991,7 +2049,8 @@
   ],
   "label": "",
   "word": "finis",
-  "vi": []
+  "vi": [],
+  "route": "final"
  },
  {
   "kind": "a",
@@ -2012,7 +2071,8 @@
   ],
   "label": "",
   "word": "iniuria",
-  "vi": []
+  "vi": [],
+  "route": "injurie"
  },
  {
   "kind": "a",
@@ -2023,7 +2083,8 @@
   ],
   "label": "",
   "word": "duplus",
-  "vi": []
+  "vi": [],
+  "route": "doble"
  },
  {
   "kind": "a",
@@ -2044,7 +2105,8 @@
   ],
   "label": "",
   "word": "crimen",
-  "vi": []
+  "vi": [],
+  "route": "criminal"
  },
  {
   "kind": "a",
@@ -2076,7 +2138,8 @@
   ],
   "label": "Latin · via Italian and French",
   "word": "favor",
-  "vi": []
+  "vi": [],
+  "route": "favorit"
  },
  {
   "kind": "a",
@@ -2139,7 +2202,8 @@
   ],
   "label": "",
   "word": "usus",
-  "vi": []
+  "vi": [],
+  "route": "usuel"
  },
  {
   "kind": "a",
@@ -2150,7 +2214,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "historia",
-  "vi": []
+  "vi": [],
+  "route": "historicus"
  },
  {
   "kind": "a",
@@ -2161,7 +2226,8 @@
   ],
   "label": "",
   "word": "negare",
-  "vi": []
+  "vi": [],
+  "route": "negatif"
  },
  {
   "kind": "a",
@@ -2183,7 +2249,8 @@
   ],
   "label": "",
   "word": "absurdus",
-  "vi": []
+  "vi": [],
+  "route": "absurde"
  },
  {
   "kind": "a",
@@ -2224,7 +2291,8 @@
   ],
   "label": "",
   "word": "origo, originis",
-  "vi": []
+  "vi": [],
+  "route": "original"
  },
  {
   "kind": "a",
@@ -2296,7 +2364,8 @@
   ],
   "label": "",
   "word": "currere",
-  "vi": []
+  "vi": [],
+  "route": "corant"
  },
  {
   "kind": "a",
@@ -2317,7 +2386,8 @@
   ],
   "label": "",
   "word": "usus",
-  "vi": []
+  "vi": [],
+  "route": "us"
  },
  {
   "kind": "a",
@@ -2328,7 +2398,8 @@
   ],
   "label": "",
   "word": "purus",
-  "vi": []
+  "vi": [],
+  "route": "pur"
  },
  {
   "kind": "a",
@@ -2339,7 +2410,8 @@
   ],
   "label": "",
   "word": "futurus",
-  "vi": []
+  "vi": [],
+  "route": "futur"
  },
  {
   "kind": "a",
@@ -2360,7 +2432,8 @@
   ],
   "label": "Greek · via Modern Latin",
   "word": "ēlektron",
-  "vi": []
+  "vi": [],
+  "route": "electricus"
  },
  {
   "kind": "a",
@@ -2371,7 +2444,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "femella",
-  "vi": []
+  "vi": [],
+  "route": "femelle"
  },
  {
   "kind": "a",
@@ -2382,7 +2456,8 @@
   ],
   "label": "",
   "word": "classicus",
-  "vi": []
+  "vi": [],
+  "route": "classique"
  },
  {
   "kind": "a",
@@ -2439,7 +2514,8 @@
   ],
   "label": "",
   "word": "opponere",
-  "vi": []
+  "vi": [],
+  "route": "oposite"
  },
  {
   "kind": "a",
@@ -2450,7 +2526,8 @@
   ],
   "label": "",
   "word": "arma",
-  "vi": []
+  "vi": [],
+  "route": "armer"
  },
  {
   "kind": "a",
@@ -2471,7 +2548,8 @@
   ],
   "label": "",
   "word": "horrere",
-  "vi": []
+  "vi": [],
+  "route": "horrible"
  },
  {
   "kind": "a",
@@ -2523,7 +2601,8 @@
   ],
   "label": "",
   "word": "violentus",
-  "vi": []
+  "vi": [],
+  "route": "violent"
  },
  {
   "kind": "a",
@@ -2534,7 +2613,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "foris",
-  "vi": []
+  "vi": [],
+  "route": "forain"
  },
  {
   "kind": "a",
@@ -2555,7 +2635,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "typos",
-  "vi": []
+  "vi": [],
+  "route": "typicalis"
  },
  {
   "kind": "a",
@@ -2587,7 +2668,8 @@
   ],
   "label": "",
   "word": "respondere",
-  "vi": []
+  "vi": [],
+  "route": "responsable"
  },
  {
   "kind": "a",
@@ -2619,7 +2701,8 @@
   ],
   "label": "",
   "word": "pretium",
-  "vi": []
+  "vi": [],
+  "route": "precios"
  },
  {
   "kind": "a",
@@ -2641,7 +2724,8 @@
   ],
   "label": "",
   "word": "sacer",
-  "vi": []
+  "vi": [],
+  "route": "sacrer"
  },
  {
   "kind": "a",
@@ -2652,7 +2736,8 @@
   ],
   "label": "",
   "word": "magnificus",
-  "vi": []
+  "vi": [],
+  "route": "magnificent"
  },
  {
   "kind": "a",
@@ -2663,7 +2748,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "finis",
-  "vi": []
+  "vi": [],
+  "route": "finance"
  },
  {
   "kind": "a",
@@ -2684,7 +2770,8 @@
   ],
   "label": "Old Persian · via Greek, Latin, French",
   "word": "maguš",
-  "vi": []
+  "vi": [],
+  "route": "magique"
  },
  {
   "kind": "a",
@@ -2705,7 +2792,8 @@
   ],
   "label": "",
   "word": "innocens",
-  "vi": []
+  "vi": [],
+  "route": "innocent"
  },
  {
   "kind": "a",
@@ -2727,7 +2815,8 @@
   ],
   "label": "",
   "word": "totus",
-  "vi": []
+  "vi": [],
+  "route": "total"
  },
  {
   "kind": "a",
@@ -2738,7 +2827,8 @@
   ],
   "label": "",
   "word": "validus",
-  "vi": []
+  "vi": [],
+  "route": "valide"
  },
  {
   "kind": "a",
@@ -2749,7 +2839,8 @@
   ],
   "label": "",
   "word": "professio",
-  "vi": []
+  "vi": [],
+  "route": "profession"
  },
  {
   "kind": "a",
@@ -2758,7 +2849,7 @@
    "latin",
    "french"
   ],
-  "label": "Latin · via Old French",
+  "label": "Latin · probably via Old French",
   "word": "prode",
   "vi": []
  },
@@ -2792,7 +2883,8 @@
   ],
   "label": "",
   "word": "absolutus",
-  "vi": []
+  "vi": [],
+  "route": "absolut"
  },
  {
   "kind": "a",
@@ -2814,7 +2906,8 @@
   ],
   "label": "",
   "word": "evidens",
-  "vi": []
+  "vi": [],
+  "route": "evident"
  },
  {
   "kind": "a",
@@ -2835,7 +2928,8 @@
   ],
   "label": "",
   "word": "activus",
-  "vi": []
+  "vi": [],
+  "route": "actif"
  },
  {
   "kind": "a",
@@ -2846,7 +2940,8 @@
   ],
   "label": "",
   "word": "relativus",
-  "vi": []
+  "vi": [],
+  "route": "relatif"
  },
  {
   "kind": "a",
@@ -2867,7 +2962,8 @@
   ],
   "label": "",
   "word": "corrigere",
-  "vi": []
+  "vi": [],
+  "route": "correct"
  },
  {
   "kind": "a",
@@ -2878,7 +2974,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "physis",
-  "vi": []
+  "vi": [],
+  "route": "physicalis"
  },
  {
   "kind": "a",
@@ -2911,7 +3008,8 @@
   ],
   "label": "",
   "word": "subitaneus",
-  "vi": []
+  "vi": [],
+  "route": "sodein"
  },
  {
   "kind": "a",
@@ -2929,9 +3027,9 @@
   "key": "practical",
   "marks": [
    "greek",
-   "latin"
+   "french"
   ],
-  "label": "Greek · via Latin",
+  "label": "Greek · via Latin and French",
   "word": "praktikos",
   "vi": []
  },
@@ -2991,7 +3089,8 @@
   ],
   "label": "",
   "word": "cura",
-  "vi": []
+  "vi": [],
+  "route": "curios"
  },
  {
   "kind": "a",
@@ -3043,7 +3142,8 @@
   ],
   "label": "",
   "word": "mos, moris",
-  "vi": []
+  "vi": [],
+  "route": "moral"
  },
  {
   "kind": "a",
@@ -3064,7 +3164,8 @@
   ],
   "label": "",
   "word": "nobilis",
-  "vi": []
+  "vi": [],
+  "route": "noble"
  },
  {
   "kind": "a",
@@ -3091,7 +3192,8 @@
   ],
   "label": "",
   "word": "domus",
-  "vi": []
+  "vi": [],
+  "route": "domestique"
  },
  {
   "kind": "a",
@@ -3122,7 +3224,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "skholē",
-  "vi": []
+  "vi": [],
+  "route": "schola"
  },
  {
   "kind": "a",
