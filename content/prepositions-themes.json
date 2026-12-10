@@ -1,0 +1,38 @@
+[
+  {
+    "key": "time-in-on-at",
+    "label": "Time: in, on, at",
+    "vi": "Thời gian: in, on, at",
+    "rule_vi": "<b>At</b> cho giờ và thời điểm, như <b>at 7 o'clock</b>, <b>at night</b>, <b>at the weekend</b>. <b>On</b> cho ngày, như <b>on Monday</b>, <b>on 5 May</b>. <b>In</b> cho tháng, năm, mùa và các buổi, như <b>in June</b>, <b>in the morning</b>."
+  },
+  {
+    "key": "place-in-on-at",
+    "label": "Place: in, on, at",
+    "vi": "Nơi chốn: in, on, at",
+    "rule_vi": "<b>In</b> là ở bên trong, như <b>in the box</b>, <b>in London</b>. <b>On</b> là ở trên một bề mặt, như <b>on the table</b>, <b>on the wall</b>. <b>At</b> là ở một điểm hay một nơi quen thuộc, như <b>at the bus stop</b>, <b>at work</b>."
+  },
+  {
+    "key": "movement",
+    "label": "Movement",
+    "vi": "Chuyển động",
+    "rule_vi": "<b>To</b> là đi đến, <b>into</b> là đi vào trong, <b>onto</b> là lên trên. <b>From</b> là từ, <b>out of</b> là ra khỏi. <b>Across</b> là băng qua, <b>along</b> là dọc theo."
+  },
+  {
+    "key": "transport",
+    "label": "Transport",
+    "vi": "Phương tiện",
+    "rule_vi": "Nói chung về cách đi thì dùng <b>by</b> không có mạo từ, như <b>by bus</b>, <b>by car</b>, nhưng đi bộ là <b>on foot</b>. Đang ở trên xe lớn thì dùng <b>on</b>, như <b>on the bus</b>, <b>on the train</b>, còn ô tô và taxi thì dùng <b>in</b>, như <b>in the car</b>."
+  },
+  {
+    "key": "adjectives",
+    "label": "Adjective + preposition",
+    "vi": "Tính từ + giới từ",
+    "rule_vi": "Nhiều tính từ đi với một giới từ cố định, như <b>good at</b>, <b>afraid of</b>, <b>interested in</b>, <b>married to</b>. Giới từ thường khác với tiếng Việt, nên hãy học thuộc cả cụm."
+  },
+  {
+    "key": "verbs",
+    "label": "Verb + preposition",
+    "vi": "Động từ + giới từ",
+    "rule_vi": "Nhiều động từ cần một giới từ cố định trước tân ngữ, như <b>listen to</b>, <b>wait for</b>, <b>look at</b>. Tiếng Việt thường không có giới từ ở chỗ đó, nên dễ quên."
+  }
+]

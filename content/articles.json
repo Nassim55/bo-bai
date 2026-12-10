@@ -1,0 +1,917 @@
+[
+  {
+    "key": "a-cat",
+    "en": "a cat",
+    "also": [],
+    "vi": "một con mèo",
+    "theme": "a-an"
+  },
+  {
+    "key": "an-apple",
+    "en": "an apple",
+    "also": [],
+    "vi": "một quả táo",
+    "theme": "a-an",
+    "note": "<b>Apple</b> bắt đầu bằng âm nguyên âm nên dùng <b>an</b>."
+  },
+  {
+    "key": "a-dog",
+    "en": "a dog",
+    "also": [],
+    "vi": "một con chó",
+    "theme": "a-an"
+  },
+  {
+    "key": "an-egg",
+    "en": "an egg",
+    "also": [],
+    "vi": "một quả trứng",
+    "theme": "a-an"
+  },
+  {
+    "key": "an-orange",
+    "en": "an orange",
+    "also": [],
+    "vi": "một quả cam",
+    "theme": "a-an"
+  },
+  {
+    "key": "a-banana",
+    "en": "a banana",
+    "also": [],
+    "vi": "một quả chuối",
+    "theme": "a-an"
+  },
+  {
+    "key": "an-elephant",
+    "en": "an elephant",
+    "also": [],
+    "vi": "một con voi",
+    "theme": "a-an"
+  },
+  {
+    "key": "an-umbrella",
+    "en": "an umbrella",
+    "also": [],
+    "vi": "một cái ô",
+    "theme": "a-an"
+  },
+  {
+    "key": "an-idea",
+    "en": "an idea",
+    "also": [],
+    "vi": "một ý tưởng",
+    "theme": "a-an"
+  },
+  {
+    "key": "an-hour",
+    "en": "an hour",
+    "also": [],
+    "vi": "một tiếng đồng hồ",
+    "theme": "a-an",
+    "note": "Chữ <b>h</b> trong <b>hour</b> không được đọc, nên từ này bắt đầu bằng âm nguyên âm."
+  },
+  {
+    "key": "a-university",
+    "en": "a university",
+    "also": [],
+    "vi": "một trường đại học",
+    "theme": "a-an",
+    "note": "<b>University</b> bắt đầu bằng âm /j/ giống <b>you</b>, nên dùng <b>a</b>."
+  },
+  {
+    "key": "a-uniform",
+    "en": "a uniform",
+    "also": [],
+    "vi": "một bộ đồng phục",
+    "theme": "a-an"
+  },
+  {
+    "key": "an-honest-man",
+    "en": "an honest man",
+    "also": [],
+    "vi": "một người đàn ông trung thực",
+    "theme": "a-an",
+    "note": "Chữ <b>h</b> trong <b>honest</b> không được đọc, nên dùng <b>an</b>."
+  },
+  {
+    "key": "a-european-city",
+    "en": "a European city",
+    "also": [],
+    "vi": "một thành phố châu Âu",
+    "theme": "a-an",
+    "note": "<b>European</b> bắt đầu bằng âm /j/, nên dùng <b>a</b>."
+  },
+  {
+    "key": "i-have-an-old-car",
+    "en": "I have an old car.",
+    "also": [
+      "I have got an old car."
+    ],
+    "vi": "Tôi có một chiếc ô tô cũ.",
+    "theme": "a-an",
+    "note": "Mạo từ đi theo âm của từ đứng ngay sau nó, ở đây là <b>old</b>."
+  },
+  {
+    "key": "its-an-interesting-film",
+    "en": "It's an interesting film.",
+    "also": [
+      "It's an interesting movie.",
+      "That's an interesting film.",
+      "That's an interesting movie."
+    ],
+    "vi": "Đó là một bộ phim thú vị.",
+    "theme": "a-an"
+  },
+  {
+    "key": "shes-an-english-teacher",
+    "en": "She's an English teacher.",
+    "also": [
+      "She's a teacher of English."
+    ],
+    "vi": "Cô ấy là một giáo viên tiếng Anh.",
+    "theme": "a-an"
+  },
+  {
+    "key": "id-like-an-ice-cream",
+    "en": "I'd like an ice cream.",
+    "also": [
+      "I want an ice cream."
+    ],
+    "vi": "Tôi muốn một cây kem.",
+    "theme": "a-an"
+  },
+  {
+    "key": "i-have-a-dog-the-dog-is-black",
+    "en": "I have a dog. The dog is black.",
+    "also": [
+      "I have got a dog. The dog is black."
+    ],
+    "vi": "Tôi có một con chó. Con chó đó màu đen.",
+    "theme": "first-mention"
+  },
+  {
+    "key": "we-have-a-car-the-car-is-red",
+    "en": "We have a car. The car is red.",
+    "also": [
+      "We have got a car. The car is red."
+    ],
+    "vi": "Chúng tôi có một chiếc ô tô. Chiếc ô tô đó màu đỏ.",
+    "theme": "first-mention"
+  },
+  {
+    "key": "theres-a-cat-in-our-garden-the-cat-is-white",
+    "en": "There's a cat in our garden. The cat is white.",
+    "also": [],
+    "vi": "Có một con mèo trong vườn nhà chúng tôi. Con mèo đó màu trắng.",
+    "theme": "first-mention",
+    "note": "Lần đầu dùng <b>a cat</b>, lần sau người nghe đã biết con mèo nào nên dùng <b>the cat</b>."
+  },
+  {
+    "key": "i-bought-a-book-the-book-was-very-cheap",
+    "en": "I bought a book. The book was very cheap.",
+    "also": [
+      "I bought a book. The book was really cheap.",
+      "I bought a book. The book is very cheap.",
+      "I bought a book. The book is really cheap."
+    ],
+    "vi": "Tôi đã mua một quyển sách. Quyển sách đó rất rẻ.",
+    "theme": "first-mention"
+  },
+  {
+    "key": "im-reading-a-book-about-vietnam-the-book-is-very-interesting",
+    "en": "I'm reading a book about Vietnam. The book is very interesting.",
+    "also": [
+      "I'm reading a book about Vietnam. The book is really interesting.",
+      "I'm reading a book about Viet Nam. The book is very interesting.",
+      "I'm reading a book about Viet Nam. The book is really interesting."
+    ],
+    "vi": "Tôi đang đọc một quyển sách về Việt Nam. Quyển sách đó rất thú vị.",
+    "theme": "first-mention"
+  },
+  {
+    "key": "she-has-a-son-and-a-daughter-the-daughter-is-a-nurse",
+    "en": "She has a son and a daughter. The daughter is a nurse.",
+    "also": [
+      "She has a son and a daughter. Her daughter is a nurse.",
+      "She has got a son and a daughter. The daughter is a nurse.",
+      "She has got a son and a daughter. Her daughter is a nurse."
+    ],
+    "vi": "Cô ấy có một cậu con trai và một cô con gái. Cô con gái là y tá.",
+    "theme": "first-mention"
+  },
+  {
+    "key": "i-ate-a-sandwich-and-an-apple-the-apple-was-very-sweet",
+    "en": "I ate a sandwich and an apple. The apple was very sweet.",
+    "also": [
+      "I ate a sandwich and an apple. The apple was really sweet.",
+      "I had a sandwich and an apple. The apple was very sweet.",
+      "I had a sandwich and an apple. The apple was really sweet."
+    ],
+    "vi": "Tôi đã ăn một cái bánh mì kẹp và một quả táo. Quả táo đó rất ngọt.",
+    "theme": "first-mention"
+  },
+  {
+    "key": "i-saw-a-film-yesterday-the-film-was-very-long",
+    "en": "I saw a film yesterday. The film was very long.",
+    "also": [
+      "I saw a film yesterday. The film was really long.",
+      "I saw a film yesterday. The movie was very long.",
+      "I saw a film yesterday. The movie was really long.",
+      "I saw a movie yesterday. The film was very long.",
+      "I saw a movie yesterday. The film was really long.",
+      "I saw a movie yesterday. The movie was very long.",
+      "I saw a movie yesterday. The movie was really long.",
+      "I watched a film yesterday. The film was very long.",
+      "I watched a film yesterday. The film was really long.",
+      "I watched a film yesterday. The movie was very long.",
+      "I watched a film yesterday. The movie was really long.",
+      "I watched a movie yesterday. The film was very long.",
+      "I watched a movie yesterday. The film was really long.",
+      "I watched a movie yesterday. The movie was very long.",
+      "I watched a movie yesterday. The movie was really long.",
+      "Yesterday I saw a film. The film was very long.",
+      "Yesterday I saw a film. The film was really long.",
+      "Yesterday I saw a film. The movie was very long.",
+      "Yesterday I saw a film. The movie was really long.",
+      "Yesterday I saw a movie. The film was very long.",
+      "Yesterday I saw a movie. The film was really long.",
+      "Yesterday I saw a movie. The movie was very long.",
+      "Yesterday I saw a movie. The movie was really long.",
+      "Yesterday I watched a film. The film was very long.",
+      "Yesterday I watched a film. The film was really long.",
+      "Yesterday I watched a film. The movie was very long.",
+      "Yesterday I watched a film. The movie was really long.",
+      "Yesterday I watched a movie. The film was very long.",
+      "Yesterday I watched a movie. The film was really long.",
+      "Yesterday I watched a movie. The movie was very long.",
+      "Yesterday I watched a movie. The movie was really long."
+    ],
+    "vi": "Hôm qua tôi đã xem một bộ phim. Bộ phim đó rất dài.",
+    "theme": "first-mention"
+  },
+  {
+    "key": "a-man-and-a-woman-came-in-the-man-was-very-tall",
+    "en": "A man and a woman came in. The man was very tall.",
+    "also": [
+      "A man and a woman came in. The man was really tall.",
+      "A man and a woman walked in. The man was very tall.",
+      "A man and a woman walked in. The man was really tall.",
+      "A man and a woman entered. The man was very tall.",
+      "A man and a woman entered. The man was really tall."
+    ],
+    "vi": "Một người đàn ông và một người phụ nữ bước vào. Người đàn ông đó rất cao.",
+    "theme": "first-mention",
+    "note": "Hai người được nhắc đến lần đầu với <b>a</b>, sau đó người nghe biết là ai nên dùng <b>the man</b>."
+  },
+  {
+    "key": "theres-a-letter-for-you-the-letter-is-from-hanoi",
+    "en": "There's a letter for you. The letter is from Hanoi.",
+    "also": [
+      "There's a letter for you. The letter is from Ha Noi.",
+      "There's a letter for you. The letter was sent from Hanoi.",
+      "There's a letter for you. The letter was sent from Ha Noi.",
+      "There's a letter for you. The letter came from Hanoi.",
+      "There's a letter for you. The letter came from Ha Noi."
+    ],
+    "vi": "Có một lá thư cho bạn. Lá thư đó gửi từ Hà Nội.",
+    "theme": "first-mention"
+  },
+  {
+    "key": "we-stayed-in-a-hotel-the-hotel-was-near-the-sea",
+    "en": "We stayed in a hotel. The hotel was near the sea.",
+    "also": [
+      "We stayed in a hotel. The hotel was near the beach.",
+      "We stayed at a hotel. The hotel was near the sea.",
+      "We stayed at a hotel. The hotel was near the beach.",
+      "We stayed in a hotel. The hotel is near the sea.",
+      "We stayed in a hotel. The hotel is near the beach.",
+      "We stayed at a hotel. The hotel is near the sea.",
+      "We stayed at a hotel. The hotel is near the beach."
+    ],
+    "vi": "Chúng tôi đã ở một khách sạn. Khách sạn đó ở gần biển.",
+    "theme": "first-mention"
+  },
+  {
+    "key": "my-brother-lives-in-a-small-flat-the-flat-is-in-london",
+    "en": "My brother lives in a small flat. The flat is in London.",
+    "also": [
+      "My brother lives in a small flat. The apartment is in London.",
+      "My brother lives in a small apartment. The flat is in London.",
+      "My brother lives in a small apartment. The apartment is in London.",
+      "My older brother lives in a small flat. The flat is in London.",
+      "My older brother lives in a small flat. The apartment is in London.",
+      "My older brother lives in a small apartment. The flat is in London.",
+      "My older brother lives in a small apartment. The apartment is in London.",
+      "My big brother lives in a small flat. The flat is in London.",
+      "My big brother lives in a small flat. The apartment is in London.",
+      "My big brother lives in a small apartment. The flat is in London.",
+      "My big brother lives in a small apartment. The apartment is in London.",
+      "My elder brother lives in a small flat. The flat is in London.",
+      "My elder brother lives in a small flat. The apartment is in London.",
+      "My elder brother lives in a small apartment. The flat is in London.",
+      "My elder brother lives in a small apartment. The apartment is in London."
+    ],
+    "vi": "Anh trai tôi sống trong một căn hộ nhỏ. Căn hộ đó ở London.",
+    "theme": "first-mention"
+  },
+  {
+    "key": "look-at-the-moon",
+    "en": "Look at the moon!",
+    "also": [],
+    "vi": "Nhìn mặt trăng kìa!",
+    "theme": "the-known",
+    "note": "Chỉ có một mặt trăng nên dùng <b>the moon</b>."
+  },
+  {
+    "key": "the-sky-is-blue",
+    "en": "The sky is blue.",
+    "also": [],
+    "vi": "Bầu trời màu xanh.",
+    "theme": "the-known"
+  },
+  {
+    "key": "the-sun-rises-in-the-east",
+    "en": "The sun rises in the east.",
+    "also": [
+      "The sun comes up in the east."
+    ],
+    "vi": "Mặt trời mọc ở phía đông.",
+    "theme": "the-known"
+  },
+  {
+    "key": "close-the-door-please",
+    "en": "Close the door, please.",
+    "also": [
+      "Shut the door, please.",
+      "Please close the door.",
+      "Please shut the door."
+    ],
+    "vi": "Làm ơn đóng cửa lại.",
+    "theme": "the-known",
+    "note": "Cả hai người đều biết là cửa nào, nên dùng <b>the door</b>."
+  },
+  {
+    "key": "turn-off-the-light",
+    "en": "Turn off the light.",
+    "also": [
+      "Turn off the lights.",
+      "Switch off the light.",
+      "Switch off the lights.",
+      "Turn the light off.",
+      "Turn the lights off.",
+      "Switch the light off.",
+      "Switch the lights off."
+    ],
+    "vi": "Tắt đèn đi.",
+    "theme": "the-known"
+  },
+  {
+    "key": "wheres-the-toilet",
+    "en": "Where's the toilet?",
+    "also": [
+      "Where's the bathroom?",
+      "Where's the loo?",
+      "Where are the toilets?"
+    ],
+    "vi": "Nhà vệ sinh ở đâu?",
+    "theme": "the-known"
+  },
+  {
+    "key": "can-you-pass-the-salt",
+    "en": "Can you pass the salt?",
+    "also": [
+      "Can you pass the salt, please?",
+      "Can you pass me the salt?",
+      "Can you pass me the salt, please?",
+      "Could you pass the salt?",
+      "Could you pass the salt, please?",
+      "Could you pass me the salt?",
+      "Could you pass me the salt, please?",
+      "Please pass the salt.",
+      "Please pass me the salt."
+    ],
+    "vi": "Bạn đưa giúp tôi lọ muối được không?",
+    "theme": "the-known"
+  },
+  {
+    "key": "the-children-are-in-the-garden",
+    "en": "The children are in the garden.",
+    "also": [
+      "The kids are in the garden."
+    ],
+    "vi": "Bọn trẻ đang ở trong vườn.",
+    "theme": "the-known",
+    "note": "Cả nhà đều biết là bọn trẻ nào và khu vườn nào, nên dùng <b>the</b>."
+  },
+  {
+    "key": "we-went-to-the-seaside",
+    "en": "We went to the seaside.",
+    "also": [
+      "We went to the beach.",
+      "We went to the sea."
+    ],
+    "vi": "Chúng tôi đã đi biển.",
+    "theme": "the-known",
+    "note": "Người Anh nói <b>go to the seaside</b> hoặc <b>go to the beach</b>, luôn có <b>the</b>."
+  },
+  {
+    "key": "the-station-is-near-here",
+    "en": "The station is near here.",
+    "also": [
+      "The station is nearby.",
+      "The station is close by.",
+      "The station is close to here."
+    ],
+    "vi": "Nhà ga ở gần đây.",
+    "theme": "the-known"
+  },
+  {
+    "key": "the-capital-of-france-is-paris",
+    "en": "The capital of France is Paris.",
+    "also": [
+      "Paris is the capital of France."
+    ],
+    "vi": "Thủ đô của Pháp là Paris.",
+    "theme": "the-known"
+  },
+  {
+    "key": "whos-the-man-over-there",
+    "en": "Who's the man over there?",
+    "also": [
+      "Who's that man over there?"
+    ],
+    "vi": "Người đàn ông đằng kia là ai?",
+    "theme": "the-known"
+  },
+  {
+    "key": "the-food-here-is-very-good",
+    "en": "The food here is very good.",
+    "also": [
+      "The food here is really good.",
+      "The food here is delicious.",
+      "The food here is really delicious."
+    ],
+    "vi": "Đồ ăn ở đây rất ngon.",
+    "theme": "the-known"
+  },
+  {
+    "key": "the-weather-is-lovely-today",
+    "en": "The weather is lovely today.",
+    "also": [
+      "The weather is beautiful today.",
+      "The weather is nice today.",
+      "The weather is really nice today.",
+      "The weather is very nice today.",
+      "The weather is so nice today.",
+      "The weather is so lovely today.",
+      "The weather is great today.",
+      "Today the weather is lovely.",
+      "Today the weather is beautiful.",
+      "Today the weather is nice.",
+      "Today the weather is really nice.",
+      "Today the weather is very nice.",
+      "Today the weather is so nice.",
+      "Today the weather is so lovely.",
+      "Today the weather is great."
+    ],
+    "vi": "Hôm nay thời tiết đẹp quá.",
+    "theme": "the-known"
+  },
+  {
+    "key": "i-like-dogs",
+    "en": "I like dogs.",
+    "also": [],
+    "vi": "Tôi thích chó (nói chung).",
+    "theme": "general",
+    "note": "Nói chung về một loài, dùng số nhiều và không có <b>the</b>."
+  },
+  {
+    "key": "water-is-very-important",
+    "en": "Water is very important.",
+    "also": [
+      "Water is really important."
+    ],
+    "vi": "Nước rất quan trọng.",
+    "theme": "general"
+  },
+  {
+    "key": "cats-are-very-cute",
+    "en": "Cats are very cute.",
+    "also": [
+      "Cats are really cute.",
+      "Cats are so cute."
+    ],
+    "vi": "Mèo (nói chung) rất dễ thương.",
+    "theme": "general"
+  },
+  {
+    "key": "i-dont-eat-meat",
+    "en": "I don't eat meat.",
+    "also": [],
+    "vi": "Tôi không ăn thịt.",
+    "theme": "general"
+  },
+  {
+    "key": "she-likes-music",
+    "en": "She likes music.",
+    "also": [],
+    "vi": "Cô ấy thích âm nhạc.",
+    "theme": "general",
+    "note": "<b>Music</b> không đếm được, nói chung thì không có <b>the</b>."
+  },
+  {
+    "key": "do-you-like-football",
+    "en": "Do you like football?",
+    "also": [],
+    "vi": "Bạn có thích bóng đá không?",
+    "theme": "general",
+    "note": "Tên môn thể thao không có mạo từ."
+  },
+  {
+    "key": "life-is-short",
+    "en": "Life is short.",
+    "also": [
+      "Life is so short.",
+      "Life is very short."
+    ],
+    "vi": "Cuộc đời ngắn ngủi lắm.",
+    "theme": "general"
+  },
+  {
+    "key": "money-isnt-everything",
+    "en": "Money isn't everything.",
+    "also": [],
+    "vi": "Tiền không phải là tất cả.",
+    "theme": "general"
+  },
+  {
+    "key": "i-drink-coffee-every-morning",
+    "en": "I drink coffee every morning.",
+    "also": [
+      "I have coffee every morning.",
+      "Every morning I drink coffee.",
+      "Every morning I have coffee."
+    ],
+    "vi": "Sáng nào tôi cũng uống cà phê.",
+    "theme": "general"
+  },
+  {
+    "key": "children-love-ice-cream",
+    "en": "Children love ice cream.",
+    "also": [
+      "Kids love ice cream.",
+      "Children really like ice cream.",
+      "Kids really like ice cream."
+    ],
+    "vi": "Trẻ con (nói chung) rất thích kem.",
+    "theme": "general"
+  },
+  {
+    "key": "vegetables-are-good-for-you",
+    "en": "Vegetables are good for you.",
+    "also": [
+      "Vegetables are good for your health.",
+      "Vegetables are healthy."
+    ],
+    "vi": "Rau (nói chung) tốt cho sức khỏe.",
+    "theme": "general"
+  },
+  {
+    "key": "im-afraid-of-spiders",
+    "en": "I'm afraid of spiders.",
+    "also": [
+      "I'm scared of spiders.",
+      "I'm frightened of spiders."
+    ],
+    "vi": "Tôi sợ nhện.",
+    "theme": "general"
+  },
+  {
+    "key": "teachers-work-very-hard",
+    "en": "Teachers work very hard.",
+    "also": [
+      "Teachers work really hard."
+    ],
+    "vi": "Giáo viên (nói chung) làm việc rất vất vả.",
+    "theme": "general"
+  },
+  {
+    "key": "milk-is-good-for-children",
+    "en": "Milk is good for children.",
+    "also": [
+      "Milk is good for kids."
+    ],
+    "vi": "Sữa tốt cho trẻ em.",
+    "theme": "general"
+  },
+  {
+    "key": "the-dogs-in-this-park-are-very-friendly",
+    "en": "The dogs in this park are very friendly.",
+    "also": [
+      "The dogs in this park are really friendly."
+    ],
+    "vi": "Những con chó ở công viên này rất thân thiện.",
+    "theme": "general",
+    "note": "Đây là những con chó cụ thể ở công viên này, nên dùng <b>the</b>."
+  },
+  {
+    "key": "the-water-in-this-river-is-very-dirty",
+    "en": "The water in this river is very dirty.",
+    "also": [
+      "The water in this river is really dirty."
+    ],
+    "vi": "Nước ở con sông này rất bẩn.",
+    "theme": "general",
+    "note": "Nói về nước của một con sông cụ thể, nên dùng <b>the water</b>."
+  },
+  {
+    "key": "shes-a-doctor",
+    "en": "She's a doctor.",
+    "also": [],
+    "vi": "Cô ấy là bác sĩ.",
+    "theme": "jobs",
+    "note": "Tiếng Việt không cần một, nhưng tiếng Anh luôn cần <b>a</b> hoặc <b>an</b> trước nghề."
+  },
+  {
+    "key": "hes-a-teacher",
+    "en": "He's a teacher.",
+    "also": [],
+    "vi": "Anh ấy là giáo viên.",
+    "theme": "jobs"
+  },
+  {
+    "key": "im-a-student",
+    "en": "I'm a student.",
+    "also": [],
+    "vi": "Tôi là sinh viên.",
+    "theme": "jobs"
+  },
+  {
+    "key": "my-mother-is-a-nurse",
+    "en": "My mother is a nurse.",
+    "also": [
+      "My mum is a nurse.",
+      "My mom is a nurse."
+    ],
+    "vi": "Mẹ tôi là y tá.",
+    "theme": "jobs"
+  },
+  {
+    "key": "hes-an-engineer",
+    "en": "He's an engineer.",
+    "also": [],
+    "vi": "Anh ấy là kỹ sư.",
+    "theme": "jobs",
+    "note": "<b>Engineer</b> bắt đầu bằng âm nguyên âm nên dùng <b>an</b>."
+  },
+  {
+    "key": "my-father-is-a-taxi-driver",
+    "en": "My father is a taxi driver.",
+    "also": [
+      "My father is a cab driver.",
+      "My dad is a taxi driver.",
+      "My dad is a cab driver."
+    ],
+    "vi": "Bố tôi là tài xế taxi.",
+    "theme": "jobs"
+  },
+  {
+    "key": "i-want-to-be-a-pilot",
+    "en": "I want to be a pilot.",
+    "also": [
+      "I want to become a pilot."
+    ],
+    "vi": "Tôi muốn trở thành phi công.",
+    "theme": "jobs"
+  },
+  {
+    "key": "theyre-doctors",
+    "en": "They're doctors.",
+    "also": [],
+    "vi": "Họ là bác sĩ.",
+    "theme": "jobs",
+    "note": "Số nhiều thì không dùng <b>a</b>."
+  },
+  {
+    "key": "she-works-as-a-waitress",
+    "en": "She works as a waitress.",
+    "also": [
+      "She's a waitress.",
+      "She's a waiter.",
+      "She works as a waiter."
+    ],
+    "vi": "Cô ấy làm phục vụ bàn.",
+    "theme": "jobs"
+  },
+  {
+    "key": "is-your-brother-a-lawyer",
+    "en": "Is your brother a lawyer?",
+    "also": [
+      "Is your older brother a lawyer?",
+      "Is your big brother a lawyer?",
+      "Is your elder brother a lawyer?"
+    ],
+    "vi": "Anh trai bạn có phải là luật sư không?",
+    "theme": "jobs"
+  },
+  {
+    "key": "my-sister-is-an-artist",
+    "en": "My sister is an artist.",
+    "also": [
+      "My sister is a painter.",
+      "My older sister is an artist.",
+      "My older sister is a painter.",
+      "My big sister is an artist.",
+      "My big sister is a painter.",
+      "My elder sister is an artist.",
+      "My elder sister is a painter."
+    ],
+    "vi": "Chị gái tôi là họa sĩ.",
+    "theme": "jobs"
+  },
+  {
+    "key": "i-go-to-bed-at-eleven",
+    "en": "I go to bed at eleven.",
+    "also": [
+      "I go to bed at 11.",
+      "I go to bed at eleven o'clock.",
+      "I go to bed at 11 o'clock."
+    ],
+    "vi": "Tôi đi ngủ lúc mười một giờ.",
+    "theme": "fixed",
+    "note": "Nói <b>go to bed</b>, không có <b>the</b>."
+  },
+  {
+    "key": "shes-at-home",
+    "en": "She's at home.",
+    "also": [
+      "She's home."
+    ],
+    "vi": "Cô ấy đang ở nhà.",
+    "theme": "fixed"
+  },
+  {
+    "key": "i-go-to-school-by-bus",
+    "en": "I go to school by bus.",
+    "also": [
+      "I go to school on the bus.",
+      "I take the bus to school.",
+      "I get the bus to school."
+    ],
+    "vi": "Tôi đi học bằng xe buýt.",
+    "theme": "fixed"
+  },
+  {
+    "key": "we-have-breakfast-at-seven",
+    "en": "We have breakfast at seven.",
+    "also": [
+      "We have breakfast at 7.",
+      "We have breakfast at seven o'clock.",
+      "We have breakfast at 7 o'clock.",
+      "We eat breakfast at seven.",
+      "We eat breakfast at 7.",
+      "We eat breakfast at seven o'clock.",
+      "We eat breakfast at 7 o'clock."
+    ],
+    "vi": "Chúng tôi ăn sáng lúc bảy giờ.",
+    "theme": "fixed",
+    "note": "Bữa ăn không có mạo từ, nói <b>have breakfast</b>."
+  },
+  {
+    "key": "he-plays-the-guitar",
+    "en": "He plays the guitar.",
+    "also": [
+      "He plays guitar."
+    ],
+    "vi": "Anh ấy chơi đàn ghi-ta.",
+    "theme": "fixed",
+    "note": "Chơi nhạc cụ thường nói <b>play the</b> cộng tên nhạc cụ."
+  },
+  {
+    "key": "lets-go-to-the-cinema",
+    "en": "Let's go to the cinema.",
+    "also": [
+      "Let's go to the movies.",
+      "Let's go to the pictures."
+    ],
+    "vi": "Chúng ta đi rạp chiếu phim đi.",
+    "theme": "fixed"
+  },
+  {
+    "key": "i-have-lunch-at-work",
+    "en": "I have lunch at work.",
+    "also": [
+      "I eat lunch at work."
+    ],
+    "vi": "Tôi ăn trưa ở chỗ làm.",
+    "theme": "fixed"
+  },
+  {
+    "key": "they-play-football-at-the-weekend",
+    "en": "They play football at the weekend.",
+    "also": [
+      "They play football at weekends.",
+      "They play football on the weekend.",
+      "They play football on weekends.",
+      "At the weekend they play football.",
+      "At weekends they play football.",
+      "On the weekend they play football.",
+      "On weekends they play football."
+    ],
+    "vi": "Họ chơi bóng đá vào cuối tuần.",
+    "theme": "fixed"
+  },
+  {
+    "key": "he-goes-to-work-by-car",
+    "en": "He goes to work by car.",
+    "also": [
+      "He drives to work."
+    ],
+    "vi": "Anh ấy đi làm bằng ô tô.",
+    "theme": "fixed"
+  },
+  {
+    "key": "the-children-are-at-school",
+    "en": "The children are at school.",
+    "also": [
+      "The kids are at school."
+    ],
+    "vi": "Bọn trẻ đang ở trường.",
+    "theme": "fixed",
+    "note": "<b>At school</b> nghĩa là đang đi học, không cần <b>the</b>."
+  },
+  {
+    "key": "im-going-home",
+    "en": "I'm going home.",
+    "also": [
+      "I'm going back home.",
+      "I'm heading home.",
+      "I'm on my way home."
+    ],
+    "vi": "Tôi đang về nhà.",
+    "theme": "fixed",
+    "note": "Nói <b>go home</b>, không nói <b>go to home</b>."
+  },
+  {
+    "key": "she-plays-the-piano-very-well",
+    "en": "She plays the piano very well.",
+    "also": [
+      "She plays the piano really well.",
+      "She plays piano very well.",
+      "She plays piano really well."
+    ],
+    "vi": "Cô ấy chơi đàn piano rất giỏi.",
+    "theme": "fixed"
+  },
+  {
+    "key": "we-have-dinner-at-eight",
+    "en": "We have dinner at eight.",
+    "also": [
+      "We have dinner at 8.",
+      "We have dinner at eight o'clock.",
+      "We have dinner at 8 o'clock.",
+      "We eat dinner at eight.",
+      "We eat dinner at 8.",
+      "We eat dinner at eight o'clock.",
+      "We eat dinner at 8 o'clock."
+    ],
+    "vi": "Chúng tôi ăn tối lúc tám giờ.",
+    "theme": "fixed"
+  },
+  {
+    "key": "hes-in-hospital",
+    "en": "He's in hospital.",
+    "also": [
+      "He's in the hospital."
+    ],
+    "vi": "Anh ấy đang nằm viện.",
+    "theme": "fixed",
+    "note": "Người Anh nói <b>in hospital</b>, không có <b>the</b>."
+  },
+  {
+    "key": "i-listen-to-the-radio-every-day",
+    "en": "I listen to the radio every day.",
+    "also": [
+      "Every day I listen to the radio."
+    ],
+    "vi": "Ngày nào tôi cũng nghe đài.",
+    "theme": "fixed"
+  },
+  {
+    "key": "i-watch-tv-in-the-evening",
+    "en": "I watch TV in the evening.",
+    "also": [
+      "I watch TV in the evenings.",
+      "I watch television in the evening.",
+      "I watch television in the evenings.",
+      "In the evening I watch TV.",
+      "In the evening I watch television.",
+      "In the evenings I watch TV.",
+      "In the evenings I watch television."
+    ],
+    "vi": "Tôi xem ti vi vào buổi tối.",
+    "theme": "fixed",
+    "note": "Nói <b>listen to the radio</b> nhưng <b>watch TV</b>, không có <b>the</b>."
+  }
+]

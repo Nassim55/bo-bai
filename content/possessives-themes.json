@@ -1,0 +1,38 @@
+[
+  {
+    "key": "adjectives",
+    "label": "My, your, his…",
+    "vi": "Tính từ sở hữu",
+    "rule_vi": "Tiếng Việt đặt chữ của sau danh từ, như sách của tôi. Tiếng Anh đặt <b>my</b>, <b>your</b>, <b>his</b>, <b>her</b>, <b>its</b>, <b>our</b>, <b>their</b> trước danh từ, như <b>my book</b>, và không có từ nào giống chữ của."
+  },
+  {
+    "key": "his-her",
+    "label": "His or her",
+    "vi": "His hay her",
+    "rule_vi": "Chọn <b>his</b> hay <b>her</b> theo người sở hữu, không theo đồ vật hay người được nhắc đến. Của một người nam là <b>his</b>, của một người nữ là <b>her</b>."
+  },
+  {
+    "key": "apostrophe-s",
+    "label": "Lan's, my parents'",
+    "vi": "Sở hữu cách 's",
+    "rule_vi": "Thêm <b>'s</b> vào sau người sở hữu, như <b>Lan's book</b>. Danh từ số nhiều đã tận cùng bằng <b>s</b> thì chỉ thêm <b>'</b>, như <b>my parents' house</b>. Số nhiều bất quy tắc thì vẫn thêm <b>'s</b>, như <b>the children's toys</b>."
+  },
+  {
+    "key": "pronouns",
+    "label": "Mine, yours…",
+    "vi": "Đại từ sở hữu",
+    "rule_vi": "Khi không có danh từ đi sau, dùng <b>mine</b>, <b>yours</b>, <b>his</b>, <b>hers</b>, <b>ours</b>, <b>theirs</b>. Nói <b>It is my bag</b> hoặc <b>It is mine</b>, không nói <b>It is my</b>."
+  },
+  {
+    "key": "whose",
+    "label": "Whose?",
+    "vi": "Của ai?",
+    "rule_vi": "Hỏi một vật là của ai thì dùng <b>whose</b>, như <b>Whose bag is this?</b> hoặc <b>Whose is this?</b> Đừng nhầm với <b>who's</b>, là cách viết tắt của <b>who is</b>."
+  },
+  {
+    "key": "its-its",
+    "label": "Its or it's",
+    "vi": "Its hay it's",
+    "rule_vi": "<b>Its</b> không có dấu <b>'</b> nghĩa là của nó. <b>It's</b> là cách viết tắt của <b>it is</b> hoặc <b>it has</b>."
+  }
+]

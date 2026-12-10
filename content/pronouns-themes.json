@@ -1,0 +1,38 @@
+[
+  {
+    "key": "subject",
+    "label": "Subject pronouns",
+    "vi": "Đại từ chủ ngữ",
+    "rule_vi": "Câu tiếng Anh luôn cần chủ ngữ. Tiếng Việt nói mưa rồi hay muộn rồi, nhưng tiếng Anh phải nói <b>It's raining</b>, <b>It's late</b>."
+  },
+  {
+    "key": "object",
+    "label": "Object pronouns",
+    "vi": "Đại từ tân ngữ",
+    "rule_vi": "Sau động từ dùng <b>me</b>, <b>you</b>, <b>him</b>, <b>her</b>, <b>it</b>, <b>us</b>, <b>them</b>. Tiếng Việt giữ nguyên từ, như anh ấy yêu cô ấy, còn tiếng Anh thì đổi, <b>he</b> thành <b>him</b>, <b>she</b> thành <b>her</b>."
+  },
+  {
+    "key": "after-prepositions",
+    "label": "After prepositions",
+    "vi": "Sau giới từ",
+    "rule_vi": "Sau giới từ như <b>with</b>, <b>for</b>, <b>to</b>, <b>between</b> cũng dùng đại từ tân ngữ, như <b>with me</b>, <b>for him</b>, <b>between us</b>."
+  },
+  {
+    "key": "it",
+    "label": "Don't drop it",
+    "vi": "Đừng bỏ it",
+    "rule_vi": "Tiếng Việt thường bỏ chữ nó khi đã rõ đang nói về cái gì. Tiếng Anh phải nhắc lại bằng <b>it</b>, hoặc <b>they</b>, <b>them</b> cho số nhiều, như <b>It's on the table</b>."
+  },
+  {
+    "key": "reflexive",
+    "label": "Myself, yourself…",
+    "vi": "Đại từ phản thân",
+    "rule_vi": "Khi người làm và người nhận là một, dùng <b>myself</b>, <b>yourself</b>, <b>himself</b>, <b>herself</b>, <b>itself</b>, <b>ourselves</b>, <b>yourselves</b>, <b>themselves</b>. Thêm <b>by</b> phía trước thì nghĩa là một mình, như <b>by myself</b>."
+  },
+  {
+    "key": "questions-short",
+    "label": "Short replies",
+    "vi": "Trả lời ngắn",
+    "rule_vi": "Trong câu trả lời ngắn, tiếng Anh dùng đại từ tân ngữ, như <b>Me too</b>, <b>Not me</b>. Hỏi <b>Who wants tea?</b> thì trả lời <b>Me!</b>"
+  }
+]

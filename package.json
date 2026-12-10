@@ -1,0 +1,15 @@
+{
+  "name": "bo-bai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bộ Bài — British English flashcards for a Vietnamese speaker (a copy of Il Mazzo)",
+  "scripts": {
+    "test": "node tests/run-all.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "jsdom": "24.1.3"
+  }
+}

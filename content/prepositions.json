@@ -1,0 +1,1071 @@
+[
+  {
+    "key": "at-seven-oclock",
+    "en": "at seven o'clock",
+    "also": [
+      "at 7 o'clock",
+      "at seven",
+      "at 7"
+    ],
+    "vi": "lúc bảy giờ",
+    "theme": "time-in-on-at",
+    "note": "Giờ giấc dùng <b>at</b>."
+  },
+  {
+    "key": "on-monday",
+    "en": "on Monday",
+    "also": [
+      "on Mondays"
+    ],
+    "vi": "vào thứ Hai",
+    "theme": "time-in-on-at",
+    "note": "Ngày trong tuần dùng <b>on</b>."
+  },
+  {
+    "key": "in-june",
+    "en": "in June",
+    "also": [],
+    "vi": "vào tháng Sáu",
+    "theme": "time-in-on-at",
+    "note": "Tháng dùng <b>in</b>."
+  },
+  {
+    "key": "in-the-morning",
+    "en": "in the morning",
+    "also": [],
+    "vi": "vào buổi sáng",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "in-the-afternoon",
+    "en": "in the afternoon",
+    "also": [],
+    "vi": "vào buổi chiều",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "at-night",
+    "en": "at night",
+    "also": [],
+    "vi": "vào ban đêm",
+    "theme": "time-in-on-at",
+    "note": "Nói <b>in the morning</b> nhưng <b>at night</b>."
+  },
+  {
+    "key": "in-2010",
+    "en": "in 2010",
+    "also": [
+      "in the year 2010"
+    ],
+    "vi": "vào năm 2010",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "in-the-summer",
+    "en": "in the summer",
+    "also": [
+      "in summer"
+    ],
+    "vi": "vào mùa hè",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "on-my-birthday",
+    "en": "on my birthday",
+    "also": [],
+    "vi": "vào ngày sinh nhật của tôi",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "at-the-weekend",
+    "en": "at the weekend",
+    "also": [
+      "at weekends",
+      "on the weekend",
+      "on weekends"
+    ],
+    "vi": "vào cuối tuần",
+    "theme": "time-in-on-at",
+    "note": "Người Anh nói <b>at the weekend</b>, người Mỹ nói <b>on the weekend</b>."
+  },
+  {
+    "key": "at-christmas",
+    "en": "at Christmas",
+    "also": [],
+    "vi": "vào dịp Giáng sinh",
+    "theme": "time-in-on-at",
+    "note": "<b>At Christmas</b> là cả dịp lễ, còn <b>on Christmas Day</b> là đúng ngày 25."
+  },
+  {
+    "key": "on-sunday-morning",
+    "en": "on Sunday morning",
+    "also": [],
+    "vi": "vào sáng Chủ nhật",
+    "theme": "time-in-on-at",
+    "note": "Có tên ngày thì dùng <b>on</b>, dù có thêm <b>morning</b>."
+  },
+  {
+    "key": "i-was-born-in-may",
+    "en": "I was born in May.",
+    "also": [],
+    "vi": "Tôi sinh vào tháng Năm.",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "see-you-on-friday",
+    "en": "See you on Friday!",
+    "also": [
+      "See you Friday!"
+    ],
+    "vi": "Hẹn gặp bạn vào thứ Sáu nhé!",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "the-class-starts-at-nine",
+    "en": "The class starts at nine.",
+    "also": [
+      "The class starts at 9.",
+      "The class starts at nine o'clock.",
+      "The class starts at 9 o'clock.",
+      "The lesson starts at nine.",
+      "The lesson starts at 9.",
+      "The lesson starts at nine o'clock.",
+      "The lesson starts at 9 o'clock.",
+      "Class starts at nine.",
+      "Class starts at 9.",
+      "Class starts at nine o'clock.",
+      "Class starts at 9 o'clock."
+    ],
+    "vi": "Lớp học bắt đầu lúc chín giờ.",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "the-shop-closes-at-midnight",
+    "en": "The shop closes at midnight.",
+    "also": [
+      "The shop shuts at midnight.",
+      "The store closes at midnight."
+    ],
+    "vi": "Cửa hàng đóng cửa lúc nửa đêm.",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "what-do-you-usually-do-in-the-evening",
+    "en": "What do you usually do in the evening?",
+    "also": [
+      "What do you usually do in the evenings?"
+    ],
+    "vi": "Bạn thường làm gì vào buổi tối?",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "it-often-rains-in-autumn",
+    "en": "It often rains in autumn.",
+    "also": [
+      "It often rains in the autumn.",
+      "In autumn it often rains.",
+      "In the autumn it often rains.",
+      "It rains a lot in autumn.",
+      "It rains a lot in the autumn."
+    ],
+    "vi": "Trời hay mưa vào mùa thu.",
+    "theme": "time-in-on-at"
+  },
+  {
+    "key": "my-birthday-is-on-5-may",
+    "en": "My birthday is on 5 May.",
+    "also": [
+      "My birthday is on 5th May.",
+      "My birthday is on the fifth of May.",
+      "My birthday is on the 5th of May.",
+      "My birthday is on May 5.",
+      "My birthday is on May 5th.",
+      "My birthday is on May the fifth.",
+      "My birthday is on May the 5th.",
+      "My birthday is 5 May.",
+      "My birthday is 5th May.",
+      "My birthday is the fifth of May.",
+      "My birthday is the 5th of May.",
+      "My birthday is May 5.",
+      "My birthday is May 5th."
+    ],
+    "vi": "Sinh nhật tôi là ngày 5 tháng 5.",
+    "theme": "time-in-on-at",
+    "note": "Ngày tháng cụ thể dùng <b>on</b>."
+  },
+  {
+    "key": "in-the-box",
+    "en": "in the box",
+    "also": [],
+    "vi": "ở trong cái hộp",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "on-the-table",
+    "en": "on the table",
+    "also": [],
+    "vi": "ở trên bàn",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "at-the-bus-stop",
+    "en": "at the bus stop",
+    "also": [],
+    "vi": "ở bến xe buýt",
+    "theme": "place-in-on-at",
+    "note": "Một điểm hay một chỗ hẹn thì dùng <b>at</b>."
+  },
+  {
+    "key": "in-london",
+    "en": "in London",
+    "also": [],
+    "vi": "ở London",
+    "theme": "place-in-on-at",
+    "note": "Thành phố và đất nước dùng <b>in</b>."
+  },
+  {
+    "key": "at-work",
+    "en": "at work",
+    "also": [],
+    "vi": "ở chỗ làm",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "the-keys-are-in-my-bag",
+    "en": "The keys are in my bag.",
+    "also": [
+      "My keys are in my bag."
+    ],
+    "vi": "Chùm chìa khóa ở trong túi tôi.",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "she-lives-in-vietnam",
+    "en": "She lives in Vietnam.",
+    "also": [
+      "She lives in Viet Nam."
+    ],
+    "vi": "Cô ấy sống ở Việt Nam.",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "theres-a-picture-on-the-wall",
+    "en": "There's a picture on the wall.",
+    "also": [
+      "There's a painting on the wall."
+    ],
+    "vi": "Có một bức tranh trên tường.",
+    "theme": "place-in-on-at",
+    "note": "Trên một bề mặt, kể cả tường, dùng <b>on</b>."
+  },
+  {
+    "key": "the-cat-is-on-the-sofa",
+    "en": "The cat is on the sofa.",
+    "also": [
+      "The cat is lying on the sofa."
+    ],
+    "vi": "Con mèo đang nằm trên ghế sofa.",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "mum-is-in-the-kitchen",
+    "en": "Mum is in the kitchen.",
+    "also": [
+      "Mom is in the kitchen.",
+      "Mother is in the kitchen.",
+      "My mum is in the kitchen.",
+      "My mother is in the kitchen.",
+      "My mom is in the kitchen."
+    ],
+    "vi": "Mẹ đang ở trong bếp.",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "ill-meet-you-at-the-station",
+    "en": "I'll meet you at the station.",
+    "also": [
+      "I'll see you at the station."
+    ],
+    "vi": "Tôi sẽ gặp bạn ở nhà ga.",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "were-at-the-airport",
+    "en": "We're at the airport.",
+    "also": [],
+    "vi": "Chúng tôi đang ở sân bay.",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "hes-still-in-bed",
+    "en": "He's still in bed.",
+    "also": [
+      "He's still lying in bed."
+    ],
+    "vi": "Anh ấy vẫn đang nằm trên giường.",
+    "theme": "place-in-on-at",
+    "note": "Nằm trên giường để ngủ hay nghỉ thì nói <b>in bed</b>."
+  },
+  {
+    "key": "the-toilet-is-on-the-left",
+    "en": "The toilet is on the left.",
+    "also": [
+      "The toilets are on the left.",
+      "The toilet is on your left.",
+      "The toilets are on your left.",
+      "The bathroom is on the left.",
+      "The bathroom is on your left."
+    ],
+    "vi": "Nhà vệ sinh ở bên trái.",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "whos-in-this-photo",
+    "en": "Who's in this photo?",
+    "also": [
+      "Who's in this picture?",
+      "Who's in this photograph?"
+    ],
+    "vi": "Ai ở trong bức ảnh này?",
+    "theme": "place-in-on-at",
+    "note": "Người hoặc vật ở trong ảnh dùng <b>in</b>."
+  },
+  {
+    "key": "my-house-is-at-the-end-of-the-street",
+    "en": "My house is at the end of the street.",
+    "also": [
+      "My house is at the end of the road.",
+      "I live at the end of the street.",
+      "I live at the end of the road."
+    ],
+    "vi": "Nhà tôi ở cuối phố.",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "write-your-name-at-the-top-of-the-page",
+    "en": "Write your name at the top of the page.",
+    "also": [],
+    "vi": "Viết tên của bạn ở đầu trang.",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "i-met-her-at-the-party-yesterday",
+    "en": "I met her at the party yesterday.",
+    "also": [
+      "I met her at a party yesterday.",
+      "I saw her at the party yesterday.",
+      "I saw her at a party yesterday.",
+      "Yesterday I met her at the party.",
+      "Yesterday I met her at a party.",
+      "Yesterday I saw her at the party.",
+      "Yesterday I saw her at a party."
+    ],
+    "vi": "Hôm qua tôi đã gặp cô ấy ở bữa tiệc.",
+    "theme": "place-in-on-at"
+  },
+  {
+    "key": "we-went-to-ha-long-bay",
+    "en": "We went to Ha Long Bay.",
+    "also": [
+      "We went to Halong Bay."
+    ],
+    "vi": "Chúng tôi đã đi Vịnh Hạ Long.",
+    "theme": "movement",
+    "note": "Tiếng Việt nói đi Hạ Long, tiếng Anh cần <b>to</b>."
+  },
+  {
+    "key": "hes-from-hanoi",
+    "en": "He's from Hanoi.",
+    "also": [
+      "He's from Ha Noi.",
+      "He comes from Hanoi.",
+      "He comes from Ha Noi."
+    ],
+    "vi": "Anh ấy đến từ Hà Nội.",
+    "theme": "movement"
+  },
+  {
+    "key": "get-out-of-the-car",
+    "en": "Get out of the car!",
+    "also": [],
+    "vi": "Ra khỏi xe đi!",
+    "theme": "movement"
+  },
+  {
+    "key": "im-going-to-the-shop",
+    "en": "I'm going to the shop.",
+    "also": [
+      "I'm going to the shops.",
+      "I'm going to the store."
+    ],
+    "vi": "Tôi ra cửa hàng đây.",
+    "theme": "movement"
+  },
+  {
+    "key": "come-to-my-house",
+    "en": "Come to my house.",
+    "also": [
+      "Come over to my house.",
+      "Come over to my place.",
+      "Come round to my house.",
+      "Come round to my place.",
+      "Come to my place.",
+      "Come and visit me."
+    ],
+    "vi": "Đến nhà tôi chơi đi.",
+    "theme": "movement"
+  },
+  {
+    "key": "she-came-into-the-room",
+    "en": "She came into the room.",
+    "also": [
+      "She walked into the room.",
+      "She went into the room.",
+      "She entered the room."
+    ],
+    "vi": "Cô ấy bước vào phòng.",
+    "theme": "movement",
+    "note": "Đi vào bên trong thì dùng <b>into</b>."
+  },
+  {
+    "key": "put-the-milk-in-the-fridge",
+    "en": "Put the milk in the fridge.",
+    "also": [
+      "Put the milk into the fridge."
+    ],
+    "vi": "Cho sữa vào tủ lạnh đi.",
+    "theme": "movement"
+  },
+  {
+    "key": "take-the-book-out-of-your-bag",
+    "en": "Take the book out of your bag.",
+    "also": [],
+    "vi": "Lấy quyển sách ra khỏi túi của bạn.",
+    "theme": "movement",
+    "note": "Ra khỏi một chỗ thì dùng <b>out of</b>."
+  },
+  {
+    "key": "he-ran-out-of-the-house",
+    "en": "He ran out of the house.",
+    "also": [],
+    "vi": "Anh ấy đã chạy ra khỏi nhà.",
+    "theme": "movement"
+  },
+  {
+    "key": "the-cat-jumped-onto-the-table",
+    "en": "The cat jumped onto the table.",
+    "also": [
+      "The cat jumped on the table.",
+      "The cat jumped up onto the table.",
+      "The cat jumped up on the table."
+    ],
+    "vi": "Con mèo đã nhảy lên bàn.",
+    "theme": "movement",
+    "note": "<b>Onto</b> là di chuyển lên trên một bề mặt."
+  },
+  {
+    "key": "we-walked-across-the-bridge",
+    "en": "We walked across the bridge.",
+    "also": [
+      "We walked over the bridge.",
+      "We crossed the bridge on foot."
+    ],
+    "vi": "Chúng tôi đã đi bộ qua cầu.",
+    "theme": "movement"
+  },
+  {
+    "key": "we-walked-along-the-river",
+    "en": "We walked along the river.",
+    "also": [
+      "We walked along the riverbank.",
+      "We walked along the river bank.",
+      "We strolled along the river.",
+      "We strolled along the riverbank.",
+      "We strolled along the river bank.",
+      "We went for a walk along the river.",
+      "We went for a walk along the riverbank.",
+      "We went for a walk along the river bank.",
+      "We took a walk along the river.",
+      "We took a walk along the riverbank.",
+      "We took a walk along the river bank.",
+      "We had a walk along the river.",
+      "We had a walk along the riverbank.",
+      "We had a walk along the river bank."
+    ],
+    "vi": "Chúng tôi đã đi dạo dọc bờ sông.",
+    "theme": "movement"
+  },
+  {
+    "key": "the-train-from-london-is-late",
+    "en": "The train from London is late.",
+    "also": [
+      "The train from London is delayed.",
+      "The train from London is running late.",
+      "The London train is late."
+    ],
+    "vi": "Chuyến tàu từ London đến muộn.",
+    "theme": "movement"
+  },
+  {
+    "key": "go-along-this-street-then-turn-left",
+    "en": "Go along this street, then turn left.",
+    "also": [
+      "Go along this road, then turn left.",
+      "Go along this street and then turn left.",
+      "Go along this road and then turn left.",
+      "Walk along this street, then turn left.",
+      "Walk along this street and then turn left.",
+      "Walk along this road, then turn left.",
+      "Walk along this road and then turn left.",
+      "Go along this street and turn left.",
+      "Go along this road and turn left.",
+      "Walk along this street and turn left.",
+      "Walk along this road and turn left."
+    ],
+    "vi": "Đi dọc theo phố này, rồi rẽ trái.",
+    "theme": "movement",
+    "note": "Dọc theo một con đường thì dùng <b>along</b>."
+  },
+  {
+    "key": "i-work-from-monday-to-friday",
+    "en": "I work from Monday to Friday.",
+    "also": [
+      "I work from Monday till Friday.",
+      "I work from Monday until Friday.",
+      "I work Monday to Friday."
+    ],
+    "vi": "Tôi làm việc từ thứ Hai đến thứ Sáu.",
+    "theme": "movement"
+  },
+  {
+    "key": "i-flew-from-hanoi-to-london",
+    "en": "I flew from Hanoi to London.",
+    "also": [
+      "I flew from Ha Noi to London."
+    ],
+    "vi": "Tôi đã bay từ Hà Nội đến London.",
+    "theme": "movement"
+  },
+  {
+    "key": "by-bus",
+    "en": "by bus",
+    "also": [],
+    "vi": "bằng xe buýt",
+    "theme": "transport",
+    "note": "Nói chung về phương tiện thì dùng <b>by</b>, không có <b>the</b>."
+  },
+  {
+    "key": "by-train",
+    "en": "by train",
+    "also": [],
+    "vi": "bằng tàu hỏa",
+    "theme": "transport"
+  },
+  {
+    "key": "by-plane",
+    "en": "by plane",
+    "also": [
+      "by air"
+    ],
+    "vi": "bằng máy bay",
+    "theme": "transport"
+  },
+  {
+    "key": "i-go-to-school-on-foot",
+    "en": "I go to school on foot.",
+    "also": [
+      "I walk to school."
+    ],
+    "vi": "Tôi đi bộ đến trường.",
+    "theme": "transport",
+    "note": "Nói <b>on foot</b>, không nói <b>by foot</b>."
+  },
+  {
+    "key": "were-in-the-car",
+    "en": "We're in the car.",
+    "also": [],
+    "vi": "Chúng tôi đang ở trong ô tô.",
+    "theme": "transport"
+  },
+  {
+    "key": "im-on-the-train",
+    "en": "I'm on the train.",
+    "also": [],
+    "vi": "Tôi đang ở trên tàu.",
+    "theme": "transport",
+    "note": "Xe lớn có lối đi như <b>bus</b>, <b>train</b>, <b>plane</b> dùng <b>on</b>. Xe nhỏ như <b>car</b>, <b>taxi</b> dùng <b>in</b>."
+  },
+  {
+    "key": "she-goes-to-work-by-bike",
+    "en": "She goes to work by bike.",
+    "also": [
+      "She goes to work by bicycle.",
+      "She cycles to work.",
+      "She rides her bike to work.",
+      "She rides to work."
+    ],
+    "vi": "Cô ấy đi làm bằng xe đạp.",
+    "theme": "transport"
+  },
+  {
+    "key": "lets-take-a-taxi",
+    "en": "Let's take a taxi.",
+    "also": [
+      "Let's take a cab.",
+      "Let's get a taxi.",
+      "Let's get a cab.",
+      "Let's go by taxi."
+    ],
+    "vi": "Chúng ta đi taxi đi.",
+    "theme": "transport"
+  },
+  {
+    "key": "get-on-the-bus",
+    "en": "Get on the bus.",
+    "also": [],
+    "vi": "Lên xe buýt đi.",
+    "theme": "transport",
+    "note": "Lên xe buýt hay tàu là <b>get on</b>, lên ô tô là <b>get in</b>."
+  },
+  {
+    "key": "get-in-the-car",
+    "en": "Get in the car.",
+    "also": [
+      "Get into the car."
+    ],
+    "vi": "Lên ô tô đi.",
+    "theme": "transport"
+  },
+  {
+    "key": "get-off-the-train-at-the-next-station",
+    "en": "Get off the train at the next station.",
+    "also": [
+      "Get off the train at the next stop.",
+      "Get off at the next station.",
+      "Get off at the next stop."
+    ],
+    "vi": "Xuống tàu ở ga tiếp theo.",
+    "theme": "transport"
+  },
+  {
+    "key": "i-came-by-motorbike",
+    "en": "I came by motorbike.",
+    "also": [
+      "I came by motorcycle.",
+      "I came on my motorbike.",
+      "I came on my motorcycle.",
+      "I came on a motorbike.",
+      "I came on a motorcycle.",
+      "I rode my motorbike here.",
+      "I rode my motorcycle here."
+    ],
+    "vi": "Tôi đến bằng xe máy.",
+    "theme": "transport"
+  },
+  {
+    "key": "there-were-a-lot-of-people-on-the-bus",
+    "en": "There were a lot of people on the bus.",
+    "also": [
+      "There were lots of people on the bus.",
+      "There were so many people on the bus.",
+      "There were many people on the bus.",
+      "There are a lot of people on the bus.",
+      "There are lots of people on the bus.",
+      "There are so many people on the bus.",
+      "There are many people on the bus."
+    ],
+    "vi": "Trên xe buýt có rất nhiều người.",
+    "theme": "transport"
+  },
+  {
+    "key": "im-good-at-maths",
+    "en": "I'm good at maths.",
+    "also": [
+      "I'm good at math.",
+      "I'm good at mathematics."
+    ],
+    "vi": "Tôi giỏi toán.",
+    "theme": "adjectives",
+    "note": "Giỏi môn gì thì nói <b>good at</b>."
+  },
+  {
+    "key": "shes-afraid-of-dogs",
+    "en": "She's afraid of dogs.",
+    "also": [
+      "She's scared of dogs.",
+      "She's frightened of dogs."
+    ],
+    "vi": "Cô ấy sợ chó.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "im-interested-in-history",
+    "en": "I'm interested in history.",
+    "also": [],
+    "vi": "Tôi quan tâm đến lịch sử.",
+    "theme": "adjectives",
+    "note": "Nói <b>interested in</b>, không nói <b>interested about</b>."
+  },
+  {
+    "key": "the-box-is-full-of-toys",
+    "en": "The box is full of toys.",
+    "also": [],
+    "vi": "Cái hộp đầy đồ chơi.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "im-late-for-school",
+    "en": "I'm late for school.",
+    "also": [
+      "I was late for school."
+    ],
+    "vi": "Tôi bị muộn học rồi.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "my-parents-are-very-proud-of-me",
+    "en": "My parents are very proud of me.",
+    "also": [
+      "My parents are really proud of me.",
+      "My parents are so proud of me."
+    ],
+    "vi": "Bố mẹ tôi rất tự hào về tôi.",
+    "theme": "adjectives",
+    "note": "Tự hào về ai thì nói <b>proud of</b>."
+  },
+  {
+    "key": "shes-very-kind-to-everyone",
+    "en": "She's very kind to everyone.",
+    "also": [
+      "She's very kind to everybody.",
+      "She's very nice to everyone.",
+      "She's very nice to everybody.",
+      "She's very good to everyone.",
+      "She's very good to everybody.",
+      "She's really kind to everyone.",
+      "She's really kind to everybody.",
+      "She's really nice to everyone.",
+      "She's really nice to everybody.",
+      "She's really good to everyone.",
+      "She's really good to everybody."
+    ],
+    "vi": "Cô ấy rất tốt với mọi người.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "im-worried-about-the-test",
+    "en": "I'm worried about the test.",
+    "also": [
+      "I'm worried about my test."
+    ],
+    "vi": "Tôi lo về bài kiểm tra.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "im-very-bad-at-cooking",
+    "en": "I'm very bad at cooking.",
+    "also": [
+      "I'm really bad at cooking.",
+      "I'm terrible at cooking.",
+      "I'm awful at cooking.",
+      "I'm hopeless at cooking.",
+      "I'm useless at cooking.",
+      "I'm a very bad cook.",
+      "I'm a really bad cook."
+    ],
+    "vi": "Tôi nấu ăn rất dở.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "hanoi-is-famous-for-pho",
+    "en": "Hanoi is famous for pho.",
+    "also": [
+      "Hanoi is famous for phở.",
+      "Ha Noi is famous for pho.",
+      "Ha Noi is famous for phở."
+    ],
+    "vi": "Hà Nội nổi tiếng với phở.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "hes-married-to-a-vietnamese-woman",
+    "en": "He's married to a Vietnamese woman.",
+    "also": [
+      "He's married to a Vietnamese girl.",
+      "He's married to a Vietnamese lady.",
+      "He married a Vietnamese woman.",
+      "He married a Vietnamese girl.",
+      "He married a Vietnamese lady.",
+      "He has married a Vietnamese woman.",
+      "He has married a Vietnamese girl.",
+      "He has married a Vietnamese lady."
+    ],
+    "vi": "Anh ấy đã lấy một cô gái Việt Nam.",
+    "theme": "adjectives",
+    "note": "Nói <b>married to</b>, không nói <b>married with</b>."
+  },
+  {
+    "key": "my-mother-is-angry-with-me",
+    "en": "My mother is angry with me.",
+    "also": [
+      "My mum is angry with me.",
+      "My mom is angry with me.",
+      "My mother is cross with me.",
+      "My mother is annoyed with me.",
+      "My mother is angry at me.",
+      "My mother is mad at me.",
+      "My mum is cross with me.",
+      "My mum is annoyed with me.",
+      "My mum is angry at me.",
+      "My mum is mad at me.",
+      "My mom is cross with me.",
+      "My mom is annoyed with me.",
+      "My mom is angry at me.",
+      "My mom is mad at me."
+    ],
+    "vi": "Mẹ tôi đang giận tôi.",
+    "theme": "adjectives",
+    "note": "Giận ai thì nói <b>angry with</b>."
+  },
+  {
+    "key": "english-is-very-different-from-vietnamese",
+    "en": "English is very different from Vietnamese.",
+    "also": [
+      "English is really different from Vietnamese.",
+      "English is very different to Vietnamese.",
+      "English is really different to Vietnamese."
+    ],
+    "vi": "Tiếng Anh rất khác tiếng Việt.",
+    "theme": "adjectives",
+    "note": "Người Anh nói <b>different from</b> hoặc <b>different to</b>."
+  },
+  {
+    "key": "italian-is-quite-similar-to-spanish",
+    "en": "Italian is quite similar to Spanish.",
+    "also": [
+      "Italian is fairly similar to Spanish.",
+      "Italian is pretty similar to Spanish.",
+      "Italian is rather similar to Spanish."
+    ],
+    "vi": "Tiếng Ý khá giống tiếng Tây Ban Nha.",
+    "theme": "adjectives",
+    "note": "Nói <b>similar to</b>, không nói <b>similar with</b>."
+  },
+  {
+    "key": "im-tired-of-eating-noodles",
+    "en": "I'm tired of eating noodles.",
+    "also": [
+      "I'm sick of eating noodles.",
+      "I'm bored of eating noodles.",
+      "I'm really tired of eating noodles.",
+      "I'm really sick of eating noodles.",
+      "I'm really bored of eating noodles.",
+      "I'm so tired of eating noodles.",
+      "I'm so sick of eating noodles.",
+      "I'm so bored of eating noodles.",
+      "I'm fed up with eating noodles."
+    ],
+    "vi": "Tôi ngán ăn mì lắm rồi.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "hes-not-very-keen-on-football",
+    "en": "He's not very keen on football.",
+    "also": [
+      "He doesn't really like football very much.",
+      "He doesn't really like football much.",
+      "He doesn't like football very much.",
+      "He doesn't like football much.",
+      "He doesn't really like football.",
+      "He's not really into football.",
+      "He's not a big fan of football."
+    ],
+    "vi": "Anh ấy không thích bóng đá lắm.",
+    "theme": "adjectives",
+    "note": "<b>Keen on</b> là cách nói rất Anh, nghĩa là thích."
+  },
+  {
+    "key": "im-listening-to-music",
+    "en": "I'm listening to music.",
+    "also": [],
+    "vi": "Tôi đang nghe nhạc.",
+    "theme": "verbs",
+    "note": "Nói <b>listen to</b> cộng cái gì, không bỏ <b>to</b>."
+  },
+  {
+    "key": "im-waiting-for-the-bus",
+    "en": "I'm waiting for the bus.",
+    "also": [
+      "I'm waiting for a bus."
+    ],
+    "vi": "Tôi đang đợi xe buýt.",
+    "theme": "verbs",
+    "note": "Nói <b>wait for</b>, không nói <b>wait the bus</b>."
+  },
+  {
+    "key": "look-at-this-photo",
+    "en": "Look at this photo.",
+    "also": [
+      "Look at this picture.",
+      "Look at this photograph.",
+      "Have a look at this photo.",
+      "Have a look at this picture.",
+      "Have a look at this photograph."
+    ],
+    "vi": "Nhìn tấm ảnh này đi.",
+    "theme": "verbs"
+  },
+  {
+    "key": "i-agree-with-you",
+    "en": "I agree with you.",
+    "also": [],
+    "vi": "Tôi đồng ý với bạn.",
+    "theme": "verbs"
+  },
+  {
+    "key": "dont-laugh-at-me",
+    "en": "Don't laugh at me!",
+    "also": [],
+    "vi": "Đừng cười tôi!",
+    "theme": "verbs"
+  },
+  {
+    "key": "im-looking-for-my-keys",
+    "en": "I'm looking for my keys.",
+    "also": [
+      "I'm looking for my key."
+    ],
+    "vi": "Tôi đang tìm chìa khóa của mình.",
+    "theme": "verbs",
+    "note": "<b>Look for</b> là tìm, còn <b>look at</b> là nhìn."
+  },
+  {
+    "key": "i-need-to-talk-to-you",
+    "en": "I need to talk to you.",
+    "also": [
+      "I need to speak to you.",
+      "I need to talk with you.",
+      "I need to speak with you."
+    ],
+    "vi": "Tôi cần nói chuyện với bạn.",
+    "theme": "verbs"
+  },
+  {
+    "key": "dont-worry-about-it",
+    "en": "Don't worry about it.",
+    "also": [
+      "Don't worry about that."
+    ],
+    "vi": "Đừng lo về chuyện đó.",
+    "theme": "verbs"
+  },
+  {
+    "key": "it-depends-on-the-weather",
+    "en": "It depends on the weather.",
+    "also": [],
+    "vi": "Còn tùy vào thời tiết.",
+    "theme": "verbs",
+    "note": "Nói <b>depend on</b>, không nói <b>depend of</b>."
+  },
+  {
+    "key": "im-thinking-about-my-holiday",
+    "en": "I'm thinking about my holiday.",
+    "also": [
+      "I'm thinking about my holidays.",
+      "I'm thinking of my holiday.",
+      "I'm thinking of my holidays.",
+      "I'm thinking about my vacation."
+    ],
+    "vi": "Tôi đang nghĩ về kỳ nghỉ của mình.",
+    "theme": "verbs"
+  },
+  {
+    "key": "whos-paying-for-dinner",
+    "en": "Who's paying for dinner?",
+    "also": [
+      "Who's paying for the dinner?",
+      "Who paid for dinner?",
+      "Who is going to pay for dinner?",
+      "Who will pay for dinner?"
+    ],
+    "vi": "Ai trả tiền bữa tối?",
+    "theme": "verbs"
+  },
+  {
+    "key": "he-asked-for-the-bill",
+    "en": "He asked for the bill.",
+    "also": [
+      "He asked for the check."
+    ],
+    "vi": "Anh ấy đã xin hóa đơn.",
+    "theme": "verbs"
+  },
+  {
+    "key": "who-does-this-umbrella-belong-to",
+    "en": "Who does this umbrella belong to?",
+    "also": [
+      "Whose umbrella is this?",
+      "Whose is this umbrella?"
+    ],
+    "vi": "Cái ô này thuộc về ai?",
+    "theme": "verbs"
+  },
+  {
+    "key": "whos-looking-after-the-children",
+    "en": "Who's looking after the children?",
+    "also": [
+      "Who's looking after the kids?",
+      "Who's taking care of the children?",
+      "Who's taking care of the kids?",
+      "Who looks after the children?",
+      "Who looks after the kids?",
+      "Who takes care of the children?",
+      "Who takes care of the kids?"
+    ],
+    "vi": "Ai đang trông bọn trẻ?",
+    "theme": "verbs",
+    "note": "<b>Look after</b> nghĩa là trông nom, chăm sóc."
+  },
+  {
+    "key": "we-arrived-at-the-airport-at-six",
+    "en": "We arrived at the airport at six.",
+    "also": [
+      "We arrived at the airport at 6.",
+      "We arrived at the airport at six o'clock.",
+      "We arrived at the airport at 6 o'clock.",
+      "We got to the airport at six.",
+      "We got to the airport at 6.",
+      "We got to the airport at six o'clock.",
+      "We got to the airport at 6 o'clock."
+    ],
+    "vi": "Chúng tôi đã đến sân bay lúc sáu giờ.",
+    "theme": "verbs",
+    "note": "Đến một địa điểm thì nói <b>arrive at</b>, đến một thành phố thì nói <b>arrive in</b>."
+  },
+  {
+    "key": "i-dreamt-about-you-last-night",
+    "en": "I dreamt about you last night.",
+    "also": [
+      "I dreamt of you last night.",
+      "I dreamed about you last night.",
+      "I dreamed of you last night.",
+      "Last night I dreamt about you.",
+      "Last night I dreamt of you.",
+      "Last night I dreamed about you.",
+      "Last night I dreamed of you."
+    ],
+    "vi": "Đêm qua tôi mơ thấy bạn.",
+    "theme": "verbs"
+  },
+  {
+    "key": "she-applied-for-the-job",
+    "en": "She applied for the job.",
+    "also": [
+      "She has applied for the job.",
+      "She applied for that job.",
+      "She has applied for that job."
+    ],
+    "vi": "Cô ấy đã nộp đơn xin công việc đó.",
+    "theme": "verbs"
+  }
+]

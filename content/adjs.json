@@ -1,0 +1,2707 @@
+[
+ {
+  "key": "grande",
+  "answer": "big",
+  "also": [
+   "large"
+  ],
+  "vi": "lớn",
+  "comparative": "bigger",
+  "superlative": "biggest"
+ },
+ {
+  "key": "piccolo",
+  "answer": "small",
+  "also": [
+   "little"
+  ],
+  "vi": "nhỏ",
+  "comparative": "smaller",
+  "superlative": "smallest"
+ },
+ {
+  "key": "alto",
+  "answer": "tall",
+  "also": [
+   "high"
+  ],
+  "vi": "cao",
+  "comparative": "taller",
+  "superlative": "tallest",
+  "note": "<b>tall</b> dùng cho người, cây, tòa nhà, còn <b>high</b> dùng cho núi, tường, giá cả."
+ },
+ {
+  "key": "basso",
+  "answer": "low",
+  "also": [
+   "short"
+  ],
+  "vi": "thấp",
+  "comparative": "lower",
+  "superlative": "lowest",
+  "note": "Người thấp là <b>short</b>, không phải <b>low</b>."
+ },
+ {
+  "key": "lungo",
+  "answer": "long",
+  "also": [],
+  "vi": "dài",
+  "comparative": "longer",
+  "superlative": "longest"
+ },
+ {
+  "key": "corto",
+  "answer": "short",
+  "also": [],
+  "vi": "ngắn",
+  "comparative": "shorter",
+  "superlative": "shortest"
+ },
+ {
+  "key": "grosso",
+  "answer": "thick",
+  "also": [],
+  "vi": "dày",
+  "comparative": "thicker",
+  "superlative": "thickest"
+ },
+ {
+  "key": "largo",
+  "answer": "wide",
+  "also": [
+   "broad"
+  ],
+  "vi": "rộng",
+  "comparative": "wider",
+  "superlative": "widest"
+ },
+ {
+  "key": "stretto",
+  "answer": "narrow",
+  "also": [],
+  "vi": "hẹp",
+  "comparative": "narrower",
+  "superlative": "narrowest"
+ },
+ {
+  "key": "profondo",
+  "answer": "deep",
+  "also": [],
+  "vi": "sâu",
+  "comparative": "deeper",
+  "superlative": "deepest"
+ },
+ {
+  "key": "leggero",
+  "answer": "light",
+  "also": [],
+  "vi": "nhẹ",
+  "comparative": "lighter",
+  "superlative": "lightest"
+ },
+ {
+  "key": "pesante",
+  "answer": "heavy",
+  "also": [],
+  "vi": "nặng",
+  "comparative": "heavier",
+  "superlative": "heaviest"
+ },
+ {
+  "key": "buono",
+  "answer": "good",
+  "also": [],
+  "vi": "tốt",
+  "comparative": "better",
+  "superlative": "best",
+  "note": "So sánh hơn là <b>better</b>, so sánh nhất là <b>best</b>."
+ },
+ {
+  "key": "cattivo",
+  "answer": "bad",
+  "also": [],
+  "vi": "tệ",
+  "comparative": "worse",
+  "superlative": "worst",
+  "note": "So sánh hơn là <b>worse</b>, so sánh nhất là <b>worst</b>."
+ },
+ {
+  "key": "bello",
+  "answer": "beautiful",
+  "also": [
+   "pretty",
+   "lovely",
+   "handsome"
+  ],
+  "vi": "đẹp",
+  "comparative": "more beautiful",
+  "superlative": "most beautiful",
+  "note": "Đàn ông đẹp trai thì dùng <b>handsome</b>."
+ },
+ {
+  "key": "brutto",
+  "answer": "ugly",
+  "also": [],
+  "vi": "xấu",
+  "comparative": "uglier",
+  "superlative": "ugliest"
+ },
+ {
+  "key": "vero",
+  "answer": "true",
+  "also": [
+   "real"
+  ],
+  "vi": "thật",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "giusto",
+  "answer": "fair",
+  "also": [
+   "just"
+  ],
+  "vi": "công bằng",
+  "comparative": "fairer",
+  "superlative": "fairest"
+ },
+ {
+  "key": "sbagliato",
+  "answer": "wrong",
+  "also": [],
+  "vi": "sai",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "sicuro",
+  "answer": "safe",
+  "also": [],
+  "vi": "an toàn",
+  "comparative": "safer",
+  "superlative": "safest"
+ },
+ {
+  "key": "certo",
+  "answer": "certain",
+  "also": [
+   "sure"
+  ],
+  "vi": "chắc chắn",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "nuovo",
+  "answer": "new",
+  "also": [],
+  "vi": "mới",
+  "comparative": "newer",
+  "superlative": "newest"
+ },
+ {
+  "key": "vecchio",
+  "answer": "old",
+  "also": [],
+  "vi": "cũ",
+  "comparative": "older",
+  "superlative": "oldest",
+  "note": "Người già cũng là <b>old</b> (<b>an old man</b>)."
+ },
+ {
+  "key": "primo",
+  "answer": "first",
+  "also": [],
+  "vi": "đầu tiên",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "ultimo",
+  "answer": "last",
+  "also": [
+   "final"
+  ],
+  "vi": "cuối cùng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "giovane",
+  "answer": "young",
+  "also": [],
+  "vi": "trẻ",
+  "comparative": "younger",
+  "superlative": "youngest"
+ },
+ {
+  "key": "prossimo",
+  "answer": "next",
+  "also": [],
+  "vi": "tiếp theo",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "moderno",
+  "answer": "modern",
+  "also": [],
+  "vi": "hiện đại",
+  "comparative": "more modern",
+  "superlative": "most modern"
+ },
+ {
+  "key": "antico",
+  "answer": "ancient",
+  "also": [],
+  "vi": "cổ xưa",
+  "comparative": "more ancient",
+  "superlative": "most ancient"
+ },
+ {
+  "key": "caldo",
+  "answer": "hot",
+  "also": [],
+  "vi": "nóng",
+  "comparative": "hotter",
+  "superlative": "hottest"
+ },
+ {
+  "key": "freddo",
+  "answer": "cold",
+  "also": [],
+  "vi": "lạnh",
+  "comparative": "colder",
+  "superlative": "coldest"
+ },
+ {
+  "key": "veloce",
+  "answer": "fast",
+  "also": [
+   "quick"
+  ],
+  "vi": "nhanh",
+  "comparative": "faster",
+  "superlative": "fastest"
+ },
+ {
+  "key": "lento",
+  "answer": "slow",
+  "also": [],
+  "vi": "chậm",
+  "comparative": "slower",
+  "superlative": "slowest"
+ },
+ {
+  "key": "dolce",
+  "answer": "sweet",
+  "also": [],
+  "vi": "ngọt",
+  "comparative": "sweeter",
+  "superlative": "sweetest"
+ },
+ {
+  "key": "amaro",
+  "answer": "bitter",
+  "also": [],
+  "vi": "đắng",
+  "comparative": "more bitter",
+  "superlative": "most bitter"
+ },
+ {
+  "key": "salato",
+  "answer": "salty",
+  "also": [],
+  "vi": "mặn",
+  "comparative": "saltier",
+  "superlative": "saltiest"
+ },
+ {
+  "key": "duro",
+  "answer": "hard",
+  "also": [],
+  "vi": "cứng",
+  "comparative": "harder",
+  "superlative": "hardest",
+  "note": "<b>hard</b> còn có nghĩa là khó (<b>a hard question</b>)."
+ },
+ {
+  "key": "morbido",
+  "answer": "soft",
+  "also": [],
+  "vi": "mềm",
+  "comparative": "softer",
+  "superlative": "softest"
+ },
+ {
+  "key": "fresco",
+  "answer": "fresh",
+  "also": [],
+  "vi": "tươi",
+  "comparative": "fresher",
+  "superlative": "freshest"
+ },
+ {
+  "key": "forte",
+  "answer": "strong",
+  "also": [],
+  "vi": "mạnh",
+  "comparative": "stronger",
+  "superlative": "strongest"
+ },
+ {
+  "key": "debole",
+  "answer": "weak",
+  "also": [],
+  "vi": "yếu",
+  "comparative": "weaker",
+  "superlative": "weakest"
+ },
+ {
+  "key": "facile",
+  "answer": "easy",
+  "also": [],
+  "vi": "dễ",
+  "comparative": "easier",
+  "superlative": "easiest"
+ },
+ {
+  "key": "difficile",
+  "answer": "difficult",
+  "also": [
+   "hard"
+  ],
+  "vi": "khó",
+  "comparative": "more difficult",
+  "superlative": "most difficult"
+ },
+ {
+  "key": "felice",
+  "answer": "happy",
+  "also": [],
+  "vi": "hạnh phúc",
+  "comparative": "happier",
+  "superlative": "happiest"
+ },
+ {
+  "key": "triste",
+  "answer": "sad",
+  "also": [],
+  "vi": "buồn",
+  "comparative": "sadder",
+  "superlative": "saddest"
+ },
+ {
+  "key": "stanco",
+  "answer": "tired",
+  "also": [],
+  "vi": "mệt",
+  "comparative": "more tired",
+  "superlative": "most tired",
+  "note": "Phải có <b>be</b> (<b>I am tired</b>), không nói <b>I tired</b>."
+ },
+ {
+  "key": "contento",
+  "answer": "pleased",
+  "also": [
+   "satisfied",
+   "content",
+   "glad"
+  ],
+  "vi": "hài lòng",
+  "comparative": "more pleased",
+  "superlative": "most pleased"
+ },
+ {
+  "key": "arrabbiato",
+  "answer": "angry",
+  "also": [],
+  "vi": "tức giận",
+  "comparative": "angrier",
+  "superlative": "angriest"
+ },
+ {
+  "key": "calmo",
+  "answer": "calm",
+  "also": [],
+  "vi": "bình tĩnh",
+  "comparative": "calmer",
+  "superlative": "calmest"
+ },
+ {
+  "key": "nervoso",
+  "answer": "nervous",
+  "also": [],
+  "vi": "hồi hộp",
+  "comparative": "more nervous",
+  "superlative": "most nervous"
+ },
+ {
+  "key": "preoccupato",
+  "answer": "worried",
+  "also": [],
+  "vi": "lo lắng",
+  "comparative": "more worried",
+  "superlative": "most worried"
+ },
+ {
+  "key": "innamorato",
+  "answer": "in love",
+  "also": [],
+  "vi": "đang yêu",
+  "comparative": null,
+  "superlative": null,
+  "note": "Yêu ai thì nói <b>in love with</b> (<b>in love with her</b>)."
+ },
+ {
+  "key": "ricco",
+  "answer": "rich",
+  "also": [
+   "wealthy"
+  ],
+  "vi": "giàu",
+  "comparative": "richer",
+  "superlative": "richest"
+ },
+ {
+  "key": "povero",
+  "answer": "poor",
+  "also": [],
+  "vi": "nghèo",
+  "comparative": "poorer",
+  "superlative": "poorest"
+ },
+ {
+  "key": "caro",
+  "answer": "expensive",
+  "also": [],
+  "vi": "đắt",
+  "comparative": "more expensive",
+  "superlative": "most expensive",
+  "note": "Thân mến ở đầu thư cũng là <b>dear</b> (<b>Dear Anna</b>)."
+ },
+ {
+  "key": "pieno",
+  "answer": "full",
+  "also": [],
+  "vi": "đầy",
+  "comparative": "fuller",
+  "superlative": "fullest"
+ },
+ {
+  "key": "vuoto",
+  "answer": "empty",
+  "also": [],
+  "vi": "trống",
+  "comparative": "emptier",
+  "superlative": "emptiest"
+ },
+ {
+  "key": "aperto",
+  "answer": "open",
+  "also": [],
+  "vi": "mở",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "chiuso",
+  "answer": "closed",
+  "also": [
+   "shut"
+  ],
+  "vi": "đóng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "pulito",
+  "answer": "clean",
+  "also": [],
+  "vi": "sạch",
+  "comparative": "cleaner",
+  "superlative": "cleanest"
+ },
+ {
+  "key": "sporco",
+  "answer": "dirty",
+  "also": [],
+  "vi": "bẩn",
+  "comparative": "dirtier",
+  "superlative": "dirtiest"
+ },
+ {
+  "key": "libero",
+  "answer": "free",
+  "also": [],
+  "vi": "tự do",
+  "comparative": "freer",
+  "superlative": "freest",
+  "note": "<b>free</b> còn có nghĩa là miễn phí và rảnh."
+ },
+ {
+  "key": "occupato",
+  "answer": "busy",
+  "also": [],
+  "vi": "bận",
+  "comparative": "busier",
+  "superlative": "busiest"
+ },
+ {
+  "key": "comodo",
+  "answer": "comfortable",
+  "also": [],
+  "vi": "thoải mái",
+  "comparative": "more comfortable",
+  "superlative": "most comfortable"
+ },
+ {
+  "key": "rotto",
+  "answer": "broken",
+  "also": [],
+  "vi": "hỏng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "sano",
+  "answer": "healthy",
+  "also": [],
+  "vi": "khỏe mạnh",
+  "comparative": "healthier",
+  "superlative": "healthiest"
+ },
+ {
+  "key": "malato",
+  "answer": "ill",
+  "also": [
+   "sick"
+  ],
+  "vi": "ốm",
+  "comparative": "more ill",
+  "superlative": "most ill",
+  "note": "Trong tiếng Anh Anh <b>ill</b> là ốm, còn <b>sick</b> hay dùng cho buồn nôn (<b>I feel sick</b>)."
+ },
+ {
+  "key": "vivo",
+  "answer": "alive",
+  "also": [],
+  "vi": "còn sống",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "morto",
+  "answer": "dead",
+  "also": [],
+  "vi": "chết",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "bianco",
+  "answer": "white",
+  "also": [],
+  "vi": "trắng",
+  "comparative": "whiter",
+  "superlative": "whitest"
+ },
+ {
+  "key": "nero",
+  "answer": "black",
+  "also": [],
+  "vi": "đen",
+  "comparative": "blacker",
+  "superlative": "blackest"
+ },
+ {
+  "key": "rosso",
+  "answer": "red",
+  "also": [],
+  "vi": "đỏ",
+  "comparative": "redder",
+  "superlative": "reddest"
+ },
+ {
+  "key": "verde",
+  "answer": "green",
+  "also": [],
+  "vi": "xanh lá cây",
+  "comparative": "greener",
+  "superlative": "greenest"
+ },
+ {
+  "key": "giallo",
+  "answer": "yellow",
+  "also": [],
+  "vi": "vàng",
+  "comparative": "yellower",
+  "superlative": "yellowest"
+ },
+ {
+  "key": "blu",
+  "answer": "blue",
+  "also": [],
+  "vi": "xanh dương",
+  "comparative": "bluer",
+  "superlative": "bluest",
+  "note": "Xanh lá cây là <b>green</b>, còn xanh dương là <b>blue</b>."
+ },
+ {
+  "key": "grigio",
+  "answer": "grey",
+  "also": [],
+  "vi": "xám",
+  "comparative": "greyer",
+  "superlative": "greyest"
+ },
+ {
+  "key": "rosa",
+  "answer": "pink",
+  "also": [],
+  "vi": "hồng",
+  "comparative": "pinker",
+  "superlative": "pinkest"
+ },
+ {
+  "key": "viola",
+  "answer": "purple",
+  "also": [],
+  "vi": "tím",
+  "comparative": "more purple",
+  "superlative": "most purple"
+ },
+ {
+  "key": "marrone",
+  "answer": "brown",
+  "also": [],
+  "vi": "nâu",
+  "comparative": "browner",
+  "superlative": "brownest"
+ },
+ {
+  "key": "gentile",
+  "answer": "kind",
+  "also": [],
+  "vi": "tốt bụng",
+  "comparative": "kinder",
+  "superlative": "kindest"
+ },
+ {
+  "key": "simpatico",
+  "answer": "nice",
+  "also": [
+   "likeable",
+   "pleasant"
+  ],
+  "vi": "dễ mến",
+  "comparative": "nicer",
+  "superlative": "nicest"
+ },
+ {
+  "key": "intelligente",
+  "answer": "intelligent",
+  "also": [
+   "clever",
+   "smart",
+   "bright"
+  ],
+  "vi": "thông minh",
+  "comparative": "more intelligent",
+  "superlative": "most intelligent"
+ },
+ {
+  "key": "importante",
+  "answer": "important",
+  "also": [],
+  "vi": "quan trọng",
+  "comparative": "more important",
+  "superlative": "most important"
+ },
+ {
+  "key": "interessante",
+  "answer": "interesting",
+  "also": [],
+  "vi": "thú vị",
+  "comparative": "more interesting",
+  "superlative": "most interesting",
+  "note": "Người thấy thích thú là <b>interested</b>, còn điều gây thích thú là <b>interesting</b>."
+ },
+ {
+  "key": "divertente",
+  "answer": "fun",
+  "also": [
+   "entertaining",
+   "enjoyable"
+  ],
+  "vi": "vui",
+  "comparative": "more fun",
+  "superlative": "most fun",
+  "note": "Vui là <b>fun</b>, còn buồn cười là <b>funny</b>."
+ },
+ {
+  "key": "noioso",
+  "answer": "boring",
+  "also": [],
+  "vi": "nhàm chán",
+  "comparative": "more boring",
+  "superlative": "most boring",
+  "note": "Người thấy chán là <b>bored</b>, còn điều gây chán là <b>boring</b>."
+ },
+ {
+  "key": "serio",
+  "answer": "serious",
+  "also": [],
+  "vi": "nghiêm túc",
+  "comparative": "more serious",
+  "superlative": "most serious"
+ },
+ {
+  "key": "allegro",
+  "answer": "cheerful",
+  "also": [],
+  "vi": "vui vẻ",
+  "comparative": "more cheerful",
+  "superlative": "most cheerful"
+ },
+ {
+  "key": "timido",
+  "answer": "shy",
+  "also": [],
+  "vi": "nhút nhát",
+  "comparative": "shyer",
+  "superlative": "shyest"
+ },
+ {
+  "key": "onesto",
+  "answer": "honest",
+  "also": [],
+  "vi": "trung thực",
+  "comparative": "more honest",
+  "superlative": "most honest"
+ },
+ {
+  "key": "generoso",
+  "answer": "generous",
+  "also": [],
+  "vi": "hào phóng",
+  "comparative": "more generous",
+  "superlative": "most generous"
+ },
+ {
+  "key": "coraggioso",
+  "answer": "brave",
+  "also": [
+   "courageous"
+  ],
+  "vi": "dũng cảm",
+  "comparative": "braver",
+  "superlative": "bravest"
+ },
+ {
+  "key": "italiano",
+  "answer": "Italian",
+  "also": [],
+  "vi": "người Ý",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "francese",
+  "answer": "French",
+  "also": [],
+  "vi": "người Pháp",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "inglese",
+  "answer": "English",
+  "also": [
+   "British"
+  ],
+  "vi": "người Anh",
+  "comparative": null,
+  "superlative": null,
+  "note": "<b>English</b> chỉ người England, còn người Vương quốc Anh nói chung là <b>British</b>."
+ },
+ {
+  "key": "americano",
+  "answer": "American",
+  "also": [],
+  "vi": "người Mỹ",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "tedesco",
+  "answer": "German",
+  "also": [],
+  "vi": "người Đức",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "spagnolo",
+  "answer": "Spanish",
+  "also": [],
+  "vi": "người Tây Ban Nha",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "cinese",
+  "answer": "Chinese",
+  "also": [],
+  "vi": "người Trung Quốc",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "russo",
+  "answer": "Russian",
+  "also": [],
+  "vi": "người Nga",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "altro",
+  "answer": "other",
+  "also": [
+   "another"
+  ],
+  "vi": "khác",
+  "comparative": null,
+  "superlative": null,
+  "note": "<b>another</b> đi với danh từ số ít (<b>another day</b>), <b>other</b> đi với số nhiều (<b>other people</b>)."
+ },
+ {
+  "key": "stesso",
+  "answer": "same",
+  "also": [],
+  "vi": "giống nhau",
+  "comparative": null,
+  "superlative": null,
+  "note": "Luôn dùng với <b>the</b> (<b>the same</b>)."
+ },
+ {
+  "key": "solo",
+  "answer": "alone",
+  "also": [],
+  "vi": "một mình",
+  "comparative": null,
+  "superlative": null,
+  "note": "Một mình là <b>alone</b>, còn cô đơn là <b>lonely</b>."
+ },
+ {
+  "key": "migliore",
+  "answer": "better",
+  "also": [],
+  "vi": "tốt hơn",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "unico",
+  "answer": "only",
+  "also": [
+   "sole",
+   "unique"
+  ],
+  "vi": "duy nhất",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "secondo",
+  "answer": "second",
+  "also": [],
+  "vi": "thứ hai",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "pronto",
+  "answer": "ready",
+  "also": [],
+  "vi": "sẵn sàng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "possibile",
+  "answer": "possible",
+  "also": [],
+  "vi": "có thể",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "terzo",
+  "answer": "third",
+  "also": [],
+  "vi": "thứ ba",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "diverso",
+  "answer": "different",
+  "also": [],
+  "vi": "khác nhau",
+  "comparative": "more different",
+  "superlative": "most different"
+ },
+ {
+  "key": "maggiore",
+  "answer": "greater",
+  "also": [
+   "bigger",
+   "larger",
+   "older"
+  ],
+  "vi": "lớn hơn",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "bravo",
+  "answer": "skilled",
+  "also": [
+   "good",
+   "skilful"
+  ],
+  "vi": "giỏi",
+  "comparative": "more skilled",
+  "superlative": "most skilled",
+  "note": "Giỏi một việc là <b>good at</b> (<b>good at English</b>)."
+ },
+ {
+  "key": "umano",
+  "answer": "human",
+  "also": [],
+  "vi": "thuộc về con người",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "perfetto",
+  "answer": "perfect",
+  "also": [],
+  "vi": "hoàn hảo",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "ottimo",
+  "answer": "excellent",
+  "also": [],
+  "vi": "xuất sắc",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "pubblico",
+  "answer": "public",
+  "also": [],
+  "vi": "công cộng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "strano",
+  "answer": "strange",
+  "also": [
+   "odd",
+   "weird"
+  ],
+  "vi": "lạ",
+  "comparative": "stranger",
+  "superlative": "strangest"
+ },
+ {
+  "key": "semplice",
+  "answer": "simple",
+  "also": [],
+  "vi": "đơn giản",
+  "comparative": "simpler",
+  "superlative": "simplest"
+ },
+ {
+  "key": "chiaro",
+  "answer": "clear",
+  "also": [],
+  "vi": "rõ ràng",
+  "comparative": "clearer",
+  "superlative": "clearest"
+ },
+ {
+  "key": "speciale",
+  "answer": "special",
+  "also": [],
+  "vi": "đặc biệt",
+  "comparative": "more special",
+  "superlative": "most special"
+ },
+ {
+  "key": "fantastico",
+  "answer": "fantastic",
+  "also": [
+   "amazing",
+   "great",
+   "wonderful",
+   "brilliant"
+  ],
+  "vi": "tuyệt vời",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "presente",
+  "answer": "present",
+  "also": [],
+  "vi": "có mặt",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "necessario",
+  "answer": "necessary",
+  "also": [],
+  "vi": "cần thiết",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "generale",
+  "answer": "general",
+  "also": [],
+  "vi": "chung",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "simile",
+  "answer": "similar",
+  "also": [],
+  "vi": "tương tự",
+  "comparative": "more similar",
+  "superlative": "most similar"
+ },
+ {
+  "key": "ufficiale",
+  "answer": "official",
+  "also": [],
+  "vi": "chính thức",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "scorso",
+  "answer": "last",
+  "also": [],
+  "vi": "vừa qua",
+  "comparative": null,
+  "superlative": null,
+  "note": "Nói <b>last week</b>, không thêm <b>the</b>.",
+  "dup": true
+ },
+ {
+  "key": "stupido",
+  "answer": "stupid",
+  "also": [],
+  "vi": "ngu ngốc",
+  "comparative": "more stupid",
+  "superlative": "most stupid"
+ },
+ {
+  "key": "intero",
+  "answer": "whole",
+  "also": [
+   "entire"
+  ],
+  "vi": "toàn bộ",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "sociale",
+  "answer": "social",
+  "also": [],
+  "vi": "xã hội",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "vicino",
+  "answer": "close",
+  "also": [
+   "near",
+   "nearby"
+  ],
+  "vi": "gần",
+  "comparative": "closer",
+  "superlative": "closest"
+ },
+ {
+  "key": "reale",
+  "answer": "royal",
+  "also": [],
+  "vi": "hoàng gia",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "precedente",
+  "answer": "previous",
+  "also": [],
+  "vi": "trước đó",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "superiore",
+  "answer": "upper",
+  "also": [
+   "higher"
+  ],
+  "vi": "phía trên",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "normale",
+  "answer": "normal",
+  "also": [],
+  "vi": "bình thường",
+  "comparative": "more normal",
+  "superlative": "most normal"
+ },
+ {
+  "key": "tranquillo",
+  "answer": "quiet",
+  "also": [
+   "peaceful"
+  ],
+  "vi": "yên tĩnh",
+  "comparative": "quieter",
+  "superlative": "quietest"
+ },
+ {
+  "key": "principale",
+  "answer": "main",
+  "also": [
+   "principal",
+   "chief"
+  ],
+  "vi": "chính",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "nazionale",
+  "answer": "national",
+  "also": [],
+  "vi": "quốc gia",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "locale",
+  "answer": "local",
+  "also": [],
+  "vi": "địa phương",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "esatto",
+  "answer": "exact",
+  "also": [
+   "precise",
+   "accurate",
+   "correct"
+  ],
+  "vi": "chính xác",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "salvo",
+  "answer": "safe",
+  "also": [
+   "unharmed"
+  ],
+  "vi": "bình an",
+  "comparative": "safer",
+  "superlative": "safest",
+  "dup": true
+ },
+ {
+  "key": "lontano",
+  "answer": "far",
+  "also": [
+   "distant"
+  ],
+  "vi": "xa",
+  "comparative": "further",
+  "superlative": "furthest",
+  "note": "So sánh bất quy tắc là <b>further</b>, <b>furthest</b> (hoặc <b>farther</b>, <b>farthest</b>)."
+ },
+ {
+  "key": "segreto",
+  "answer": "secret",
+  "also": [],
+  "vi": "bí mật",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "pazzo",
+  "answer": "crazy",
+  "also": [
+   "mad"
+  ],
+  "vi": "điên",
+  "comparative": "crazier",
+  "superlative": "craziest"
+ },
+ {
+  "key": "politico",
+  "answer": "political",
+  "also": [],
+  "vi": "chính trị",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "fermo",
+  "answer": "still",
+  "also": [
+   "motionless"
+  ],
+  "vi": "đứng yên",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "attento",
+  "answer": "careful",
+  "also": [
+   "attentive"
+  ],
+  "vi": "cẩn thận",
+  "comparative": "more careful",
+  "superlative": "most careful"
+ },
+ {
+  "key": "privato",
+  "answer": "private",
+  "also": [],
+  "vi": "riêng tư",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "personale",
+  "answer": "personal",
+  "also": [],
+  "vi": "cá nhân",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "breve",
+  "answer": "brief",
+  "also": [
+   "short"
+  ],
+  "vi": "ngắn gọn",
+  "comparative": "briefer",
+  "superlative": "briefest"
+ },
+ {
+  "key": "comune",
+  "answer": "common",
+  "also": [],
+  "vi": "phổ biến",
+  "comparative": "more common",
+  "superlative": "most common"
+ },
+ {
+  "key": "grave",
+  "answer": "serious",
+  "also": [
+   "grave"
+  ],
+  "vi": "nghiêm trọng",
+  "comparative": "more serious",
+  "superlative": "most serious",
+  "dup": true
+ },
+ {
+  "key": "famoso",
+  "answer": "famous",
+  "also": [
+   "well-known"
+  ],
+  "vi": "nổi tiếng",
+  "comparative": "more famous",
+  "superlative": "most famous"
+ },
+ {
+  "key": "continuo",
+  "answer": "continuous",
+  "also": [
+   "constant",
+   "continual"
+  ],
+  "vi": "liên tục",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "impossibile",
+  "answer": "impossible",
+  "also": [],
+  "vi": "không thể",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "pericoloso",
+  "answer": "dangerous",
+  "also": [],
+  "vi": "nguy hiểm",
+  "comparative": "more dangerous",
+  "superlative": "most dangerous"
+ },
+ {
+  "key": "solito",
+  "answer": "usual",
+  "also": [],
+  "vi": "thông thường",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "incredibile",
+  "answer": "incredible",
+  "also": [
+   "unbelievable",
+   "amazing"
+  ],
+  "vi": "không thể tin được",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "naturale",
+  "answer": "natural",
+  "also": [],
+  "vi": "tự nhiên",
+  "comparative": "more natural",
+  "superlative": "most natural"
+ },
+ {
+  "key": "mezzo",
+  "answer": "half",
+  "also": [],
+  "vi": "nửa",
+  "comparative": null,
+  "superlative": null,
+  "note": "Tiếng Anh Anh nói <b>half an hour</b>."
+ },
+ {
+  "key": "militare",
+  "answer": "military",
+  "also": [],
+  "vi": "quân sự",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "vario",
+  "answer": "various",
+  "also": [
+   "varied",
+   "diverse"
+  ],
+  "vi": "đa dạng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "civile",
+  "answer": "civil",
+  "also": [
+   "civilian"
+  ],
+  "vi": "dân sự",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "economico",
+  "answer": "cheap",
+  "also": [
+   "inexpensive"
+  ],
+  "vi": "rẻ",
+  "comparative": "cheaper",
+  "superlative": "cheapest"
+ },
+ {
+  "key": "interno",
+  "answer": "internal",
+  "also": [
+   "inner",
+   "inside",
+   "interior"
+  ],
+  "vi": "bên trong",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "enorme",
+  "answer": "huge",
+  "also": [
+   "enormous",
+   "vast",
+   "massive"
+  ],
+  "vi": "khổng lồ",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "peggiore",
+  "answer": "worse",
+  "also": [],
+  "vi": "tệ hơn",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "diretto",
+  "answer": "direct",
+  "also": [],
+  "vi": "trực tiếp",
+  "comparative": "more direct",
+  "superlative": "most direct"
+ },
+ {
+  "key": "completo",
+  "answer": "complete",
+  "also": [
+   "full"
+  ],
+  "vi": "đầy đủ",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "inutile",
+  "answer": "useless",
+  "also": [
+   "pointless"
+  ],
+  "vi": "vô ích",
+  "comparative": "more useless",
+  "superlative": "most useless"
+ },
+ {
+  "key": "noto",
+  "answer": "well-known",
+  "also": [
+   "famous",
+   "renowned"
+  ],
+  "vi": "có tiếng",
+  "comparative": "better-known",
+  "superlative": "best-known"
+ },
+ {
+  "key": "positivo",
+  "answer": "positive",
+  "also": [],
+  "vi": "tích cực",
+  "comparative": "more positive",
+  "superlative": "most positive"
+ },
+ {
+  "key": "meraviglioso",
+  "answer": "wonderful",
+  "also": [
+   "marvellous",
+   "amazing",
+   "fantastic"
+  ],
+  "vi": "tuyệt diệu",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "legale",
+  "answer": "legal",
+  "also": [],
+  "vi": "hợp pháp",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "medio",
+  "answer": "average",
+  "also": [
+   "medium"
+  ],
+  "vi": "trung bình",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "europeo",
+  "answer": "European",
+  "also": [],
+  "vi": "người châu Âu",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "terribile",
+  "answer": "terrible",
+  "also": [
+   "awful",
+   "dreadful"
+  ],
+  "vi": "khủng khiếp",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "quarto",
+  "answer": "fourth",
+  "also": [],
+  "vi": "thứ tư",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "falso",
+  "answer": "false",
+  "also": [
+   "untrue"
+  ],
+  "vi": "sai sự thật",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "ministeriale",
+  "answer": "ministerial",
+  "also": [],
+  "vi": "cấp bộ",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "regionale",
+  "answer": "regional",
+  "also": [],
+  "vi": "khu vực",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "capace",
+  "answer": "capable",
+  "also": [
+   "able"
+  ],
+  "vi": "có năng lực",
+  "comparative": "more capable",
+  "superlative": "most capable"
+ },
+ {
+  "key": "singolo",
+  "answer": "single",
+  "also": [],
+  "vi": "đơn lẻ",
+  "comparative": null,
+  "superlative": null,
+  "note": "Chưa kết hôn cũng là <b>single</b>."
+ },
+ {
+  "key": "zitto",
+  "answer": "silent",
+  "also": [
+   "quiet"
+  ],
+  "vi": "im lặng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "internazionale",
+  "answer": "international",
+  "also": [],
+  "vi": "quốc tế",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "massimo",
+  "answer": "maximum",
+  "also": [],
+  "vi": "tối đa",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "centrale",
+  "answer": "central",
+  "also": [],
+  "vi": "trung tâm",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "tecnico",
+  "answer": "technical",
+  "also": [],
+  "vi": "kỹ thuật",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "recente",
+  "answer": "recent",
+  "also": [],
+  "vi": "gần đây",
+  "comparative": "more recent",
+  "superlative": "most recent"
+ },
+ {
+  "key": "piatto",
+  "answer": "flat",
+  "also": [],
+  "vi": "phẳng",
+  "comparative": "flatter",
+  "superlative": "flattest",
+  "note": "Trong tiếng Anh Anh <b>flat</b> còn là danh từ căn hộ."
+ },
+ {
+  "key": "finale",
+  "answer": "final",
+  "also": [],
+  "vi": "chung cuộc",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "sessuale",
+  "answer": "sexual",
+  "also": [],
+  "vi": "tình dục",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "ferito",
+  "answer": "injured",
+  "also": [
+   "wounded",
+   "hurt"
+  ],
+  "vi": "bị thương",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "doppio",
+  "answer": "double",
+  "also": [],
+  "vi": "gấp đôi",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "nascosto",
+  "answer": "hidden",
+  "also": [],
+  "vi": "ẩn giấu",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "criminale",
+  "answer": "criminal",
+  "also": [],
+  "vi": "phạm tội",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "potente",
+  "answer": "powerful",
+  "also": [],
+  "vi": "quyền lực",
+  "comparative": "more powerful",
+  "superlative": "most powerful"
+ },
+ {
+  "key": "quinto",
+  "answer": "fifth",
+  "also": [],
+  "vi": "thứ năm",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "preferito",
+  "answer": "favourite",
+  "also": [],
+  "vi": "yêu thích",
+  "comparative": null,
+  "superlative": null,
+  "note": "Tiếng Anh Mỹ viết <b>favorite</b>."
+ },
+ {
+  "key": "scientifico",
+  "answer": "scientific",
+  "also": [],
+  "vi": "khoa học",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "carino",
+  "answer": "cute",
+  "also": [
+   "pretty",
+   "sweet",
+   "lovely"
+  ],
+  "vi": "dễ thương",
+  "comparative": "cuter",
+  "superlative": "cutest"
+ },
+ {
+  "key": "fortunato",
+  "answer": "lucky",
+  "also": [
+   "fortunate"
+  ],
+  "vi": "may mắn",
+  "comparative": "luckier",
+  "superlative": "luckiest"
+ },
+ {
+  "key": "uguale",
+  "answer": "equal",
+  "also": [],
+  "vi": "bằng nhau",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "disponibile",
+  "answer": "available",
+  "also": [],
+  "vi": "có sẵn",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "particolare",
+  "answer": "unusual",
+  "also": [
+   "peculiar",
+   "particular"
+  ],
+  "vi": "khác thường",
+  "comparative": "more unusual",
+  "superlative": "most unusual"
+ },
+ {
+  "key": "storico",
+  "answer": "historical",
+  "also": [
+   "historic"
+  ],
+  "vi": "lịch sử",
+  "comparative": null,
+  "superlative": null,
+  "note": "<b>historic</b> là có ý nghĩa lịch sử quan trọng, còn <b>historical</b> là thuộc về lịch sử."
+ },
+ {
+  "key": "negativo",
+  "answer": "negative",
+  "also": [],
+  "vi": "tiêu cực",
+  "comparative": "more negative",
+  "superlative": "most negative"
+ },
+ {
+  "key": "mondiale",
+  "answer": "global",
+  "also": [
+   "worldwide"
+  ],
+  "vi": "toàn cầu",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "assurdo",
+  "answer": "absurd",
+  "also": [],
+  "vi": "vô lý",
+  "comparative": "more absurd",
+  "superlative": "most absurd"
+ },
+ {
+  "key": "pari",
+  "answer": "even",
+  "also": [],
+  "vi": "chẵn",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "minore",
+  "answer": "lesser",
+  "also": [
+   "smaller",
+   "younger",
+   "minor"
+  ],
+  "vi": "nhỏ hơn",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "successivo",
+  "answer": "subsequent",
+  "also": [
+   "following",
+   "later"
+  ],
+  "vi": "sau đó",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "originale",
+  "answer": "original",
+  "also": [],
+  "vi": "nguyên bản",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "minimo",
+  "answer": "minimum",
+  "also": [
+   "minimal"
+  ],
+  "vi": "tối thiểu",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "sesto",
+  "answer": "sixth",
+  "also": [],
+  "vi": "thứ sáu",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "commerciale",
+  "answer": "commercial",
+  "also": [],
+  "vi": "thương mại",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "solare",
+  "answer": "sunny",
+  "also": [
+   "cheerful"
+  ],
+  "vi": "vui tươi",
+  "comparative": "sunnier",
+  "superlative": "sunniest",
+  "note": "Trời nắng cũng là <b>sunny</b> (<b>a sunny day</b>)."
+ },
+ {
+  "key": "preciso",
+  "answer": "punctual",
+  "also": [],
+  "vi": "đúng giờ",
+  "comparative": "more punctual",
+  "superlative": "most punctual"
+ },
+ {
+  "key": "straordinario",
+  "answer": "extraordinary",
+  "also": [
+   "remarkable",
+   "exceptional"
+  ],
+  "vi": "phi thường",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "attuale",
+  "answer": "current",
+  "also": [
+   "present"
+  ],
+  "vi": "hiện tại",
+  "comparative": null,
+  "superlative": null,
+  "note": "<b>actual</b> nghĩa là thực sự, không phải hiện tại."
+ },
+ {
+  "key": "splendido",
+  "answer": "splendid",
+  "also": [
+   "gorgeous",
+   "magnificent"
+  ],
+  "vi": "lộng lẫy",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "utile",
+  "answer": "useful",
+  "also": [],
+  "vi": "hữu ích",
+  "comparative": "more useful",
+  "superlative": "most useful"
+ },
+ {
+  "key": "puro",
+  "answer": "pure",
+  "also": [],
+  "vi": "tinh khiết",
+  "comparative": "purer",
+  "superlative": "purest"
+ },
+ {
+  "key": "futuro",
+  "answer": "future",
+  "also": [],
+  "vi": "tương lai",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "ovvio",
+  "answer": "obvious",
+  "also": [],
+  "vi": "hiển nhiên",
+  "comparative": "more obvious",
+  "superlative": "most obvious"
+ },
+ {
+  "key": "elettrico",
+  "answer": "electric",
+  "also": [
+   "electrical"
+  ],
+  "vi": "chạy bằng điện",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "femminile",
+  "answer": "female",
+  "also": [],
+  "vi": "nữ",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "classico",
+  "answer": "classic",
+  "also": [
+   "classical"
+  ],
+  "vi": "kinh điển",
+  "comparative": null,
+  "superlative": null,
+  "note": "Nhạc cổ điển là <b>classical music</b>."
+ },
+ {
+  "key": "seguente",
+  "answer": "following",
+  "also": [],
+  "vi": "sau đây",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "sufficiente",
+  "answer": "enough",
+  "also": [
+   "sufficient"
+  ],
+  "vi": "đủ",
+  "comparative": null,
+  "superlative": null,
+  "note": "<b>enough</b> đứng sau tính từ (<b>old enough</b>) nhưng trước danh từ (<b>enough money</b>)."
+ },
+ {
+  "key": "ridicolo",
+  "answer": "ridiculous",
+  "also": [],
+  "vi": "lố bịch",
+  "comparative": "more ridiculous",
+  "superlative": "most ridiculous"
+ },
+ {
+  "key": "giapponese",
+  "answer": "Japanese",
+  "also": [],
+  "vi": "người Nhật",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "contrario",
+  "answer": "opposite",
+  "also": [
+   "contrary"
+  ],
+  "vi": "trái ngược",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "armato",
+  "answer": "armed",
+  "also": [],
+  "vi": "có vũ trang",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "complicato",
+  "answer": "complicated",
+  "also": [
+   "complex"
+  ],
+  "vi": "rắc rối",
+  "comparative": "more complicated",
+  "superlative": "most complicated"
+ },
+ {
+  "key": "corrente",
+  "answer": "current",
+  "also": [],
+  "vi": "hiện hành",
+  "comparative": null,
+  "superlative": null,
+  "dup": true
+ },
+ {
+  "key": "orribile",
+  "answer": "horrible",
+  "also": [
+   "hideous",
+   "awful"
+  ],
+  "vi": "kinh khủng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "specifico",
+  "answer": "specific",
+  "also": [],
+  "vi": "cụ thể",
+  "comparative": "more specific",
+  "superlative": "most specific"
+ },
+ {
+  "key": "sincero",
+  "answer": "sincere",
+  "also": [
+   "genuine"
+  ],
+  "vi": "chân thành",
+  "comparative": "more sincere",
+  "superlative": "most sincere"
+ },
+ {
+  "key": "fondamentale",
+  "answer": "fundamental",
+  "also": [
+   "basic",
+   "essential"
+  ],
+  "vi": "cơ bản",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "nucleare",
+  "answer": "nuclear",
+  "also": [],
+  "vi": "hạt nhân",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "violento",
+  "answer": "violent",
+  "also": [],
+  "vi": "bạo lực",
+  "comparative": "more violent",
+  "superlative": "most violent"
+ },
+ {
+  "key": "straniero",
+  "answer": "foreign",
+  "also": [],
+  "vi": "nước ngoài",
+  "comparative": null,
+  "superlative": null,
+  "note": "Người nước ngoài là <b>foreigner</b>."
+ },
+ {
+  "key": "nudo",
+  "answer": "naked",
+  "also": [
+   "bare",
+   "nude"
+  ],
+  "vi": "khỏa thân",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "tipico",
+  "answer": "typical",
+  "also": [],
+  "vi": "điển hình",
+  "comparative": "more typical",
+  "superlative": "most typical"
+ },
+ {
+  "key": "pessimo",
+  "answer": "awful",
+  "also": [
+   "terrible",
+   "dreadful"
+  ],
+  "vi": "tồi tệ",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "federale",
+  "answer": "federal",
+  "also": [],
+  "vi": "liên bang",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "responsabile",
+  "answer": "responsible",
+  "also": [],
+  "vi": "có trách nhiệm",
+  "comparative": "more responsible",
+  "superlative": "most responsible",
+  "note": "Chịu trách nhiệm về việc gì là <b>responsible for</b>."
+ },
+ {
+  "key": "esterno",
+  "answer": "external",
+  "also": [
+   "outside",
+   "outer",
+   "exterior"
+  ],
+  "vi": "bên ngoài",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "religioso",
+  "answer": "religious",
+  "also": [
+   "devout"
+  ],
+  "vi": "sùng đạo",
+  "comparative": "more religious",
+  "superlative": "most religious"
+ },
+ {
+  "key": "prezioso",
+  "answer": "precious",
+  "also": [
+   "valuable"
+  ],
+  "vi": "quý giá",
+  "comparative": "more precious",
+  "superlative": "most precious"
+ },
+ {
+  "key": "adatto",
+  "answer": "suitable",
+  "also": [
+   "appropriate"
+  ],
+  "vi": "phù hợp",
+  "comparative": "more suitable",
+  "superlative": "most suitable"
+ },
+ {
+  "key": "sacro",
+  "answer": "sacred",
+  "also": [
+   "holy"
+  ],
+  "vi": "thiêng liêng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "magnifico",
+  "answer": "magnificent",
+  "also": [
+   "splendid",
+   "superb"
+  ],
+  "vi": "tráng lệ",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "finanziario",
+  "answer": "financial",
+  "also": [],
+  "vi": "tài chính",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "ubriaco",
+  "answer": "drunk",
+  "also": [],
+  "vi": "say rượu",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "magico",
+  "answer": "magic",
+  "also": [
+   "magical"
+  ],
+  "vi": "thần kỳ",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "convinto",
+  "answer": "convinced",
+  "also": [],
+  "vi": "tin chắc",
+  "comparative": "more convinced",
+  "superlative": "most convinced"
+ },
+ {
+  "key": "innocente",
+  "answer": "innocent",
+  "also": [],
+  "vi": "vô tội",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "raro",
+  "answer": "rare",
+  "also": [],
+  "vi": "hiếm",
+  "comparative": "rarer",
+  "superlative": "rarest"
+ },
+ {
+  "key": "totale",
+  "answer": "total",
+  "also": [],
+  "vi": "tổng cộng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "valido",
+  "answer": "valid",
+  "also": [
+   "sound"
+  ],
+  "vi": "hợp lệ",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "professionale",
+  "answer": "professional",
+  "also": [],
+  "vi": "chuyên nghiệp",
+  "comparative": "more professional",
+  "superlative": "most professional"
+ },
+ {
+  "key": "orgoglioso",
+  "answer": "proud",
+  "also": [],
+  "vi": "tự hào",
+  "comparative": "prouder",
+  "superlative": "proudest",
+  "note": "Tự hào về ai là <b>proud of</b>."
+ },
+ {
+  "key": "ulteriore",
+  "answer": "further",
+  "also": [
+   "additional",
+   "extra"
+  ],
+  "vi": "thêm",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "popolare",
+  "answer": "popular",
+  "also": [],
+  "vi": "được ưa chuộng",
+  "comparative": "more popular",
+  "superlative": "most popular"
+ },
+ {
+  "key": "assoluto",
+  "answer": "absolute",
+  "also": [],
+  "vi": "tuyệt đối",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "illegale",
+  "answer": "illegal",
+  "also": [],
+  "vi": "bất hợp pháp",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "evidente",
+  "answer": "evident",
+  "also": [
+   "obvious",
+   "clear",
+   "apparent"
+  ],
+  "vi": "rõ rệt",
+  "comparative": "more evident",
+  "superlative": "most evident"
+ },
+ {
+  "key": "probabile",
+  "answer": "likely",
+  "also": [
+   "probable"
+  ],
+  "vi": "có khả năng xảy ra",
+  "comparative": "more likely",
+  "superlative": "most likely"
+ },
+ {
+  "key": "attivo",
+  "answer": "active",
+  "also": [],
+  "vi": "năng động",
+  "comparative": "more active",
+  "superlative": "most active"
+ },
+ {
+  "key": "relativo",
+  "answer": "relative",
+  "also": [
+   "related"
+  ],
+  "vi": "tương đối",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "colpevole",
+  "answer": "guilty",
+  "also": [],
+  "vi": "có tội",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "corretto",
+  "answer": "correct",
+  "also": [
+   "right",
+   "proper"
+  ],
+  "vi": "đúng",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "fisico",
+  "answer": "physical",
+  "also": [],
+  "vi": "thể chất",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "mentale",
+  "answer": "mental",
+  "also": [],
+  "vi": "tinh thần",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "adulto",
+  "answer": "adult",
+  "also": [
+   "grown-up"
+  ],
+  "vi": "trưởng thành",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "improvviso",
+  "answer": "sudden",
+  "also": [],
+  "vi": "đột ngột",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "stupendo",
+  "answer": "stunning",
+  "also": [
+   "superb",
+   "gorgeous",
+   "beautiful"
+  ],
+  "vi": "tuyệt đẹp",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "pratico",
+  "answer": "practical",
+  "also": [
+   "handy"
+  ],
+  "vi": "thiết thực",
+  "comparative": "more practical",
+  "superlative": "most practical"
+ },
+ {
+  "key": "cristiano",
+  "answer": "Christian",
+  "also": [],
+  "vi": "theo đạo Kitô",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "sportivo",
+  "answer": "sporty",
+  "also": [],
+  "vi": "thích thể thao",
+  "comparative": "sportier",
+  "superlative": "sportiest"
+ },
+ {
+  "key": "interessato",
+  "answer": "interested",
+  "also": [],
+  "vi": "quan tâm",
+  "comparative": "more interested",
+  "superlative": "most interested",
+  "note": "Đi với <b>in</b> (<b>interested in music</b>)."
+ },
+ {
+  "key": "complesso",
+  "answer": "complex",
+  "also": [
+   "complicated"
+  ],
+  "vi": "phức tạp",
+  "comparative": "more complex",
+  "superlative": "most complex"
+ },
+ {
+  "key": "curioso",
+  "answer": "curious",
+  "also": [
+   "nosy"
+  ],
+  "vi": "tò mò",
+  "comparative": "more curious",
+  "superlative": "most curious"
+ },
+ {
+  "key": "rapido",
+  "answer": "quick",
+  "also": [
+   "rapid",
+   "fast",
+   "swift"
+  ],
+  "vi": "nhanh chóng",
+  "comparative": "quicker",
+  "superlative": "quickest"
+ },
+ {
+  "key": "digitale",
+  "answer": "digital",
+  "also": [],
+  "vi": "kỹ thuật số",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "inferiore",
+  "answer": "lower",
+  "also": [
+   "inferior"
+  ],
+  "vi": "phía dưới",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "notevole",
+  "answer": "considerable",
+  "also": [
+   "remarkable",
+   "significant",
+   "notable"
+  ],
+  "vi": "đáng kể",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "morale",
+  "answer": "moral",
+  "also": [],
+  "vi": "đạo đức",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "finto",
+  "answer": "fake",
+  "also": [
+   "imitation",
+   "false"
+  ],
+  "vi": "giả",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "nobile",
+  "answer": "noble",
+  "also": [],
+  "vi": "cao quý",
+  "comparative": "nobler",
+  "superlative": "noblest"
+ },
+ {
+  "key": "romantico",
+  "answer": "romantic",
+  "also": [],
+  "vi": "lãng mạn",
+  "comparative": "more romantic",
+  "superlative": "most romantic"
+ },
+ {
+  "key": "domestico",
+  "answer": "domestic",
+  "also": [
+   "household"
+  ],
+  "vi": "trong nhà",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "oscuro",
+  "answer": "dark",
+  "also": [],
+  "vi": "tối",
+  "comparative": "darker",
+  "superlative": "darkest"
+ },
+ {
+  "key": "sconosciuto",
+  "answer": "unknown",
+  "also": [],
+  "vi": "vô danh",
+  "comparative": null,
+  "superlative": null,
+  "note": "Người lạ là <b>stranger</b>."
+ },
+ {
+  "key": "scolastico",
+  "answer": "school",
+  "also": [],
+  "vi": "học đường",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "destro",
+  "answer": "right",
+  "also": [],
+  "vi": "bên phải",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "chimico",
+  "answer": "chemical",
+  "also": [],
+  "vi": "hóa học",
+  "comparative": null,
+  "superlative": null
+ },
+ {
+  "key": "familiare",
+  "answer": "familiar",
+  "also": [],
+  "vi": "quen thuộc",
+  "comparative": "more familiar",
+  "superlative": "most familiar"
+ }
+]

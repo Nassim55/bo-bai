@@ -1,0 +1,44 @@
+[
+  {
+    "key": "feelings",
+    "label": "Feelings",
+    "vi": "Cảm giác",
+    "rule_vi": "Tiếng Việt không cần động từ trước tính từ. Tiếng Anh luôn cần <b>am</b>, <b>is</b> hoặc <b>are</b>, như <b>I am hungry</b>."
+  },
+  {
+    "key": "age",
+    "label": "Age",
+    "vi": "Tuổi",
+    "rule_vi": "Tiếng Anh nói tuổi bằng <b>be</b>, như <b>I am twenty</b>. Có thể thêm <b>years old</b>, nhưng không bao giờ chỉ thêm <b>years</b>."
+  },
+  {
+    "key": "weather-time",
+    "label": "Weather and time",
+    "vi": "Thời tiết và thời gian",
+    "rule_vi": "Tiếng Việt nói trời nóng hay bây giờ là năm giờ. Tiếng Anh bắt đầu bằng <b>It is</b>, như <b>It is hot</b> và <b>It is five o'clock</b>."
+  },
+  {
+    "key": "there-is",
+    "label": "There is, there are",
+    "vi": "Ở đâu đó có gì",
+    "rule_vi": "Để nói ở đâu đó có cái gì, tiếng Anh dùng <b>there is</b> cho một thứ và <b>there are</b> cho nhiều thứ. Đừng dùng <b>have</b> trong trường hợp này."
+  },
+  {
+    "key": "place",
+    "label": "Where things are",
+    "vi": "Ở đâu",
+    "rule_vi": "Tiếng Việt nói cô ấy ở nhà. Tiếng Anh cần thêm <b>be</b> và một giới từ, như <b>She is at home</b>."
+  },
+  {
+    "key": "describing",
+    "label": "Describing",
+    "vi": "Miêu tả",
+    "rule_vi": "Tiếng Anh luôn cần <b>be</b>, dù tiếng Việt dùng là hay không dùng động từ nào. Trước nghề nghiệp thêm <b>a</b> hoặc <b>an</b>, như <b>He is a teacher</b>."
+  },
+  {
+    "key": "questions-negatives",
+    "label": "Questions and negatives",
+    "vi": "Câu hỏi và câu phủ định",
+    "rule_vi": "Để hỏi, đưa <b>am</b>, <b>is</b> hoặc <b>are</b> lên trước chủ ngữ, như <b>Are you OK</b>. Để phủ định, thêm <b>not</b> sau nó, như <b>I am not hungry</b>."
+  }
+]

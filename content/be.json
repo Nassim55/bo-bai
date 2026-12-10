@@ -1,0 +1,752 @@
+[
+  {
+    "key": "im-hungry",
+    "en": "I'm hungry.",
+    "also": [],
+    "vi": "Tôi đói.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-thirsty",
+    "en": "I'm thirsty.",
+    "also": [],
+    "vi": "Tôi khát nước.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-tired",
+    "en": "I'm tired.",
+    "also": [],
+    "vi": "Tôi mệt.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-cold",
+    "en": "I'm cold.",
+    "also": [
+      "I feel cold."
+    ],
+    "vi": "Tôi thấy lạnh.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-hot",
+    "en": "I'm hot.",
+    "also": [
+      "I feel hot."
+    ],
+    "vi": "Tôi thấy nóng.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-scared",
+    "en": "I'm scared.",
+    "also": [
+      "I'm afraid.",
+      "I'm frightened."
+    ],
+    "vi": "Tôi sợ.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-bored",
+    "en": "I'm bored.",
+    "also": [
+      "I feel bored."
+    ],
+    "vi": "Tôi thấy chán.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-late",
+    "en": "I'm late.",
+    "also": [
+      "I'm running late."
+    ],
+    "vi": "Tôi bị muộn rồi.",
+    "theme": "feelings"
+  },
+  {
+    "key": "sorry-im-late",
+    "en": "Sorry I'm late.",
+    "also": [
+      "I'm sorry I'm late."
+    ],
+    "vi": "Xin lỗi, tôi đến muộn.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-busy-today",
+    "en": "I'm busy today.",
+    "also": [
+      "Today I'm busy."
+    ],
+    "vi": "Hôm nay tôi bận.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-ready",
+    "en": "I'm ready.",
+    "also": [],
+    "vi": "Tôi sẵn sàng rồi.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-sure",
+    "en": "I'm sure.",
+    "also": [
+      "I'm certain."
+    ],
+    "vi": "Tôi chắc chắn.",
+    "theme": "feelings"
+  },
+  {
+    "key": "shes-happy-today",
+    "en": "She's happy today.",
+    "also": [
+      "Today she's happy."
+    ],
+    "vi": "Hôm nay cô ấy vui.",
+    "theme": "feelings"
+  },
+  {
+    "key": "hes-angry",
+    "en": "He's angry.",
+    "also": [
+      "He's cross."
+    ],
+    "vi": "Anh ấy đang giận.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-lost",
+    "en": "I'm lost.",
+    "also": [],
+    "vi": "Tôi bị lạc đường.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-full",
+    "en": "I'm full.",
+    "also": [
+      "I'm full up."
+    ],
+    "vi": "Tôi no rồi.",
+    "theme": "feelings"
+  },
+  {
+    "key": "im-twenty",
+    "en": "I'm twenty.",
+    "also": [
+      "I'm twenty years old.",
+      "I'm 20.",
+      "I'm 20 years old."
+    ],
+    "vi": "Tôi hai mươi tuổi.",
+    "theme": "age"
+  },
+  {
+    "key": "how-old-are-you",
+    "en": "How old are you?",
+    "also": [],
+    "vi": "Bạn bao nhiêu tuổi?",
+    "theme": "age"
+  },
+  {
+    "key": "how-old-is-he",
+    "en": "How old is he?",
+    "also": [],
+    "vi": "Anh ấy bao nhiêu tuổi?",
+    "theme": "age"
+  },
+  {
+    "key": "hes-thirty",
+    "en": "He's thirty.",
+    "also": [
+      "He's thirty years old.",
+      "He's 30.",
+      "He's 30 years old."
+    ],
+    "vi": "Anh ấy ba mươi tuổi.",
+    "theme": "age"
+  },
+  {
+    "key": "my-daughter-is-eight",
+    "en": "My daughter is eight.",
+    "also": [
+      "My daughter is eight years old.",
+      "My daughter is 8.",
+      "My daughter is 8 years old."
+    ],
+    "vi": "Con gái tôi tám tuổi.",
+    "theme": "age"
+  },
+  {
+    "key": "my-mum-is-sixty",
+    "en": "My mum is sixty.",
+    "also": [
+      "My mum is sixty years old.",
+      "My mum is 60.",
+      "My mum is 60 years old.",
+      "My mother is sixty.",
+      "My mother is sixty years old.",
+      "My mother is 60.",
+      "My mother is 60 years old."
+    ],
+    "vi": "Mẹ tôi sáu mươi tuổi.",
+    "theme": "age"
+  },
+  {
+    "key": "how-old-is-your-brother",
+    "en": "How old is your brother?",
+    "also": [
+      "How old is your younger brother?",
+      "How old is your little brother?"
+    ],
+    "vi": "Em trai bạn bao nhiêu tuổi?",
+    "theme": "age"
+  },
+  {
+    "key": "were-the-same-age",
+    "en": "We're the same age.",
+    "also": [],
+    "vi": "Chúng tôi bằng tuổi nhau.",
+    "theme": "age"
+  },
+  {
+    "key": "its-hot",
+    "en": "It's hot.",
+    "also": [],
+    "vi": "Trời nóng.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "its-cold-today",
+    "en": "It's cold today.",
+    "also": [
+      "Today it's cold."
+    ],
+    "vi": "Hôm nay trời lạnh.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "its-raining",
+    "en": "It's raining.",
+    "also": [],
+    "vi": "Trời đang mưa.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "its-sunny",
+    "en": "It's sunny.",
+    "also": [],
+    "vi": "Trời nắng.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "its-a-lovely-day",
+    "en": "It's a lovely day.",
+    "also": [
+      "It's a nice day.",
+      "It's a beautiful day.",
+      "It's a lovely day today.",
+      "It's a nice day today.",
+      "It's lovely today.",
+      "It's nice today."
+    ],
+    "vi": "Hôm nay trời đẹp.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "is-it-cold-outside",
+    "en": "Is it cold outside?",
+    "also": [],
+    "vi": "Ngoài trời có lạnh không?",
+    "theme": "weather-time"
+  },
+  {
+    "key": "what-time-is-it",
+    "en": "What time is it?",
+    "also": [
+      "What's the time?"
+    ],
+    "vi": "Mấy giờ rồi?",
+    "theme": "weather-time"
+  },
+  {
+    "key": "its-five-oclock",
+    "en": "It's five o'clock.",
+    "also": [
+      "It's five.",
+      "It's 5 o'clock.",
+      "It's 5."
+    ],
+    "vi": "Bây giờ là năm giờ.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "its-half-past-six",
+    "en": "It's half past six.",
+    "also": [
+      "It's six thirty.",
+      "It's half six."
+    ],
+    "vi": "Bây giờ là sáu giờ rưỡi.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "its-late",
+    "en": "It's late.",
+    "also": [
+      "It's getting late."
+    ],
+    "vi": "Muộn rồi.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "its-monday",
+    "en": "It's Monday.",
+    "also": [
+      "Today is Monday.",
+      "It's Monday today."
+    ],
+    "vi": "Hôm nay là thứ Hai.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "its-my-birthday-today",
+    "en": "It's my birthday today.",
+    "also": [
+      "Today is my birthday."
+    ],
+    "vi": "Hôm nay là sinh nhật tôi.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "its-autumn",
+    "en": "It's autumn.",
+    "also": [
+      "It's autumn now."
+    ],
+    "vi": "Bây giờ là mùa thu.",
+    "theme": "weather-time"
+  },
+  {
+    "key": "theres-a-bank-near-here",
+    "en": "There's a bank near here.",
+    "also": [
+      "There's a bank nearby.",
+      "There's a bank close by."
+    ],
+    "vi": "Gần đây có một ngân hàng.",
+    "theme": "there-is"
+  },
+  {
+    "key": "there-are-two-cats-in-the-garden",
+    "en": "There are two cats in the garden.",
+    "also": [],
+    "vi": "Trong vườn có hai con mèo.",
+    "theme": "there-is"
+  },
+  {
+    "key": "is-there-a-lift-here",
+    "en": "Is there a lift here?",
+    "also": [
+      "Is there a lift?"
+    ],
+    "vi": "Ở đây có thang máy không?",
+    "theme": "there-is"
+  },
+  {
+    "key": "theres-no-milk-in-the-fridge",
+    "en": "There's no milk in the fridge.",
+    "also": [
+      "There isn't any milk in the fridge."
+    ],
+    "vi": "Trong tủ lạnh không có sữa.",
+    "theme": "there-is"
+  },
+  {
+    "key": "there-are-a-lot-of-people-here",
+    "en": "There are a lot of people here.",
+    "also": [
+      "There are lots of people here.",
+      "There are so many people here.",
+      "There are many people here."
+    ],
+    "vi": "Ở đây có rất nhiều người.",
+    "theme": "there-is"
+  },
+  {
+    "key": "is-there-a-cash-machine-near-here",
+    "en": "Is there a cash machine near here?",
+    "also": [
+      "Is there a cashpoint near here?",
+      "Is there an ATM near here?",
+      "Is there a cash machine nearby?",
+      "Is there a cashpoint nearby?",
+      "Is there an ATM nearby?"
+    ],
+    "vi": "Gần đây có cây ATM nào không?",
+    "theme": "there-is"
+  },
+  {
+    "key": "theres-a-problem",
+    "en": "There's a problem.",
+    "also": [],
+    "vi": "Có vấn đề rồi.",
+    "theme": "there-is"
+  },
+  {
+    "key": "how-many-students-are-there-in-your-class",
+    "en": "How many students are there in your class?",
+    "also": [
+      "How many pupils are there in your class?",
+      "How many students are in your class?",
+      "How many pupils are in your class?"
+    ],
+    "vi": "Lớp bạn có bao nhiêu học sinh?",
+    "theme": "there-is"
+  },
+  {
+    "key": "are-there-any-shops-near-here",
+    "en": "Are there any shops near here?",
+    "also": [
+      "Are there any shops nearby?"
+    ],
+    "vi": "Gần đây có cửa hàng nào không?",
+    "theme": "there-is"
+  },
+  {
+    "key": "there-are-three-bedrooms-in-my-flat",
+    "en": "There are three bedrooms in my flat.",
+    "also": [
+      "My flat has three bedrooms.",
+      "My flat has got three bedrooms."
+    ],
+    "vi": "Căn hộ của tôi có ba phòng ngủ.",
+    "theme": "there-is"
+  },
+  {
+    "key": "there-isnt-a-bus-today",
+    "en": "There isn't a bus today.",
+    "also": [
+      "There's no bus today.",
+      "There are no buses today."
+    ],
+    "vi": "Hôm nay không có xe buýt.",
+    "theme": "there-is"
+  },
+  {
+    "key": "theres-someone-at-the-door",
+    "en": "There's someone at the door.",
+    "also": [
+      "There's somebody at the door."
+    ],
+    "vi": "Có ai đó ở ngoài cửa.",
+    "theme": "there-is"
+  },
+  {
+    "key": "shes-at-home",
+    "en": "She's at home.",
+    "also": [
+      "She's home."
+    ],
+    "vi": "Cô ấy ở nhà.",
+    "theme": "place"
+  },
+  {
+    "key": "theyre-at-work",
+    "en": "They're at work.",
+    "also": [],
+    "vi": "Họ đang ở chỗ làm.",
+    "theme": "place"
+  },
+  {
+    "key": "where-are-you",
+    "en": "Where are you?",
+    "also": [],
+    "vi": "Bạn đang ở đâu?",
+    "theme": "place"
+  },
+  {
+    "key": "im-in-london",
+    "en": "I'm in London.",
+    "also": [],
+    "vi": "Tôi đang ở London.",
+    "theme": "place"
+  },
+  {
+    "key": "the-keys-are-on-the-table",
+    "en": "The keys are on the table.",
+    "also": [
+      "The key is on the table."
+    ],
+    "vi": "Chìa khóa ở trên bàn.",
+    "theme": "place"
+  },
+  {
+    "key": "my-flat-is-near-the-station",
+    "en": "My flat is near the station.",
+    "also": [
+      "My flat is close to the station.",
+      "My flat is near the train station."
+    ],
+    "vi": "Căn hộ của tôi ở gần nhà ga.",
+    "theme": "place"
+  },
+  {
+    "key": "hes-at-school",
+    "en": "He's at school.",
+    "also": [],
+    "vi": "Anh ấy đang ở trường.",
+    "theme": "place"
+  },
+  {
+    "key": "the-bank-is-next-to-the-cafe",
+    "en": "The bank is next to the café.",
+    "also": [
+      "The bank is next to the cafe.",
+      "The bank is beside the café.",
+      "The bank is beside the cafe.",
+      "The bank is next to the coffee shop."
+    ],
+    "vi": "Ngân hàng ở cạnh quán cà phê.",
+    "theme": "place"
+  },
+  {
+    "key": "wheres-the-station",
+    "en": "Where's the station?",
+    "also": [
+      "Where's the train station?",
+      "Where's the railway station?"
+    ],
+    "vi": "Nhà ga ở đâu?",
+    "theme": "place"
+  },
+  {
+    "key": "my-parents-are-in-vietnam",
+    "en": "My parents are in Vietnam.",
+    "also": [
+      "My parents are in Viet Nam."
+    ],
+    "vi": "Bố mẹ tôi đang ở Việt Nam.",
+    "theme": "place"
+  },
+  {
+    "key": "is-your-sister-here",
+    "en": "Is your sister here?",
+    "also": [
+      "Is your older sister here?",
+      "Is your big sister here?"
+    ],
+    "vi": "Chị gái bạn có ở đây không?",
+    "theme": "place"
+  },
+  {
+    "key": "hes-a-teacher",
+    "en": "He's a teacher.",
+    "also": [],
+    "vi": "Anh ấy là giáo viên.",
+    "theme": "describing"
+  },
+  {
+    "key": "shes-very-tall",
+    "en": "She's very tall.",
+    "also": [
+      "She's really tall."
+    ],
+    "vi": "Cô ấy rất cao.",
+    "theme": "describing"
+  },
+  {
+    "key": "the-soup-is-good",
+    "en": "The soup is good.",
+    "also": [
+      "The soup is nice.",
+      "The soup is delicious.",
+      "The soup is tasty."
+    ],
+    "vi": "Món súp ngon.",
+    "theme": "describing"
+  },
+  {
+    "key": "theyre-vietnamese",
+    "en": "They're Vietnamese.",
+    "also": [
+      "They're from Vietnam."
+    ],
+    "vi": "Họ là người Việt Nam.",
+    "theme": "describing"
+  },
+  {
+    "key": "my-brother-is-a-doctor",
+    "en": "My brother is a doctor.",
+    "also": [
+      "My older brother is a doctor.",
+      "My big brother is a doctor."
+    ],
+    "vi": "Anh trai tôi là bác sĩ.",
+    "theme": "describing"
+  },
+  {
+    "key": "my-flat-is-quite-small",
+    "en": "My flat is quite small.",
+    "also": [
+      "My flat is fairly small.",
+      "My flat is pretty small."
+    ],
+    "vi": "Căn hộ của tôi khá nhỏ.",
+    "theme": "describing"
+  },
+  {
+    "key": "this-film-is-boring",
+    "en": "This film is boring.",
+    "also": [
+      "This movie is boring."
+    ],
+    "vi": "Bộ phim này chán.",
+    "theme": "describing"
+  },
+  {
+    "key": "this-is-expensive",
+    "en": "This is expensive.",
+    "also": [
+      "It's expensive."
+    ],
+    "vi": "Cái này đắt.",
+    "theme": "describing"
+  },
+  {
+    "key": "her-eyes-are-brown",
+    "en": "Her eyes are brown.",
+    "also": [],
+    "vi": "Mắt cô ấy màu nâu.",
+    "theme": "describing"
+  },
+  {
+    "key": "were-friends",
+    "en": "We're friends.",
+    "also": [],
+    "vi": "Chúng tôi là bạn.",
+    "theme": "describing"
+  },
+  {
+    "key": "the-shop-is-closed",
+    "en": "The shop is closed.",
+    "also": [
+      "The shop is shut."
+    ],
+    "vi": "Cửa hàng đóng cửa rồi.",
+    "theme": "describing"
+  },
+  {
+    "key": "english-is-difficult",
+    "en": "English is difficult.",
+    "also": [
+      "English is hard."
+    ],
+    "vi": "Tiếng Anh khó.",
+    "theme": "describing"
+  },
+  {
+    "key": "are-you-ok",
+    "en": "Are you OK?",
+    "also": [
+      "Are you okay?",
+      "Are you all right?",
+      "Are you alright?"
+    ],
+    "vi": "Bạn có sao không?",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "im-not-hungry",
+    "en": "I'm not hungry.",
+    "also": [],
+    "vi": "Tôi không đói.",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "are-you-hungry",
+    "en": "Are you hungry?",
+    "also": [],
+    "vi": "Bạn có đói không?",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "is-it-far",
+    "en": "Is it far?",
+    "also": [
+      "Is it far from here?"
+    ],
+    "vi": "Có xa không?",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "its-cold-isnt-it",
+    "en": "It's cold, isn't it?",
+    "also": [
+      "Cold, isn't it?"
+    ],
+    "vi": "Trời lạnh nhỉ?",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "is-she-a-teacher",
+    "en": "Is she a teacher?",
+    "also": [],
+    "vi": "Cô ấy là giáo viên à?",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "he-isnt-at-home",
+    "en": "He isn't at home.",
+    "also": [
+      "He isn't home."
+    ],
+    "vi": "Anh ấy không có nhà.",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "they-arent-english",
+    "en": "They aren't English.",
+    "also": [
+      "They aren't British."
+    ],
+    "vi": "Họ không phải là người Anh.",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "is-this-your-bag",
+    "en": "Is this your bag?",
+    "also": [],
+    "vi": "Đây có phải túi của bạn không?",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "arent-you-cold",
+    "en": "Aren't you cold?",
+    "also": [
+      "Are you not cold?"
+    ],
+    "vi": "Bạn không lạnh à?",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "are-you-vietnamese",
+    "en": "Are you Vietnamese?",
+    "also": [
+      "Are you from Vietnam?"
+    ],
+    "vi": "Bạn là người Việt Nam à?",
+    "theme": "questions-negatives"
+  },
+  {
+    "key": "im-not-a-student",
+    "en": "I'm not a student.",
+    "also": [],
+    "vi": "Tôi không phải là sinh viên.",
+    "theme": "questions-negatives"
+  }
+]

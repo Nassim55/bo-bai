@@ -1,0 +1,38 @@
+[
+  {
+    "key": "a-an",
+    "label": "A or an",
+    "vi": "A hay an",
+    "rule_vi": "Dùng <b>a</b> trước một âm phụ âm và <b>an</b> trước một âm nguyên âm. Quan trọng là âm đọc chứ không phải chữ cái, nên nói <b>an hour</b> nhưng <b>a university</b>."
+  },
+  {
+    "key": "first-mention",
+    "label": "A first, then the",
+    "vi": "Lần đầu a, lần sau the",
+    "rule_vi": "Khi nhắc đến một vật lần đầu, dùng <b>a</b> hoặc <b>an</b>. Từ lần thứ hai, người nghe đã biết đó là vật nào nên dùng <b>the</b>."
+  },
+  {
+    "key": "the-known",
+    "label": "The: we both know which",
+    "vi": "The: cả hai đều biết",
+    "rule_vi": "Dùng <b>the</b> khi chỉ có một cái duy nhất, như <b>the sun</b>, <b>the sky</b>. Cũng dùng <b>the</b> khi cả người nói và người nghe đều biết là cái nào, như <b>the door</b> của căn phòng đang ở."
+  },
+  {
+    "key": "general",
+    "label": "Things in general",
+    "vi": "Nói chung",
+    "rule_vi": "Khi nói chung về cả một loại, dùng danh từ số nhiều hoặc danh từ không đếm được, không có <b>the</b>, như <b>I like dogs</b>, <b>Water is important</b>. Chỉ dùng <b>the</b> khi nói về những cái cụ thể."
+  },
+  {
+    "key": "jobs",
+    "label": "Jobs",
+    "vi": "Nghề nghiệp",
+    "rule_vi": "Tiếng Việt nói cô ấy là bác sĩ, nhưng tiếng Anh phải có <b>a</b> hoặc <b>an</b> trước nghề, <b>She is a doctor</b>. Số nhiều thì không có mạo từ, <b>They are doctors</b>."
+  },
+  {
+    "key": "fixed",
+    "label": "Fixed phrases",
+    "vi": "Cụm cố định",
+    "rule_vi": "Một số cụm không có mạo từ, như <b>go to bed</b>, <b>at home</b>, <b>by bus</b>, <b>have breakfast</b>. Một số cụm khác luôn có <b>the</b>, như <b>play the guitar</b>, <b>go to the cinema</b>. Hãy học thuộc cả cụm."
+  }
+]

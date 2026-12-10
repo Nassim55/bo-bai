@@ -1,0 +1,549 @@
+[
+  {
+    "key": "hello",
+    "en": "Hello.",
+    "also": [
+      "Hi.",
+      "Hiya."
+    ],
+    "vi": "Xin chào.",
+    "theme": "greetings",
+    "note": "Với người quen, người Anh hay nói <b>Hi</b> hoặc <b>Hiya</b>."
+  },
+  {
+    "key": "thank-you",
+    "en": "Thank you.",
+    "also": [
+      "Thanks.",
+      "Cheers."
+    ],
+    "vi": "Cảm ơn bạn.",
+    "theme": "politeness"
+  },
+  {
+    "key": "please",
+    "en": "Please.",
+    "also": [],
+    "vi": "Làm ơn.",
+    "theme": "politeness",
+    "note": "Người Anh thêm <b>please</b> vào gần như mọi lời nhờ, kể cả khi gọi món."
+  },
+  {
+    "key": "sorry",
+    "en": "Sorry.",
+    "also": [
+      "I'm sorry."
+    ],
+    "vi": "Tôi xin lỗi.",
+    "theme": "politeness",
+    "note": "Người Anh nói <b>Sorry</b> rất nhiều, kể cả khi người khác va vào mình."
+  },
+  {
+    "key": "excuse-me",
+    "en": "Excuse me.",
+    "also": [],
+    "vi": "Xin lỗi (khi gọi ai hoặc xin phép đi qua).",
+    "theme": "politeness",
+    "note": "Nói <b>Excuse me</b> trước khi hỏi người lạ hoặc khi cần đi qua."
+  },
+  {
+    "key": "goodbye",
+    "en": "Goodbye.",
+    "also": [
+      "Bye.",
+      "Bye-bye.",
+      "Bye bye."
+    ],
+    "vi": "Tạm biệt.",
+    "theme": "greetings",
+    "note": "Hằng ngày người Anh thường chỉ nói <b>Bye</b> hoặc <b>See you</b>."
+  },
+  {
+    "key": "how-are-you",
+    "en": "How are you?",
+    "also": [
+      "How are you doing?"
+    ],
+    "vi": "Bạn có khỏe không?",
+    "theme": "greetings"
+  },
+  {
+    "key": "im-fine-thanks",
+    "en": "I'm fine, thanks.",
+    "also": [
+      "I'm fine, thank you.",
+      "Fine, thanks.",
+      "Fine, thank you.",
+      "I'm good, thanks.",
+      "I'm well, thanks.",
+      "I'm very well, thank you."
+    ],
+    "vi": "Tôi khỏe, cảm ơn bạn.",
+    "theme": "greetings",
+    "note": "Người Anh hay trả lời ngắn gọn <b>Fine, thanks</b> hoặc <b>Not bad</b>."
+  },
+  {
+    "key": "whats-your-name",
+    "en": "What's your name?",
+    "also": [],
+    "vi": "Bạn tên là gì?",
+    "theme": "meeting"
+  },
+  {
+    "key": "my-name-is-lan",
+    "en": "My name is Lan.",
+    "also": [
+      "I'm Lan."
+    ],
+    "vi": "Tôi tên là Lan.",
+    "theme": "meeting"
+  },
+  {
+    "key": "nice-to-meet-you",
+    "en": "Nice to meet you.",
+    "also": [
+      "Pleased to meet you.",
+      "Good to meet you.",
+      "Lovely to meet you."
+    ],
+    "vi": "Rất vui được gặp bạn.",
+    "theme": "meeting"
+  },
+  {
+    "key": "i-dont-understand",
+    "en": "I don't understand.",
+    "also": [
+      "Sorry, I don't understand."
+    ],
+    "vi": "Tôi không hiểu.",
+    "theme": "getting-by"
+  },
+  {
+    "key": "youre-welcome",
+    "en": "You're welcome.",
+    "also": [
+      "No problem.",
+      "No worries.",
+      "Not at all.",
+      "That's OK.",
+      "That's all right."
+    ],
+    "vi": "Không có gì.",
+    "theme": "politeness",
+    "note": "Người Anh hay đáp lời cảm ơn bằng <b>No problem</b> hoặc <b>No worries</b>."
+  },
+  {
+    "key": "yes-please",
+    "en": "Yes, please.",
+    "also": [
+      "Yes, thank you.",
+      "Yes, thanks."
+    ],
+    "vi": "Vâng, cho tôi xin.",
+    "theme": "politeness",
+    "note": "Khi được mời mà chỉ nói <b>Yes</b> hoặc <b>No</b> thì nghe hơi cộc."
+  },
+  {
+    "key": "no-thank-you",
+    "en": "No, thank you.",
+    "also": [
+      "No, thanks."
+    ],
+    "vi": "Không, cảm ơn bạn.",
+    "theme": "politeness"
+  },
+  {
+    "key": "how-much-is-it",
+    "en": "How much is it?",
+    "also": [
+      "How much is this?",
+      "How much does it cost?",
+      "How much does this cost?"
+    ],
+    "vi": "Cái này bao nhiêu tiền?",
+    "theme": "getting-by"
+  },
+  {
+    "key": "wheres-the-toilet",
+    "en": "Where's the toilet?",
+    "also": [
+      "Where are the toilets?",
+      "Where's the loo?"
+    ],
+    "vi": "Nhà vệ sinh ở đâu?",
+    "theme": "getting-by",
+    "note": "Ở nơi công cộng, người Anh nói <b>toilet</b> hoặc <b>loo</b>, không nói <b>restroom</b>."
+  },
+  {
+    "key": "could-you-say-that-again-please",
+    "en": "Could you say that again, please?",
+    "also": [
+      "Could you say that again?",
+      "Can you say that again, please?",
+      "Can you say that again?",
+      "Could you repeat that, please?",
+      "Could you repeat that?",
+      "Can you repeat that, please?",
+      "Can you repeat that?"
+    ],
+    "vi": "Bạn có thể nói lại được không?",
+    "theme": "getting-by"
+  },
+  {
+    "key": "where-are-you-from",
+    "en": "Where are you from?",
+    "also": [
+      "Where do you come from?"
+    ],
+    "vi": "Bạn đến từ đâu?",
+    "theme": "meeting"
+  },
+  {
+    "key": "im-from-vietnam",
+    "en": "I'm from Vietnam.",
+    "also": [
+      "I come from Vietnam.",
+      "I'm from Viet Nam."
+    ],
+    "vi": "Tôi đến từ Việt Nam.",
+    "theme": "meeting"
+  },
+  {
+    "key": "see-you-later",
+    "en": "See you later.",
+    "also": [
+      "See you.",
+      "See you soon."
+    ],
+    "vi": "Hẹn gặp lại nhé.",
+    "theme": "greetings",
+    "note": "Người Anh nói <b>See you later</b> khi chào tạm biệt, dù có thể nhiều ngày sau mới gặp lại."
+  },
+  {
+    "key": "good-morning",
+    "en": "Good morning.",
+    "also": [
+      "Morning."
+    ],
+    "vi": "Chào buổi sáng.",
+    "theme": "greetings",
+    "note": "Người Anh thường nói gọn <b>Morning!</b>"
+  },
+  {
+    "key": "really",
+    "en": "Really?",
+    "also": [],
+    "vi": "Thật à?",
+    "theme": "reactions"
+  },
+  {
+    "key": "no-worries",
+    "en": "No worries.",
+    "also": [
+      "No problem.",
+      "Don't worry.",
+      "That's OK.",
+      "That's all right.",
+      "It's OK.",
+      "It's all right."
+    ],
+    "vi": "Không sao đâu.",
+    "theme": "reactions",
+    "note": "Người Anh nói <b>No worries</b> để đáp lại cả lời cảm ơn lẫn lời xin lỗi."
+  },
+  {
+    "key": "of-course",
+    "en": "Of course.",
+    "also": [
+      "Sure.",
+      "Certainly."
+    ],
+    "vi": "Tất nhiên rồi.",
+    "theme": "reactions"
+  },
+  {
+    "key": "thats-fine",
+    "en": "That's fine.",
+    "also": [
+      "That's OK.",
+      "That's all right.",
+      "It's fine.",
+      "Fine."
+    ],
+    "vi": "Thế cũng được.",
+    "theme": "reactions"
+  },
+  {
+    "key": "cheers",
+    "en": "Cheers!",
+    "also": [
+      "Thanks!"
+    ],
+    "vi": "Cảm ơn nhé! (thân mật)",
+    "theme": "reactions",
+    "note": "Người Anh nói <b>Cheers</b> để cảm ơn, để chào tạm biệt và khi nâng ly."
+  },
+  {
+    "key": "pardon",
+    "en": "Pardon?",
+    "also": [
+      "Sorry?",
+      "Sorry, what was that?"
+    ],
+    "vi": "Bạn nói gì cơ?",
+    "theme": "getting-by",
+    "note": "Khi không nghe rõ, người Anh hay nói <b>Sorry?</b> với giọng lên cao, còn <b>What?</b> nghe hơi bất lịch sự."
+  },
+  {
+    "key": "could-you-speak-more-slowly-please",
+    "en": "Could you speak more slowly, please?",
+    "also": [
+      "Could you speak more slowly?",
+      "Can you speak more slowly, please?",
+      "Can you speak more slowly?",
+      "Could you speak slower, please?",
+      "Could you speak slower?",
+      "Can you speak slower, please?",
+      "Can you speak slower?",
+      "Could you slow down, please?",
+      "Can you slow down, please?"
+    ],
+    "vi": "Bạn có thể nói chậm hơn được không?",
+    "theme": "getting-by"
+  },
+  {
+    "key": "the-bill-please",
+    "en": "The bill, please.",
+    "also": [
+      "Could I have the bill, please?",
+      "Can I have the bill, please?",
+      "Could I have the bill?",
+      "Can I have the bill?"
+    ],
+    "vi": "Cho tôi thanh toán nhé.",
+    "theme": "getting-by",
+    "note": "Người Anh nói <b>the bill</b>, còn <b>the check</b> là tiếng Mỹ."
+  },
+  {
+    "key": "can-i-pay-by-card",
+    "en": "Can I pay by card?",
+    "also": [
+      "Could I pay by card?",
+      "Can I pay with a card?",
+      "Do you take cards?",
+      "Do you take card?"
+    ],
+    "vi": "Tôi trả bằng thẻ được không?",
+    "theme": "getting-by"
+  },
+  {
+    "key": "never-mind",
+    "en": "Never mind.",
+    "also": [
+      "It doesn't matter.",
+      "Forget it.",
+      "Don't worry about it."
+    ],
+    "vi": "Thôi, bỏ qua đi.",
+    "theme": "reactions"
+  },
+  {
+    "key": "and-you",
+    "en": "And you?",
+    "also": [
+      "How about you?",
+      "What about you?",
+      "And yourself?"
+    ],
+    "vi": "Còn bạn thì sao?",
+    "theme": "greetings"
+  },
+  {
+    "key": "do-you-speak-english",
+    "en": "Do you speak English?",
+    "also": [
+      "Can you speak English?"
+    ],
+    "vi": "Bạn có nói tiếng Anh không?",
+    "theme": "meeting"
+  },
+  {
+    "key": "i-speak-a-little-english",
+    "en": "I speak a little English.",
+    "also": [
+      "I speak a bit of English.",
+      "I can speak a little English.",
+      "I can speak a bit of English.",
+      "I only speak a little English."
+    ],
+    "vi": "Tôi nói được một chút tiếng Anh.",
+    "theme": "meeting"
+  },
+  {
+    "key": "what-do-you-do",
+    "en": "What do you do?",
+    "also": [
+      "What's your job?",
+      "What do you do for a living?",
+      "What do you do for work?"
+    ],
+    "vi": "Bạn làm nghề gì?",
+    "theme": "meeting",
+    "note": "Người Anh hỏi <b>What do you do?</b> để hỏi về công việc."
+  },
+  {
+    "key": "thank-you-very-much",
+    "en": "Thank you very much.",
+    "also": [
+      "Thanks very much.",
+      "Thanks a lot.",
+      "Thank you so much.",
+      "Thanks so much.",
+      "Many thanks."
+    ],
+    "vi": "Cảm ơn bạn rất nhiều.",
+    "theme": "politeness"
+  },
+  {
+    "key": "could-you-help-me-please",
+    "en": "Could you help me, please?",
+    "also": [
+      "Could you help me?",
+      "Can you help me, please?",
+      "Can you help me?"
+    ],
+    "vi": "Bạn có thể giúp tôi được không?",
+    "theme": "politeness"
+  },
+  {
+    "key": "i-dont-know",
+    "en": "I don't know.",
+    "also": [],
+    "vi": "Tôi không biết.",
+    "theme": "getting-by"
+  },
+  {
+    "key": "how-do-you-say-this-in-english",
+    "en": "How do you say this in English?",
+    "also": [
+      "How do you say that in English?",
+      "What's this in English?",
+      "What's this called in English?"
+    ],
+    "vi": "Cái này tiếng Anh nói thế nào?",
+    "theme": "getting-by"
+  },
+  {
+    "key": "just-a-moment-please",
+    "en": "Just a moment, please.",
+    "also": [
+      "Just a moment.",
+      "Just a minute.",
+      "Just a minute, please.",
+      "One moment, please.",
+      "One moment.",
+      "Just a second.",
+      "Hang on.",
+      "Hang on a minute.",
+      "Hang on a sec.",
+      "Hold on.",
+      "Wait a minute."
+    ],
+    "vi": "Đợi một chút nhé.",
+    "theme": "getting-by",
+    "note": "Thân mật hơn, người Anh hay nói <b>Hang on a sec</b>."
+  },
+  {
+    "key": "me-too",
+    "en": "Me too.",
+    "also": [
+      "Same here.",
+      "Me as well."
+    ],
+    "vi": "Tôi cũng vậy.",
+    "theme": "reactions"
+  },
+  {
+    "key": "what-a-shame",
+    "en": "What a shame!",
+    "also": [
+      "What a pity!",
+      "That's a shame.",
+      "That's a pity.",
+      "Shame."
+    ],
+    "vi": "Tiếc quá!",
+    "theme": "reactions",
+    "note": "Ở đây <b>shame</b> nghĩa là đáng tiếc, không phải xấu hổ."
+  },
+  {
+    "key": "brilliant",
+    "en": "Brilliant!",
+    "also": [
+      "Great!",
+      "Lovely!",
+      "Fantastic!",
+      "Excellent!",
+      "Wonderful!",
+      "Amazing!"
+    ],
+    "vi": "Tuyệt quá!",
+    "theme": "reactions",
+    "note": "Người Anh hay nói <b>Brilliant</b> hoặc <b>Lovely</b> khi vui hoặc hài lòng."
+  },
+  {
+    "key": "see-you-tomorrow",
+    "en": "See you tomorrow.",
+    "also": [],
+    "vi": "Mai gặp lại nhé.",
+    "theme": "greetings"
+  },
+  {
+    "key": "good-night",
+    "en": "Good night.",
+    "also": [
+      "Night."
+    ],
+    "vi": "Chúc ngủ ngon.",
+    "theme": "greetings",
+    "note": "Chỉ nói <b>Good night</b> khi chia tay buổi tối hoặc đi ngủ, không dùng để chào khi gặp."
+  },
+  {
+    "key": "have-a-nice-day",
+    "en": "Have a nice day.",
+    "also": [
+      "Have a good day.",
+      "Have a lovely day."
+    ],
+    "vi": "Chúc bạn một ngày tốt lành.",
+    "theme": "greetings"
+  },
+  {
+    "key": "nice-to-meet-you-too",
+    "en": "Nice to meet you too.",
+    "also": [
+      "Pleased to meet you too.",
+      "Good to meet you too.",
+      "You too."
+    ],
+    "vi": "Tôi cũng rất vui được gặp bạn.",
+    "theme": "meeting"
+  },
+  {
+    "key": "where-do-you-live",
+    "en": "Where do you live?",
+    "also": [],
+    "vi": "Bạn sống ở đâu?",
+    "theme": "meeting"
+  },
+  {
+    "key": "after-you",
+    "en": "After you.",
+    "also": [
+      "Go ahead."
+    ],
+    "vi": "Mời bạn đi trước.",
+    "theme": "politeness",
+    "note": "Người Anh hay nhường nhau ở cửa và nói <b>After you</b>."
+  }
+]

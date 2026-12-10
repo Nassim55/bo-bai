@@ -1,0 +1,51 @@
+// Bộ Bài (Dec 2026): the English course boots clean, keeps its keys apart from Il Mazzo's, and checks English answers
+const { boot, ok, done } = require('./harness');
+const { w, d, ev, warns, errors } = boot({ 'sostantivi-stats-v1': '{"pane":{"a":1}}' });
+
+ok(warns.length === 0 && errors.length === 0, `boots with no data warnings or errors (${warns.slice(0, 2).join(' | ')})`);
+ok(ev('NOUN_ITEMS.length') > 1400 && ev('verbData.length + irregularVerbData.length') > 230 && ev('adjData.length') > 290 && ev('AVV_ITEMS.length') > 280, 'the decks are full');
+ok(['mipiace', 'possessives', 'pronomi', 'prepositions', 'sidice', 'participi'].every(s => ev(`SUBJECTS.${s}.items.length`) > 50), 'every grammar section and Past simple has its cards');
+ok(ev("FAMILIES.flatMap(f => f.sections).every(s => SUBJECTS[s] && !/[àèìòù]/.test(SUBJECTS[s].title))"), 'every section in the menus exists, with an English title');
+ok(!ev("FAMILIES.some(f => f.sections.includes('racconti'))"), 'the Italian stories stay out of the menus');
+
+// The same site as Il Mazzo: its keys are left alone, Bộ Bài's go under bo-bai:
+ev("mzStore.setItem('sostantivi-stats-v1', '{}')");
+ok(w.localStorage.getItem('sostantivi-stats-v1') === '{"pane":{"a":1}}' && w.localStorage.getItem('bo-bai:sostantivi-stats-v1') === '{}', 'saves under bo-bai:, never over Il Mazzo’s keys');
+ok(JSON.stringify(ev("syncWire.out({ a: 1 })")) === '{"bo-bai:a":1}' && JSON.stringify(ev("syncWire.in({ 'bo-bai:a': 1, 'sostantivi-stats-v1': 2 })")) === '{"a":1}', 'syncs only its own keys');
+
+// Nouns: a, an or the may come first, but the right one
+const apple = "{ italian: 'apple', noun: 'apple', count: 'c' }", info = "{ italian: 'information', noun: 'information', count: 'u' }";
+ok(ev(`checkAnswer('apple', ${apple}).correct`) && ev(`checkAnswer('an apple', ${apple}).correct`) && ev(`checkAnswer('the apple', ${apple}).correct`), 'apple, an apple, the apple');
+ok(ev(`checkAnswer('a apple', ${apple}).reason`) === 'wrong-article', 'a apple: the wrong article');
+ok(ev(`checkAnswer('an information', ${info}).reason`) === 'wrong-article' && ev(`checkAnswer('information', ${info}).correct`), 'no a or an before an uncountable noun');
+ok(ev("checkAnswer('an hour', { italian: 'hour', noun: 'hour' }).correct") && ev("checkAnswer('a university', { italian: 'university', noun: 'university' }).correct"), 'an hour, a university: by the sound');
+
+// Verbs: he, she and it share a form; contractions are written out
+ok(ev("checkVerbAnswer('she speaks', { italian: 'speaks', person: 'lui' }).correct") && ev("checkVerbAnswer('it speaks', { italian: 'speaks', person: 'lui' }).correct"), 'he, she or it with the -s form');
+ok(ev("checkVerbAnswer('I speaks', { italian: 'speaks', person: 'lui' }).reason") === 'wrong-pronoun', 'the wrong pronoun is named');
+ok(ev("checkVerbAnswer('to go', { italian: 'go' }).correct"), 'an infinitive with or without to');
+ok(ev("normalizeVerb('I’m')") === ev("normalizeVerb('I am')") && ev("normalizeVerb(\"can't\")") === ev("normalizeVerb('cannot')"), 'short forms count as the long ones');
+
+// Numbers, the British way
+ok(ev('numeriWords(1987)') === 'one thousand nine hundred and eighty-seven' && ev('numeriWords(2026)') === 'two thousand and twenty-six' && ev('numeriWords(105)') === 'one hundred and five', 'British numbers, with and');
+ok(ev('numeriAlts(105)').includes('one hundred five') || ev('numeriAlts(105)').includes('a hundred and five'), 'other ways of saying a number count');
+
+// The past: tôi đã nói → I spoke, and the pronoun or have + participle count too
+const speak = ev("SUBJECTS.participi.items.find(n => n.noun === 'speak-past')");
+ok(speak && speak.it === 'I spoke' && speak.phrase.itAlts.includes('spoke') && speak.phrase.itAlts.includes('I have spoken'), 'speak → I spoke, spoke, I have spoken');
+ok(ev("new Set(SUBJECTS.participi.items.map(n => n.en)).size === SUBJECTS.participi.items.length"), 'no Vietnamese prompt twice in the past');
+
+// Labels: English, each with its Vietnamese meaning
+ok(ev("GLOSS['your hand'][0]") === 'bài trên tay', 'labels gloss into Vietnamese');
+ok(d.querySelector('.mast-title').textContent === 'Bộ Bài' && !/Il Mazzo|italiano/.test(d.querySelector('.mast-sub').textContent), 'the masthead is Bộ Bài’s');
+ok(!d.getElementById('mz-kb').textContent.match(/[àèìòù]/) && d.querySelector('.mz-space').textContent === 'space', 'the phone keyboard has no Italian accents');
+
+// A round: Time, typed right
+ev("clearHand && clearHand()");
+ev("selectedNouns = new Set(['year']); updateReadout();");
+d.getElementById('start-btn').click();
+ok(d.getElementById('prompt').textContent.includes('năm'), 'a card shows the Vietnamese');
+d.getElementById('answer').value = 'a year'; d.getElementById('submit').click();
+ok(d.getElementById('feedback').className.includes('correct') && !d.getElementById('feedback').className.includes('incorrect'), 'a year is right');
+ok(errors.length === 0, 'no runtime errors');
+done();

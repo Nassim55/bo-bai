@@ -1,0 +1,20 @@
+# Bộ Bài
+
+British English flashcards for a Vietnamese speaker, at https://nassim55.github.io/bo-bai/.
+
+A copy of [Il Mazzo](https://github.com/Nassim55/il-mazzo) (Italian flashcards), with English content in place of the Italian. The two now grow separately.
+
+| Section | Cards | What you type |
+|---|---|---|
+| Nouns | 1,428 in 37 topics | the English noun; a, an or the may come first, but it must be the right one |
+| Adjectives | 296 | the adjective (the card's back shows big → bigger → biggest) |
+| Present simple | 239 verbs | the verb, or the verb with a person (she speaks) |
+| Past simple | 235 verbs | I spoke (the pronoun is optional; I have spoken also counts) |
+| Small words | 290 | always, still, because… with an example on the back |
+| Numbers | 0 – 1,000,000 | British: one hundred and five |
+| Articles, Possessives, Pronouns, Prepositions, Say it with be | 432 phrases | the English phrase |
+| Phrases | 50 | everyday English |
+
+Every card has a Vietnamese prompt. Answers ignore capitals and punctuation, short forms count as long ones (I'm = I am), and Vietnamese answers count without their tone marks.
+
+The content lives in `content/*.json`. `node tools/build-data.js` turns it into `data.js`. See `CLAUDE.md` for how to work on it.

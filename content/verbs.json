@@ -1,0 +1,2446 @@
+[
+ {
+  "key": "parlare",
+  "answer": "speak",
+  "also": [
+   "talk"
+  ],
+  "vi": "nói chuyện",
+  "he": "speaks",
+  "past": "spoke",
+  "pp": "spoken",
+  "note": "Nói một ngôn ngữ thì dùng <b>speak</b> (<b>speak English</b>), trò chuyện thì hay dùng <b>talk</b>."
+ },
+ {
+  "key": "trovare",
+  "answer": "find",
+  "also": [],
+  "vi": "tìm thấy",
+  "he": "finds",
+  "past": "found",
+  "pp": "found"
+ },
+ {
+  "key": "lavorare",
+  "answer": "work",
+  "also": [],
+  "vi": "làm việc",
+  "he": "works",
+  "past": "worked",
+  "pp": "worked"
+ },
+ {
+  "key": "pensare",
+  "answer": "think",
+  "also": [],
+  "vi": "nghĩ",
+  "he": "thinks",
+  "past": "thought",
+  "pp": "thought"
+ },
+ {
+  "key": "portare",
+  "answer": "bring",
+  "also": [],
+  "vi": "mang đến",
+  "he": "brings",
+  "past": "brought",
+  "pp": "brought",
+  "note": "<b>bring</b> là mang đến chỗ người nói, còn mang đi chỗ khác là <b>take</b>."
+ },
+ {
+  "key": "guardare",
+  "answer": "watch",
+  "also": [],
+  "vi": "xem",
+  "he": "watches",
+  "past": "watched",
+  "pp": "watched",
+  "note": "<b>watch</b> là xem (phim, TV), <b>look at</b> là nhìn, <b>see</b> là thấy."
+ },
+ {
+  "key": "chiamare",
+  "answer": "call",
+  "also": [],
+  "vi": "gọi",
+  "he": "calls",
+  "past": "called",
+  "pp": "called"
+ },
+ {
+  "key": "arrivare",
+  "answer": "arrive",
+  "also": [],
+  "vi": "đến nơi",
+  "he": "arrives",
+  "past": "arrived",
+  "pp": "arrived"
+ },
+ {
+  "key": "aspettare",
+  "answer": "wait",
+  "also": [],
+  "vi": "đợi",
+  "he": "waits",
+  "past": "waited",
+  "pp": "waited",
+  "note": "Đợi ai hay cái gì thì dùng <b>wait for</b> (<b>wait for me</b>)."
+ },
+ {
+  "key": "lasciare",
+  "answer": "leave",
+  "also": [],
+  "vi": "để lại",
+  "he": "leaves",
+  "past": "left",
+  "pp": "left"
+ },
+ {
+  "key": "cercare",
+  "answer": "look for",
+  "also": [
+   "search for"
+  ],
+  "vi": "tìm",
+  "he": "looks for",
+  "past": "looked for",
+  "pp": "looked for",
+  "note": "<b>look for</b> là đang tìm, còn tìm thấy là <b>find</b>."
+ },
+ {
+  "key": "provare",
+  "answer": "try",
+  "also": [],
+  "vi": "thử",
+  "he": "tries",
+  "past": "tried",
+  "pp": "tried"
+ },
+ {
+  "key": "amare",
+  "answer": "love",
+  "also": [],
+  "vi": "yêu",
+  "he": "loves",
+  "past": "loved",
+  "pp": "loved"
+ },
+ {
+  "key": "ricordare",
+  "answer": "remember",
+  "also": [],
+  "vi": "nhớ",
+  "he": "remembers",
+  "past": "remembered",
+  "pp": "remembered",
+  "note": "Nhớ ai vì xa cách là <b>miss</b>, không phải <b>remember</b>."
+ },
+ {
+  "key": "comprare",
+  "answer": "buy",
+  "also": [],
+  "vi": "mua",
+  "he": "buys",
+  "past": "bought",
+  "pp": "bought"
+ },
+ {
+  "key": "usare",
+  "answer": "use",
+  "also": [],
+  "vi": "dùng",
+  "he": "uses",
+  "past": "used",
+  "pp": "used"
+ },
+ {
+  "key": "ascoltare",
+  "answer": "listen",
+  "also": [],
+  "vi": "nghe",
+  "he": "listens",
+  "past": "listened",
+  "pp": "listened",
+  "note": "Nghe cái gì thì dùng <b>listen to</b> (<b>listen to music</b>)."
+ },
+ {
+  "key": "mangiare",
+  "answer": "eat",
+  "also": [],
+  "vi": "ăn",
+  "he": "eats",
+  "past": "ate",
+  "pp": "eaten"
+ },
+ {
+  "key": "cambiare",
+  "answer": "change",
+  "also": [],
+  "vi": "thay đổi",
+  "he": "changes",
+  "past": "changed",
+  "pp": "changed"
+ },
+ {
+  "key": "studiare",
+  "answer": "study",
+  "also": [
+   "learn"
+  ],
+  "vi": "học",
+  "he": "studies",
+  "past": "studied",
+  "pp": "studied",
+  "note": "<b>study</b> là ngồi học bài, còn học được, biết thêm điều mới là <b>learn</b>."
+ },
+ {
+  "key": "tornare",
+  "answer": "return",
+  "also": [
+   "come back",
+   "go back"
+  ],
+  "vi": "trở về",
+  "he": "returns",
+  "past": "returned",
+  "pp": "returned"
+ },
+ {
+  "key": "domandare",
+  "answer": "ask",
+  "also": [],
+  "vi": "hỏi",
+  "he": "asks",
+  "past": "asked",
+  "pp": "asked"
+ },
+ {
+  "key": "preparare",
+  "answer": "prepare",
+  "also": [],
+  "vi": "chuẩn bị",
+  "he": "prepares",
+  "past": "prepared",
+  "pp": "prepared"
+ },
+ {
+  "key": "pagare",
+  "answer": "pay",
+  "also": [],
+  "vi": "trả tiền",
+  "he": "pays",
+  "past": "paid",
+  "pp": "paid"
+ },
+ {
+  "key": "iniziare",
+  "answer": "start",
+  "also": [
+   "begin"
+  ],
+  "vi": "bắt đầu",
+  "he": "starts",
+  "past": "started",
+  "pp": "started"
+ },
+ {
+  "key": "mostrare",
+  "answer": "show",
+  "also": [],
+  "vi": "cho xem",
+  "he": "shows",
+  "past": "showed",
+  "pp": "shown"
+ },
+ {
+  "key": "abitare",
+  "answer": "live",
+  "also": [],
+  "vi": "sống",
+  "he": "lives",
+  "past": "lived",
+  "pp": "lived"
+ },
+ {
+  "key": "cominciare",
+  "answer": "begin",
+  "also": [
+   "start"
+  ],
+  "vi": "bắt đầu",
+  "he": "begins",
+  "past": "began",
+  "pp": "begun"
+ },
+ {
+  "key": "mandare",
+  "answer": "send",
+  "also": [],
+  "vi": "gửi",
+  "he": "sends",
+  "past": "sent",
+  "pp": "sent"
+ },
+ {
+  "key": "continuare",
+  "answer": "continue",
+  "also": [
+   "go on"
+  ],
+  "vi": "tiếp tục",
+  "he": "continues",
+  "past": "continued",
+  "pp": "continued"
+ },
+ {
+  "key": "entrare",
+  "answer": "enter",
+  "also": [
+   "go in",
+   "come in"
+  ],
+  "vi": "vào",
+  "he": "enters",
+  "past": "entered",
+  "pp": "entered"
+ },
+ {
+  "key": "spiegare",
+  "answer": "explain",
+  "also": [],
+  "vi": "giải thích",
+  "he": "explains",
+  "past": "explained",
+  "pp": "explained"
+ },
+ {
+  "key": "cantare",
+  "answer": "sing",
+  "also": [],
+  "vi": "hát",
+  "he": "sings",
+  "past": "sang",
+  "pp": "sung"
+ },
+ {
+  "key": "imparare",
+  "answer": "learn",
+  "also": [],
+  "vi": "học được",
+  "he": "learns",
+  "past": "learnt",
+  "pp": "learnt",
+  "note": "Tiếng Anh Anh hay dùng <b>learnt</b>, tiếng Anh Mỹ dùng <b>learned</b>."
+ },
+ {
+  "key": "aiutare",
+  "answer": "help",
+  "also": [],
+  "vi": "giúp",
+  "he": "helps",
+  "past": "helped",
+  "pp": "helped"
+ },
+ {
+  "key": "credere",
+  "answer": "believe",
+  "also": [],
+  "vi": "tin",
+  "he": "believes",
+  "past": "believed",
+  "pp": "believed"
+ },
+ {
+  "key": "ricevere",
+  "answer": "receive",
+  "also": [
+   "get"
+  ],
+  "vi": "nhận được",
+  "he": "receives",
+  "past": "received",
+  "pp": "received"
+ },
+ {
+  "key": "vendere",
+  "answer": "sell",
+  "also": [],
+  "vi": "bán",
+  "he": "sells",
+  "past": "sold",
+  "pp": "sold"
+ },
+ {
+  "key": "ripetere",
+  "answer": "repeat",
+  "also": [],
+  "vi": "nhắc lại",
+  "he": "repeats",
+  "past": "repeated",
+  "pp": "repeated"
+ },
+ {
+  "key": "temere",
+  "answer": "fear",
+  "also": [],
+  "vi": "sợ",
+  "he": "fears",
+  "past": "feared",
+  "pp": "feared"
+ },
+ {
+  "key": "sentire",
+  "answer": "hear",
+  "also": [],
+  "vi": "nghe thấy",
+  "he": "hears",
+  "past": "heard",
+  "pp": "heard",
+  "note": "<b>hear</b> là nghe thấy, còn chủ động lắng nghe là <b>listen</b>."
+ },
+ {
+  "key": "dormire",
+  "answer": "sleep",
+  "also": [],
+  "vi": "ngủ",
+  "he": "sleeps",
+  "past": "slept",
+  "pp": "slept"
+ },
+ {
+  "key": "partire",
+  "answer": "leave",
+  "also": [
+   "depart",
+   "set off"
+  ],
+  "vi": "rời đi",
+  "he": "leaves",
+  "past": "left",
+  "pp": "left",
+  "dup": true
+ },
+ {
+  "key": "seguire",
+  "answer": "follow",
+  "also": [],
+  "vi": "đi theo",
+  "he": "follows",
+  "past": "followed",
+  "pp": "followed"
+ },
+ {
+  "key": "servire",
+  "answer": "serve",
+  "also": [],
+  "vi": "phục vụ",
+  "he": "serves",
+  "past": "served",
+  "pp": "served"
+ },
+ {
+  "key": "capire",
+  "answer": "understand",
+  "also": [],
+  "vi": "hiểu",
+  "he": "understands",
+  "past": "understood",
+  "pp": "understood"
+ },
+ {
+  "key": "finire",
+  "answer": "finish",
+  "also": [
+   "end"
+  ],
+  "vi": "kết thúc",
+  "he": "finishes",
+  "past": "finished",
+  "pp": "finished"
+ },
+ {
+  "key": "preferire",
+  "answer": "prefer",
+  "also": [],
+  "vi": "thích hơn",
+  "he": "prefers",
+  "past": "preferred",
+  "pp": "preferred"
+ },
+ {
+  "key": "pulire",
+  "answer": "clean",
+  "also": [
+   "tidy"
+  ],
+  "vi": "dọn dẹp",
+  "he": "cleans",
+  "past": "cleaned",
+  "pp": "cleaned"
+ },
+ {
+  "key": "costruire",
+  "answer": "build",
+  "also": [],
+  "vi": "xây dựng",
+  "he": "builds",
+  "past": "built",
+  "pp": "built"
+ },
+ {
+  "key": "diventare",
+  "answer": "become",
+  "also": [],
+  "vi": "trở thành",
+  "he": "becomes",
+  "past": "became",
+  "pp": "become"
+ },
+ {
+  "key": "passare",
+  "answer": "pass",
+  "also": [],
+  "vi": "đi qua",
+  "he": "passes",
+  "past": "passed",
+  "pp": "passed"
+ },
+ {
+  "key": "sperare",
+  "answer": "hope",
+  "also": [],
+  "vi": "hy vọng",
+  "he": "hopes",
+  "past": "hoped",
+  "pp": "hoped"
+ },
+ {
+  "key": "presentare",
+  "answer": "introduce",
+  "also": [],
+  "vi": "giới thiệu",
+  "he": "introduces",
+  "past": "introduced",
+  "pp": "introduced"
+ },
+ {
+  "key": "dimenticare",
+  "answer": "forget",
+  "also": [],
+  "vi": "quên",
+  "he": "forgets",
+  "past": "forgot",
+  "pp": "forgotten"
+ },
+ {
+  "key": "considerare",
+  "answer": "consider",
+  "also": [],
+  "vi": "xem xét",
+  "he": "considers",
+  "past": "considered",
+  "pp": "considered"
+ },
+ {
+  "key": "accettare",
+  "answer": "accept",
+  "also": [],
+  "vi": "chấp nhận",
+  "he": "accepts",
+  "past": "accepted",
+  "pp": "accepted"
+ },
+ {
+  "key": "desiderare",
+  "answer": "wish",
+  "also": [
+   "desire"
+  ],
+  "vi": "mong muốn",
+  "he": "wishes",
+  "past": "wished",
+  "pp": "wished"
+ },
+ {
+  "key": "incontrare",
+  "answer": "meet",
+  "also": [],
+  "vi": "gặp",
+  "he": "meets",
+  "past": "met",
+  "pp": "met"
+ },
+ {
+  "key": "tirare",
+  "answer": "pull",
+  "also": [],
+  "vi": "kéo",
+  "he": "pulls",
+  "past": "pulled",
+  "pp": "pulled"
+ },
+ {
+  "key": "mancare",
+  "answer": "lack",
+  "also": [],
+  "vi": "thiếu",
+  "he": "lacks",
+  "past": "lacked",
+  "pp": "lacked",
+  "note": "Nhớ ai thì dùng <b>miss</b> (<b>I miss you</b>), không dùng <b>lack</b>."
+ },
+ {
+  "key": "giocare",
+  "answer": "play",
+  "also": [],
+  "vi": "chơi",
+  "he": "plays",
+  "past": "played",
+  "pp": "played"
+ },
+ {
+  "key": "accompagnare",
+  "answer": "accompany",
+  "also": [
+   "go with"
+  ],
+  "vi": "đi cùng",
+  "he": "accompanies",
+  "past": "accompanied",
+  "pp": "accompanied"
+ },
+ {
+  "key": "guidare",
+  "answer": "drive",
+  "also": [],
+  "vi": "lái xe",
+  "he": "drives",
+  "past": "drove",
+  "pp": "driven"
+ },
+ {
+  "key": "immaginare",
+  "answer": "imagine",
+  "also": [],
+  "vi": "tưởng tượng",
+  "he": "imagines",
+  "past": "imagined",
+  "pp": "imagined"
+ },
+ {
+  "key": "indicare",
+  "answer": "point",
+  "also": [
+   "indicate"
+  ],
+  "vi": "chỉ",
+  "he": "points",
+  "past": "pointed",
+  "pp": "pointed"
+ },
+ {
+  "key": "saltare",
+  "answer": "jump",
+  "also": [],
+  "vi": "nhảy",
+  "he": "jumps",
+  "past": "jumped",
+  "pp": "jumped"
+ },
+ {
+  "key": "camminare",
+  "answer": "walk",
+  "also": [],
+  "vi": "đi bộ",
+  "he": "walks",
+  "past": "walked",
+  "pp": "walked"
+ },
+ {
+  "key": "suonare",
+  "answer": "play",
+  "also": [],
+  "vi": "chơi nhạc",
+  "he": "plays",
+  "past": "played",
+  "pp": "played",
+  "dup": true
+ },
+ {
+  "key": "lavare",
+  "answer": "wash",
+  "also": [],
+  "vi": "rửa",
+  "he": "washes",
+  "past": "washed",
+  "pp": "washed"
+ },
+ {
+  "key": "toccare",
+  "answer": "touch",
+  "also": [],
+  "vi": "chạm vào",
+  "he": "touches",
+  "past": "touched",
+  "pp": "touched"
+ },
+ {
+  "key": "controllare",
+  "answer": "check",
+  "also": [],
+  "vi": "kiểm tra",
+  "he": "checks",
+  "past": "checked",
+  "pp": "checked"
+ },
+ {
+  "key": "utilizzare",
+  "answer": "use",
+  "also": [
+   "utilise"
+  ],
+  "vi": "sử dụng",
+  "he": "uses",
+  "past": "used",
+  "pp": "used",
+  "dup": true
+ },
+ {
+  "key": "baciare",
+  "answer": "kiss",
+  "also": [],
+  "vi": "hôn",
+  "he": "kisses",
+  "past": "kissed",
+  "pp": "kissed"
+ },
+ {
+  "key": "viaggiare",
+  "answer": "travel",
+  "also": [],
+  "vi": "đi du lịch",
+  "he": "travels",
+  "past": "travelled",
+  "pp": "travelled"
+ },
+ {
+  "key": "contare",
+  "answer": "count",
+  "also": [],
+  "vi": "đếm",
+  "he": "counts",
+  "past": "counted",
+  "pp": "counted"
+ },
+ {
+  "key": "dichiarare",
+  "answer": "declare",
+  "also": [],
+  "vi": "tuyên bố",
+  "he": "declares",
+  "past": "declared",
+  "pp": "declared"
+ },
+ {
+  "key": "celebrare",
+  "answer": "celebrate",
+  "also": [],
+  "vi": "ăn mừng",
+  "he": "celebrates",
+  "past": "celebrated",
+  "pp": "celebrated"
+ },
+ {
+  "key": "dimostrare",
+  "answer": "prove",
+  "also": [
+   "demonstrate"
+  ],
+  "vi": "chứng minh",
+  "he": "proves",
+  "past": "proved",
+  "pp": "proved"
+ },
+ {
+  "key": "osservare",
+  "answer": "observe",
+  "also": [
+   "watch"
+  ],
+  "vi": "quan sát",
+  "he": "observes",
+  "past": "observed",
+  "pp": "observed"
+ },
+ {
+  "key": "rappresentare",
+  "answer": "represent",
+  "also": [],
+  "vi": "đại diện cho",
+  "he": "represents",
+  "past": "represented",
+  "pp": "represented"
+ },
+ {
+  "key": "costare",
+  "answer": "cost",
+  "also": [],
+  "vi": "có giá",
+  "he": "costs",
+  "past": "cost",
+  "pp": "cost"
+ },
+ {
+  "key": "cucinare",
+  "answer": "cook",
+  "also": [],
+  "vi": "nấu ăn",
+  "he": "cooks",
+  "past": "cooked",
+  "pp": "cooked"
+ },
+ {
+  "key": "affermare",
+  "answer": "state",
+  "also": [
+   "claim",
+   "affirm"
+  ],
+  "vi": "khẳng định",
+  "he": "states",
+  "past": "stated",
+  "pp": "stated"
+ },
+ {
+  "key": "salutare",
+  "answer": "greet",
+  "also": [],
+  "vi": "chào",
+  "he": "greets",
+  "past": "greeted",
+  "pp": "greeted"
+ },
+ {
+  "key": "vivere",
+  "answer": "live",
+  "also": [],
+  "vi": "sống",
+  "he": "lives",
+  "past": "lived",
+  "pp": "lived",
+  "dup": true
+ },
+ {
+  "key": "correre",
+  "answer": "run",
+  "also": [],
+  "vi": "chạy",
+  "he": "runs",
+  "past": "ran",
+  "pp": "run"
+ },
+ {
+  "key": "perdere",
+  "answer": "lose",
+  "also": [],
+  "vi": "làm mất",
+  "he": "loses",
+  "past": "lost",
+  "pp": "lost",
+  "note": "Thua trận cũng là <b>lose</b>, còn lỡ tàu là <b>miss</b>."
+ },
+ {
+  "key": "ridere",
+  "answer": "laugh",
+  "also": [],
+  "vi": "cười",
+  "he": "laughs",
+  "past": "laughed",
+  "pp": "laughed"
+ },
+ {
+  "key": "cadere",
+  "answer": "fall",
+  "also": [],
+  "vi": "ngã",
+  "he": "falls",
+  "past": "fell",
+  "pp": "fallen"
+ },
+ {
+  "key": "godere",
+  "answer": "enjoy",
+  "also": [],
+  "vi": "tận hưởng",
+  "he": "enjoys",
+  "past": "enjoyed",
+  "pp": "enjoyed",
+  "note": "Sau <b>enjoy</b> động từ thêm -ing (<b>enjoy swimming</b>)."
+ },
+ {
+  "key": "battere",
+  "answer": "beat",
+  "also": [
+   "defeat"
+  ],
+  "vi": "đánh bại",
+  "he": "beats",
+  "past": "beat",
+  "pp": "beaten"
+ },
+ {
+  "key": "offrire",
+  "answer": "offer",
+  "also": [],
+  "vi": "đề nghị",
+  "he": "offers",
+  "past": "offered",
+  "pp": "offered"
+ },
+ {
+  "key": "aprire",
+  "answer": "open",
+  "also": [],
+  "vi": "mở",
+  "he": "opens",
+  "past": "opened",
+  "pp": "opened"
+ },
+ {
+  "key": "coprire",
+  "answer": "cover",
+  "also": [],
+  "vi": "che phủ",
+  "he": "covers",
+  "past": "covered",
+  "pp": "covered"
+ },
+ {
+  "key": "soffrire",
+  "answer": "suffer",
+  "also": [],
+  "vi": "đau khổ",
+  "he": "suffers",
+  "past": "suffered",
+  "pp": "suffered"
+ },
+ {
+  "key": "vestire",
+  "answer": "dress",
+  "also": [
+   "get dressed"
+  ],
+  "vi": "mặc quần áo",
+  "he": "dresses",
+  "past": "dressed",
+  "pp": "dressed"
+ },
+ {
+  "key": "garantire",
+  "answer": "guarantee",
+  "also": [],
+  "vi": "đảm bảo",
+  "he": "guarantees",
+  "past": "guaranteed",
+  "pp": "guaranteed"
+ },
+ {
+  "key": "suggerire",
+  "answer": "suggest",
+  "also": [],
+  "vi": "gợi ý",
+  "he": "suggests",
+  "past": "suggested",
+  "pp": "suggested",
+  "note": "Sau <b>suggest</b> không dùng to (<b>suggest going</b>, không nói <b>suggest to go</b>)."
+ },
+ {
+  "key": "sostituire",
+  "answer": "replace",
+  "also": [
+   "substitute"
+  ],
+  "vi": "thay thế",
+  "he": "replaces",
+  "past": "replaced",
+  "pp": "replaced"
+ },
+ {
+  "key": "vedere",
+  "answer": "see",
+  "also": [],
+  "vi": "nhìn thấy",
+  "he": "sees",
+  "past": "saw",
+  "pp": "seen"
+ },
+ {
+  "key": "sembrare",
+  "answer": "seem",
+  "also": [],
+  "vi": "có vẻ",
+  "he": "seems",
+  "past": "seemed",
+  "pp": "seemed"
+ },
+ {
+  "key": "prendere",
+  "answer": "take",
+  "also": [],
+  "vi": "lấy",
+  "he": "takes",
+  "past": "took",
+  "pp": "taken"
+ },
+ {
+  "key": "mettere",
+  "answer": "put",
+  "also": [
+   "place"
+  ],
+  "vi": "đặt",
+  "he": "puts",
+  "past": "put",
+  "pp": "put"
+ },
+ {
+  "key": "conoscere",
+  "answer": "know",
+  "also": [],
+  "vi": "quen biết",
+  "he": "knows",
+  "past": "knew",
+  "pp": "known"
+ },
+ {
+  "key": "chiedere",
+  "answer": "ask for",
+  "also": [
+   "request"
+  ],
+  "vi": "xin",
+  "he": "asks for",
+  "past": "asked for",
+  "pp": "asked for"
+ },
+ {
+  "key": "restare",
+  "answer": "stay",
+  "also": [],
+  "vi": "ở lại",
+  "he": "stays",
+  "past": "stayed",
+  "pp": "stayed"
+ },
+ {
+  "key": "scusare",
+  "answer": "forgive",
+  "also": [
+   "excuse"
+  ],
+  "vi": "tha thứ",
+  "he": "forgives",
+  "past": "forgave",
+  "pp": "forgiven"
+ },
+ {
+  "key": "trattare",
+  "answer": "treat",
+  "also": [],
+  "vi": "đối xử",
+  "he": "treats",
+  "past": "treated",
+  "pp": "treated"
+ },
+ {
+  "key": "pregare",
+  "answer": "pray",
+  "also": [],
+  "vi": "cầu nguyện",
+  "he": "prays",
+  "past": "prayed",
+  "pp": "prayed"
+ },
+ {
+  "key": "significare",
+  "answer": "mean",
+  "also": [],
+  "vi": "có nghĩa là",
+  "he": "means",
+  "past": "meant",
+  "pp": "meant"
+ },
+ {
+  "key": "rendere",
+  "answer": "give back",
+  "also": [
+   "return"
+  ],
+  "vi": "trả lại",
+  "he": "gives back",
+  "past": "gave back",
+  "pp": "given back"
+ },
+ {
+  "key": "scrivere",
+  "answer": "write",
+  "also": [],
+  "vi": "viết",
+  "he": "writes",
+  "past": "wrote",
+  "pp": "written"
+ },
+ {
+  "key": "rispondere",
+  "answer": "answer",
+  "also": [
+   "reply",
+   "respond"
+  ],
+  "vi": "trả lời",
+  "he": "answers",
+  "past": "answered",
+  "pp": "answered"
+ },
+ {
+  "key": "esistere",
+  "answer": "exist",
+  "also": [],
+  "vi": "tồn tại",
+  "he": "exists",
+  "past": "existed",
+  "pp": "existed"
+ },
+ {
+  "key": "intendere",
+  "answer": "intend",
+  "also": [],
+  "vi": "định",
+  "he": "intends",
+  "past": "intended",
+  "pp": "intended"
+ },
+ {
+  "key": "funzionare",
+  "answer": "work",
+  "also": [
+   "function"
+  ],
+  "vi": "hoạt động",
+  "he": "works",
+  "past": "worked",
+  "pp": "worked",
+  "note": "Máy móc chạy được cũng là <b>work</b> (<b>it works</b>).",
+  "dup": true
+ },
+ {
+  "key": "leggere",
+  "answer": "read",
+  "also": [],
+  "vi": "đọc",
+  "he": "reads",
+  "past": "read",
+  "pp": "read"
+ },
+ {
+  "key": "odiare",
+  "answer": "hate",
+  "also": [],
+  "vi": "ghét",
+  "he": "hates",
+  "past": "hated",
+  "pp": "hated"
+ },
+ {
+  "key": "uccidere",
+  "answer": "kill",
+  "also": [],
+  "vi": "giết",
+  "he": "kills",
+  "past": "killed",
+  "pp": "killed"
+ },
+ {
+  "key": "chiudere",
+  "answer": "close",
+  "also": [
+   "shut"
+  ],
+  "vi": "đóng",
+  "he": "closes",
+  "past": "closed",
+  "pp": "closed"
+ },
+ {
+  "key": "vincere",
+  "answer": "win",
+  "also": [],
+  "vi": "thắng",
+  "he": "wins",
+  "past": "won",
+  "pp": "won",
+  "note": "Thắng một người là <b>beat</b>, thắng một trận là <b>win</b>."
+ },
+ {
+  "key": "scoprire",
+  "answer": "discover",
+  "also": [
+   "find out"
+  ],
+  "vi": "phát hiện",
+  "he": "discovers",
+  "past": "discovered",
+  "pp": "discovered"
+ },
+ {
+  "key": "creare",
+  "answer": "create",
+  "also": [],
+  "vi": "tạo ra",
+  "he": "creates",
+  "past": "created",
+  "pp": "created"
+ },
+ {
+  "key": "permettere",
+  "answer": "allow",
+  "also": [
+   "let",
+   "permit"
+  ],
+  "vi": "cho phép",
+  "he": "allows",
+  "past": "allowed",
+  "pp": "allowed",
+  "note": "<b>allow</b> có to (<b>allow me to go</b>), còn <b>let</b> thì không (<b>let me go</b>)."
+ },
+ {
+  "key": "fermare",
+  "answer": "stop",
+  "also": [],
+  "vi": "dừng lại",
+  "he": "stops",
+  "past": "stopped",
+  "pp": "stopped"
+ },
+ {
+  "key": "girare",
+  "answer": "turn",
+  "also": [],
+  "vi": "rẽ",
+  "he": "turns",
+  "past": "turned",
+  "pp": "turned"
+ },
+ {
+  "key": "raccontare",
+  "answer": "tell",
+  "also": [],
+  "vi": "kể",
+  "he": "tells",
+  "past": "told",
+  "pp": "told"
+ },
+ {
+  "key": "decidere",
+  "answer": "decide",
+  "also": [],
+  "vi": "quyết định",
+  "he": "decides",
+  "past": "decided",
+  "pp": "decided"
+ },
+ {
+  "key": "sparare",
+  "answer": "shoot",
+  "also": [],
+  "vi": "bắn",
+  "he": "shoots",
+  "past": "shot",
+  "pp": "shot"
+ },
+ {
+  "key": "ballare",
+  "answer": "dance",
+  "also": [],
+  "vi": "nhảy múa",
+  "he": "dances",
+  "past": "danced",
+  "pp": "danced"
+ },
+ {
+  "key": "interessare",
+  "answer": "interest",
+  "also": [],
+  "vi": "gây hứng thú",
+  "he": "interests",
+  "past": "interested",
+  "pp": "interested",
+  "note": "Thường nói <b>be interested in</b> (<b>I am interested in art</b>)."
+ },
+ {
+  "key": "sposare",
+  "answer": "marry",
+  "also": [
+   "get married"
+  ],
+  "vi": "cưới",
+  "he": "marries",
+  "past": "married",
+  "pp": "married",
+  "note": "Không nói <b>marry with</b>, mà nói <b>marry someone</b> hoặc <b>get married to</b>."
+ },
+ {
+  "key": "evitare",
+  "answer": "avoid",
+  "also": [],
+  "vi": "tránh",
+  "he": "avoids",
+  "past": "avoided",
+  "pp": "avoided"
+ },
+ {
+  "key": "sbagliare",
+  "answer": "make a mistake",
+  "also": [],
+  "vi": "mắc lỗi",
+  "he": "makes a mistake",
+  "past": "made a mistake",
+  "pp": "made a mistake",
+  "note": "Nói <b>make a mistake</b>, không nói <b>do a mistake</b>."
+ },
+ {
+  "key": "smettere",
+  "answer": "give up",
+  "also": [
+   "quit",
+   "stop"
+  ],
+  "vi": "từ bỏ",
+  "he": "gives up",
+  "past": "gave up",
+  "pp": "given up"
+ },
+ {
+  "key": "salvare",
+  "answer": "save",
+  "also": [
+   "rescue"
+  ],
+  "vi": "cứu",
+  "he": "saves",
+  "past": "saved",
+  "pp": "saved"
+ },
+ {
+  "key": "occupare",
+  "answer": "occupy",
+  "also": [
+   "take up"
+  ],
+  "vi": "chiếm",
+  "he": "occupies",
+  "past": "occupied",
+  "pp": "occupied"
+ },
+ {
+  "key": "meritare",
+  "answer": "deserve",
+  "also": [],
+  "vi": "xứng đáng",
+  "he": "deserves",
+  "past": "deserved",
+  "pp": "deserved"
+ },
+ {
+  "key": "scappare",
+  "answer": "escape",
+  "also": [
+   "run away"
+  ],
+  "vi": "trốn thoát",
+  "he": "escapes",
+  "past": "escaped",
+  "pp": "escaped"
+ },
+ {
+  "key": "raggiungere",
+  "answer": "reach",
+  "also": [],
+  "vi": "đến được",
+  "he": "reaches",
+  "past": "reached",
+  "pp": "reached"
+ },
+ {
+  "key": "ringraziare",
+  "answer": "thank",
+  "also": [],
+  "vi": "cảm ơn",
+  "he": "thanks",
+  "past": "thanked",
+  "pp": "thanked"
+ },
+ {
+  "key": "scendere",
+  "answer": "go down",
+  "also": [
+   "come down",
+   "get off"
+  ],
+  "vi": "đi xuống",
+  "he": "goes down",
+  "past": "went down",
+  "pp": "gone down"
+ },
+ {
+  "key": "combattere",
+  "answer": "fight",
+  "also": [],
+  "vi": "chiến đấu",
+  "he": "fights",
+  "past": "fought",
+  "pp": "fought"
+ },
+ {
+  "key": "svegliare",
+  "answer": "wake up",
+  "also": [
+   "wake"
+  ],
+  "vi": "đánh thức",
+  "he": "wakes up",
+  "past": "woke up",
+  "pp": "woken up"
+ },
+ {
+  "key": "adorare",
+  "answer": "adore",
+  "also": [
+   "love"
+  ],
+  "vi": "yêu quý",
+  "he": "adores",
+  "past": "adored",
+  "pp": "adored"
+ },
+ {
+  "key": "affrontare",
+  "answer": "face",
+  "also": [
+   "tackle",
+   "deal with"
+  ],
+  "vi": "đối mặt với",
+  "he": "faces",
+  "past": "faced",
+  "pp": "faced"
+ },
+ {
+  "key": "giurare",
+  "answer": "swear",
+  "also": [],
+  "vi": "thề",
+  "he": "swears",
+  "past": "swore",
+  "pp": "sworn"
+ },
+ {
+  "key": "puntare",
+  "answer": "aim",
+  "also": [],
+  "vi": "nhắm vào",
+  "he": "aims",
+  "past": "aimed",
+  "pp": "aimed"
+ },
+ {
+  "key": "piangere",
+  "answer": "cry",
+  "also": [],
+  "vi": "khóc",
+  "he": "cries",
+  "past": "cried",
+  "pp": "cried"
+ },
+ {
+  "key": "preoccupare",
+  "answer": "worry",
+  "also": [],
+  "vi": "lo lắng",
+  "he": "worries",
+  "past": "worried",
+  "pp": "worried"
+ },
+ {
+  "key": "crescere",
+  "answer": "grow up",
+  "also": [
+   "grow"
+  ],
+  "vi": "lớn lên",
+  "he": "grows up",
+  "past": "grew up",
+  "pp": "grown up"
+ },
+ {
+  "key": "risolvere",
+  "answer": "solve",
+  "also": [
+   "resolve"
+  ],
+  "vi": "giải quyết",
+  "he": "solves",
+  "past": "solved",
+  "pp": "solved"
+ },
+ {
+  "key": "riconoscere",
+  "answer": "recognise",
+  "also": [],
+  "vi": "nhận ra",
+  "he": "recognises",
+  "past": "recognised",
+  "pp": "recognised"
+ },
+ {
+  "key": "aggiungere",
+  "answer": "add",
+  "also": [],
+  "vi": "thêm",
+  "he": "adds",
+  "past": "added",
+  "pp": "added"
+ },
+ {
+  "key": "gestire",
+  "answer": "manage",
+  "also": [
+   "run"
+  ],
+  "vi": "quản lý",
+  "he": "manages",
+  "past": "managed",
+  "pp": "managed"
+ },
+ {
+  "key": "proteggere",
+  "answer": "protect",
+  "also": [],
+  "vi": "bảo vệ",
+  "he": "protects",
+  "past": "protected",
+  "pp": "protected"
+ },
+ {
+  "key": "nascondere",
+  "answer": "hide",
+  "also": [],
+  "vi": "giấu",
+  "he": "hides",
+  "past": "hid",
+  "pp": "hidden"
+ },
+ {
+  "key": "muovere",
+  "answer": "move",
+  "also": [],
+  "vi": "di chuyển",
+  "he": "moves",
+  "past": "moved",
+  "pp": "moved"
+ },
+ {
+  "key": "ritornare",
+  "answer": "come back",
+  "also": [
+   "return",
+   "go back"
+  ],
+  "vi": "quay lại",
+  "he": "comes back",
+  "past": "came back",
+  "pp": "come back"
+ },
+ {
+  "key": "dipendere",
+  "answer": "depend",
+  "also": [],
+  "vi": "phụ thuộc",
+  "he": "depends",
+  "past": "depended",
+  "pp": "depended",
+  "note": "Luôn đi với <b>on</b> (<b>it depends on you</b>)."
+ },
+ {
+  "key": "riportare",
+  "answer": "bring back",
+  "also": [
+   "take back"
+  ],
+  "vi": "mang về",
+  "he": "brings back",
+  "past": "brought back",
+  "pp": "brought back"
+ },
+ {
+  "key": "indossare",
+  "answer": "wear",
+  "also": [],
+  "vi": "mặc",
+  "he": "wears",
+  "past": "wore",
+  "pp": "worn",
+  "note": "<b>wear</b> là đang mặc, còn hành động mặc vào là <b>put on</b>."
+ },
+ {
+  "key": "partecipare",
+  "answer": "take part",
+  "also": [
+   "participate",
+   "join"
+  ],
+  "vi": "tham gia",
+  "he": "takes part",
+  "past": "took part",
+  "pp": "taken part"
+ },
+ {
+  "key": "condividere",
+  "answer": "share",
+  "also": [],
+  "vi": "chia sẻ",
+  "he": "shares",
+  "past": "shared",
+  "pp": "shared"
+ },
+ {
+  "key": "tagliare",
+  "answer": "cut",
+  "also": [],
+  "vi": "cắt",
+  "he": "cuts",
+  "past": "cut",
+  "pp": "cut"
+ },
+ {
+  "key": "ammettere",
+  "answer": "admit",
+  "also": [],
+  "vi": "thừa nhận",
+  "he": "admits",
+  "past": "admitted",
+  "pp": "admitted"
+ },
+ {
+  "key": "alzare",
+  "answer": "raise",
+  "also": [
+   "lift"
+  ],
+  "vi": "giơ lên",
+  "he": "raises",
+  "past": "raised",
+  "pp": "raised"
+ },
+ {
+  "key": "rubare",
+  "answer": "steal",
+  "also": [],
+  "vi": "ăn cắp",
+  "he": "steals",
+  "past": "stole",
+  "pp": "stolen",
+  "note": "Lấy trộm đồ là <b>steal</b>, còn cướp của người hay ngân hàng là <b>rob</b>."
+ },
+ {
+  "key": "superare",
+  "answer": "overcome",
+  "also": [],
+  "vi": "vượt qua",
+  "he": "overcomes",
+  "past": "overcame",
+  "pp": "overcome"
+ },
+ {
+  "key": "richiedere",
+  "answer": "require",
+  "also": [],
+  "vi": "đòi hỏi",
+  "he": "requires",
+  "past": "required",
+  "pp": "required"
+ },
+ {
+  "key": "insegnare",
+  "answer": "teach",
+  "also": [],
+  "vi": "dạy",
+  "he": "teaches",
+  "past": "taught",
+  "pp": "taught"
+ },
+ {
+  "key": "discutere",
+  "answer": "discuss",
+  "also": [],
+  "vi": "thảo luận",
+  "he": "discusses",
+  "past": "discussed",
+  "pp": "discussed",
+  "note": "Không nói <b>discuss about</b>, chỉ nói <b>discuss</b> điều gì."
+ },
+ {
+  "key": "organizzare",
+  "answer": "organise",
+  "also": [],
+  "vi": "tổ chức",
+  "he": "organises",
+  "past": "organised",
+  "pp": "organised"
+ },
+ {
+  "key": "buttare",
+  "answer": "throw",
+  "also": [],
+  "vi": "ném",
+  "he": "throws",
+  "past": "threw",
+  "pp": "thrown"
+ },
+ {
+  "key": "scherzare",
+  "answer": "joke",
+  "also": [],
+  "vi": "nói đùa",
+  "he": "jokes",
+  "past": "joked",
+  "pp": "joked"
+ },
+ {
+  "key": "comprendere",
+  "answer": "include",
+  "also": [],
+  "vi": "bao gồm",
+  "he": "includes",
+  "past": "included",
+  "pp": "included"
+ },
+ {
+  "key": "promettere",
+  "answer": "promise",
+  "also": [],
+  "vi": "hứa",
+  "he": "promises",
+  "past": "promised",
+  "pp": "promised"
+ },
+ {
+  "key": "colpire",
+  "answer": "hit",
+  "also": [
+   "strike"
+  ],
+  "vi": "đánh",
+  "he": "hits",
+  "past": "hit",
+  "pp": "hit"
+ },
+ {
+  "key": "aumentare",
+  "answer": "increase",
+  "also": [],
+  "vi": "tăng",
+  "he": "increases",
+  "past": "increased",
+  "pp": "increased"
+ },
+ {
+  "key": "confermare",
+  "answer": "confirm",
+  "also": [],
+  "vi": "xác nhận",
+  "he": "confirms",
+  "past": "confirmed",
+  "pp": "confirmed"
+ },
+ {
+  "key": "apprezzare",
+  "answer": "appreciate",
+  "also": [],
+  "vi": "trân trọng",
+  "he": "appreciates",
+  "past": "appreciated",
+  "pp": "appreciated"
+ },
+ {
+  "key": "assicurare",
+  "answer": "assure",
+  "also": [],
+  "vi": "cam đoan",
+  "he": "assures",
+  "past": "assured",
+  "pp": "assured"
+ },
+ {
+  "key": "rompere",
+  "answer": "break",
+  "also": [],
+  "vi": "làm vỡ",
+  "he": "breaks",
+  "past": "broke",
+  "pp": "broken"
+ },
+ {
+  "key": "attaccare",
+  "answer": "attack",
+  "also": [],
+  "vi": "tấn công",
+  "he": "attacks",
+  "past": "attacked",
+  "pp": "attacked"
+ },
+ {
+  "key": "votare",
+  "answer": "vote",
+  "also": [],
+  "vi": "bỏ phiếu",
+  "he": "votes",
+  "past": "voted",
+  "pp": "voted"
+ },
+ {
+  "key": "respirare",
+  "answer": "breathe",
+  "also": [],
+  "vi": "thở",
+  "he": "breathes",
+  "past": "breathed",
+  "pp": "breathed",
+  "note": "Động từ là <b>breathe</b>, còn danh từ hơi thở là <b>breath</b>."
+ },
+ {
+  "key": "nascere",
+  "answer": "be born",
+  "also": [],
+  "vi": "sinh ra",
+  "he": "is born",
+  "past": "was born",
+  "pp": "been born",
+  "note": "Nói về ngày sinh luôn dùng quá khứ (<b>I was born in 1990</b>)."
+ },
+ {
+  "key": "distruggere",
+  "answer": "destroy",
+  "also": [],
+  "vi": "phá hủy",
+  "he": "destroys",
+  "past": "destroyed",
+  "pp": "destroyed"
+ },
+ {
+  "key": "notare",
+  "answer": "notice",
+  "also": [],
+  "vi": "để ý",
+  "he": "notices",
+  "past": "noticed",
+  "pp": "noticed"
+ },
+ {
+  "key": "rischiare",
+  "answer": "risk",
+  "also": [],
+  "vi": "mạo hiểm",
+  "he": "risks",
+  "past": "risked",
+  "pp": "risked"
+ },
+ {
+  "key": "guadagnare",
+  "answer": "earn",
+  "also": [],
+  "vi": "kiếm được",
+  "he": "earns",
+  "past": "earned",
+  "pp": "earned"
+ },
+ {
+  "key": "volare",
+  "answer": "fly",
+  "also": [],
+  "vi": "bay",
+  "he": "flies",
+  "past": "flew",
+  "pp": "flown"
+ },
+ {
+  "key": "migliorare",
+  "answer": "improve",
+  "also": [],
+  "vi": "cải thiện",
+  "he": "improves",
+  "past": "improved",
+  "pp": "improved"
+ },
+ {
+  "key": "assumere",
+  "answer": "hire",
+  "also": [
+   "employ",
+   "recruit",
+   "take on"
+  ],
+  "vi": "tuyển dụng",
+  "he": "hires",
+  "past": "hired",
+  "pp": "hired"
+ },
+ {
+  "key": "rispettare",
+  "answer": "respect",
+  "also": [],
+  "vi": "tôn trọng",
+  "he": "respects",
+  "past": "respected",
+  "pp": "respected"
+ },
+ {
+  "key": "riferire",
+  "answer": "report",
+  "also": [
+   "pass on"
+  ],
+  "vi": "báo cáo",
+  "he": "reports",
+  "past": "reported",
+  "pp": "reported"
+ },
+ {
+  "key": "scommettere",
+  "answer": "bet",
+  "also": [],
+  "vi": "cá cược",
+  "he": "bets",
+  "past": "bet",
+  "pp": "bet"
+ },
+ {
+  "key": "agire",
+  "answer": "act",
+  "also": [],
+  "vi": "hành động",
+  "he": "acts",
+  "past": "acted",
+  "pp": "acted"
+ },
+ {
+  "key": "procedere",
+  "answer": "proceed",
+  "also": [
+   "go ahead"
+  ],
+  "vi": "tiến hành",
+  "he": "proceeds",
+  "past": "proceeded",
+  "pp": "proceeded"
+ },
+ {
+  "key": "essere",
+  "answer": "be",
+  "also": [],
+  "vi": "là",
+  "he": "is",
+  "past": "was",
+  "pp": "been",
+  "note": "Hiện tại là <b>am</b>, <b>is</b>, <b>are</b>, quá khứ là <b>was</b>, <b>were</b>."
+ },
+ {
+  "key": "avere",
+  "answer": "have",
+  "also": [],
+  "vi": "có",
+  "he": "has",
+  "past": "had",
+  "pp": "had",
+  "note": "Tiếng Anh Anh cũng hay nói <b>have got</b> (<b>I've got a car</b>)."
+ },
+ {
+  "key": "fare",
+  "answer": "do",
+  "also": [
+   "make"
+  ],
+  "vi": "làm",
+  "he": "does",
+  "past": "did",
+  "pp": "done",
+  "note": "<b>make</b> là tạo ra thứ gì (<b>make a cake</b>), <b>do</b> là làm một việc, hoạt động (<b>do homework</b>)."
+ },
+ {
+  "key": "potere",
+  "answer": "can",
+  "also": [],
+  "vi": "có thể",
+  "he": "can",
+  "past": "could",
+  "pp": "been able to",
+  "note": "Sau <b>can</b> không thêm -s và không dùng to (<b>he can swim</b>)."
+ },
+ {
+  "key": "stare",
+  "answer": "stay",
+  "also": [],
+  "vi": "ở",
+  "he": "stays",
+  "past": "stayed",
+  "pp": "stayed",
+  "dup": true
+ },
+ {
+  "key": "dire",
+  "answer": "say",
+  "also": [],
+  "vi": "nói",
+  "he": "says",
+  "past": "said",
+  "pp": "said",
+  "note": "<b>say</b> điều gì, còn <b>tell</b> ai đó điều gì (<b>tell me</b>)."
+ },
+ {
+  "key": "andare",
+  "answer": "go",
+  "also": [],
+  "vi": "đi",
+  "he": "goes",
+  "past": "went",
+  "pp": "gone",
+  "note": "Đã đến rồi về thì nói <b>have been to</b>, còn <b>have gone to</b> là đã đi và chưa về."
+ },
+ {
+  "key": "volere",
+  "answer": "want",
+  "also": [],
+  "vi": "muốn",
+  "he": "wants",
+  "past": "wanted",
+  "pp": "wanted"
+ },
+ {
+  "key": "sapere",
+  "answer": "know",
+  "also": [],
+  "vi": "biết",
+  "he": "knows",
+  "past": "knew",
+  "pp": "known",
+  "dup": true
+ },
+ {
+  "key": "dovere",
+  "answer": "must",
+  "also": [
+   "have to"
+  ],
+  "vi": "phải",
+  "he": "must",
+  "past": "had to",
+  "pp": "had to",
+  "note": "Quá khứ của <b>must</b> là <b>had to</b> (<b>I had to go</b>)."
+ },
+ {
+  "key": "venire",
+  "answer": "come",
+  "also": [],
+  "vi": "đến",
+  "he": "comes",
+  "past": "came",
+  "pp": "come"
+ },
+ {
+  "key": "dare",
+  "answer": "give",
+  "also": [],
+  "vi": "cho",
+  "he": "gives",
+  "past": "gave",
+  "pp": "given"
+ },
+ {
+  "key": "piacere",
+  "answer": "like",
+  "also": [],
+  "vi": "thích",
+  "he": "likes",
+  "past": "liked",
+  "pp": "liked"
+ },
+ {
+  "key": "riuscire",
+  "answer": "succeed",
+  "also": [],
+  "vi": "thành công",
+  "he": "succeeds",
+  "past": "succeeded",
+  "pp": "succeeded",
+  "note": "Làm được một việc khó thì hay nói <b>manage to</b> (<b>I managed to finish</b>)."
+ },
+ {
+  "key": "uscire",
+  "answer": "go out",
+  "also": [
+   "get out"
+  ],
+  "vi": "ra ngoài",
+  "he": "goes out",
+  "past": "went out",
+  "pp": "gone out"
+ },
+ {
+  "key": "tenere",
+  "answer": "hold",
+  "also": [],
+  "vi": "cầm",
+  "he": "holds",
+  "past": "held",
+  "pp": "held"
+ },
+ {
+  "key": "rimanere",
+  "answer": "remain",
+  "also": [],
+  "vi": "còn lại",
+  "he": "remains",
+  "past": "remained",
+  "pp": "remained"
+ },
+ {
+  "key": "parere",
+  "answer": "seem",
+  "also": [
+   "appear"
+  ],
+  "vi": "dường như",
+  "he": "seems",
+  "past": "seemed",
+  "pp": "seemed",
+  "dup": true
+ },
+ {
+  "key": "morire",
+  "answer": "die",
+  "also": [],
+  "vi": "chết",
+  "he": "dies",
+  "past": "died",
+  "pp": "died",
+  "note": "Động từ là <b>die</b>, còn tính từ chết là <b>dead</b> (<b>he is dead</b>)."
+ },
+ {
+  "key": "ottenere",
+  "answer": "get",
+  "also": [
+   "obtain"
+  ],
+  "vi": "có được",
+  "he": "gets",
+  "past": "got",
+  "pp": "got",
+  "note": "Tiếng Anh Anh dùng <b>got</b>, không dùng <b>gotten</b>."
+ },
+ {
+  "key": "valere",
+  "answer": "be worth",
+  "also": [],
+  "vi": "đáng giá",
+  "he": "is worth",
+  "past": "was worth",
+  "pp": "been worth"
+ },
+ {
+  "key": "scegliere",
+  "answer": "choose",
+  "also": [],
+  "vi": "chọn",
+  "he": "chooses",
+  "past": "chose",
+  "pp": "chosen"
+ },
+ {
+  "key": "sostenere",
+  "answer": "support",
+  "also": [],
+  "vi": "ủng hộ",
+  "he": "supports",
+  "past": "supported",
+  "pp": "supported"
+ },
+ {
+  "key": "mantenere",
+  "answer": "maintain",
+  "also": [
+   "keep"
+  ],
+  "vi": "duy trì",
+  "he": "maintains",
+  "past": "maintained",
+  "pp": "maintained"
+ },
+ {
+  "key": "salire",
+  "answer": "go up",
+  "also": [
+   "come up",
+   "get on"
+  ],
+  "vi": "đi lên",
+  "he": "goes up",
+  "past": "went up",
+  "pp": "gone up"
+ },
+ {
+  "key": "apparire",
+  "answer": "appear",
+  "also": [],
+  "vi": "xuất hiện",
+  "he": "appears",
+  "past": "appeared",
+  "pp": "appeared"
+ },
+ {
+  "key": "proporre",
+  "answer": "propose",
+  "also": [
+   "suggest"
+  ],
+  "vi": "đề xuất",
+  "he": "proposes",
+  "past": "proposed",
+  "pp": "proposed"
+ },
+ {
+  "key": "produrre",
+  "answer": "produce",
+  "also": [],
+  "vi": "sản xuất",
+  "he": "produces",
+  "past": "produced",
+  "pp": "produced"
+ },
+ {
+  "key": "contenere",
+  "answer": "contain",
+  "also": [],
+  "vi": "chứa",
+  "he": "contains",
+  "past": "contained",
+  "pp": "contained"
+ },
+ {
+  "key": "bere",
+  "answer": "drink",
+  "also": [],
+  "vi": "uống",
+  "he": "drinks",
+  "past": "drank",
+  "pp": "drunk"
+ },
+ {
+  "key": "porre",
+  "answer": "put",
+  "also": [
+   "place"
+  ],
+  "vi": "đặt",
+  "he": "puts",
+  "past": "put",
+  "pp": "put",
+  "dup": true
+ },
+ {
+  "key": "togliere",
+  "answer": "take off",
+  "also": [
+   "remove"
+  ],
+  "vi": "cởi ra",
+  "he": "takes off",
+  "past": "took off",
+  "pp": "taken off"
+ },
+ {
+  "key": "raccogliere",
+  "answer": "pick up",
+  "also": [],
+  "vi": "nhặt",
+  "he": "picks up",
+  "past": "picked up",
+  "pp": "picked up"
+ },
+ {
+  "key": "ridurre",
+  "answer": "reduce",
+  "also": [],
+  "vi": "giảm bớt",
+  "he": "reduces",
+  "past": "reduced",
+  "pp": "reduced"
+ },
+ {
+  "key": "appartenere",
+  "answer": "belong",
+  "also": [],
+  "vi": "thuộc về",
+  "he": "belongs",
+  "past": "belonged",
+  "pp": "belonged"
+ },
+ {
+  "key": "dispiacere",
+  "answer": "be sorry",
+  "also": [],
+  "vi": "lấy làm tiếc",
+  "he": "is sorry",
+  "past": "was sorry",
+  "pp": "been sorry"
+ },
+ {
+  "key": "possedere",
+  "answer": "own",
+  "also": [
+   "possess"
+  ],
+  "vi": "sở hữu",
+  "he": "owns",
+  "past": "owned",
+  "pp": "owned"
+ },
+ {
+  "key": "condurre",
+  "answer": "lead",
+  "also": [],
+  "vi": "dẫn dắt",
+  "he": "leads",
+  "past": "led",
+  "pp": "led"
+ },
+ {
+  "key": "intervenire",
+  "answer": "intervene",
+  "also": [
+   "step in"
+  ],
+  "vi": "can thiệp",
+  "he": "intervenes",
+  "past": "intervened",
+  "pp": "intervened"
+ },
+ {
+  "key": "imporre",
+  "answer": "impose",
+  "also": [],
+  "vi": "áp đặt",
+  "he": "imposes",
+  "past": "imposed",
+  "pp": "imposed"
+ },
+ {
+  "key": "disporre",
+  "answer": "arrange",
+  "also": [],
+  "vi": "sắp xếp",
+  "he": "arranges",
+  "past": "arranged",
+  "pp": "arranged"
+ },
+ {
+  "key": "provenire",
+  "answer": "come from",
+  "also": [],
+  "vi": "đến từ",
+  "he": "comes from",
+  "past": "came from",
+  "pp": "come from"
+ },
+ {
+  "key": "convenire",
+  "answer": "agree",
+  "also": [],
+  "vi": "đồng ý",
+  "he": "agrees",
+  "past": "agreed",
+  "pp": "agreed",
+  "note": "Nói <b>I agree</b>, không nói <b>I am agree</b>."
+ },
+ {
+  "key": "accogliere",
+  "answer": "welcome",
+  "also": [],
+  "vi": "chào đón",
+  "he": "welcomes",
+  "past": "welcomed",
+  "pp": "welcomed"
+ },
+ {
+  "key": "sedere",
+  "answer": "sit",
+  "also": [
+   "sit down"
+  ],
+  "vi": "ngồi",
+  "he": "sits",
+  "past": "sat",
+  "pp": "sat"
+ },
+ {
+  "key": "tradurre",
+  "answer": "translate",
+  "also": [],
+  "vi": "dịch",
+  "he": "translates",
+  "past": "translated",
+  "pp": "translated"
+ },
+ {
+  "key": "introdurre",
+  "answer": "introduce",
+  "also": [
+   "bring in"
+  ],
+  "vi": "đưa vào",
+  "he": "introduces",
+  "past": "introduced",
+  "pp": "introduced",
+  "dup": true
+ },
+ {
+  "key": "divenire",
+  "answer": "become",
+  "also": [],
+  "vi": "trở nên",
+  "he": "becomes",
+  "past": "became",
+  "pp": "become",
+  "dup": true
+ },
+ {
+  "key": "supporre",
+  "answer": "suppose",
+  "also": [
+   "assume"
+  ],
+  "vi": "cho rằng",
+  "he": "supposes",
+  "past": "supposed",
+  "pp": "supposed"
+ },
+ {
+  "key": "cogliere",
+  "answer": "pick",
+  "also": [],
+  "vi": "hái",
+  "he": "picks",
+  "past": "picked",
+  "pp": "picked"
+ }
+]

@@ -1,0 +1,5410 @@
+[
+ {
+  "key": "year",
+  "answer": "year",
+  "also": [],
+  "vi": "năm (12 tháng)",
+  "count": "c"
+ },
+ {
+  "key": "day",
+  "answer": "day",
+  "also": [],
+  "vi": "ngày",
+  "count": "c"
+ },
+ {
+  "key": "time",
+  "answer": "time",
+  "also": [],
+  "vi": "thời gian",
+  "count": "both",
+  "note": "Không đếm được khi là thời gian; <b>times</b> nghĩa là lần."
+ },
+ {
+  "key": "house",
+  "answer": "house",
+  "also": [],
+  "vi": "ngôi nhà",
+  "count": "c",
+  "note": "<b>house</b> là ngôi nhà; nơi mình sống, tổ ấm, là <b>home</b>."
+ },
+ {
+  "key": "man",
+  "answer": "man",
+  "also": [],
+  "vi": "người đàn ông",
+  "count": "c",
+  "plural": "men",
+  "note": "Số nhiều là <b>men</b>."
+ },
+ {
+  "key": "part",
+  "answer": "part",
+  "also": [],
+  "vi": "phần",
+  "count": "c"
+ },
+ {
+  "key": "life",
+  "answer": "life",
+  "also": [],
+  "vi": "cuộc sống",
+  "count": "both",
+  "plural": "lives",
+  "note": "Số nhiều là <b>lives</b>."
+ },
+ {
+  "key": "thing",
+  "answer": "thing",
+  "also": [],
+  "vi": "thứ (đồ vật, điều)",
+  "count": "c"
+ },
+ {
+  "key": "way",
+  "answer": "way",
+  "also": [],
+  "vi": "cách (làm)",
+  "count": "c"
+ },
+ {
+  "key": "world",
+  "answer": "world",
+  "also": [],
+  "vi": "thế giới",
+  "count": "c"
+ },
+ {
+  "key": "woman",
+  "answer": "woman",
+  "also": [],
+  "vi": "người phụ nữ",
+  "count": "c",
+  "plural": "women",
+  "note": "Số nhiều <b>women</b> đọc là /ˈwɪmɪn/."
+ },
+ {
+  "key": "work",
+  "answer": "work",
+  "also": [],
+  "vi": "công việc",
+  "count": "u",
+  "note": "Không đếm được, không nói <b>a work</b>; một công việc là <b>a job</b>."
+ },
+ {
+  "key": "country",
+  "answer": "country",
+  "also": [],
+  "vi": "đất nước",
+  "count": "c"
+ },
+ {
+  "key": "point",
+  "answer": "point",
+  "also": [],
+  "vi": "điểm (chấm, vị trí)",
+  "count": "c"
+ },
+ {
+  "key": "hand",
+  "answer": "hand",
+  "also": [],
+  "vi": "bàn tay",
+  "count": "c"
+ },
+ {
+  "key": "case",
+  "answer": "case",
+  "also": [],
+  "vi": "trường hợp",
+  "count": "c"
+ },
+ {
+  "key": "moment",
+  "answer": "moment",
+  "also": [
+   "instant"
+  ],
+  "vi": "khoảnh khắc",
+  "count": "c"
+ },
+ {
+  "key": "fact",
+  "answer": "fact",
+  "also": [],
+  "vi": "sự việc có thật",
+  "count": "c"
+ },
+ {
+  "key": "child",
+  "answer": "child",
+  "also": [],
+  "vi": "đứa trẻ",
+  "count": "c",
+  "plural": "children",
+  "note": "Số nhiều là <b>children</b>."
+ },
+ {
+  "key": "friend",
+  "answer": "friend",
+  "also": [],
+  "vi": "người bạn",
+  "count": "c"
+ },
+ {
+  "key": "city",
+  "answer": "city",
+  "also": [],
+  "vi": "thành phố",
+  "count": "c"
+ },
+ {
+  "key": "water",
+  "answer": "water",
+  "also": [],
+  "vi": "nước (uống)",
+  "count": "u"
+ },
+ {
+  "key": "month",
+  "answer": "month",
+  "also": [],
+  "vi": "tháng",
+  "count": "c"
+ },
+ {
+  "key": "eye",
+  "answer": "eye",
+  "also": [],
+  "vi": "mắt",
+  "count": "c"
+ },
+ {
+  "key": "hour",
+  "answer": "hour",
+  "also": [],
+  "vi": "giờ (60 phút)",
+  "count": "c",
+  "note": "Chữ h câm nên nói <b>an hour</b>."
+ },
+ {
+  "key": "week",
+  "answer": "week",
+  "also": [],
+  "vi": "tuần",
+  "count": "c"
+ },
+ {
+  "key": "family",
+  "answer": "family",
+  "also": [],
+  "vi": "gia đình",
+  "count": "c"
+ },
+ {
+  "key": "night",
+  "answer": "night",
+  "also": [],
+  "vi": "đêm",
+  "count": "c"
+ },
+ {
+  "key": "word",
+  "answer": "word",
+  "also": [],
+  "vi": "từ (ngữ)",
+  "count": "c"
+ },
+ {
+  "key": "love",
+  "answer": "love",
+  "also": [],
+  "vi": "tình yêu",
+  "count": "u"
+ },
+ {
+  "key": "evening",
+  "answer": "evening",
+  "also": [],
+  "vi": "buổi tối",
+  "count": "c"
+ },
+ {
+  "key": "morning",
+  "answer": "morning",
+  "also": [],
+  "vi": "buổi sáng",
+  "count": "c"
+ },
+ {
+  "key": "boy",
+  "answer": "boy",
+  "also": [],
+  "vi": "cậu bé",
+  "count": "c"
+ },
+ {
+  "key": "girl",
+  "answer": "girl",
+  "also": [],
+  "vi": "cô gái",
+  "count": "c"
+ },
+ {
+  "key": "car",
+  "answer": "car",
+  "also": [],
+  "vi": "ô tô",
+  "count": "c"
+ },
+ {
+  "key": "road",
+  "answer": "road",
+  "also": [],
+  "vi": "con đường",
+  "count": "c"
+ },
+ {
+  "key": "book",
+  "answer": "book",
+  "also": [],
+  "vi": "quyển sách",
+  "count": "c"
+ },
+ {
+  "key": "name",
+  "answer": "name",
+  "also": [],
+  "vi": "tên",
+  "count": "c"
+ },
+ {
+  "key": "number",
+  "answer": "number",
+  "also": [],
+  "vi": "con số",
+  "count": "c"
+ },
+ {
+  "key": "mother",
+  "answer": "mother",
+  "also": [
+   "mum"
+  ],
+  "vi": "mẹ",
+  "count": "c"
+ },
+ {
+  "key": "father",
+  "answer": "father",
+  "also": [
+   "dad"
+  ],
+  "vi": "bố",
+  "count": "c"
+ },
+ {
+  "key": "son",
+  "answer": "son",
+  "also": [],
+  "vi": "con trai (con của bố mẹ)",
+  "count": "c"
+ },
+ {
+  "key": "daughter",
+  "answer": "daughter",
+  "also": [],
+  "vi": "con gái (con của bố mẹ)",
+  "count": "c"
+ },
+ {
+  "key": "people",
+  "answer": "people",
+  "also": [],
+  "vi": "những người, người ta",
+  "count": "c",
+  "note": "<b>people</b> đã là số nhiều, nên nói <b>people are</b>."
+ },
+ {
+  "key": "foot",
+  "answer": "foot",
+  "also": [],
+  "vi": "bàn chân",
+  "count": "c",
+  "plural": "feet",
+  "note": "Số nhiều là <b>feet</b>."
+ },
+ {
+  "key": "head",
+  "answer": "head",
+  "also": [],
+  "vi": "đầu",
+  "count": "c"
+ },
+ {
+  "key": "door",
+  "answer": "door",
+  "also": [],
+  "vi": "cửa ra vào",
+  "count": "c"
+ },
+ {
+  "key": "light",
+  "answer": "light",
+  "also": [],
+  "vi": "ánh sáng",
+  "count": "both"
+ },
+ {
+  "key": "place",
+  "answer": "place",
+  "also": [],
+  "vi": "nơi, chỗ",
+  "count": "c"
+ },
+ {
+  "key": "group",
+  "answer": "group",
+  "also": [],
+  "vi": "nhóm",
+  "count": "c"
+ },
+ {
+  "key": "story",
+  "answer": "story",
+  "also": [],
+  "vi": "câu chuyện",
+  "count": "c"
+ },
+ {
+  "key": "heart",
+  "answer": "heart",
+  "also": [],
+  "vi": "trái tim",
+  "count": "c"
+ },
+ {
+  "key": "school",
+  "answer": "school",
+  "also": [],
+  "vi": "trường học",
+  "count": "c"
+ },
+ {
+  "key": "war",
+  "answer": "war",
+  "also": [],
+  "vi": "chiến tranh",
+  "count": "both"
+ },
+ {
+  "key": "law",
+  "answer": "law",
+  "also": [],
+  "vi": "luật",
+  "count": "both"
+ },
+ {
+  "key": "body",
+  "answer": "body",
+  "also": [],
+  "vi": "cơ thể",
+  "count": "c"
+ },
+ {
+  "key": "minute",
+  "answer": "minute",
+  "also": [],
+  "vi": "phút",
+  "count": "c"
+ },
+ {
+  "key": "age",
+  "answer": "age",
+  "also": [],
+  "vi": "tuổi",
+  "count": "c"
+ },
+ {
+  "key": "sun",
+  "answer": "sun",
+  "also": [],
+  "vi": "mặt trời",
+  "count": "c"
+ },
+ {
+  "key": "sea",
+  "answer": "sea",
+  "also": [],
+  "vi": "biển",
+  "count": "c"
+ },
+ {
+  "key": "office",
+  "answer": "office",
+  "also": [],
+  "vi": "văn phòng",
+  "count": "c"
+ },
+ {
+  "key": "brother",
+  "answer": "brother",
+  "also": [],
+  "vi": "anh trai, em trai",
+  "count": "c"
+ },
+ {
+  "key": "sister",
+  "answer": "sister",
+  "also": [],
+  "vi": "chị gái, em gái",
+  "count": "c"
+ },
+ {
+  "key": "line",
+  "answer": "line",
+  "also": [],
+  "vi": "đường kẻ",
+  "count": "c",
+  "note": "Xếp hàng ở Anh là <b>queue</b>, không dùng <b>line</b>."
+ },
+ {
+  "key": "problem",
+  "answer": "problem",
+  "also": [],
+  "vi": "vấn đề",
+  "count": "c"
+ },
+ {
+  "key": "system",
+  "answer": "system",
+  "also": [],
+  "vi": "hệ thống",
+  "count": "c"
+ },
+ {
+  "key": "result",
+  "answer": "result",
+  "also": [],
+  "vi": "kết quả",
+  "count": "c"
+ },
+ {
+  "key": "question",
+  "answer": "question",
+  "also": [],
+  "vi": "câu hỏi",
+  "count": "c"
+ },
+ {
+  "key": "answer",
+  "answer": "answer",
+  "also": [],
+  "vi": "câu trả lời",
+  "count": "c"
+ },
+ {
+  "key": "reason",
+  "answer": "reason",
+  "also": [],
+  "vi": "lý do",
+  "count": "c"
+ },
+ {
+  "key": "end",
+  "answer": "end",
+  "also": [],
+  "vi": "sự kết thúc",
+  "count": "c"
+ },
+ {
+  "key": "sky",
+  "answer": "sky",
+  "also": [],
+  "vi": "bầu trời",
+  "count": "c"
+ },
+ {
+  "key": "earth",
+  "answer": "earth",
+  "also": [],
+  "vi": "trái đất",
+  "count": "u"
+ },
+ {
+  "key": "wind",
+  "answer": "wind",
+  "also": [],
+  "vi": "gió",
+  "count": "both"
+ },
+ {
+  "key": "fire",
+  "answer": "fire",
+  "also": [],
+  "vi": "lửa",
+  "count": "both"
+ },
+ {
+  "key": "tree",
+  "answer": "tree",
+  "also": [],
+  "vi": "cây (thân gỗ)",
+  "count": "c"
+ },
+ {
+  "key": "flower",
+  "answer": "flower",
+  "also": [],
+  "vi": "hoa",
+  "count": "c"
+ },
+ {
+  "key": "animal",
+  "answer": "animal",
+  "also": [],
+  "vi": "động vật",
+  "count": "c"
+ },
+ {
+  "key": "food",
+  "answer": "food",
+  "also": [],
+  "vi": "thức ăn",
+  "count": "u"
+ },
+ {
+  "key": "bread",
+  "answer": "bread",
+  "also": [],
+  "vi": "bánh mì",
+  "count": "u",
+  "note": "Không đếm được, nói <b>a loaf of bread</b> hoặc <b>some bread</b>."
+ },
+ {
+  "key": "wine",
+  "answer": "wine",
+  "also": [],
+  "vi": "rượu vang",
+  "count": "both"
+ },
+ {
+  "key": "coffee",
+  "answer": "coffee",
+  "also": [],
+  "vi": "cà phê",
+  "count": "both"
+ },
+ {
+  "key": "milk",
+  "answer": "milk",
+  "also": [],
+  "vi": "sữa",
+  "count": "u"
+ },
+ {
+  "key": "table",
+  "answer": "table",
+  "also": [],
+  "vi": "cái bàn",
+  "count": "c"
+ },
+ {
+  "key": "bed",
+  "answer": "bed",
+  "also": [],
+  "vi": "giường",
+  "count": "c"
+ },
+ {
+  "key": "phone",
+  "answer": "phone",
+  "also": [
+   "telephone",
+   "mobile",
+   "mobile phone"
+  ],
+  "vi": "điện thoại",
+  "count": "c"
+ },
+ {
+  "key": "letter",
+  "answer": "letter",
+  "also": [],
+  "vi": "lá thư",
+  "count": "c"
+ },
+ {
+  "key": "student",
+  "answer": "student",
+  "also": [],
+  "vi": "sinh viên",
+  "count": "c"
+ },
+ {
+  "key": "uncle",
+  "answer": "uncle",
+  "also": [],
+  "vi": "chú, bác, cậu",
+  "count": "c"
+ },
+ {
+  "key": "hotel",
+  "answer": "hotel",
+  "also": [],
+  "vi": "khách sạn",
+  "count": "c"
+ },
+ {
+  "key": "station",
+  "answer": "station",
+  "also": [],
+  "vi": "nhà ga",
+  "count": "c"
+ },
+ {
+  "key": "lady",
+  "answer": "lady",
+  "also": [],
+  "vi": "quý bà",
+  "count": "c"
+ },
+ {
+  "key": "church",
+  "answer": "church",
+  "also": [],
+  "vi": "nhà thờ",
+  "count": "c"
+ },
+ {
+  "key": "room",
+  "answer": "room",
+  "also": [],
+  "vi": "căn phòng",
+  "count": "c"
+ },
+ {
+  "key": "window",
+  "answer": "window",
+  "also": [],
+  "vi": "cửa sổ",
+  "count": "c"
+ },
+ {
+  "key": "dog",
+  "answer": "dog",
+  "also": [],
+  "vi": "chó",
+  "count": "c"
+ },
+ {
+  "key": "cat",
+  "answer": "cat",
+  "also": [],
+  "vi": "mèo",
+  "count": "c"
+ },
+ {
+  "key": "journey",
+  "answer": "journey",
+  "also": [
+   "trip"
+  ],
+  "vi": "chuyến đi",
+  "count": "c",
+  "note": "<b>travel</b> không đếm được; một chuyến đi là <b>a journey</b> hoặc <b>a trip</b>."
+ },
+ {
+  "key": "voice",
+  "answer": "voice",
+  "also": [],
+  "vi": "giọng nói",
+  "count": "c"
+ },
+ {
+  "key": "sugar",
+  "answer": "sugar",
+  "also": [],
+  "vi": "đường ăn",
+  "count": "u"
+ },
+ {
+  "key": "person",
+  "answer": "person",
+  "also": [],
+  "vi": "người (một người)",
+  "count": "c",
+  "plural": "people",
+  "note": "Số nhiều thường dùng là <b>people</b>."
+ },
+ {
+  "key": "grandfather",
+  "answer": "grandfather",
+  "also": [
+   "grandad",
+   "grandpa"
+  ],
+  "vi": "ông (nội, ngoại)",
+  "count": "c"
+ },
+ {
+  "key": "grandmother",
+  "answer": "grandmother",
+  "also": [
+   "grandma",
+   "gran"
+  ],
+  "vi": "bà (nội, ngoại)",
+  "count": "c"
+ },
+ {
+  "key": "husband",
+  "answer": "husband",
+  "also": [],
+  "vi": "chồng",
+  "count": "c"
+ },
+ {
+  "key": "wife",
+  "answer": "wife",
+  "also": [],
+  "vi": "vợ",
+  "count": "c",
+  "plural": "wives",
+  "note": "Số nhiều là <b>wives</b>."
+ },
+ {
+  "key": "doctor",
+  "answer": "doctor",
+  "also": [],
+  "vi": "bác sĩ",
+  "count": "c"
+ },
+ {
+  "key": "professor",
+  "answer": "professor",
+  "also": [],
+  "vi": "giáo sư",
+  "count": "c",
+  "note": "Ở Anh, <b>professor</b> chỉ là giáo sư đại học; thầy cô giáo là <b>teacher</b>."
+ },
+ {
+  "key": "actor",
+  "answer": "actor",
+  "also": [],
+  "vi": "diễn viên",
+  "count": "c"
+ },
+ {
+  "key": "president",
+  "answer": "president",
+  "also": [],
+  "vi": "tổng thống",
+  "count": "c"
+ },
+ {
+  "key": "minister",
+  "answer": "minister",
+  "also": [],
+  "vi": "bộ trưởng",
+  "count": "c"
+ },
+ {
+  "key": "soldier",
+  "answer": "soldier",
+  "also": [],
+  "vi": "người lính",
+  "count": "c"
+ },
+ {
+  "key": "enemy",
+  "answer": "enemy",
+  "also": [],
+  "vi": "kẻ thù",
+  "count": "c"
+ },
+ {
+  "key": "face",
+  "answer": "face",
+  "also": [],
+  "vi": "khuôn mặt",
+  "count": "c"
+ },
+ {
+  "key": "mouth",
+  "answer": "mouth",
+  "also": [],
+  "vi": "miệng",
+  "count": "c"
+ },
+ {
+  "key": "nose",
+  "answer": "nose",
+  "also": [],
+  "vi": "mũi",
+  "count": "c"
+ },
+ {
+  "key": "arm",
+  "answer": "arm",
+  "also": [],
+  "vi": "cánh tay",
+  "count": "c"
+ },
+ {
+  "key": "leg",
+  "answer": "leg",
+  "also": [],
+  "vi": "chân",
+  "count": "c",
+  "note": "<b>leg</b> là cả cái chân; bàn chân là <b>foot</b>."
+ },
+ {
+  "key": "finger",
+  "answer": "finger",
+  "also": [],
+  "vi": "ngón tay",
+  "count": "c"
+ },
+ {
+  "key": "hair",
+  "answer": "hair",
+  "also": [],
+  "vi": "tóc",
+  "count": "both",
+  "note": "Tóc trên đầu không đếm được, nói <b>my hair is</b>, không nói <b>hairs</b>."
+ },
+ {
+  "key": "tooth",
+  "answer": "tooth",
+  "also": [],
+  "vi": "răng",
+  "count": "c",
+  "plural": "teeth",
+  "note": "Số nhiều là <b>teeth</b>."
+ },
+ {
+  "key": "tongue",
+  "answer": "tongue",
+  "also": [],
+  "vi": "lưỡi (trong miệng)",
+  "count": "c"
+ },
+ {
+  "key": "skin",
+  "answer": "skin",
+  "also": [],
+  "vi": "làn da",
+  "count": "u"
+ },
+ {
+  "key": "town square",
+  "answer": "square",
+  "also": [
+   "town square"
+  ],
+  "vi": "quảng trường",
+  "count": "c"
+ },
+ {
+  "key": "garden",
+  "answer": "garden",
+  "also": [],
+  "vi": "khu vườn",
+  "count": "c",
+  "note": "Ở Anh, khoảng sân trồng cỏ, hoa trước hay sau nhà cũng gọi là <b>garden</b>."
+ },
+ {
+  "key": "park",
+  "answer": "park",
+  "also": [],
+  "vi": "công viên",
+  "count": "c"
+ },
+ {
+  "key": "bridge",
+  "answer": "bridge",
+  "also": [],
+  "vi": "cây cầu",
+  "count": "c"
+ },
+ {
+  "key": "cinema",
+  "answer": "cinema",
+  "also": [],
+  "vi": "rạp chiếu phim",
+  "count": "c"
+ },
+ {
+  "key": "theatre",
+  "answer": "theatre",
+  "also": [],
+  "vi": "nhà hát",
+  "count": "c"
+ },
+ {
+  "key": "restaurant",
+  "answer": "restaurant",
+  "also": [],
+  "vi": "nhà hàng",
+  "count": "c"
+ },
+ {
+  "key": "shop",
+  "answer": "shop",
+  "also": [],
+  "vi": "cửa hàng",
+  "count": "c"
+ },
+ {
+  "key": "market",
+  "answer": "market",
+  "also": [],
+  "vi": "chợ",
+  "count": "c"
+ },
+ {
+  "key": "bank",
+  "answer": "bank",
+  "also": [],
+  "vi": "ngân hàng",
+  "count": "c"
+ },
+ {
+  "key": "hospital",
+  "answer": "hospital",
+  "also": [],
+  "vi": "bệnh viện",
+  "count": "c"
+ },
+ {
+  "key": "airport",
+  "answer": "airport",
+  "also": [],
+  "vi": "sân bay",
+  "count": "c"
+ },
+ {
+  "key": "university",
+  "answer": "university",
+  "also": [],
+  "vi": "trường đại học",
+  "count": "c"
+ },
+ {
+  "key": "mountain",
+  "answer": "mountain",
+  "also": [],
+  "vi": "núi",
+  "count": "c"
+ },
+ {
+  "key": "state",
+  "answer": "state",
+  "also": [],
+  "vi": "nhà nước",
+  "count": "c"
+ },
+ {
+  "key": "lake",
+  "answer": "lake",
+  "also": [],
+  "vi": "hồ",
+  "count": "c"
+ },
+ {
+  "key": "river",
+  "answer": "river",
+  "also": [],
+  "vi": "sông",
+  "count": "c"
+ },
+ {
+  "key": "island",
+  "answer": "island",
+  "also": [],
+  "vi": "hòn đảo",
+  "count": "c",
+  "note": "Chữ s câm, đọc là /ˈaɪlənd/."
+ },
+ {
+  "key": "region",
+  "answer": "region",
+  "also": [],
+  "vi": "vùng (miền)",
+  "count": "c"
+ },
+ {
+  "key": "government",
+  "answer": "government",
+  "also": [],
+  "vi": "chính phủ",
+  "count": "c"
+ },
+ {
+  "key": "second",
+  "answer": "second",
+  "also": [],
+  "vi": "giây",
+  "count": "c"
+ },
+ {
+  "key": "beginning",
+  "answer": "beginning",
+  "also": [
+   "start"
+  ],
+  "vi": "sự khởi đầu",
+  "count": "c"
+ },
+ {
+  "key": "memory",
+  "answer": "memory",
+  "also": [],
+  "vi": "trí nhớ",
+  "count": "both"
+ },
+ {
+  "key": "dream",
+  "answer": "dream",
+  "also": [],
+  "vi": "giấc mơ",
+  "count": "c"
+ },
+ {
+  "key": "fear",
+  "answer": "fear",
+  "also": [],
+  "vi": "nỗi sợ",
+  "count": "both"
+ },
+ {
+  "key": "pain",
+  "answer": "pain",
+  "also": [],
+  "vi": "cơn đau",
+  "count": "both"
+ },
+ {
+  "key": "freedom",
+  "answer": "freedom",
+  "also": [
+   "liberty"
+  ],
+  "vi": "tự do",
+  "count": "u"
+ },
+ {
+  "key": "truth",
+  "answer": "truth",
+  "also": [],
+  "vi": "sự thật",
+  "count": "u"
+ },
+ {
+  "key": "peace",
+  "answer": "peace",
+  "also": [],
+  "vi": "hòa bình",
+  "count": "u"
+ },
+ {
+  "key": "happiness",
+  "answer": "happiness",
+  "also": [],
+  "vi": "hạnh phúc",
+  "count": "u"
+ },
+ {
+  "key": "hope",
+  "answer": "hope",
+  "also": [],
+  "vi": "hy vọng",
+  "count": "both"
+ },
+ {
+  "key": "summer",
+  "answer": "summer",
+  "also": [],
+  "vi": "mùa hè",
+  "count": "c"
+ },
+ {
+  "key": "winter",
+  "answer": "winter",
+  "also": [],
+  "vi": "mùa đông",
+  "count": "c"
+ },
+ {
+  "key": "spring",
+  "answer": "spring",
+  "also": [],
+  "vi": "mùa xuân",
+  "count": "c"
+ },
+ {
+  "key": "autumn",
+  "answer": "autumn",
+  "also": [],
+  "vi": "mùa thu",
+  "count": "c",
+  "note": "Ở Anh nói <b>autumn</b>; <b>fall</b> là cách nói của Mỹ."
+ },
+ {
+  "key": "key",
+  "answer": "key",
+  "also": [],
+  "vi": "chìa khóa",
+  "count": "c"
+ },
+ {
+  "key": "pen",
+  "answer": "pen",
+  "also": [],
+  "vi": "bút (bi, mực)",
+  "count": "c"
+ },
+ {
+  "key": "paper",
+  "answer": "paper",
+  "also": [],
+  "vi": "giấy",
+  "count": "u",
+  "note": "Không đếm được, nói <b>a piece of paper</b> hoặc <b>a sheet of paper</b>."
+ },
+ {
+  "key": "newspaper",
+  "answer": "newspaper",
+  "also": [
+   "paper"
+  ],
+  "vi": "tờ báo",
+  "count": "c"
+ },
+ {
+  "key": "music",
+  "answer": "music",
+  "also": [],
+  "vi": "âm nhạc",
+  "count": "u"
+ },
+ {
+  "key": "song",
+  "answer": "song",
+  "also": [],
+  "vi": "bài hát",
+  "count": "c"
+ },
+ {
+  "key": "game",
+  "answer": "game",
+  "also": [],
+  "vi": "trò chơi",
+  "count": "c"
+ },
+ {
+  "key": "gift",
+  "answer": "gift",
+  "also": [
+   "present"
+  ],
+  "vi": "món quà",
+  "count": "c"
+ },
+ {
+  "key": "price",
+  "answer": "price",
+  "also": [],
+  "vi": "giá (tiền)",
+  "count": "c"
+ },
+ {
+  "key": "bill",
+  "answer": "bill",
+  "also": [],
+  "vi": "hóa đơn tính tiền",
+  "count": "c",
+  "note": "Trong nhà hàng ở Anh, gọi tính tiền là <b>Can I have the bill?</b>"
+ },
+ {
+  "key": "bag",
+  "answer": "bag",
+  "also": [],
+  "vi": "túi",
+  "count": "c"
+ },
+ {
+  "key": "mirror",
+  "answer": "mirror",
+  "also": [],
+  "vi": "gương",
+  "count": "c"
+ },
+ {
+  "key": "chair",
+  "answer": "chair",
+  "also": [],
+  "vi": "ghế",
+  "count": "c"
+ },
+ {
+  "key": "dress",
+  "answer": "dress",
+  "also": [],
+  "vi": "váy liền",
+  "count": "c"
+ },
+ {
+  "key": "shoe",
+  "answer": "shoe",
+  "also": [],
+  "vi": "giày",
+  "count": "c"
+ },
+ {
+  "key": "pasta",
+  "answer": "pasta",
+  "also": [],
+  "vi": "mì Ý",
+  "count": "u"
+ },
+ {
+  "key": "pizza",
+  "answer": "pizza",
+  "also": [],
+  "vi": "bánh pizza",
+  "count": "both"
+ },
+ {
+  "key": "meat",
+  "answer": "meat",
+  "also": [],
+  "vi": "thịt",
+  "count": "u"
+ },
+ {
+  "key": "fish",
+  "answer": "fish",
+  "also": [],
+  "vi": "cá",
+  "count": "both",
+  "plural": "fish",
+  "note": "Số nhiều thường vẫn là <b>fish</b>."
+ },
+ {
+  "key": "fruit",
+  "answer": "fruit",
+  "also": [],
+  "vi": "hoa quả",
+  "count": "both",
+  "note": "Thường không đếm được, nói <b>some fruit</b> hoặc <b>a piece of fruit</b>."
+ },
+ {
+  "key": "apple",
+  "answer": "apple",
+  "also": [],
+  "vi": "quả táo",
+  "count": "c"
+ },
+ {
+  "key": "cheese",
+  "answer": "cheese",
+  "also": [],
+  "vi": "pho mát",
+  "count": "both"
+ },
+ {
+  "key": "oil",
+  "answer": "oil",
+  "also": [
+   "cooking oil"
+  ],
+  "vi": "dầu ăn",
+  "count": "u"
+ },
+ {
+  "key": "salt",
+  "answer": "salt",
+  "also": [],
+  "vi": "muối",
+  "count": "u"
+ },
+ {
+  "key": "rice",
+  "answer": "rice",
+  "also": [],
+  "vi": "cơm, gạo",
+  "count": "u",
+  "note": "Không đếm được, dùng cho cả gạo và cơm."
+ },
+ {
+  "key": "ice cream",
+  "answer": "ice cream",
+  "also": [],
+  "vi": "kem (để ăn)",
+  "count": "both"
+ },
+ {
+  "key": "plate",
+  "answer": "plate",
+  "also": [],
+  "vi": "đĩa (ăn)",
+  "count": "c"
+ },
+ {
+  "key": "glass",
+  "answer": "glass",
+  "also": [],
+  "vi": "cốc thủy tinh",
+  "count": "c"
+ },
+ {
+  "key": "shirt",
+  "answer": "shirt",
+  "also": [],
+  "vi": "áo sơ mi",
+  "count": "c"
+ },
+ {
+  "key": "jacket",
+  "answer": "jacket",
+  "also": [],
+  "vi": "áo khoác ngắn",
+  "count": "c"
+ },
+ {
+  "key": "rain",
+  "answer": "rain",
+  "also": [],
+  "vi": "mưa",
+  "count": "u"
+ },
+ {
+  "key": "snow",
+  "answer": "snow",
+  "also": [],
+  "vi": "tuyết",
+  "count": "u"
+ },
+ {
+  "key": "cloud",
+  "answer": "cloud",
+  "also": [],
+  "vi": "đám mây",
+  "count": "c"
+ },
+ {
+  "key": "star",
+  "answer": "star",
+  "also": [],
+  "vi": "ngôi sao",
+  "count": "c"
+ },
+ {
+  "key": "moon",
+  "answer": "moon",
+  "also": [],
+  "vi": "mặt trăng",
+  "count": "c"
+ },
+ {
+  "key": "air",
+  "answer": "air",
+  "also": [],
+  "vi": "không khí",
+  "count": "u"
+ },
+ {
+  "key": "beach",
+  "answer": "beach",
+  "also": [],
+  "vi": "bãi biển",
+  "count": "c"
+ },
+ {
+  "key": "photo",
+  "answer": "photo",
+  "also": [
+   "photograph"
+  ],
+  "vi": "bức ảnh",
+  "count": "c"
+ },
+ {
+  "key": "motorcycle",
+  "answer": "motorbike",
+  "also": [
+   "motorcycle"
+  ],
+  "vi": "xe máy",
+  "count": "c"
+ },
+ {
+  "key": "radio",
+  "answer": "radio",
+  "also": [],
+  "vi": "đài (radio)",
+  "count": "c"
+ },
+ {
+  "key": "aunt",
+  "answer": "aunt",
+  "also": [],
+  "vi": "cô, dì, bác gái",
+  "count": "c"
+ },
+ {
+  "key": "king",
+  "answer": "king",
+  "also": [],
+  "vi": "vua",
+  "count": "c"
+ },
+ {
+  "key": "queen",
+  "answer": "queen",
+  "also": [],
+  "vi": "nữ hoàng",
+  "count": "c"
+ },
+ {
+  "key": "client",
+  "answer": "customer",
+  "also": [
+   "client"
+  ],
+  "vi": "khách hàng",
+  "count": "c"
+ },
+ {
+  "key": "journalist",
+  "answer": "journalist",
+  "also": [],
+  "vi": "nhà báo",
+  "count": "c"
+ },
+ {
+  "key": "singer",
+  "answer": "singer",
+  "also": [],
+  "vi": "ca sĩ",
+  "count": "c"
+ },
+ {
+  "key": "writer",
+  "answer": "writer",
+  "also": [
+   "author"
+  ],
+  "vi": "nhà văn",
+  "count": "c"
+ },
+ {
+  "key": "foreigner",
+  "answer": "foreigner",
+  "also": [],
+  "vi": "người nước ngoài",
+  "count": "c"
+ },
+ {
+  "key": "young person",
+  "answer": "young person",
+  "also": [],
+  "vi": "người trẻ",
+  "count": "c",
+  "plural": "young people",
+  "note": "Số nhiều là <b>young people</b>."
+ },
+ {
+  "key": "neighbour",
+  "answer": "neighbour",
+  "also": [],
+  "vi": "hàng xóm",
+  "count": "c"
+ },
+ {
+  "key": "shoulder",
+  "answer": "shoulder",
+  "also": [],
+  "vi": "vai",
+  "count": "c"
+ },
+ {
+  "key": "knee",
+  "answer": "knee",
+  "also": [],
+  "vi": "đầu gối",
+  "count": "c"
+ },
+ {
+  "key": "neck",
+  "answer": "neck",
+  "also": [],
+  "vi": "cổ",
+  "count": "c"
+ },
+ {
+  "key": "back",
+  "answer": "back",
+  "also": [],
+  "vi": "lưng",
+  "count": "c"
+ },
+ {
+  "key": "belly",
+  "answer": "belly",
+  "also": [
+   "stomach",
+   "tummy"
+  ],
+  "vi": "bụng",
+  "count": "c"
+ },
+ {
+  "key": "lip",
+  "answer": "lip",
+  "also": [],
+  "vi": "môi",
+  "count": "c"
+ },
+ {
+  "key": "bone",
+  "answer": "bone",
+  "also": [],
+  "vi": "xương",
+  "count": "c"
+ },
+ {
+  "key": "blood",
+  "answer": "blood",
+  "also": [],
+  "vi": "máu",
+  "count": "u"
+ },
+ {
+  "key": "egg",
+  "answer": "egg",
+  "also": [],
+  "vi": "quả trứng",
+  "count": "c"
+ },
+ {
+  "key": "potato",
+  "answer": "potato",
+  "also": [],
+  "vi": "khoai tây",
+  "count": "c",
+  "note": "Số nhiều là <b>potatoes</b>."
+ },
+ {
+  "key": "tomato",
+  "answer": "tomato",
+  "also": [],
+  "vi": "cà chua",
+  "count": "c",
+  "note": "Số nhiều là <b>tomatoes</b>."
+ },
+ {
+  "key": "onion",
+  "answer": "onion",
+  "also": [],
+  "vi": "hành tây",
+  "count": "c"
+ },
+ {
+  "key": "garlic",
+  "answer": "garlic",
+  "also": [],
+  "vi": "tỏi",
+  "count": "u"
+ },
+ {
+  "key": "lemon",
+  "answer": "lemon",
+  "also": [],
+  "vi": "chanh vàng",
+  "count": "c",
+  "note": "Chanh vàng là <b>lemon</b>; chanh xanh hay dùng ở Việt Nam là <b>lime</b>."
+ },
+ {
+  "key": "orange",
+  "answer": "orange",
+  "also": [],
+  "vi": "quả cam",
+  "count": "c"
+ },
+ {
+  "key": "chicken",
+  "answer": "chicken",
+  "also": [],
+  "vi": "gà",
+  "count": "both",
+  "note": "Thịt gà không đếm được (<b>some chicken</b>); con gà thì đếm được."
+ },
+ {
+  "key": "ham",
+  "answer": "ham",
+  "also": [],
+  "vi": "giăm bông",
+  "count": "u"
+ },
+ {
+  "key": "butter",
+  "answer": "butter",
+  "also": [],
+  "vi": "bơ (làm từ sữa)",
+  "count": "u"
+ },
+ {
+  "key": "beer",
+  "answer": "beer",
+  "also": [],
+  "vi": "bia",
+  "count": "both"
+ },
+ {
+  "key": "tea",
+  "answer": "tea",
+  "also": [],
+  "vi": "trà",
+  "count": "both"
+ },
+ {
+  "key": "cake",
+  "answer": "cake",
+  "also": [],
+  "vi": "bánh ngọt",
+  "count": "both"
+ },
+ {
+  "key": "sandwich",
+  "answer": "sandwich",
+  "also": [],
+  "vi": "bánh mì kẹp",
+  "count": "c"
+ },
+ {
+  "key": "salad",
+  "answer": "salad",
+  "also": [],
+  "vi": "rau trộn",
+  "count": "both"
+ },
+ {
+  "key": "horse",
+  "answer": "horse",
+  "also": [],
+  "vi": "ngựa",
+  "count": "c"
+ },
+ {
+  "key": "bird",
+  "answer": "bird",
+  "also": [],
+  "vi": "chim",
+  "count": "c"
+ },
+ {
+  "key": "cow",
+  "answer": "cow",
+  "also": [],
+  "vi": "con bò",
+  "count": "c"
+ },
+ {
+  "key": "pig",
+  "answer": "pig",
+  "also": [],
+  "vi": "lợn",
+  "count": "c",
+  "note": "Thịt lợn là <b>pork</b>."
+ },
+ {
+  "key": "sheep",
+  "answer": "sheep",
+  "also": [],
+  "vi": "cừu",
+  "count": "c",
+  "plural": "sheep",
+  "note": "Số nhiều vẫn là <b>sheep</b>."
+ },
+ {
+  "key": "rabbit",
+  "answer": "rabbit",
+  "also": [],
+  "vi": "thỏ",
+  "count": "c"
+ },
+ {
+  "key": "mouse",
+  "answer": "mouse",
+  "also": [],
+  "vi": "chuột",
+  "count": "c",
+  "plural": "mice",
+  "note": "Số nhiều là <b>mice</b>."
+ },
+ {
+  "key": "lion",
+  "answer": "lion",
+  "also": [],
+  "vi": "sư tử",
+  "count": "c"
+ },
+ {
+  "key": "bear",
+  "answer": "bear",
+  "also": [],
+  "vi": "gấu",
+  "count": "c"
+ },
+ {
+  "key": "butterfly",
+  "answer": "butterfly",
+  "also": [],
+  "vi": "bươm bướm",
+  "count": "c"
+ },
+ {
+  "key": "bicycle",
+  "answer": "bicycle",
+  "also": [
+   "bike"
+  ],
+  "vi": "xe đạp",
+  "count": "c"
+ },
+ {
+  "key": "train",
+  "answer": "train",
+  "also": [],
+  "vi": "tàu hỏa",
+  "count": "c"
+ },
+ {
+  "key": "airplane",
+  "answer": "plane",
+  "also": [
+   "aeroplane"
+  ],
+  "vi": "máy bay",
+  "count": "c"
+ },
+ {
+  "key": "ship",
+  "answer": "ship",
+  "also": [],
+  "vi": "tàu thủy",
+  "count": "c"
+ },
+ {
+  "key": "skirt",
+  "answer": "skirt",
+  "also": [],
+  "vi": "chân váy",
+  "count": "c"
+ },
+ {
+  "key": "sweater",
+  "answer": "jumper",
+  "also": [
+   "sweater",
+   "pullover"
+  ],
+  "vi": "áo len",
+  "count": "c"
+ },
+ {
+  "key": "coat",
+  "answer": "coat",
+  "also": [],
+  "vi": "áo khoác dài",
+  "count": "c"
+ },
+ {
+  "key": "watch",
+  "answer": "watch",
+  "also": [],
+  "vi": "đồng hồ đeo tay",
+  "count": "c"
+ },
+ {
+  "key": "belt",
+  "answer": "belt",
+  "also": [],
+  "vi": "thắt lưng",
+  "count": "c"
+ },
+ {
+  "key": "wallet",
+  "answer": "wallet",
+  "also": [
+   "purse"
+  ],
+  "vi": "ví",
+  "count": "c"
+ },
+ {
+  "key": "towel",
+  "answer": "towel",
+  "also": [],
+  "vi": "khăn tắm",
+  "count": "c"
+ },
+ {
+  "key": "soap",
+  "answer": "soap",
+  "also": [],
+  "vi": "xà phòng",
+  "count": "u",
+  "note": "Không đếm được, nói <b>a bar of soap</b>."
+ },
+ {
+  "key": "pillow",
+  "answer": "pillow",
+  "also": [],
+  "vi": "gối",
+  "count": "c"
+ },
+ {
+  "key": "lamp",
+  "answer": "lamp",
+  "also": [],
+  "vi": "cái đèn",
+  "count": "c"
+ },
+ {
+  "key": "candle",
+  "answer": "candle",
+  "also": [],
+  "vi": "nến",
+  "count": "c"
+ },
+ {
+  "key": "bottle",
+  "answer": "bottle",
+  "also": [],
+  "vi": "chai",
+  "count": "c"
+ },
+ {
+  "key": "cup",
+  "answer": "cup",
+  "also": [],
+  "vi": "tách",
+  "count": "c",
+  "note": "<b>cup</b> có quai, dùng cho đồ uống nóng; cốc thủy tinh là <b>glass</b>."
+ },
+ {
+  "key": "oven",
+  "answer": "oven",
+  "also": [],
+  "vi": "lò nướng",
+  "count": "c"
+ },
+ {
+  "key": "joy",
+  "answer": "joy",
+  "also": [],
+  "vi": "niềm vui",
+  "count": "both"
+ },
+ {
+  "key": "sadness",
+  "answer": "sadness",
+  "also": [],
+  "vi": "nỗi buồn",
+  "count": "u"
+ },
+ {
+  "key": "anger",
+  "answer": "anger",
+  "also": [],
+  "vi": "sự tức giận",
+  "count": "u"
+ },
+ {
+  "key": "surprise",
+  "answer": "surprise",
+  "also": [],
+  "vi": "sự ngạc nhiên",
+  "count": "both"
+ },
+ {
+  "key": "patience",
+  "answer": "patience",
+  "also": [],
+  "vi": "sự kiên nhẫn",
+  "count": "u"
+ },
+ {
+  "key": "courage",
+  "answer": "courage",
+  "also": [],
+  "vi": "lòng dũng cảm",
+  "count": "u"
+ },
+ {
+  "key": "pleasure",
+  "answer": "pleasure",
+  "also": [],
+  "vi": "sự thích thú",
+  "count": "both"
+ },
+ {
+  "key": "health",
+  "answer": "health",
+  "also": [],
+  "vi": "sức khỏe",
+  "count": "u",
+  "note": "Không đếm được, không nói <b>a good health</b>."
+ },
+ {
+  "key": "illness",
+  "answer": "illness",
+  "also": [
+   "disease",
+   "sickness"
+  ],
+  "vi": "bệnh tật",
+  "count": "both"
+ },
+ {
+  "key": "sleep",
+  "answer": "sleep",
+  "also": [],
+  "vi": "giấc ngủ",
+  "count": "u"
+ },
+ {
+  "key": "thought",
+  "answer": "thought",
+  "also": [],
+  "vi": "suy nghĩ",
+  "count": "c"
+ },
+ {
+  "key": "idea",
+  "answer": "idea",
+  "also": [],
+  "vi": "ý tưởng",
+  "count": "c"
+ },
+ {
+  "key": "decision",
+  "answer": "decision",
+  "also": [],
+  "vi": "quyết định",
+  "count": "c"
+ },
+ {
+  "key": "choice",
+  "answer": "choice",
+  "also": [],
+  "vi": "sự lựa chọn",
+  "count": "c"
+ },
+ {
+  "key": "danger",
+  "answer": "danger",
+  "also": [],
+  "vi": "sự nguy hiểm",
+  "count": "both"
+ },
+ {
+  "key": "woods",
+  "answer": "woods",
+  "also": [
+   "wood"
+  ],
+  "vi": "khu rừng nhỏ",
+  "count": "c",
+  "note": "Khu rừng nhỏ thường nói <b>the woods</b>; <b>wood</b> còn có nghĩa là gỗ."
+ },
+ {
+  "key": "hill",
+  "answer": "hill",
+  "also": [],
+  "vi": "đồi",
+  "count": "c"
+ },
+ {
+  "key": "valley",
+  "answer": "valley",
+  "also": [],
+  "vi": "thung lũng",
+  "count": "c"
+ },
+ {
+  "key": "planet",
+  "answer": "planet",
+  "also": [],
+  "vi": "hành tinh",
+  "count": "c"
+ },
+ {
+  "key": "ocean",
+  "answer": "ocean",
+  "also": [],
+  "vi": "đại dương",
+  "count": "c"
+ },
+ {
+  "key": "class",
+  "answer": "class",
+  "also": [],
+  "vi": "lớp học",
+  "count": "c"
+ },
+ {
+  "key": "exam",
+  "answer": "exam",
+  "also": [
+   "examination"
+  ],
+  "vi": "kỳ thi",
+  "count": "c",
+  "note": "Đi thi là <b>take an exam</b>; thi đỗ là <b>pass an exam</b>."
+ },
+ {
+  "key": "grade",
+  "answer": "mark",
+  "also": [
+   "grade"
+  ],
+  "vi": "điểm số",
+  "count": "c"
+ },
+ {
+  "key": "homework",
+  "answer": "homework",
+  "also": [],
+  "vi": "bài tập về nhà",
+  "count": "u",
+  "note": "Không đếm được, không nói <b>homeworks</b>."
+ },
+ {
+  "key": "course",
+  "answer": "course",
+  "also": [],
+  "vi": "khóa học",
+  "count": "c"
+ },
+ {
+  "key": "study",
+  "answer": "study",
+  "also": [],
+  "vi": "việc học",
+  "count": "both"
+ },
+ {
+  "key": "company",
+  "answer": "company",
+  "also": [
+   "firm"
+  ],
+  "vi": "công ty",
+  "count": "c"
+ },
+ {
+  "key": "factory",
+  "answer": "factory",
+  "also": [],
+  "vi": "nhà máy",
+  "count": "c"
+ },
+ {
+  "key": "fashion",
+  "answer": "fashion",
+  "also": [],
+  "vi": "thời trang",
+  "count": "u"
+ },
+ {
+  "key": "sport",
+  "answer": "sport",
+  "also": [],
+  "vi": "thể thao",
+  "count": "both"
+ },
+ {
+  "key": "century",
+  "answer": "century",
+  "also": [],
+  "vi": "thế kỷ",
+  "count": "c"
+ },
+ {
+  "key": "future",
+  "answer": "future",
+  "also": [],
+  "vi": "tương lai",
+  "count": "c"
+ },
+ {
+  "key": "past",
+  "answer": "past",
+  "also": [],
+  "vi": "quá khứ",
+  "count": "c"
+ },
+ {
+  "key": "present",
+  "answer": "present",
+  "also": [],
+  "vi": "hiện tại",
+  "count": "c"
+ },
+ {
+  "key": "hunger",
+  "answer": "hunger",
+  "also": [],
+  "vi": "cơn đói",
+  "count": "u"
+ },
+ {
+  "key": "thirst",
+  "answer": "thirst",
+  "also": [],
+  "vi": "cơn khát",
+  "count": "u"
+ },
+ {
+  "key": "need",
+  "answer": "need",
+  "also": [],
+  "vi": "nhu cầu",
+  "count": "c"
+ },
+ {
+  "key": "desire",
+  "answer": "desire",
+  "also": [],
+  "vi": "khát khao",
+  "count": "c"
+ },
+ {
+  "key": "right",
+  "answer": "right",
+  "also": [],
+  "vi": "quyền",
+  "count": "c"
+ },
+ {
+  "key": "afternoon",
+  "answer": "afternoon",
+  "also": [],
+  "vi": "buổi chiều",
+  "count": "c"
+ },
+ {
+  "key": "midnight",
+  "answer": "midnight",
+  "also": [],
+  "vi": "nửa đêm",
+  "count": "u"
+ },
+ {
+  "key": "noon",
+  "answer": "midday",
+  "also": [
+   "noon"
+  ],
+  "vi": "giữa trưa (12 giờ)",
+  "count": "u"
+ },
+ {
+  "key": "date",
+  "answer": "date",
+  "also": [],
+  "vi": "ngày tháng",
+  "count": "c"
+ },
+ {
+  "key": "instant",
+  "answer": "instant",
+  "also": [
+   "moment"
+  ],
+  "vi": "chốc lát",
+  "count": "c"
+ },
+ {
+  "key": "era",
+  "answer": "era",
+  "also": [],
+  "vi": "thời đại",
+  "count": "c"
+ },
+ {
+  "key": "pilot",
+  "answer": "pilot",
+  "also": [],
+  "vi": "phi công",
+  "count": "c"
+ },
+ {
+  "key": "poet",
+  "answer": "poet",
+  "also": [],
+  "vi": "nhà thơ",
+  "count": "c"
+ },
+ {
+  "key": "artist",
+  "answer": "artist",
+  "also": [],
+  "vi": "nghệ sĩ",
+  "count": "c"
+ },
+ {
+  "key": "lawyer",
+  "answer": "lawyer",
+  "also": [
+   "solicitor",
+   "barrister"
+  ],
+  "vi": "luật sư",
+  "count": "c",
+  "note": "Ở Anh, luật sư tư vấn là <b>solicitor</b>, luật sư ra tòa là <b>barrister</b>."
+ },
+ {
+  "key": "police officer",
+  "answer": "police officer",
+  "also": [
+   "policeman",
+   "policewoman"
+  ],
+  "vi": "viên cảnh sát",
+  "count": "c",
+  "note": "Lực lượng cảnh sát là <b>the police</b>, luôn đi với động từ số nhiều."
+ },
+ {
+  "key": "cook",
+  "answer": "cook",
+  "also": [
+   "chef"
+  ],
+  "vi": "đầu bếp",
+  "count": "c",
+  "note": "Người nấu là <b>cook</b>; <b>cooker</b> là cái bếp nấu."
+ },
+ {
+  "key": "waiter",
+  "answer": "waiter",
+  "also": [
+   "waitress"
+  ],
+  "vi": "người phục vụ bàn",
+  "count": "c"
+ },
+ {
+  "key": "farmer",
+  "answer": "farmer",
+  "also": [],
+  "vi": "nông dân",
+  "count": "c"
+ },
+ {
+  "key": "nephew",
+  "answer": "nephew",
+  "also": [],
+  "vi": "cháu trai (con anh chị em)",
+  "count": "c"
+ },
+ {
+  "key": "cousin",
+  "answer": "cousin",
+  "also": [],
+  "vi": "anh chị em họ",
+  "count": "c"
+ },
+ {
+  "key": "fingernail",
+  "answer": "fingernail",
+  "also": [
+   "nail"
+  ],
+  "vi": "móng tay",
+  "count": "c"
+ },
+ {
+  "key": "stomach",
+  "answer": "stomach",
+  "also": [],
+  "vi": "dạ dày",
+  "count": "c"
+ },
+ {
+  "key": "cheek",
+  "answer": "cheek",
+  "also": [],
+  "vi": "má (trên mặt)",
+  "count": "c"
+ },
+ {
+  "key": "wrist",
+  "answer": "wrist",
+  "also": [],
+  "vi": "cổ tay",
+  "count": "c"
+ },
+ {
+  "key": "ankle",
+  "answer": "ankle",
+  "also": [],
+  "vi": "mắt cá chân",
+  "count": "c"
+ },
+ {
+  "key": "chest",
+  "answer": "chest",
+  "also": [],
+  "vi": "ngực",
+  "count": "c"
+ },
+ {
+  "key": "muscle",
+  "answer": "muscle",
+  "also": [],
+  "vi": "cơ bắp",
+  "count": "c",
+  "note": "Chữ c câm, đọc là /ˈmʌsl/."
+ },
+ {
+  "key": "brain",
+  "answer": "brain",
+  "also": [],
+  "vi": "não",
+  "count": "c"
+ },
+ {
+  "key": "bar",
+  "answer": "bar",
+  "also": [],
+  "vi": "quán bar",
+  "count": "c",
+  "note": "Quán rượu kiểu Anh truyền thống gọi là <b>pub</b>."
+ },
+ {
+  "key": "post office",
+  "answer": "post office",
+  "also": [],
+  "vi": "bưu điện",
+  "count": "c"
+ },
+ {
+  "key": "pharmacy",
+  "answer": "pharmacy",
+  "also": [
+   "chemist's",
+   "chemist"
+  ],
+  "vi": "hiệu thuốc",
+  "count": "c",
+  "note": "Người Anh hay nói <b>the chemist's</b>."
+ },
+ {
+  "key": "library",
+  "answer": "library",
+  "also": [],
+  "vi": "thư viện",
+  "count": "c"
+ },
+ {
+  "key": "museum",
+  "answer": "museum",
+  "also": [],
+  "vi": "bảo tàng",
+  "count": "c"
+ },
+ {
+  "key": "swimming pool",
+  "answer": "swimming pool",
+  "also": [
+   "pool"
+  ],
+  "vi": "bể bơi",
+  "count": "c"
+ },
+ {
+  "key": "neighbourhood",
+  "answer": "neighbourhood",
+  "also": [],
+  "vi": "khu phố",
+  "count": "c"
+ },
+ {
+  "key": "city centre",
+  "answer": "city centre",
+  "also": [
+   "town centre"
+  ],
+  "vi": "trung tâm thành phố",
+  "count": "c"
+ },
+ {
+  "key": "palace",
+  "answer": "palace",
+  "also": [],
+  "vi": "cung điện",
+  "count": "c"
+ },
+ {
+  "key": "village",
+  "answer": "village",
+  "also": [],
+  "vi": "làng",
+  "count": "c"
+ },
+ {
+  "key": "plant",
+  "answer": "plant",
+  "also": [],
+  "vi": "thực vật",
+  "count": "c"
+ },
+ {
+  "key": "grass",
+  "answer": "grass",
+  "also": [],
+  "vi": "cỏ",
+  "count": "u"
+ },
+ {
+  "key": "leaf",
+  "answer": "leaf",
+  "also": [],
+  "vi": "lá cây",
+  "count": "c",
+  "plural": "leaves",
+  "note": "Số nhiều là <b>leaves</b>."
+ },
+ {
+  "key": "branch",
+  "answer": "branch",
+  "also": [],
+  "vi": "cành cây",
+  "count": "c"
+ },
+ {
+  "key": "stone",
+  "answer": "stone",
+  "also": [],
+  "vi": "hòn đá",
+  "count": "both"
+ },
+ {
+  "key": "sand",
+  "answer": "sand",
+  "also": [],
+  "vi": "cát",
+  "count": "u"
+ },
+ {
+  "key": "storm",
+  "answer": "storm",
+  "also": [],
+  "vi": "cơn bão",
+  "count": "c"
+ },
+ {
+  "key": "shadow",
+  "answer": "shadow",
+  "also": [],
+  "vi": "cái bóng",
+  "count": "c"
+ },
+ {
+  "key": "dessert",
+  "answer": "dessert",
+  "also": [
+   "pudding"
+  ],
+  "vi": "món tráng miệng",
+  "count": "both",
+  "note": "Đừng nhầm với <b>desert</b> (sa mạc), chỉ có một chữ s."
+ },
+ {
+  "key": "biscuit",
+  "answer": "biscuit",
+  "also": [],
+  "vi": "bánh quy",
+  "count": "c"
+ },
+ {
+  "key": "chocolate",
+  "answer": "chocolate",
+  "also": [],
+  "vi": "sô cô la",
+  "count": "both"
+ },
+ {
+  "key": "honey",
+  "answer": "honey",
+  "also": [],
+  "vi": "mật ong",
+  "count": "u"
+ },
+ {
+  "key": "grape",
+  "answer": "grape",
+  "also": [],
+  "vi": "quả nho",
+  "count": "c"
+ },
+ {
+  "key": "dinner",
+  "answer": "dinner",
+  "also": [
+   "supper"
+  ],
+  "vi": "bữa tối",
+  "count": "both"
+ },
+ {
+  "key": "lunch",
+  "answer": "lunch",
+  "also": [],
+  "vi": "bữa trưa",
+  "count": "both"
+ },
+ {
+  "key": "breakfast",
+  "answer": "breakfast",
+  "also": [],
+  "vi": "bữa sáng",
+  "count": "both"
+ },
+ {
+  "key": "spoon",
+  "answer": "spoon",
+  "also": [],
+  "vi": "thìa",
+  "count": "c"
+ },
+ {
+  "key": "fork",
+  "answer": "fork",
+  "also": [],
+  "vi": "dĩa (nĩa)",
+  "count": "c"
+ },
+ {
+  "key": "hen",
+  "answer": "hen",
+  "also": [],
+  "vi": "gà mái",
+  "count": "c"
+ },
+ {
+  "key": "donkey",
+  "answer": "donkey",
+  "also": [],
+  "vi": "con lừa",
+  "count": "c"
+ },
+ {
+  "key": "bee",
+  "answer": "bee",
+  "also": [],
+  "vi": "ong",
+  "count": "c"
+ },
+ {
+  "key": "fly",
+  "answer": "fly",
+  "also": [],
+  "vi": "ruồi",
+  "count": "c"
+ },
+ {
+  "key": "spider",
+  "answer": "spider",
+  "also": [],
+  "vi": "nhện",
+  "count": "c"
+ },
+ {
+  "key": "snake",
+  "answer": "snake",
+  "also": [],
+  "vi": "rắn",
+  "count": "c"
+ },
+ {
+  "key": "elephant",
+  "answer": "elephant",
+  "also": [],
+  "vi": "voi",
+  "count": "c"
+ },
+ {
+  "key": "dolphin",
+  "answer": "dolphin",
+  "also": [],
+  "vi": "cá heo",
+  "count": "c"
+ },
+ {
+  "key": "shark",
+  "answer": "shark",
+  "also": [],
+  "vi": "cá mập",
+  "count": "c"
+ },
+ {
+  "key": "monkey",
+  "answer": "monkey",
+  "also": [],
+  "vi": "khỉ",
+  "count": "c"
+ },
+ {
+  "key": "wolf",
+  "answer": "wolf",
+  "also": [],
+  "vi": "chó sói",
+  "count": "c",
+  "plural": "wolves",
+  "note": "Số nhiều là <b>wolves</b>."
+ },
+ {
+  "key": "fox",
+  "answer": "fox",
+  "also": [],
+  "vi": "cáo",
+  "count": "c"
+ },
+ {
+  "key": "bus",
+  "answer": "bus",
+  "also": [],
+  "vi": "xe buýt",
+  "count": "c"
+ },
+ {
+  "key": "taxi",
+  "answer": "taxi",
+  "also": [
+   "cab"
+  ],
+  "vi": "xe taxi",
+  "count": "c"
+ },
+ {
+  "key": "truck",
+  "answer": "lorry",
+  "also": [
+   "truck"
+  ],
+  "vi": "xe tải",
+  "count": "c"
+ },
+ {
+  "key": "boat",
+  "answer": "boat",
+  "also": [],
+  "vi": "thuyền",
+  "count": "c"
+ },
+ {
+  "key": "flight",
+  "answer": "flight",
+  "also": [],
+  "vi": "chuyến bay",
+  "count": "c"
+ },
+ {
+  "key": "ticket",
+  "answer": "ticket",
+  "also": [],
+  "vi": "vé",
+  "count": "c"
+ },
+ {
+  "key": "suitcase",
+  "answer": "suitcase",
+  "also": [],
+  "vi": "va li",
+  "count": "c"
+ },
+ {
+  "key": "backpack",
+  "answer": "backpack",
+  "also": [
+   "rucksack"
+  ],
+  "vi": "ba lô",
+  "count": "c"
+ },
+ {
+  "key": "hat",
+  "answer": "hat",
+  "also": [],
+  "vi": "mũ",
+  "count": "c"
+ },
+ {
+  "key": "t-shirt",
+  "answer": "T-shirt",
+  "also": [],
+  "vi": "áo phông",
+  "count": "c"
+ },
+ {
+  "key": "sock",
+  "answer": "sock",
+  "also": [],
+  "vi": "tất (vớ)",
+  "count": "c"
+ },
+ {
+  "key": "glove",
+  "answer": "glove",
+  "also": [],
+  "vi": "găng tay",
+  "count": "c"
+ },
+ {
+  "key": "scarf",
+  "answer": "scarf",
+  "also": [],
+  "vi": "khăn quàng cổ",
+  "count": "c",
+  "plural": "scarves",
+  "note": "Số nhiều là <b>scarves</b>."
+ },
+ {
+  "key": "umbrella",
+  "answer": "umbrella",
+  "also": [],
+  "vi": "ô (dù)",
+  "count": "c"
+ },
+ {
+  "key": "tie",
+  "answer": "tie",
+  "also": [],
+  "vi": "cà vạt",
+  "count": "c"
+ },
+ {
+  "key": "ring",
+  "answer": "ring",
+  "also": [],
+  "vi": "nhẫn",
+  "count": "c"
+ },
+ {
+  "key": "necklace",
+  "answer": "necklace",
+  "also": [],
+  "vi": "dây chuyền",
+  "count": "c"
+ },
+ {
+  "key": "notebook",
+  "answer": "notebook",
+  "also": [
+   "exercise book"
+  ],
+  "vi": "quyển vở",
+  "count": "c"
+ },
+ {
+  "key": "pencil",
+  "answer": "pencil",
+  "also": [],
+  "vi": "bút chì",
+  "count": "c"
+ },
+ {
+  "key": "computer",
+  "answer": "computer",
+  "also": [],
+  "vi": "máy tính",
+  "count": "c"
+ },
+ {
+  "key": "picture",
+  "answer": "picture",
+  "also": [
+   "painting"
+  ],
+  "vi": "bức tranh",
+  "count": "c"
+ },
+ {
+  "key": "wall",
+  "answer": "wall",
+  "also": [],
+  "vi": "bức tường",
+  "count": "c"
+ },
+ {
+  "key": "wardrobe",
+  "answer": "wardrobe",
+  "also": [],
+  "vi": "tủ quần áo",
+  "count": "c"
+ },
+ {
+  "key": "sofa",
+  "answer": "sofa",
+  "also": [
+   "settee"
+  ],
+  "vi": "ghế sô pha",
+  "count": "c"
+ },
+ {
+  "key": "ball",
+  "answer": "ball",
+  "also": [],
+  "vi": "quả bóng",
+  "count": "c"
+ },
+ {
+  "key": "toy",
+  "answer": "toy",
+  "also": [],
+  "vi": "đồ chơi",
+  "count": "c"
+ },
+ {
+  "key": "guitar",
+  "answer": "guitar",
+  "also": [],
+  "vi": "đàn ghi ta",
+  "count": "c"
+ },
+ {
+  "key": "boredom",
+  "answer": "boredom",
+  "also": [],
+  "vi": "sự buồn chán",
+  "count": "u"
+ },
+ {
+  "key": "shame",
+  "answer": "shame",
+  "also": [],
+  "vi": "sự xấu hổ",
+  "count": "u",
+  "note": "<b>What a shame!</b> nghĩa là tiếc quá."
+ },
+ {
+  "key": "pride",
+  "answer": "pride",
+  "also": [],
+  "vi": "niềm tự hào",
+  "count": "u"
+ },
+ {
+  "key": "curiosity",
+  "answer": "curiosity",
+  "also": [],
+  "vi": "sự tò mò",
+  "count": "u"
+ },
+ {
+  "key": "passion",
+  "answer": "passion",
+  "also": [],
+  "vi": "niềm đam mê",
+  "count": "both"
+ },
+ {
+  "key": "respect",
+  "answer": "respect",
+  "also": [],
+  "vi": "sự tôn trọng",
+  "count": "u"
+ },
+ {
+  "key": "doubt",
+  "answer": "doubt",
+  "also": [],
+  "vi": "sự nghi ngờ",
+  "count": "both",
+  "note": "Chữ b câm, đọc là /daʊt/."
+ },
+ {
+  "key": "tiredness",
+  "answer": "tiredness",
+  "also": [],
+  "vi": "sự mệt mỏi",
+  "count": "u"
+ },
+ {
+  "key": "noise",
+  "answer": "noise",
+  "also": [],
+  "vi": "tiếng ồn",
+  "count": "both"
+ },
+ {
+  "key": "kitchen",
+  "answer": "kitchen",
+  "also": [],
+  "vi": "nhà bếp",
+  "count": "c",
+  "note": "Đừng nhầm với <b>chicken</b> (gà)."
+ },
+ {
+  "key": "bathroom",
+  "answer": "bathroom",
+  "also": [],
+  "vi": "phòng tắm",
+  "count": "c",
+  "note": "Nhà vệ sinh công cộng ở Anh gọi là <b>toilet</b> hoặc <b>loo</b>."
+ },
+ {
+  "key": "bedroom",
+  "answer": "bedroom",
+  "also": [],
+  "vi": "phòng ngủ",
+  "count": "c"
+ },
+ {
+  "key": "living room",
+  "answer": "living room",
+  "also": [
+   "sitting room",
+   "lounge"
+  ],
+  "vi": "phòng khách",
+  "count": "c"
+ },
+ {
+  "key": "corridor",
+  "answer": "corridor",
+  "also": [
+   "hallway"
+  ],
+  "vi": "hành lang",
+  "count": "c"
+ },
+ {
+  "key": "balcony",
+  "answer": "balcony",
+  "also": [],
+  "vi": "ban công",
+  "count": "c"
+ },
+ {
+  "key": "stairs",
+  "answer": "stairs",
+  "also": [
+   "staircase"
+  ],
+  "vi": "cầu thang",
+  "count": "c",
+  "note": "Thường dùng số nhiều, <b>the stairs</b>."
+ },
+ {
+  "key": "garage",
+  "answer": "garage",
+  "also": [],
+  "vi": "nhà để xe",
+  "count": "c"
+ },
+ {
+  "key": "cellar",
+  "answer": "cellar",
+  "also": [
+   "basement"
+  ],
+  "vi": "hầm chứa đồ",
+  "count": "c"
+ },
+ {
+  "key": "fridge",
+  "answer": "fridge",
+  "also": [
+   "refrigerator"
+  ],
+  "vi": "tủ lạnh",
+  "count": "c"
+ },
+ {
+  "key": "shower",
+  "answer": "shower",
+  "also": [],
+  "vi": "vòi hoa sen",
+  "count": "c"
+ },
+ {
+  "key": "bathtub",
+  "answer": "bath",
+  "also": [
+   "bathtub"
+  ],
+  "vi": "bồn tắm",
+  "count": "c"
+ },
+ {
+  "key": "roof",
+  "answer": "roof",
+  "also": [],
+  "vi": "mái nhà",
+  "count": "c"
+ },
+ {
+  "key": "floor",
+  "answer": "floor",
+  "also": [],
+  "vi": "sàn nhà",
+  "count": "c",
+  "note": "<b>floor</b> còn là tầng nhà; tầng trệt ở Anh là <b>ground floor</b>, tầng hai là <b>first floor</b>."
+ },
+ {
+  "key": "ceiling",
+  "answer": "ceiling",
+  "also": [],
+  "vi": "trần nhà",
+  "count": "c"
+ },
+ {
+  "key": "pot",
+  "answer": "pot",
+  "also": [
+   "saucepan"
+  ],
+  "vi": "nồi",
+  "count": "c"
+ },
+ {
+  "key": "frying pan",
+  "answer": "frying pan",
+  "also": [
+   "pan"
+  ],
+  "vi": "chảo",
+  "count": "c"
+ },
+ {
+  "key": "desk",
+  "answer": "desk",
+  "also": [],
+  "vi": "bàn làm việc",
+  "count": "c"
+ },
+ {
+  "key": "blanket",
+  "answer": "blanket",
+  "also": [],
+  "vi": "chăn",
+  "count": "c"
+ },
+ {
+  "key": "mattress",
+  "answer": "mattress",
+  "also": [],
+  "vi": "đệm (giường)",
+  "count": "c"
+ },
+ {
+  "key": "meeting",
+  "answer": "meeting",
+  "also": [],
+  "vi": "cuộc họp",
+  "count": "c"
+ },
+ {
+  "key": "project",
+  "answer": "project",
+  "also": [],
+  "vi": "dự án",
+  "count": "c"
+ },
+ {
+  "key": "contract",
+  "answer": "contract",
+  "also": [],
+  "vi": "hợp đồng",
+  "count": "c"
+ },
+ {
+  "key": "salary",
+  "answer": "salary",
+  "also": [
+   "wage"
+  ],
+  "vi": "lương",
+  "count": "c"
+ },
+ {
+  "key": "deadline",
+  "answer": "deadline",
+  "also": [],
+  "vi": "hạn chót",
+  "count": "c"
+ },
+ {
+  "key": "break",
+  "answer": "break",
+  "also": [],
+  "vi": "giờ giải lao",
+  "count": "c"
+ },
+ {
+  "key": "job interview",
+  "answer": "job interview",
+  "also": [
+   "interview"
+  ],
+  "vi": "phỏng vấn xin việc",
+  "count": "c"
+ },
+ {
+  "key": "boss",
+  "answer": "boss",
+  "also": [],
+  "vi": "sếp",
+  "count": "c"
+ },
+ {
+  "key": "colleague",
+  "answer": "colleague",
+  "also": [],
+  "vi": "đồng nghiệp",
+  "count": "c"
+ },
+ {
+  "key": "goal",
+  "answer": "goal",
+  "also": [
+   "aim",
+   "target",
+   "objective"
+  ],
+  "vi": "mục tiêu",
+  "count": "c",
+  "note": "Trong bóng đá, <b>goal</b> là bàn thắng."
+ },
+ {
+  "key": "presentation",
+  "answer": "presentation",
+  "also": [],
+  "vi": "bài thuyết trình",
+  "count": "c"
+ },
+ {
+  "key": "document",
+  "answer": "document",
+  "also": [],
+  "vi": "tài liệu",
+  "count": "c"
+ },
+ {
+  "key": "message",
+  "answer": "message",
+  "also": [
+   "text"
+  ],
+  "vi": "tin nhắn",
+  "count": "c"
+ },
+ {
+  "key": "signature",
+  "answer": "signature",
+  "also": [],
+  "vi": "chữ ký",
+  "count": "c"
+ },
+ {
+  "key": "budget",
+  "answer": "budget",
+  "also": [],
+  "vi": "ngân sách",
+  "count": "c"
+ },
+ {
+  "key": "money",
+  "answer": "money",
+  "also": [],
+  "vi": "tiền",
+  "count": "u",
+  "note": "Không đếm được, nói <b>much money</b>, không nói <b>many money</b>."
+ },
+ {
+  "key": "payment",
+  "answer": "payment",
+  "also": [],
+  "vi": "khoản thanh toán",
+  "count": "c"
+ },
+ {
+  "key": "discount",
+  "answer": "discount",
+  "also": [],
+  "vi": "giảm giá",
+  "count": "c"
+ },
+ {
+  "key": "change",
+  "answer": "change",
+  "also": [],
+  "vi": "tiền thừa",
+  "count": "u",
+  "note": "Nghĩa tiền thừa, tiền lẻ thì không đếm được."
+ },
+ {
+  "key": "till receipt",
+  "answer": "receipt",
+  "also": [
+   "till receipt"
+  ],
+  "vi": "hóa đơn bán lẻ",
+  "count": "c",
+  "note": "Chữ p câm, đọc là /rɪˈsiːt/."
+ },
+ {
+  "key": "coin",
+  "answer": "coin",
+  "also": [],
+  "vi": "đồng xu",
+  "count": "c"
+ },
+ {
+  "key": "invoice",
+  "answer": "invoice",
+  "also": [],
+  "vi": "hóa đơn (thương mại)",
+  "count": "c"
+ },
+ {
+  "key": "shopping",
+  "answer": "shopping",
+  "also": [],
+  "vi": "mua sắm",
+  "count": "u"
+ },
+ {
+  "key": "offer",
+  "answer": "offer",
+  "also": [],
+  "vi": "ưu đãi",
+  "count": "c"
+ },
+ {
+  "key": "list",
+  "answer": "list",
+  "also": [],
+  "vi": "danh sách",
+  "count": "c"
+ },
+ {
+  "key": "shopping cart",
+  "answer": "trolley",
+  "also": [
+   "shopping trolley"
+  ],
+  "vi": "xe đẩy (siêu thị)",
+  "count": "c"
+ },
+ {
+  "key": "box",
+  "answer": "box",
+  "also": [],
+  "vi": "hộp",
+  "count": "c"
+ },
+ {
+  "key": "purchase",
+  "answer": "purchase",
+  "also": [],
+  "vi": "món đồ đã mua",
+  "count": "c"
+ },
+ {
+  "key": "product",
+  "answer": "product",
+  "also": [],
+  "vi": "sản phẩm",
+  "count": "c"
+ },
+ {
+  "key": "till",
+  "answer": "till",
+  "also": [
+   "checkout"
+  ],
+  "vi": "quầy thu ngân",
+  "count": "c"
+ },
+ {
+  "key": "queue",
+  "answer": "queue",
+  "also": [],
+  "vi": "hàng (người xếp hàng)",
+  "count": "c",
+  "note": "Đọc giống chữ Q, /kjuː/."
+ },
+ {
+  "key": "supermarket",
+  "answer": "supermarket",
+  "also": [],
+  "vi": "siêu thị",
+  "count": "c"
+ },
+ {
+  "key": "kilo",
+  "answer": "kilo",
+  "also": [
+   "kilogram",
+   "kilogramme"
+  ],
+  "vi": "ki-lô-gam",
+  "count": "c"
+ },
+ {
+  "key": "clothing size",
+  "answer": "size",
+  "also": [],
+  "vi": "cỡ (quần áo)",
+  "count": "c"
+ },
+ {
+  "key": "ear",
+  "answer": "ear",
+  "also": [],
+  "vi": "tai",
+  "count": "c"
+ },
+ {
+  "key": "forehead",
+  "answer": "forehead",
+  "also": [],
+  "vi": "trán",
+  "count": "c"
+ },
+ {
+  "key": "chin",
+  "answer": "chin",
+  "also": [],
+  "vi": "cằm",
+  "count": "c"
+ },
+ {
+  "key": "eyebrow",
+  "answer": "eyebrow",
+  "also": [],
+  "vi": "lông mày",
+  "count": "c"
+ },
+ {
+  "key": "beard",
+  "answer": "beard",
+  "also": [],
+  "vi": "râu (ở cằm)",
+  "count": "c"
+ },
+ {
+  "key": "elbow",
+  "answer": "elbow",
+  "also": [],
+  "vi": "khuỷu tay",
+  "count": "c"
+ },
+ {
+  "key": "fist",
+  "answer": "fist",
+  "also": [],
+  "vi": "nắm đấm",
+  "count": "c"
+ },
+ {
+  "key": "thigh",
+  "answer": "thigh",
+  "also": [],
+  "vi": "đùi",
+  "count": "c"
+ },
+ {
+  "key": "heel",
+  "answer": "heel",
+  "also": [],
+  "vi": "gót chân",
+  "count": "c"
+ },
+ {
+  "key": "lung",
+  "answer": "lung",
+  "also": [],
+  "vi": "phổi",
+  "count": "c"
+ },
+ {
+  "key": "liver",
+  "answer": "liver",
+  "also": [],
+  "vi": "gan",
+  "count": "both"
+ },
+ {
+  "key": "tear",
+  "answer": "tear",
+  "also": [],
+  "vi": "nước mắt",
+  "count": "c",
+  "note": "Nghĩa này đọc là /tɪə/, khác với động từ <b>tear</b> (xé)."
+ },
+ {
+  "key": "smile",
+  "answer": "smile",
+  "also": [],
+  "vi": "nụ cười",
+  "count": "c"
+ },
+ {
+  "key": "breath",
+  "answer": "breath",
+  "also": [],
+  "vi": "hơi thở",
+  "count": "both"
+ },
+ {
+  "key": "digit",
+  "answer": "digit",
+  "also": [],
+  "vi": "chữ số",
+  "count": "c"
+ },
+ {
+  "key": "artichoke",
+  "answer": "artichoke",
+  "also": [],
+  "vi": "atisô",
+  "count": "c"
+ },
+ {
+  "key": "customs",
+  "answer": "customs",
+  "also": [],
+  "vi": "hải quan",
+  "count": "u",
+  "note": "Hải quan luôn có <b>s</b>; <b>custom</b> là phong tục."
+ },
+ {
+  "key": "boot",
+  "answer": "boot",
+  "also": [],
+  "vi": "giày bốt",
+  "count": "c",
+  "note": "Ở Anh, <b>boot</b> còn là cốp xe ô tô."
+ },
+ {
+  "key": "pyjamas",
+  "answer": "pyjamas",
+  "also": [],
+  "vi": "bộ đồ ngủ",
+  "count": "c",
+  "note": "Luôn ở số nhiều; kiểu Anh viết là <b>pyjamas</b>."
+ },
+ {
+  "key": "swimsuit",
+  "answer": "swimsuit",
+  "also": [
+   "swimming costume"
+  ],
+  "vi": "đồ bơi",
+  "count": "c"
+ },
+ {
+  "key": "shoe heel",
+  "answer": "heel",
+  "also": [],
+  "vi": "gót giày",
+  "count": "c"
+ },
+ {
+  "key": "sleeve",
+  "answer": "sleeve",
+  "also": [],
+  "vi": "tay áo",
+  "count": "c"
+ },
+ {
+  "key": "pocket",
+  "answer": "pocket",
+  "also": [],
+  "vi": "túi (áo, quần)",
+  "count": "c"
+ },
+ {
+  "key": "button",
+  "answer": "button",
+  "also": [],
+  "vi": "cúc áo",
+  "count": "c"
+ },
+ {
+  "key": "zipper",
+  "answer": "zip",
+  "also": [],
+  "vi": "khóa kéo",
+  "count": "c"
+ },
+ {
+  "key": "earring",
+  "answer": "earring",
+  "also": [],
+  "vi": "khuyên tai",
+  "count": "c"
+ },
+ {
+  "key": "tuxedo",
+  "answer": "dinner jacket",
+  "also": [
+   "tuxedo"
+  ],
+  "vi": "bộ lễ phục dạ tiệc (nam)",
+  "count": "c"
+ },
+ {
+  "key": "shape",
+  "answer": "shape",
+  "also": [],
+  "vi": "hình dạng",
+  "count": "c"
+ },
+ {
+  "key": "circle",
+  "answer": "circle",
+  "also": [],
+  "vi": "hình tròn",
+  "count": "c"
+ },
+ {
+  "key": "square",
+  "answer": "square",
+  "also": [],
+  "vi": "hình vuông",
+  "count": "c"
+ },
+ {
+  "key": "triangle",
+  "answer": "triangle",
+  "also": [],
+  "vi": "hình tam giác",
+  "count": "c"
+ },
+ {
+  "key": "rectangle",
+  "answer": "rectangle",
+  "also": [],
+  "vi": "hình chữ nhật",
+  "count": "c"
+ },
+ {
+  "key": "oval",
+  "answer": "oval",
+  "also": [],
+  "vi": "hình bầu dục",
+  "count": "c"
+ },
+ {
+  "key": "sphere",
+  "answer": "sphere",
+  "also": [],
+  "vi": "hình cầu",
+  "count": "c"
+ },
+ {
+  "key": "cube",
+  "answer": "cube",
+  "also": [],
+  "vi": "hình lập phương",
+  "count": "c"
+ },
+ {
+  "key": "cone",
+  "answer": "cone",
+  "also": [],
+  "vi": "hình nón",
+  "count": "c"
+ },
+ {
+  "key": "rhombus",
+  "answer": "rhombus",
+  "also": [
+   "diamond"
+  ],
+  "vi": "hình thoi",
+  "count": "c"
+ },
+ {
+  "key": "pyramid",
+  "answer": "pyramid",
+  "also": [],
+  "vi": "hình chóp",
+  "count": "c"
+ },
+ {
+  "key": "angle",
+  "answer": "angle",
+  "also": [],
+  "vi": "góc (hình học)",
+  "count": "c"
+ },
+ {
+  "key": "side",
+  "answer": "side",
+  "also": [],
+  "vi": "cạnh (của hình)",
+  "count": "c"
+ },
+ {
+  "key": "colour",
+  "answer": "colour",
+  "also": [],
+  "vi": "màu sắc",
+  "count": "c"
+ },
+ {
+  "key": "red",
+  "answer": "red",
+  "also": [],
+  "vi": "màu đỏ",
+  "count": "both"
+ },
+ {
+  "key": "blue",
+  "answer": "blue",
+  "also": [],
+  "vi": "màu xanh dương",
+  "count": "both",
+  "note": "Chữ xanh trong tiếng Việt ứng với cả <b>blue</b> và <b>green</b>."
+ },
+ {
+  "key": "green",
+  "answer": "green",
+  "also": [],
+  "vi": "màu xanh lá cây",
+  "count": "both"
+ },
+ {
+  "key": "yellow",
+  "answer": "yellow",
+  "also": [],
+  "vi": "màu vàng",
+  "count": "both"
+ },
+ {
+  "key": "black",
+  "answer": "black",
+  "also": [],
+  "vi": "màu đen",
+  "count": "both"
+ },
+ {
+  "key": "white",
+  "answer": "white",
+  "also": [],
+  "vi": "màu trắng",
+  "count": "both"
+ },
+ {
+  "key": "grey",
+  "answer": "grey",
+  "also": [],
+  "vi": "màu xám",
+  "count": "both"
+ },
+ {
+  "key": "brown",
+  "answer": "brown",
+  "also": [],
+  "vi": "màu nâu",
+  "count": "both"
+ },
+ {
+  "key": "pink",
+  "answer": "pink",
+  "also": [],
+  "vi": "màu hồng",
+  "count": "both"
+ },
+ {
+  "key": "purple",
+  "answer": "purple",
+  "also": [],
+  "vi": "màu tím",
+  "count": "both"
+ },
+ {
+  "key": "light blue",
+  "answer": "light blue",
+  "also": [
+   "sky blue"
+  ],
+  "vi": "màu xanh da trời",
+  "count": "both"
+ },
+ {
+  "key": "track",
+  "answer": "platform",
+  "also": [],
+  "vi": "sân ga",
+  "count": "c"
+ },
+ {
+  "key": "carriage",
+  "answer": "carriage",
+  "also": [
+   "coach"
+  ],
+  "vi": "toa tàu",
+  "count": "c"
+ },
+ {
+  "key": "coach",
+  "answer": "coach",
+  "also": [],
+  "vi": "huấn luyện viên",
+  "count": "c",
+  "note": "Ở Anh, <b>coach</b> còn là xe khách đường dài."
+ },
+ {
+  "key": "locomotive",
+  "answer": "locomotive",
+  "also": [
+   "engine"
+  ],
+  "vi": "đầu máy (tàu hỏa)",
+  "count": "c"
+ },
+ {
+  "key": "rail",
+  "answer": "rail",
+  "also": [
+   "track"
+  ],
+  "vi": "đường ray",
+  "count": "c"
+ },
+ {
+  "key": "tunnel",
+  "answer": "tunnel",
+  "also": [],
+  "vi": "đường hầm",
+  "count": "c"
+ },
+ {
+  "key": "pavement",
+  "answer": "pavement",
+  "also": [],
+  "vi": "vỉa hè",
+  "count": "c",
+  "note": "Ở Anh, <b>pavement</b> là vỉa hè dành cho người đi bộ."
+ },
+ {
+  "key": "turnstile",
+  "answer": "turnstile",
+  "also": [],
+  "vi": "cửa quay (soát vé)",
+  "count": "c"
+ },
+ {
+  "key": "entrance",
+  "answer": "entrance",
+  "also": [
+   "way in"
+  ],
+  "vi": "lối vào",
+  "count": "c"
+ },
+ {
+  "key": "exit",
+  "answer": "exit",
+  "also": [
+   "way out"
+  ],
+  "vi": "lối ra",
+  "count": "c"
+ },
+ {
+  "key": "elevator",
+  "answer": "lift",
+  "also": [],
+  "vi": "thang máy",
+  "count": "c"
+ },
+ {
+  "key": "train window",
+  "answer": "window",
+  "also": [
+   "train window"
+  ],
+  "vi": "cửa sổ tàu",
+  "count": "c"
+ },
+ {
+  "key": "ticket office",
+  "answer": "ticket office",
+  "also": [],
+  "vi": "phòng bán vé",
+  "count": "c"
+ },
+ {
+  "key": "reservation",
+  "answer": "reservation",
+  "also": [
+   "booking"
+  ],
+  "vi": "sự đặt chỗ",
+  "count": "c"
+ },
+ {
+  "key": "season pass",
+  "answer": "season ticket",
+  "also": [],
+  "vi": "vé tháng",
+  "count": "c"
+ },
+ {
+  "key": "schedule",
+  "answer": "timetable",
+  "also": [
+   "schedule"
+  ],
+  "vi": "lịch trình (tàu, xe)",
+  "count": "c"
+ },
+ {
+  "key": "departure board",
+  "answer": "departure board",
+  "also": [
+   "departures board"
+  ],
+  "vi": "bảng giờ khởi hành",
+  "count": "c"
+ },
+ {
+  "key": "newsstand",
+  "answer": "newsstand",
+  "also": [
+   "news stand"
+  ],
+  "vi": "sạp báo",
+  "count": "c"
+ },
+ {
+  "key": "announcement",
+  "answer": "announcement",
+  "also": [],
+  "vi": "thông báo",
+  "count": "c"
+ },
+ {
+  "key": "loudspeaker",
+  "answer": "loudspeaker",
+  "also": [
+   "speaker"
+  ],
+  "vi": "loa",
+  "count": "c"
+ },
+ {
+  "key": "sign",
+  "answer": "sign",
+  "also": [],
+  "vi": "biển báo",
+  "count": "c"
+ },
+ {
+  "key": "departure",
+  "answer": "departure",
+  "also": [],
+  "vi": "sự khởi hành",
+  "count": "c"
+ },
+ {
+  "key": "arrival",
+  "answer": "arrival",
+  "also": [],
+  "vi": "sự đến nơi",
+  "count": "c"
+ },
+ {
+  "key": "delay",
+  "answer": "delay",
+  "also": [],
+  "vi": "sự chậm trễ",
+  "count": "c"
+ },
+ {
+  "key": "stop",
+  "answer": "stop",
+  "also": [],
+  "vi": "điểm dừng (xe)",
+  "count": "c"
+ },
+ {
+  "key": "connection",
+  "answer": "connection",
+  "also": [],
+  "vi": "sự kết nối",
+  "count": "c"
+ },
+ {
+  "key": "destination",
+  "answer": "destination",
+  "also": [],
+  "vi": "điểm đến",
+  "count": "c"
+ },
+ {
+  "key": "passenger",
+  "answer": "passenger",
+  "also": [],
+  "vi": "hành khách",
+  "count": "c"
+ },
+ {
+  "key": "commuter",
+  "answer": "commuter",
+  "also": [],
+  "vi": "người đi làm xa hằng ngày",
+  "count": "c"
+ },
+ {
+  "key": "train chief",
+  "answer": "train manager",
+  "also": [
+   "guard"
+  ],
+  "vi": "trưởng tàu",
+  "count": "c"
+ },
+ {
+  "key": "train driver",
+  "answer": "train driver",
+  "also": [],
+  "vi": "người lái tàu",
+  "count": "c"
+ },
+ {
+  "key": "ticket inspector",
+  "answer": "ticket inspector",
+  "also": [],
+  "vi": "người soát vé",
+  "count": "c"
+ },
+ {
+  "key": "luggage",
+  "answer": "luggage",
+  "also": [
+   "baggage"
+  ],
+  "vi": "hành lý",
+  "count": "u",
+  "note": "Không đếm được, nói <b>a piece of luggage</b>, không nói <b>luggages</b>."
+ },
+ {
+  "key": "crowd",
+  "answer": "crowd",
+  "also": [],
+  "vi": "đám đông",
+  "count": "c"
+ },
+ {
+  "key": "match",
+  "answer": "match",
+  "also": [],
+  "vi": "trận đấu",
+  "count": "c"
+ },
+ {
+  "key": "team",
+  "answer": "team",
+  "also": [],
+  "vi": "đội",
+  "count": "c"
+ },
+ {
+  "key": "victory",
+  "answer": "victory",
+  "also": [
+   "win"
+  ],
+  "vi": "chiến thắng",
+  "count": "c"
+ },
+ {
+  "key": "defeat",
+  "answer": "defeat",
+  "also": [
+   "loss"
+  ],
+  "vi": "trận thua",
+  "count": "c"
+ },
+ {
+  "key": "draw",
+  "answer": "draw",
+  "also": [],
+  "vi": "trận hòa",
+  "count": "c"
+ },
+ {
+  "key": "tournament",
+  "answer": "tournament",
+  "also": [],
+  "vi": "giải đấu",
+  "count": "c"
+ },
+ {
+  "key": "training",
+  "answer": "training",
+  "also": [],
+  "vi": "sự tập luyện",
+  "count": "u",
+  "note": "Không đếm được, không nói <b>trainings</b>."
+ },
+ {
+  "key": "player",
+  "answer": "player",
+  "also": [],
+  "vi": "cầu thủ, người chơi",
+  "count": "c"
+ },
+ {
+  "key": "referee",
+  "answer": "referee",
+  "also": [],
+  "vi": "trọng tài",
+  "count": "c"
+ },
+ {
+  "key": "medal",
+  "answer": "medal",
+  "also": [],
+  "vi": "huy chương",
+  "count": "c"
+ },
+ {
+  "key": "champion",
+  "answer": "champion",
+  "also": [],
+  "vi": "nhà vô địch",
+  "count": "c"
+ },
+ {
+  "key": "captain",
+  "answer": "captain",
+  "also": [],
+  "vi": "đội trưởng",
+  "count": "c"
+ },
+ {
+  "key": "ranking",
+  "answer": "ranking",
+  "also": [
+   "league table"
+  ],
+  "vi": "bảng xếp hạng",
+  "count": "c"
+ },
+ {
+  "key": "football",
+  "answer": "football",
+  "also": [],
+  "vi": "bóng đá",
+  "count": "both",
+  "note": "Ở Anh, bóng đá là <b>football</b>; <b>soccer</b> là cách nói của Mỹ."
+ },
+ {
+  "key": "goalkeeper",
+  "answer": "goalkeeper",
+  "also": [
+   "keeper",
+   "goalie"
+  ],
+  "vi": "thủ môn",
+  "count": "c"
+ },
+ {
+  "key": "foul",
+  "answer": "foul",
+  "also": [],
+  "vi": "pha phạm lỗi",
+  "count": "c"
+ },
+ {
+  "key": "penalty kick",
+  "answer": "penalty kick",
+  "also": [
+   "penalty"
+  ],
+  "vi": "quả phạt đền",
+  "count": "c"
+ },
+ {
+  "key": "card",
+  "answer": "card",
+  "also": [],
+  "vi": "thẻ (vàng, đỏ)",
+  "count": "c"
+ },
+ {
+  "key": "race",
+  "answer": "race",
+  "also": [],
+  "vi": "cuộc đua",
+  "count": "c"
+ },
+ {
+  "key": "marathon",
+  "answer": "marathon",
+  "also": [],
+  "vi": "cuộc chạy ma-ra-tông",
+  "count": "c"
+ },
+ {
+  "key": "jump",
+  "answer": "jump",
+  "also": [],
+  "vi": "cú nhảy",
+  "count": "c"
+ },
+ {
+  "key": "finish line",
+  "answer": "finishing line",
+  "also": [],
+  "vi": "vạch đích",
+  "count": "c"
+ },
+ {
+  "key": "tennis",
+  "answer": "tennis",
+  "also": [],
+  "vi": "quần vợt",
+  "count": "u"
+ },
+ {
+  "key": "racket",
+  "answer": "racket",
+  "also": [
+   "racquet"
+  ],
+  "vi": "vợt",
+  "count": "c"
+ },
+ {
+  "key": "net",
+  "answer": "net",
+  "also": [],
+  "vi": "lưới",
+  "count": "c"
+ },
+ {
+  "key": "swimming",
+  "answer": "swimming",
+  "also": [],
+  "vi": "bơi lội",
+  "count": "u"
+ },
+ {
+  "key": "skiing",
+  "answer": "skiing",
+  "also": [],
+  "vi": "trượt tuyết",
+  "count": "u"
+ },
+ {
+  "key": "cycling",
+  "answer": "cycling",
+  "also": [],
+  "vi": "đạp xe",
+  "count": "u"
+ },
+ {
+  "key": "stadium",
+  "answer": "stadium",
+  "also": [],
+  "vi": "sân vận động",
+  "count": "c"
+ },
+ {
+  "key": "gym",
+  "answer": "gym",
+  "also": [],
+  "vi": "phòng tập thể dục",
+  "count": "c"
+ },
+ {
+  "key": "bench",
+  "answer": "bench",
+  "also": [],
+  "vi": "ghế dài",
+  "count": "c"
+ },
+ {
+  "key": "field",
+  "answer": "pitch",
+  "also": [
+   "football pitch"
+  ],
+  "vi": "sân bóng",
+  "count": "c",
+  "note": "Sân bóng ở Anh là <b>pitch</b>; <b>field</b> thường là cánh đồng."
+ },
+ {
+  "key": "strength",
+  "answer": "strength",
+  "also": [],
+  "vi": "sức mạnh",
+  "count": "u"
+ },
+ {
+  "key": "trousers",
+  "answer": "trousers",
+  "also": [],
+  "vi": "quần dài",
+  "count": "c",
+  "note": "Luôn ở số nhiều; <b>pants</b> ở Anh là quần lót."
+ },
+ {
+  "key": "jeans",
+  "answer": "jeans",
+  "also": [],
+  "vi": "quần bò",
+  "count": "c"
+ },
+ {
+  "key": "sweatshirt",
+  "answer": "sweatshirt",
+  "also": [],
+  "vi": "áo nỉ",
+  "count": "c"
+ },
+ {
+  "key": "waistcoat",
+  "answer": "waistcoat",
+  "also": [],
+  "vi": "áo gi lê",
+  "count": "c",
+  "note": "Ở Anh, <b>vest</b> là áo lót ba lỗ, không phải áo gi lê."
+ },
+ {
+  "key": "tracksuit",
+  "answer": "tracksuit",
+  "also": [],
+  "vi": "bộ đồ thể thao",
+  "count": "c"
+ },
+ {
+  "key": "underwear",
+  "answer": "underwear",
+  "also": [],
+  "vi": "đồ lót",
+  "count": "u",
+  "note": "Không đếm được, không nói <b>underwears</b>."
+ },
+ {
+  "key": "briefs",
+  "answer": "pants",
+  "also": [
+   "briefs",
+   "underpants"
+  ],
+  "vi": "quần lót",
+  "count": "c",
+  "note": "Ở Anh, <b>pants</b> là quần lót; quần dài là <b>trousers</b>."
+ },
+ {
+  "key": "sandal",
+  "answer": "sandal",
+  "also": [],
+  "vi": "dép quai hậu",
+  "count": "c"
+ },
+ {
+  "key": "slipper",
+  "answer": "slipper",
+  "also": [],
+  "vi": "dép đi trong nhà",
+  "count": "c"
+ },
+ {
+  "key": "shoelace",
+  "answer": "shoelace",
+  "also": [
+   "lace"
+  ],
+  "vi": "dây giày",
+  "count": "c"
+ },
+ {
+  "key": "glasses",
+  "answer": "glasses",
+  "also": [
+   "spectacles"
+  ],
+  "vi": "kính mắt",
+  "count": "c",
+  "note": "Luôn ở số nhiều, nói <b>a pair of glasses</b>."
+ },
+ {
+  "key": "bracelet",
+  "answer": "bracelet",
+  "also": [],
+  "vi": "vòng tay",
+  "count": "c"
+ },
+ {
+  "key": "handkerchief",
+  "answer": "handkerchief",
+  "also": [
+   "hanky"
+  ],
+  "vi": "khăn tay",
+  "count": "c"
+ },
+ {
+  "key": "cap",
+  "answer": "cap",
+  "also": [],
+  "vi": "mũ lưỡi trai",
+  "count": "c"
+ },
+ {
+  "key": "keychain",
+  "answer": "key ring",
+  "also": [
+   "keyring"
+  ],
+  "vi": "móc chìa khóa",
+  "count": "c"
+ },
+ {
+  "key": "wool",
+  "answer": "wool",
+  "also": [],
+  "vi": "len",
+  "count": "u"
+ },
+ {
+  "key": "silk",
+  "answer": "silk",
+  "also": [],
+  "vi": "lụa",
+  "count": "u"
+ },
+ {
+  "key": "knife",
+  "answer": "knife",
+  "also": [],
+  "vi": "dao",
+  "count": "c",
+  "plural": "knives",
+  "note": "Chữ k câm; số nhiều là <b>knives</b>."
+ },
+ {
+  "key": "microwave",
+  "answer": "microwave",
+  "also": [],
+  "vi": "lò vi sóng",
+  "count": "c"
+ },
+ {
+  "key": "washing machine",
+  "answer": "washing machine",
+  "also": [],
+  "vi": "máy giặt",
+  "count": "c"
+ },
+ {
+  "key": "dishwasher",
+  "answer": "dishwasher",
+  "also": [],
+  "vi": "máy rửa bát",
+  "count": "c"
+ },
+ {
+  "key": "television",
+  "answer": "television",
+  "also": [
+   "TV",
+   "telly"
+  ],
+  "vi": "ti vi",
+  "count": "both"
+ },
+ {
+  "key": "remote control",
+  "answer": "remote control",
+  "also": [
+   "remote"
+  ],
+  "vi": "điều khiển từ xa",
+  "count": "c"
+ },
+ {
+  "key": "rug",
+  "answer": "rug",
+  "also": [
+   "carpet"
+  ],
+  "vi": "thảm",
+  "count": "c"
+ },
+ {
+  "key": "broom",
+  "answer": "broom",
+  "also": [],
+  "vi": "chổi",
+  "count": "c"
+ },
+ {
+  "key": "vacuum cleaner",
+  "answer": "vacuum cleaner",
+  "also": [
+   "hoover",
+   "vacuum"
+  ],
+  "vi": "máy hút bụi",
+  "count": "c"
+ },
+ {
+  "key": "sponge",
+  "answer": "sponge",
+  "also": [],
+  "vi": "miếng bọt biển",
+  "count": "c"
+ },
+ {
+  "key": "drawer",
+  "answer": "drawer",
+  "also": [],
+  "vi": "ngăn kéo",
+  "count": "c"
+ },
+ {
+  "key": "shelf",
+  "answer": "shelf",
+  "also": [],
+  "vi": "giá (kệ)",
+  "count": "c",
+  "plural": "shelves",
+  "note": "Số nhiều là <b>shelves</b>."
+ },
+ {
+  "key": "hanger",
+  "answer": "hanger",
+  "also": [
+   "coat hanger",
+   "clothes hanger"
+  ],
+  "vi": "mắc áo",
+  "count": "c"
+ },
+ {
+  "key": "light switch",
+  "answer": "light switch",
+  "also": [
+   "switch"
+  ],
+  "vi": "công tắc đèn",
+  "count": "c"
+ },
+ {
+  "key": "door handle",
+  "answer": "door handle",
+  "also": [
+   "handle"
+  ],
+  "vi": "tay nắm cửa",
+  "count": "c"
+ },
+ {
+  "key": "lock",
+  "answer": "lock",
+  "also": [],
+  "vi": "ổ khóa",
+  "count": "c"
+ },
+ {
+  "key": "faucet",
+  "answer": "tap",
+  "also": [],
+  "vi": "vòi nước",
+  "count": "c"
+ },
+ {
+  "key": "doorbell",
+  "answer": "doorbell",
+  "also": [],
+  "vi": "chuông cửa",
+  "count": "c"
+ },
+ {
+  "key": "radiator",
+  "answer": "radiator",
+  "also": [],
+  "vi": "lò sưởi (gắn tường)",
+  "count": "c"
+ },
+ {
+  "key": "bathrobe",
+  "answer": "bathrobe",
+  "also": [
+   "dressing gown"
+  ],
+  "vi": "áo choàng tắm",
+  "count": "c"
+ },
+ {
+  "key": "vinegar",
+  "answer": "vinegar",
+  "also": [],
+  "vi": "giấm",
+  "count": "u"
+ },
+ {
+  "key": "banana",
+  "answer": "banana",
+  "also": [],
+  "vi": "quả chuối",
+  "count": "c"
+ },
+ {
+  "key": "toothpaste",
+  "answer": "toothpaste",
+  "also": [],
+  "vi": "kem đánh răng",
+  "count": "u"
+ },
+ {
+  "key": "toothbrush",
+  "answer": "toothbrush",
+  "also": [],
+  "vi": "bàn chải đánh răng",
+  "count": "c"
+ },
+ {
+  "key": "shampoo",
+  "answer": "shampoo",
+  "also": [],
+  "vi": "dầu gội",
+  "count": "u"
+ },
+ {
+  "key": "body wash",
+  "answer": "shower gel",
+  "also": [
+   "body wash"
+  ],
+  "vi": "sữa tắm",
+  "count": "u"
+ },
+ {
+  "key": "razor",
+  "answer": "razor",
+  "also": [],
+  "vi": "dao cạo râu",
+  "count": "c"
+ },
+ {
+  "key": "perfume",
+  "answer": "perfume",
+  "also": [
+   "scent"
+  ],
+  "vi": "nước hoa",
+  "count": "both"
+ },
+ {
+  "key": "cream",
+  "answer": "cream",
+  "also": [],
+  "vi": "kem bôi da",
+  "count": "both",
+  "note": "Kem lạnh để ăn là <b>ice cream</b>; <b>cream</b> còn là kem sữa."
+ },
+ {
+  "key": "deodorant",
+  "answer": "deodorant",
+  "also": [],
+  "vi": "lăn khử mùi",
+  "count": "both"
+ },
+ {
+  "key": "detergent",
+  "answer": "detergent",
+  "also": [],
+  "vi": "chất tẩy rửa",
+  "count": "both"
+ },
+ {
+  "key": "napkin",
+  "answer": "napkin",
+  "also": [
+   "serviette"
+  ],
+  "vi": "khăn ăn",
+  "count": "c"
+ },
+ {
+  "key": "dishcloth",
+  "answer": "dishcloth",
+  "also": [
+   "tea towel"
+  ],
+  "vi": "khăn lau bát",
+  "count": "c"
+ },
+ {
+  "key": "juice",
+  "answer": "juice",
+  "also": [],
+  "vi": "nước ép",
+  "count": "both"
+ },
+ {
+  "key": "soft drink",
+  "answer": "soft drink",
+  "also": [
+   "fizzy drink"
+  ],
+  "vi": "nước ngọt",
+  "count": "c"
+ },
+ {
+  "key": "package",
+  "answer": "parcel",
+  "also": [
+   "package"
+  ],
+  "vi": "bưu kiện",
+  "count": "c"
+ },
+ {
+  "key": "medicine",
+  "answer": "medicine",
+  "also": [],
+  "vi": "thuốc (chữa bệnh)",
+  "count": "both"
+ },
+ {
+  "key": "band-aid",
+  "answer": "plaster",
+  "also": [],
+  "vi": "băng dán cá nhân",
+  "count": "c",
+  "note": "<b>plaster</b> còn có nghĩa là vữa trát tường."
+ },
+ {
+  "key": "magazine",
+  "answer": "magazine",
+  "also": [],
+  "vi": "tạp chí",
+  "count": "c"
+ },
+ {
+  "key": "diaper",
+  "answer": "nappy",
+  "also": [],
+  "vi": "bỉm (tã)",
+  "count": "c"
+ },
+ {
+  "key": "volcano",
+  "answer": "volcano",
+  "also": [],
+  "vi": "núi lửa",
+  "count": "c"
+ },
+ {
+  "key": "desert",
+  "answer": "desert",
+  "also": [],
+  "vi": "sa mạc",
+  "count": "c",
+  "note": "Đừng nhầm với <b>dessert</b> (món tráng miệng), có hai chữ s."
+ },
+ {
+  "key": "meadow",
+  "answer": "meadow",
+  "also": [],
+  "vi": "đồng cỏ",
+  "count": "c"
+ },
+ {
+  "key": "waterfall",
+  "answer": "waterfall",
+  "also": [],
+  "vi": "thác nước",
+  "count": "c"
+ },
+ {
+  "key": "rock",
+  "answer": "rock",
+  "also": [],
+  "vi": "đá (tảng đá, vách đá)",
+  "count": "both"
+ },
+ {
+  "key": "peak",
+  "answer": "peak",
+  "also": [
+   "summit",
+   "top"
+  ],
+  "vi": "đỉnh nhọn (núi)",
+  "count": "c"
+ },
+ {
+  "key": "thunderstorm",
+  "answer": "thunderstorm",
+  "also": [],
+  "vi": "cơn dông",
+  "count": "c"
+ },
+ {
+  "key": "fog",
+  "answer": "fog",
+  "also": [
+   "mist"
+  ],
+  "vi": "sương mù",
+  "count": "u"
+ },
+ {
+  "key": "hail",
+  "answer": "hail",
+  "also": [],
+  "vi": "mưa đá",
+  "count": "u"
+ },
+ {
+  "key": "lightning bolt",
+  "answer": "lightning",
+  "also": [
+   "lightning bolt"
+  ],
+  "vi": "tia chớp",
+  "count": "u",
+  "note": "Không đếm được, nói <b>a flash of lightning</b>."
+ },
+ {
+  "key": "thunder",
+  "answer": "thunder",
+  "also": [],
+  "vi": "sấm",
+  "count": "u"
+ },
+ {
+  "key": "rainbow",
+  "answer": "rainbow",
+  "also": [],
+  "vi": "cầu vồng",
+  "count": "c"
+ },
+ {
+  "key": "dew",
+  "answer": "dew",
+  "also": [],
+  "vi": "sương (đọng trên lá)",
+  "count": "u"
+ },
+ {
+  "key": "dawn",
+  "answer": "dawn",
+  "also": [],
+  "vi": "bình minh",
+  "count": "both"
+ },
+ {
+  "key": "sunset",
+  "answer": "sunset",
+  "also": [],
+  "vi": "hoàng hôn",
+  "count": "both"
+ },
+ {
+  "key": "twilight",
+  "answer": "twilight",
+  "also": [
+   "dusk"
+  ],
+  "vi": "chạng vạng",
+  "count": "u"
+ },
+ {
+  "key": "horizon",
+  "answer": "horizon",
+  "also": [],
+  "vi": "đường chân trời",
+  "count": "c"
+ },
+ {
+  "key": "seed",
+  "answer": "seed",
+  "also": [],
+  "vi": "hạt giống",
+  "count": "c"
+ },
+ {
+  "key": "root",
+  "answer": "root",
+  "also": [],
+  "vi": "rễ cây",
+  "count": "c"
+ },
+ {
+  "key": "trunk",
+  "answer": "trunk",
+  "also": [],
+  "vi": "thân cây",
+  "count": "c"
+ },
+ {
+  "key": "mushroom",
+  "answer": "mushroom",
+  "also": [],
+  "vi": "nấm",
+  "count": "c"
+ },
+ {
+  "key": "ice",
+  "answer": "ice",
+  "also": [],
+  "vi": "băng (nước đá)",
+  "count": "u"
+ },
+ {
+  "key": "wave",
+  "answer": "wave",
+  "also": [],
+  "vi": "sóng",
+  "count": "c"
+ },
+ {
+  "key": "mud",
+  "answer": "mud",
+  "also": [],
+  "vi": "bùn",
+  "count": "u"
+ },
+ {
+  "key": "cave",
+  "answer": "cave",
+  "also": [],
+  "vi": "hang động",
+  "count": "c"
+ },
+ {
+  "key": "forest",
+  "answer": "forest",
+  "also": [],
+  "vi": "rừng",
+  "count": "c"
+ },
+ {
+  "key": "path",
+  "answer": "path",
+  "also": [
+   "footpath"
+  ],
+  "vi": "đường mòn",
+  "count": "c"
+ },
+ {
+  "key": "shore",
+  "answer": "shore",
+  "also": [
+   "bank"
+  ],
+  "vi": "bờ (hồ, sông)",
+  "count": "c"
+ },
+ {
+  "key": "pond",
+  "answer": "pond",
+  "also": [],
+  "vi": "ao",
+  "count": "c"
+ },
+ {
+  "key": "glacier",
+  "answer": "glacier",
+  "also": [],
+  "vi": "sông băng",
+  "count": "c"
+ },
+ {
+  "key": "plain",
+  "answer": "plain",
+  "also": [],
+  "vi": "đồng bằng",
+  "count": "c"
+ },
+ {
+  "key": "gorge",
+  "answer": "gorge",
+  "also": [],
+  "vi": "hẻm núi",
+  "count": "c"
+ },
+ {
+  "key": "summit",
+  "answer": "summit",
+  "also": [
+   "peak",
+   "top"
+  ],
+  "vi": "đỉnh núi",
+  "count": "c"
+ },
+ {
+  "key": "slope",
+  "answer": "slope",
+  "also": [],
+  "vi": "sườn dốc",
+  "count": "c"
+ },
+ {
+  "key": "olive tree",
+  "answer": "olive tree",
+  "also": [
+   "olive"
+  ],
+  "vi": "cây ô liu",
+  "count": "c"
+ },
+ {
+  "key": "cypress",
+  "answer": "cypress",
+  "also": [],
+  "vi": "cây bách",
+  "count": "c"
+ },
+ {
+  "key": "sunflower",
+  "answer": "sunflower",
+  "also": [],
+  "vi": "hoa hướng dương",
+  "count": "c"
+ },
+ {
+  "key": "poppy",
+  "answer": "poppy",
+  "also": [],
+  "vi": "hoa anh túc",
+  "count": "c"
+ },
+ {
+  "key": "moss",
+  "answer": "moss",
+  "also": [],
+  "vi": "rêu",
+  "count": "u"
+ },
+ {
+  "key": "bark",
+  "answer": "bark",
+  "also": [],
+  "vi": "vỏ cây",
+  "count": "u"
+ },
+ {
+  "key": "breeze",
+  "answer": "breeze",
+  "also": [],
+  "vi": "gió nhẹ",
+  "count": "c"
+ },
+ {
+  "key": "darkness",
+  "answer": "darkness",
+  "also": [
+   "dark"
+  ],
+  "vi": "bóng tối",
+  "count": "u"
+ },
+ {
+  "key": "ground",
+  "answer": "ground",
+  "also": [
+   "soil"
+  ],
+  "vi": "mặt đất",
+  "count": "both"
+ },
+ {
+  "key": "lava",
+  "answer": "lava",
+  "also": [],
+  "vi": "dung nham",
+  "count": "u"
+ },
+ {
+  "key": "coast",
+  "answer": "coast",
+  "also": [],
+  "vi": "bờ biển",
+  "count": "c"
+ },
+ {
+  "key": "bay",
+  "answer": "bay",
+  "also": [],
+  "vi": "vịnh",
+  "count": "c"
+ },
+ {
+  "key": "gulf",
+  "answer": "gulf",
+  "also": [],
+  "vi": "vịnh lớn",
+  "count": "c"
+ },
+ {
+  "key": "peninsula",
+  "answer": "peninsula",
+  "also": [],
+  "vi": "bán đảo",
+  "count": "c"
+ },
+ {
+  "key": "tide",
+  "answer": "tide",
+  "also": [],
+  "vi": "thủy triều",
+  "count": "c"
+ },
+ {
+  "key": "marsh",
+  "answer": "marsh",
+  "also": [
+   "swamp"
+  ],
+  "vi": "đầm lầy",
+  "count": "c"
+ },
+ {
+  "key": "mountain stream",
+  "answer": "mountain stream",
+  "also": [
+   "stream",
+   "torrent"
+  ],
+  "vi": "suối trên núi",
+  "count": "c"
+ },
+ {
+  "key": "brook",
+  "answer": "brook",
+  "also": [
+   "stream"
+  ],
+  "vi": "suối nhỏ",
+  "count": "c"
+ },
+ {
+  "key": "oasis",
+  "answer": "oasis",
+  "also": [],
+  "vi": "ốc đảo",
+  "count": "c",
+  "plural": "oases",
+  "note": "Số nhiều là <b>oases</b>."
+ },
+ {
+  "key": "bush",
+  "answer": "bush",
+  "also": [],
+  "vi": "bụi cây",
+  "count": "c"
+ },
+ {
+  "key": "oak",
+  "answer": "oak",
+  "also": [
+   "oak tree"
+  ],
+  "vi": "cây sồi",
+  "count": "c"
+ },
+ {
+  "key": "pine",
+  "answer": "pine",
+  "also": [
+   "pine tree"
+  ],
+  "vi": "cây thông",
+  "count": "c"
+ },
+ {
+  "key": "beech",
+  "answer": "beech",
+  "also": [
+   "beech tree"
+  ],
+  "vi": "cây dẻ gai",
+  "count": "c"
+ },
+ {
+  "key": "chestnut tree",
+  "answer": "chestnut tree",
+  "also": [
+   "chestnut"
+  ],
+  "vi": "cây hạt dẻ",
+  "count": "c"
+ },
+ {
+  "key": "earthquake",
+  "answer": "earthquake",
+  "also": [],
+  "vi": "động đất",
+  "count": "c"
+ },
+ {
+  "key": "avalanche",
+  "answer": "avalanche",
+  "also": [],
+  "vi": "tuyết lở",
+  "count": "c"
+ },
+ {
+  "key": "hurricane",
+  "answer": "hurricane",
+  "also": [],
+  "vi": "cuồng phong",
+  "count": "c"
+ },
+ {
+  "key": "climate",
+  "answer": "climate",
+  "also": [],
+  "vi": "khí hậu",
+  "count": "c"
+ },
+ {
+  "key": "monday",
+  "answer": "Monday",
+  "also": [],
+  "vi": "thứ Hai",
+  "count": "c"
+ },
+ {
+  "key": "tuesday",
+  "answer": "Tuesday",
+  "also": [],
+  "vi": "thứ Ba",
+  "count": "c"
+ },
+ {
+  "key": "wednesday",
+  "answer": "Wednesday",
+  "also": [],
+  "vi": "thứ Tư",
+  "count": "c"
+ },
+ {
+  "key": "thursday",
+  "answer": "Thursday",
+  "also": [],
+  "vi": "thứ Năm",
+  "count": "c"
+ },
+ {
+  "key": "friday",
+  "answer": "Friday",
+  "also": [],
+  "vi": "thứ Sáu",
+  "count": "c"
+ },
+ {
+  "key": "saturday",
+  "answer": "Saturday",
+  "also": [],
+  "vi": "thứ Bảy",
+  "count": "c"
+ },
+ {
+  "key": "sunday",
+  "answer": "Sunday",
+  "also": [],
+  "vi": "Chủ nhật",
+  "count": "c"
+ },
+ {
+  "key": "season",
+  "answer": "season",
+  "also": [],
+  "vi": "mùa",
+  "count": "c"
+ },
+ {
+  "key": "period",
+  "answer": "period",
+  "also": [],
+  "vi": "khoảng thời gian",
+  "count": "c"
+ },
+ {
+  "key": "duration",
+  "answer": "duration",
+  "also": [],
+  "vi": "thời lượng",
+  "count": "u"
+ },
+ {
+  "key": "decade",
+  "answer": "decade",
+  "also": [],
+  "vi": "thập kỷ",
+  "count": "c"
+ },
+ {
+  "key": "millennium",
+  "answer": "millennium",
+  "also": [],
+  "vi": "thiên niên kỷ",
+  "count": "c",
+  "plural": "millennia",
+  "note": "Số nhiều là <b>millennia</b>."
+ },
+ {
+  "key": "calendar",
+  "answer": "calendar",
+  "also": [],
+  "vi": "cuốn lịch",
+  "count": "c"
+ },
+ {
+  "key": "alarm clock",
+  "answer": "alarm clock",
+  "also": [
+   "alarm"
+  ],
+  "vi": "đồng hồ báo thức",
+  "count": "c"
+ },
+ {
+  "key": "appointment",
+  "answer": "appointment",
+  "also": [],
+  "vi": "cuộc hẹn",
+  "count": "c",
+  "note": "Hẹn khám bệnh, hẹn công việc là <b>appointment</b>; hẹn hò là <b>date</b>."
+ },
+ {
+  "key": "birthday",
+  "answer": "birthday",
+  "also": [],
+  "vi": "sinh nhật",
+  "count": "c"
+ },
+ {
+  "key": "anniversary",
+  "answer": "anniversary",
+  "also": [],
+  "vi": "ngày kỷ niệm",
+  "count": "c"
+ },
+ {
+  "key": "eve",
+  "answer": "eve",
+  "also": [],
+  "vi": "đêm trước ngày lễ",
+  "count": "c",
+  "note": "Hay gặp trong <b>Christmas Eve</b> và <b>New Year's Eve</b>."
+ },
+ {
+  "key": "holiday",
+  "answer": "holiday",
+  "also": [],
+  "vi": "kỳ nghỉ",
+  "count": "c",
+  "note": "Ở Anh, đi nghỉ là <b>go on holiday</b>."
+ },
+ {
+  "key": "type",
+  "answer": "type",
+  "also": [
+   "kind",
+   "sort"
+  ],
+  "vi": "loại",
+  "count": "c"
+ },
+ {
+  "key": "website",
+  "answer": "website",
+  "also": [
+   "site"
+  ],
+  "vi": "trang web",
+  "count": "c"
+ },
+ {
+  "key": "example",
+  "answer": "example",
+  "also": [],
+  "vi": "ví dụ",
+  "count": "c"
+ },
+ {
+  "key": "society",
+  "answer": "society",
+  "also": [],
+  "vi": "xã hội",
+  "count": "both"
+ },
+ {
+  "key": "service",
+  "answer": "service",
+  "also": [],
+  "vi": "dịch vụ",
+  "count": "both"
+ },
+ {
+  "key": "video",
+  "answer": "video",
+  "also": [],
+  "vi": "đoạn video",
+  "count": "c"
+ },
+ {
+  "key": "death",
+  "answer": "death",
+  "also": [],
+  "vi": "cái chết",
+  "count": "both"
+ },
+ {
+  "key": "base",
+  "answer": "base",
+  "also": [
+   "basis",
+   "foundation"
+  ],
+  "vi": "nền tảng, cơ sở",
+  "count": "c"
+ },
+ {
+  "key": "sense",
+  "answer": "sense",
+  "also": [],
+  "vi": "giác quan",
+  "count": "c"
+ },
+ {
+  "key": "cause",
+  "answer": "cause",
+  "also": [],
+  "vi": "nguyên nhân",
+  "count": "c"
+ }
+]

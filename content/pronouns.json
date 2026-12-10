@@ -1,0 +1,884 @@
+[
+  {
+    "key": "its-raining",
+    "en": "It's raining.",
+    "also": [],
+    "vi": "Trời đang mưa.",
+    "theme": "subject",
+    "note": "Tiếng Việt dùng trời, tiếng Anh dùng <b>it</b> làm chủ ngữ."
+  },
+  {
+    "key": "its-late",
+    "en": "It's late.",
+    "also": [
+      "It's getting late."
+    ],
+    "vi": "Muộn rồi.",
+    "theme": "subject",
+    "note": "Câu tiếng Việt không có chủ ngữ, nhưng tiếng Anh phải có <b>it</b>."
+  },
+  {
+    "key": "shes-tired",
+    "en": "She's tired.",
+    "also": [],
+    "vi": "Cô ấy mệt.",
+    "theme": "subject"
+  },
+  {
+    "key": "were-late",
+    "en": "We're late.",
+    "also": [],
+    "vi": "Chúng tôi bị muộn rồi.",
+    "theme": "subject"
+  },
+  {
+    "key": "theyre-from-vietnam",
+    "en": "They're from Vietnam.",
+    "also": [
+      "They're from Viet Nam.",
+      "They come from Vietnam.",
+      "They come from Viet Nam."
+    ],
+    "vi": "Họ đến từ Việt Nam.",
+    "theme": "subject"
+  },
+  {
+    "key": "its-cold-today",
+    "en": "It's cold today.",
+    "also": [
+      "Today it's cold."
+    ],
+    "vi": "Hôm nay lạnh.",
+    "theme": "subject"
+  },
+  {
+    "key": "its-monday-today",
+    "en": "It's Monday today.",
+    "also": [
+      "Today is Monday.",
+      "Today it's Monday."
+    ],
+    "vi": "Hôm nay là thứ Hai.",
+    "theme": "subject"
+  },
+  {
+    "key": "its-easy",
+    "en": "It's easy.",
+    "also": [
+      "That's easy."
+    ],
+    "vi": "Dễ mà.",
+    "theme": "subject"
+  },
+  {
+    "key": "im-so-hungry",
+    "en": "I'm so hungry.",
+    "also": [
+      "I'm very hungry.",
+      "I'm really hungry.",
+      "I'm starving."
+    ],
+    "vi": "Tôi đói quá.",
+    "theme": "subject"
+  },
+  {
+    "key": "is-he-your-brother",
+    "en": "Is he your brother?",
+    "also": [
+      "Is he your older brother?",
+      "Is he your big brother?",
+      "Is he your elder brother?"
+    ],
+    "vi": "Anh ấy có phải là anh trai bạn không?",
+    "theme": "subject"
+  },
+  {
+    "key": "is-it-far",
+    "en": "Is it far?",
+    "also": [
+      "Is it far away?"
+    ],
+    "vi": "Có xa không?",
+    "theme": "subject",
+    "note": "Câu hỏi cũng cần chủ ngữ, ở đây là <b>it</b>."
+  },
+  {
+    "key": "its-very-far-from-here",
+    "en": "It's very far from here.",
+    "also": [
+      "It's really far from here.",
+      "It's a long way from here.",
+      "It's very far away from here.",
+      "It's really far away from here."
+    ],
+    "vi": "Chỗ đó xa đây lắm.",
+    "theme": "subject"
+  },
+  {
+    "key": "is-it-true",
+    "en": "Is it true?",
+    "also": [
+      "Is that true?"
+    ],
+    "vi": "Có thật không?",
+    "theme": "subject"
+  },
+  {
+    "key": "its-my-turn",
+    "en": "It's my turn.",
+    "also": [
+      "It's my go."
+    ],
+    "vi": "Đến lượt tôi.",
+    "theme": "subject"
+  },
+  {
+    "key": "its-time-to-go",
+    "en": "It's time to go.",
+    "also": [
+      "It's time to leave."
+    ],
+    "vi": "Đến giờ đi rồi.",
+    "theme": "subject"
+  },
+  {
+    "key": "its-very-important-to-get-enough-sleep",
+    "en": "It's very important to get enough sleep.",
+    "also": [
+      "It's really important to get enough sleep.",
+      "Getting enough sleep is very important.",
+      "Getting enough sleep is really important."
+    ],
+    "vi": "Ngủ đủ giấc rất quan trọng.",
+    "theme": "subject",
+    "note": "Tiếng Anh hay mở đầu bằng <b>it</b>, rồi mới nói việc gì quan trọng."
+  },
+  {
+    "key": "i-love-her",
+    "en": "I love her.",
+    "also": [],
+    "vi": "Tôi yêu cô ấy.",
+    "theme": "object",
+    "note": "Sau động từ, <b>she</b> đổi thành <b>her</b>."
+  },
+  {
+    "key": "she-loves-him",
+    "en": "She loves him.",
+    "also": [],
+    "vi": "Cô ấy yêu anh ấy.",
+    "theme": "object",
+    "note": "Tiếng Việt vẫn nói anh ấy, nhưng tiếng Anh đổi <b>he</b> thành <b>him</b>."
+  },
+  {
+    "key": "i-know-them",
+    "en": "I know them.",
+    "also": [],
+    "vi": "Tôi biết họ.",
+    "theme": "object"
+  },
+  {
+    "key": "i-dont-like-them",
+    "en": "I don't like them.",
+    "also": [],
+    "vi": "Tôi không thích họ.",
+    "theme": "object"
+  },
+  {
+    "key": "can-you-hear-me",
+    "en": "Can you hear me?",
+    "also": [],
+    "vi": "Bạn có nghe thấy tôi không?",
+    "theme": "object"
+  },
+  {
+    "key": "call-me-tonight",
+    "en": "Call me tonight.",
+    "also": [
+      "Call me this evening.",
+      "Phone me tonight.",
+      "Phone me this evening.",
+      "Ring me tonight.",
+      "Ring me this evening.",
+      "Give me a call tonight.",
+      "Give me a call this evening."
+    ],
+    "vi": "Tối nay gọi cho tôi nhé.",
+    "theme": "object"
+  },
+  {
+    "key": "do-you-remember-me",
+    "en": "Do you remember me?",
+    "also": [
+      "Do you still remember me?"
+    ],
+    "vi": "Bạn còn nhớ tôi không?",
+    "theme": "object"
+  },
+  {
+    "key": "please-help-us",
+    "en": "Please help us.",
+    "also": [
+      "Help us, please.",
+      "Can you help us?",
+      "Can you help us, please?",
+      "Could you help us?",
+      "Could you help us, please?"
+    ],
+    "vi": "Làm ơn giúp chúng tôi với.",
+    "theme": "object"
+  },
+  {
+    "key": "i-saw-him-yesterday",
+    "en": "I saw him yesterday.",
+    "also": [
+      "Yesterday I saw him.",
+      "Yesterday I met him.",
+      "I met him yesterday."
+    ],
+    "vi": "Hôm qua tôi đã gặp anh ấy.",
+    "theme": "object"
+  },
+  {
+    "key": "we-miss-you",
+    "en": "We miss you.",
+    "also": [
+      "We miss you all.",
+      "We miss you guys."
+    ],
+    "vi": "Chúng tôi nhớ các bạn.",
+    "theme": "object",
+    "note": "<b>You</b> giống nhau cho một người và nhiều người, dù là chủ ngữ hay tân ngữ."
+  },
+  {
+    "key": "dont-ask-him-ask-her",
+    "en": "Don't ask him, ask her.",
+    "also": [],
+    "vi": "Đừng hỏi anh ấy, hãy hỏi cô ấy.",
+    "theme": "object"
+  },
+  {
+    "key": "she-told-us-the-truth",
+    "en": "She told us the truth.",
+    "also": [
+      "She has told us the truth."
+    ],
+    "vi": "Cô ấy đã nói sự thật với chúng tôi.",
+    "theme": "object"
+  },
+  {
+    "key": "they-invited-us-to-dinner",
+    "en": "They invited us to dinner.",
+    "also": [
+      "They invited us for dinner.",
+      "They invited us out to dinner.",
+      "They invited us out for dinner.",
+      "They have invited us to dinner.",
+      "They have invited us for dinner."
+    ],
+    "vi": "Họ đã mời chúng tôi đi ăn tối.",
+    "theme": "object"
+  },
+  {
+    "key": "he-visits-them-every-week",
+    "en": "He visits them every week.",
+    "also": [
+      "Every week he visits them.",
+      "He goes to see them every week.",
+      "He comes to see them every week.",
+      "Every week he goes to see them.",
+      "Every week he comes to see them."
+    ],
+    "vi": "Tuần nào anh ấy cũng đến thăm họ.",
+    "theme": "object"
+  },
+  {
+    "key": "come-with-me",
+    "en": "Come with me.",
+    "also": [
+      "Come along with me."
+    ],
+    "vi": "Đi với tôi nào.",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "this-is-for-you",
+    "en": "This is for you.",
+    "also": [
+      "This one is for you."
+    ],
+    "vi": "Cái này cho bạn.",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "look-at-them",
+    "en": "Look at them!",
+    "also": [],
+    "vi": "Nhìn họ kìa!",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "im-waiting-for-her",
+    "en": "I'm waiting for her.",
+    "also": [],
+    "vi": "Tôi đang đợi cô ấy.",
+    "theme": "after-prepositions",
+    "note": "Sau <b>for</b> dùng <b>her</b>, không dùng <b>she</b>."
+  },
+  {
+    "key": "talk-to-him",
+    "en": "Talk to him.",
+    "also": [
+      "Speak to him.",
+      "Talk with him.",
+      "Speak with him."
+    ],
+    "vi": "Hãy nói chuyện với anh ấy.",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "shes-sitting-next-to-me",
+    "en": "She's sitting next to me.",
+    "also": [
+      "She's sitting beside me."
+    ],
+    "vi": "Cô ấy đang ngồi cạnh tôi.",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "dont-worry-about-me",
+    "en": "Don't worry about me.",
+    "also": [],
+    "vi": "Đừng lo cho tôi.",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "i-bought-it-for-him",
+    "en": "I bought it for him.",
+    "also": [
+      "I have bought it for him."
+    ],
+    "vi": "Tôi đã mua nó cho anh ấy.",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "we-had-dinner-with-them",
+    "en": "We had dinner with them.",
+    "also": [
+      "We ate dinner with them."
+    ],
+    "vi": "Chúng tôi đã ăn tối với họ.",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "is-there-a-letter-for-me",
+    "en": "Is there a letter for me?",
+    "also": [
+      "Is there any post for me?",
+      "Is there any mail for me?",
+      "Are there any letters for me?"
+    ],
+    "vi": "Có thư cho tôi không?",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "hes-always-nice-to-us",
+    "en": "He's always nice to us.",
+    "also": [
+      "He's always kind to us.",
+      "He's always good to us."
+    ],
+    "vi": "Anh ấy luôn tốt với chúng tôi.",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "can-i-come-with-you",
+    "en": "Can I come with you?",
+    "also": [
+      "Could I come with you?",
+      "May I come with you?",
+      "Can I go with you?",
+      "Can I come along with you?",
+      "Could I go with you?",
+      "Could I come along with you?",
+      "May I go with you?",
+      "May I come along with you?",
+      "Can I join you?",
+      "Could I join you?",
+      "May I join you?"
+    ],
+    "vi": "Tôi đi cùng các bạn được không?",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "i-learnt-a-lot-from-her",
+    "en": "I learnt a lot from her.",
+    "also": [
+      "I learned a lot from her.",
+      "I have learnt a lot from her.",
+      "I have learned a lot from her."
+    ],
+    "vi": "Tôi đã học được rất nhiều từ cô ấy.",
+    "theme": "after-prepositions"
+  },
+  {
+    "key": "this-is-just-between-us",
+    "en": "This is just between us.",
+    "also": [
+      "This is between us.",
+      "Just between us.",
+      "This is just between you and me.",
+      "This is between you and me.",
+      "Just between you and me.",
+      "This stays between us."
+    ],
+    "vi": "Chuyện này chỉ giữa chúng ta thôi nhé.",
+    "theme": "after-prepositions",
+    "note": "Nói <b>between you and me</b>, không nói <b>between you and I</b>."
+  },
+  {
+    "key": "its-on-the-table",
+    "en": "It's on the table.",
+    "also": [],
+    "vi": "(Điện thoại của tôi đâu?) Ở trên bàn ấy.",
+    "theme": "it",
+    "note": "Tiếng Việt bỏ chủ ngữ, nhưng tiếng Anh phải nói <b>it</b>."
+  },
+  {
+    "key": "is-it-expensive",
+    "en": "Is it expensive?",
+    "also": [],
+    "vi": "(Cái điện thoại này) có đắt không?",
+    "theme": "it"
+  },
+  {
+    "key": "put-it-on-the-table",
+    "en": "Put it on the table.",
+    "also": [
+      "Put it on the table, please."
+    ],
+    "vi": "(Cái hộp này) để lên bàn đi.",
+    "theme": "it"
+  },
+  {
+    "key": "where-did-you-buy-it",
+    "en": "Where did you buy it?",
+    "also": [
+      "Where did you get it?"
+    ],
+    "vi": "(Cái áo đẹp quá!) Bạn mua ở đâu thế?",
+    "theme": "it"
+  },
+  {
+    "key": "yes-its-very-good",
+    "en": "Yes, it's very good.",
+    "also": [
+      "Yes, it's really good.",
+      "Yes, it's great.",
+      "Yes, it's very interesting.",
+      "Yes, it's really interesting."
+    ],
+    "vi": "(Bạn có thích quyển sách đó không?) Có, hay lắm.",
+    "theme": "it"
+  },
+  {
+    "key": "it-was-really-boring",
+    "en": "It was really boring.",
+    "also": [
+      "It was very boring.",
+      "It was so boring."
+    ],
+    "vi": "(Bộ phim hôm qua thế nào?) Chán lắm.",
+    "theme": "it"
+  },
+  {
+    "key": "ive-just-bought-a-new-bag-do-you-like-it",
+    "en": "I've just bought a new bag. Do you like it?",
+    "also": [
+      "I just bought a new bag. Do you like it?",
+      "I bought a new bag. Do you like it?",
+      "I have bought a new bag. Do you like it?"
+    ],
+    "vi": "Tôi mới mua một cái túi mới. Bạn có thích không?",
+    "theme": "it",
+    "note": "Tiếng Việt bỏ chữ nó sau thích, nhưng tiếng Anh cần <b>it</b> sau <b>like</b>."
+  },
+  {
+    "key": "yes-ive-read-it",
+    "en": "Yes, I've read it.",
+    "also": [
+      "Yes, I read it.",
+      "Yes, I have already read it.",
+      "Yes, I already read it."
+    ],
+    "vi": "(Bạn đã đọc thư của tôi chưa?) Rồi, tôi đọc rồi.",
+    "theme": "it"
+  },
+  {
+    "key": "ive-lost-my-key-i-cant-find-it",
+    "en": "I've lost my key. I can't find it.",
+    "also": [
+      "I lost my key. I can't find it.",
+      "I have lost my keys. I can't find them.",
+      "I lost my keys. I can't find them."
+    ],
+    "vi": "Tôi làm mất chìa khóa rồi. Tôi không tìm thấy.",
+    "theme": "it"
+  },
+  {
+    "key": "theyre-delicious",
+    "en": "They're delicious.",
+    "also": [
+      "they're really delicious.",
+      "they're very good.",
+      "they're really good.",
+      "they're very tasty.",
+      "they're really tasty.",
+      "they're lovely.",
+      "Yes, they're delicious.",
+      "Yes, they're really delicious.",
+      "Yes, they're very good.",
+      "Yes, they're really good.",
+      "Yes, they're very tasty.",
+      "Yes, they're really tasty.",
+      "Yes, they're lovely."
+    ],
+    "vi": "(Mấy quả táo này có ngon không?) Ngon lắm.",
+    "theme": "it",
+    "note": "Nói về nhiều quả táo thì dùng <b>they</b>, không dùng <b>it</b>."
+  },
+  {
+    "key": "i-love-this-song-play-it-again",
+    "en": "I love this song. Play it again!",
+    "also": [
+      "I really like this song. Play it again!",
+      "I love this song. Put it on again!",
+      "I really like this song. Put it on again!"
+    ],
+    "vi": "Tôi thích bài hát này lắm. Mở lại đi!",
+    "theme": "it"
+  },
+  {
+    "key": "this-soup-is-cold-can-you-heat-it-up",
+    "en": "This soup is cold. Can you heat it up?",
+    "also": [
+      "This soup is cold. Can you warm it up?",
+      "This soup is cold. Could you heat it up?",
+      "This soup is cold. Could you warm it up?",
+      "This soup is cold. Can you heat it up again?",
+      "This soup is cold. Can you warm it up again?",
+      "This soup is cold. Could you heat it up again?",
+      "This soup is cold. Could you warm it up again?",
+      "This soup has gone cold. Can you heat it up?",
+      "This soup has gone cold. Can you heat it up again?",
+      "This soup has gone cold. Can you warm it up?",
+      "This soup has gone cold. Can you warm it up again?",
+      "This soup has gone cold. Could you heat it up?",
+      "This soup has gone cold. Could you heat it up again?",
+      "This soup has gone cold. Could you warm it up?",
+      "This soup has gone cold. Could you warm it up again?"
+    ],
+    "vi": "Bát súp này nguội rồi. Bạn hâm nóng lại được không?",
+    "theme": "it"
+  },
+  {
+    "key": "help-yourself",
+    "en": "Help yourself!",
+    "also": [],
+    "vi": "Bạn cứ tự nhiên lấy nhé!",
+    "theme": "reflexive",
+    "note": "<b>Help yourself</b> là lời mời ai đó tự lấy đồ ăn, đồ uống."
+  },
+  {
+    "key": "enjoy-yourself",
+    "en": "Enjoy yourself!",
+    "also": [
+      "Have fun!",
+      "Have a good time!",
+      "Have a great time!",
+      "Have a nice time!",
+      "Have a lovely time!"
+    ],
+    "vi": "Chúc bạn đi chơi vui vẻ!",
+    "theme": "reflexive",
+    "note": "<b>Enjoy</b> thường cần một tân ngữ, nên chúc vui vẻ thì nói <b>Enjoy yourself</b>."
+  },
+  {
+    "key": "i-cut-myself",
+    "en": "I cut myself.",
+    "also": [
+      "I've cut myself.",
+      "I cut my hand.",
+      "I cut my finger.",
+      "I have cut my hand.",
+      "I have cut my finger."
+    ],
+    "vi": "Tôi bị đứt tay.",
+    "theme": "reflexive"
+  },
+  {
+    "key": "he-lives-by-himself",
+    "en": "He lives by himself.",
+    "also": [
+      "He lives alone.",
+      "He lives on his own."
+    ],
+    "vi": "Anh ấy sống một mình.",
+    "theme": "reflexive",
+    "note": "<b>By himself</b> nghĩa là một mình, giống <b>alone</b>."
+  },
+  {
+    "key": "take-care-of-yourself",
+    "en": "Take care of yourself.",
+    "also": [
+      "Look after yourself."
+    ],
+    "vi": "Hãy tự chăm sóc bản thân nhé.",
+    "theme": "reflexive"
+  },
+  {
+    "key": "did-you-do-it-yourself",
+    "en": "Did you do it yourself?",
+    "also": [
+      "Did you make it yourself?",
+      "Did you do it by yourself?",
+      "Did you make it by yourself?"
+    ],
+    "vi": "Bạn tự làm lấy à?",
+    "theme": "reflexive"
+  },
+  {
+    "key": "dont-hurt-yourself",
+    "en": "Don't hurt yourself!",
+    "also": [],
+    "vi": "Đừng làm mình bị thương nhé!",
+    "theme": "reflexive"
+  },
+  {
+    "key": "she-made-the-cake-herself",
+    "en": "She made the cake herself.",
+    "also": [
+      "She baked the cake herself.",
+      "She made the cake by herself.",
+      "She made that cake herself.",
+      "She made that cake by herself.",
+      "She baked the cake by herself.",
+      "She baked that cake herself.",
+      "She baked that cake by herself."
+    ],
+    "vi": "Cô ấy tự làm cái bánh đó.",
+    "theme": "reflexive"
+  },
+  {
+    "key": "they-built-the-house-themselves",
+    "en": "They built the house themselves.",
+    "also": [
+      "They built the house by themselves.",
+      "They built that house themselves.",
+      "They built that house by themselves."
+    ],
+    "vi": "Họ tự xây ngôi nhà đó.",
+    "theme": "reflexive"
+  },
+  {
+    "key": "the-door-closed-by-itself",
+    "en": "The door closed by itself.",
+    "also": [
+      "The door shut by itself.",
+      "The door closed on its own.",
+      "The door shut on its own."
+    ],
+    "vi": "Cửa tự đóng lại.",
+    "theme": "reflexive"
+  },
+  {
+    "key": "we-really-enjoyed-ourselves",
+    "en": "We really enjoyed ourselves.",
+    "also": [
+      "We enjoyed ourselves.",
+      "We had a great time.",
+      "We had a good time.",
+      "We had a lovely time.",
+      "We had a really good time.",
+      "We had a wonderful time.",
+      "We had fun.",
+      "We had a lot of fun.",
+      "We had lots of fun.",
+      "We had great fun."
+    ],
+    "vi": "Chúng tôi đã chơi rất vui.",
+    "theme": "reflexive"
+  },
+  {
+    "key": "please-introduce-yourselves",
+    "en": "Please introduce yourselves.",
+    "also": [
+      "Introduce yourselves.",
+      "Introduce yourselves, please."
+    ],
+    "vi": "Các bạn hãy tự giới thiệu đi.",
+    "theme": "reflexive",
+    "note": "Nói với nhiều người thì dùng <b>yourselves</b>."
+  },
+  {
+    "key": "she-often-talks-to-herself",
+    "en": "She often talks to herself.",
+    "also": [
+      "She talks to herself a lot.",
+      "She's always talking to herself."
+    ],
+    "vi": "Cô ấy hay nói chuyện một mình.",
+    "theme": "reflexive"
+  },
+  {
+    "key": "i-taught-myself-english",
+    "en": "I taught myself English.",
+    "also": [
+      "I'm teaching myself English.",
+      "I learnt English by myself.",
+      "I learnt English on my own.",
+      "I learned English by myself.",
+      "I learned English on my own.",
+      "I learn English by myself.",
+      "I learn English on my own.",
+      "I study English by myself.",
+      "I study English on my own.",
+      "I studied English by myself.",
+      "I studied English on my own.",
+      "I'm learning English by myself.",
+      "I'm learning English on my own.",
+      "I'm studying English by myself.",
+      "I'm studying English on my own."
+    ],
+    "vi": "Tôi tự học tiếng Anh.",
+    "theme": "reflexive",
+    "note": "<b>Teach yourself</b> nghĩa là tự học."
+  },
+  {
+    "key": "me-too",
+    "en": "Me too.",
+    "also": [
+      "So do I.",
+      "I do too.",
+      "I like coffee too.",
+      "I also like coffee.",
+      "Me as well."
+    ],
+    "vi": "(Tôi thích cà phê.) Tôi cũng vậy.",
+    "theme": "questions-short",
+    "note": "<b>Me too</b> là cách trả lời ngắn và tự nhiên nhất. Trang trọng hơn thì nói <b>So do I</b>."
+  },
+  {
+    "key": "not-me",
+    "en": "Not me.",
+    "also": [
+      "It wasn't me."
+    ],
+    "vi": "(Ai làm vỡ cốc thế?) Không phải tôi.",
+    "theme": "questions-short"
+  },
+  {
+    "key": "me",
+    "en": "Me!",
+    "also": [
+      "I do!",
+      "Me, please!",
+      "I do, please!"
+    ],
+    "vi": "(Ai muốn uống trà?) Tôi!",
+    "theme": "questions-short"
+  },
+  {
+    "key": "us",
+    "en": "Us!",
+    "also": [
+      "We do!"
+    ],
+    "vi": "(Ai muốn đi?) Chúng tôi!",
+    "theme": "questions-short"
+  },
+  {
+    "key": "its-him",
+    "en": "It's him.",
+    "also": [
+      "That's him."
+    ],
+    "vi": "(Ai đang gọi đấy?) Là anh ấy.",
+    "theme": "questions-short"
+  },
+  {
+    "key": "her",
+    "en": "Her.",
+    "also": [
+      "She did."
+    ],
+    "vi": "(Ai nói vậy?) Cô ấy.",
+    "theme": "questions-short",
+    "note": "Trả lời bằng một từ thì dùng <b>her</b>, nói đủ câu thì là <b>She did</b>."
+  },
+  {
+    "key": "they-did",
+    "en": "They did.",
+    "also": [
+      "Them."
+    ],
+    "vi": "(Ai đến trước?) Họ.",
+    "theme": "questions-short"
+  },
+  {
+    "key": "with-them",
+    "en": "With them.",
+    "also": [],
+    "vi": "(Bạn đi với ai?) Với họ.",
+    "theme": "questions-short"
+  },
+  {
+    "key": "thats-me",
+    "en": "That's me.",
+    "also": [
+      "It's me.",
+      "Me.",
+      "I am.",
+      "I'm Lan."
+    ],
+    "vi": "(Ai là Lan?) Là tôi.",
+    "theme": "questions-short"
+  },
+  {
+    "key": "and-you",
+    "en": "And you?",
+    "also": [
+      "What about you?",
+      "How about you?",
+      "And yourself?"
+    ],
+    "vi": "(Tôi khỏe, cảm ơn.) Còn bạn?",
+    "theme": "questions-short"
+  },
+  {
+    "key": "me-neither",
+    "en": "Me neither.",
+    "also": [
+      "Neither do I.",
+      "Nor do I.",
+      "I don't either.",
+      "Me either.",
+      "I don't like it either.",
+      "I don't like the cold either."
+    ],
+    "vi": "(Tôi không thích trời lạnh.) Tôi cũng không.",
+    "theme": "questions-short",
+    "note": "Với câu phủ định, dùng <b>Me neither</b>, không dùng <b>Me too</b>."
+  },
+  {
+    "key": "so-am-i",
+    "en": "So am I.",
+    "also": [
+      "Me too.",
+      "I am too.",
+      "I'm tired too.",
+      "Me as well."
+    ],
+    "vi": "(Tôi mệt quá.) Tôi cũng thế.",
+    "theme": "questions-short"
+  }
+]

@@ -1,0 +1,820 @@
+[
+  {
+    "key": "my-book",
+    "en": "my book",
+    "also": [],
+    "vi": "quyển sách của tôi",
+    "theme": "adjectives",
+    "note": "Tiếng Anh đặt <b>my</b> trước danh từ, ngược với của tôi trong tiếng Việt."
+  },
+  {
+    "key": "your-phone",
+    "en": "your phone",
+    "also": [],
+    "vi": "điện thoại của bạn",
+    "theme": "adjectives"
+  },
+  {
+    "key": "our-house",
+    "en": "our house",
+    "also": [
+      "our home"
+    ],
+    "vi": "ngôi nhà của chúng tôi",
+    "theme": "adjectives"
+  },
+  {
+    "key": "their-car",
+    "en": "their car",
+    "also": [],
+    "vi": "chiếc ô tô của họ",
+    "theme": "adjectives"
+  },
+  {
+    "key": "my-names-lan",
+    "en": "My name's Lan.",
+    "also": [
+      "I'm Lan."
+    ],
+    "vi": "Tên tôi là Lan.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "whats-your-name",
+    "en": "What's your name?",
+    "also": [],
+    "vi": "Bạn tên là gì?",
+    "theme": "adjectives"
+  },
+  {
+    "key": "our-teacher-is-very-kind",
+    "en": "Our teacher is very kind.",
+    "also": [
+      "Our teacher is really kind."
+    ],
+    "vi": "Cô giáo của chúng tôi rất tốt bụng.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "where-are-your-keys",
+    "en": "Where are your keys?",
+    "also": [],
+    "vi": "Chùm chìa khóa của bạn đâu rồi?",
+    "theme": "adjectives"
+  },
+  {
+    "key": "is-this-your-coat",
+    "en": "Is this your coat?",
+    "also": [
+      "Is this your jacket?"
+    ],
+    "vi": "Đây có phải là áo khoác của bạn không?",
+    "theme": "adjectives"
+  },
+  {
+    "key": "the-dog-is-eating-its-food",
+    "en": "The dog is eating its food.",
+    "also": [],
+    "vi": "Con chó đang ăn thức ăn của nó.",
+    "theme": "adjectives",
+    "note": "Dùng <b>its</b> cho con vật hoặc đồ vật."
+  },
+  {
+    "key": "i-love-my-job",
+    "en": "I love my job.",
+    "also": [],
+    "vi": "Tôi yêu công việc của mình.",
+    "theme": "adjectives",
+    "note": "Tiếng Việt dùng của mình cho mọi người, tiếng Anh phải chọn đúng <b>my</b>, <b>your</b>, <b>his</b> theo người."
+  },
+  {
+    "key": "we-love-our-new-flat",
+    "en": "We love our new flat.",
+    "also": [
+      "We love our new apartment.",
+      "We really like our new flat.",
+      "We really like our new apartment."
+    ],
+    "vi": "Chúng tôi rất thích căn hộ mới của mình.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "their-children-are-still-very-young",
+    "en": "Their children are still very young.",
+    "also": [
+      "Their children are very young.",
+      "Their kids are still very young.",
+      "Their kids are very young.",
+      "Their children are still very small.",
+      "Their children are very small.",
+      "Their kids are still very small.",
+      "Their kids are very small."
+    ],
+    "vi": "Các con của họ còn rất nhỏ.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "they-sold-their-house",
+    "en": "They sold their house.",
+    "also": [
+      "They have sold their house."
+    ],
+    "vi": "Họ đã bán ngôi nhà của mình.",
+    "theme": "adjectives"
+  },
+  {
+    "key": "please-open-your-books",
+    "en": "Please open your books.",
+    "also": [
+      "Open your books.",
+      "Open your books, please."
+    ],
+    "vi": "Các bạn hãy mở sách ra.",
+    "theme": "adjectives",
+    "note": "Tiếng Việt không cần của các bạn, nhưng tiếng Anh cần <b>your</b>, dùng cho cả một người và nhiều người."
+  },
+  {
+    "key": "his-bag",
+    "en": "his bag",
+    "also": [],
+    "vi": "cái túi của anh ấy",
+    "theme": "his-her"
+  },
+  {
+    "key": "her-bag",
+    "en": "her bag",
+    "also": [],
+    "vi": "cái túi của cô ấy",
+    "theme": "his-her"
+  },
+  {
+    "key": "her-husband",
+    "en": "her husband",
+    "also": [],
+    "vi": "chồng của cô ấy",
+    "theme": "his-her"
+  },
+  {
+    "key": "his-wife",
+    "en": "his wife",
+    "also": [],
+    "vi": "vợ của anh ấy",
+    "theme": "his-her"
+  },
+  {
+    "key": "lan-is-talking-to-her-brother",
+    "en": "Lan is talking to her brother.",
+    "also": [
+      "Lan is talking to her older brother.",
+      "Lan is talking to her big brother.",
+      "Lan is talking to her elder brother.",
+      "Lan is speaking to her brother.",
+      "Lan is speaking to her older brother.",
+      "Lan is speaking to her big brother.",
+      "Lan is speaking to her elder brother.",
+      "Lan is talking with her brother.",
+      "Lan is talking with her older brother.",
+      "Lan is talking with her big brother.",
+      "Lan is talking with her elder brother.",
+      "Lan is speaking with her brother.",
+      "Lan is speaking with her older brother.",
+      "Lan is speaking with her big brother.",
+      "Lan is speaking with her elder brother."
+    ],
+    "vi": "Lan đang nói chuyện với anh trai mình.",
+    "theme": "his-her",
+    "note": "Người sở hữu là Lan nên dùng <b>her</b>, dù anh trai là nam."
+  },
+  {
+    "key": "nam-really-loves-his-mother",
+    "en": "Nam really loves his mother.",
+    "also": [
+      "Nam really loves his mum.",
+      "Nam really loves his mom.",
+      "Nam loves his mother.",
+      "Nam loves his mum.",
+      "Nam loves his mom.",
+      "Nam loves his mother very much.",
+      "Nam loves his mum very much.",
+      "Nam loves his mom very much."
+    ],
+    "vi": "Nam rất yêu mẹ của mình.",
+    "theme": "his-her",
+    "note": "Người sở hữu là Nam nên dùng <b>his</b>, dù mẹ là nữ."
+  },
+  {
+    "key": "shes-looking-for-her-keys",
+    "en": "She's looking for her keys.",
+    "also": [],
+    "vi": "Cô ấy đang tìm chùm chìa khóa của mình.",
+    "theme": "his-her"
+  },
+  {
+    "key": "he-lives-with-his-sister",
+    "en": "He lives with his sister.",
+    "also": [
+      "He lives with his older sister.",
+      "He lives with his big sister.",
+      "He lives with his elder sister."
+    ],
+    "vi": "Anh ấy sống với chị gái của mình.",
+    "theme": "his-her"
+  },
+  {
+    "key": "mai-and-her-husband-live-in-hanoi",
+    "en": "Mai and her husband live in Hanoi.",
+    "also": [
+      "Mai and her husband live in Ha Noi."
+    ],
+    "vi": "Mai và chồng sống ở Hà Nội.",
+    "theme": "his-her"
+  },
+  {
+    "key": "minh-is-playing-with-his-daughter",
+    "en": "Minh is playing with his daughter.",
+    "also": [],
+    "vi": "Anh Minh đang chơi với con gái.",
+    "theme": "his-her",
+    "note": "Tiếng Việt không cần của anh ấy, nhưng tiếng Anh cần <b>his</b>."
+  },
+  {
+    "key": "the-girl-lost-her-phone",
+    "en": "The girl lost her phone.",
+    "also": [
+      "The girl has lost her phone.",
+      "The little girl lost her phone.",
+      "The little girl has lost her phone."
+    ],
+    "vi": "Cô bé đã làm mất điện thoại của mình.",
+    "theme": "his-her"
+  },
+  {
+    "key": "the-boy-is-holding-his-mothers-hand",
+    "en": "The boy is holding his mother's hand.",
+    "also": [
+      "The boy is holding his mum's hand.",
+      "The boy is holding his mom's hand.",
+      "The little boy is holding his mother's hand.",
+      "The little boy is holding his mum's hand.",
+      "The little boy is holding his mom's hand."
+    ],
+    "vi": "Cậu bé đang nắm tay mẹ.",
+    "theme": "his-her",
+    "note": "Người sở hữu là cậu bé nên dùng <b>his</b>."
+  },
+  {
+    "key": "hoa-is-visiting-her-grandfather",
+    "en": "Hoa is visiting her grandfather.",
+    "also": [
+      "Hoa is visiting her grandad.",
+      "Hoa is visiting her granddad.",
+      "Hoa is visiting her grandpa.",
+      "Hoa is going to visit her grandfather.",
+      "Hoa is going to visit her grandad.",
+      "Hoa is going to visit her granddad.",
+      "Hoa is going to visit her grandpa."
+    ],
+    "vi": "Hoa đang đi thăm ông nội.",
+    "theme": "his-her"
+  },
+  {
+    "key": "does-he-like-his-new-job",
+    "en": "Does he like his new job?",
+    "also": [],
+    "vi": "Anh ấy có thích công việc mới của mình không?",
+    "theme": "his-her"
+  },
+  {
+    "key": "lans-book",
+    "en": "Lan's book",
+    "also": [],
+    "vi": "quyển sách của Lan",
+    "theme": "apostrophe-s",
+    "note": "Tiếng Anh đặt người sở hữu trước, thêm <b>'s</b>, rồi mới đến đồ vật."
+  },
+  {
+    "key": "my-brothers-car",
+    "en": "my brother's car",
+    "also": [
+      "my older brother's car",
+      "my big brother's car",
+      "my elder brother's car"
+    ],
+    "vi": "chiếc ô tô của anh trai tôi",
+    "theme": "apostrophe-s"
+  },
+  {
+    "key": "mais-mother",
+    "en": "Mai's mother",
+    "also": [
+      "Mai's mum",
+      "Mai's mom"
+    ],
+    "vi": "mẹ của Mai",
+    "theme": "apostrophe-s"
+  },
+  {
+    "key": "this-is-nams-bike",
+    "en": "This is Nam's bike.",
+    "also": [
+      "This is Nam's bicycle."
+    ],
+    "vi": "Đây là xe đạp của Nam.",
+    "theme": "apostrophe-s"
+  },
+  {
+    "key": "my-friends-flat",
+    "en": "my friend's flat",
+    "also": [
+      "my friend's apartment"
+    ],
+    "vi": "căn hộ của bạn tôi",
+    "theme": "apostrophe-s"
+  },
+  {
+    "key": "the-teachers-desk",
+    "en": "the teacher's desk",
+    "also": [
+      "the teacher's table"
+    ],
+    "vi": "cái bàn của cô giáo",
+    "theme": "apostrophe-s"
+  },
+  {
+    "key": "my-parents-house",
+    "en": "my parents' house",
+    "also": [
+      "my parents' home"
+    ],
+    "vi": "nhà của bố mẹ tôi",
+    "theme": "apostrophe-s",
+    "note": "<b>Parents</b> đã có <b>s</b> nên chỉ thêm dấu <b>'</b>."
+  },
+  {
+    "key": "the-childrens-toys",
+    "en": "the children's toys",
+    "also": [
+      "the kids' toys"
+    ],
+    "vi": "đồ chơi của bọn trẻ",
+    "theme": "apostrophe-s",
+    "note": "<b>Children</b> là số nhiều không có <b>s</b>, nên vẫn thêm <b>'s</b>."
+  },
+  {
+    "key": "the-students-books",
+    "en": "the students' books",
+    "also": [
+      "the pupils' books"
+    ],
+    "vi": "sách của các học sinh",
+    "theme": "apostrophe-s"
+  },
+  {
+    "key": "womens-clothes",
+    "en": "women's clothes",
+    "also": [
+      "clothes for women"
+    ],
+    "vi": "quần áo phụ nữ",
+    "theme": "apostrophe-s",
+    "note": "<b>Women</b> là số nhiều bất quy tắc, nên thêm <b>'s</b>."
+  },
+  {
+    "key": "my-sisters-name-is-hoa",
+    "en": "My sister's name is Hoa.",
+    "also": [
+      "My older sister's name is Hoa.",
+      "My big sister's name is Hoa.",
+      "My elder sister's name is Hoa.",
+      "My sister is called Hoa.",
+      "My older sister is called Hoa.",
+      "My big sister is called Hoa.",
+      "My elder sister is called Hoa."
+    ],
+    "vi": "Chị gái tôi tên là Hoa.",
+    "theme": "apostrophe-s"
+  },
+  {
+    "key": "the-dogs-bowl-is-empty",
+    "en": "The dog's bowl is empty.",
+    "also": [],
+    "vi": "Bát ăn của con chó trống không.",
+    "theme": "apostrophe-s"
+  },
+  {
+    "key": "todays-newspaper",
+    "en": "today's newspaper",
+    "also": [
+      "today's paper"
+    ],
+    "vi": "báo hôm nay",
+    "theme": "apostrophe-s",
+    "note": "Với thời gian cũng dùng <b>'s</b>, như <b>today's</b>, <b>tomorrow's</b>."
+  },
+  {
+    "key": "this-is-my-sons-room",
+    "en": "This is my sons' room.",
+    "also": [
+      "This is my sons' bedroom.",
+      "This is the boys' room.",
+      "This is the boys' bedroom."
+    ],
+    "vi": "Đây là phòng của các con trai tôi.",
+    "theme": "apostrophe-s",
+    "note": "<b>Sons</b> là số nhiều có <b>s</b>, nên chỉ thêm <b>'</b> sau <b>s</b>."
+  },
+  {
+    "key": "this-is-jamess-car",
+    "en": "This is James's car.",
+    "also": [
+      "This is James' car."
+    ],
+    "vi": "Đây là ô tô của James.",
+    "theme": "apostrophe-s",
+    "note": "Tên tận cùng bằng <b>s</b> có thể viết <b>James's</b> hoặc <b>James'</b>."
+  },
+  {
+    "key": "its-mine",
+    "en": "It's mine.",
+    "also": [
+      "That's mine."
+    ],
+    "vi": "Cái đó của tôi.",
+    "theme": "pronouns",
+    "note": "Không có danh từ đi sau nên dùng <b>mine</b>, không dùng <b>my</b>."
+  },
+  {
+    "key": "is-this-yours",
+    "en": "Is this yours?",
+    "also": [
+      "Is this one yours?"
+    ],
+    "vi": "Cái này có phải của bạn không?",
+    "theme": "pronouns"
+  },
+  {
+    "key": "this-is-hers",
+    "en": "This is hers.",
+    "also": [
+      "This one is hers."
+    ],
+    "vi": "Cái này là của cô ấy.",
+    "theme": "pronouns"
+  },
+  {
+    "key": "the-red-car-is-ours",
+    "en": "The red car is ours.",
+    "also": [],
+    "vi": "Chiếc ô tô màu đỏ là của chúng tôi.",
+    "theme": "pronouns"
+  },
+  {
+    "key": "these-seats-are-theirs",
+    "en": "These seats are theirs.",
+    "also": [
+      "These are their seats."
+    ],
+    "vi": "Những chỗ ngồi này là của họ.",
+    "theme": "pronouns"
+  },
+  {
+    "key": "those-books-are-his",
+    "en": "Those books are his.",
+    "also": [
+      "Those are his books."
+    ],
+    "vi": "Những quyển sách đó là của anh ấy.",
+    "theme": "pronouns"
+  },
+  {
+    "key": "is-this-pen-yours-or-mine",
+    "en": "Is this pen yours or mine?",
+    "also": [
+      "Is this your pen or mine?"
+    ],
+    "vi": "Cây bút này là của bạn hay của tôi?",
+    "theme": "pronouns"
+  },
+  {
+    "key": "a-friend-of-mine",
+    "en": "a friend of mine",
+    "also": [
+      "one of my friends"
+    ],
+    "vi": "một người bạn của tôi",
+    "theme": "pronouns",
+    "note": "Nói <b>a friend of mine</b>, không nói <b>a friend of me</b>."
+  },
+  {
+    "key": "my-phone-is-old-but-yours-is-new",
+    "en": "My phone is old, but yours is new.",
+    "also": [
+      "My phone is old, and yours is new.",
+      "My phone is old, while yours is new."
+    ],
+    "vi": "Điện thoại của tôi cũ, còn của bạn thì mới.",
+    "theme": "pronouns",
+    "note": "<b>Yours</b> thay cho <b>your phone</b> để khỏi lặp lại danh từ."
+  },
+  {
+    "key": "her-room-is-bigger-than-his",
+    "en": "Her room is bigger than his.",
+    "also": [
+      "Her room is larger than his.",
+      "Her room is bigger than his room.",
+      "Her room is larger than his room."
+    ],
+    "vi": "Phòng của cô ấy to hơn phòng của anh ấy.",
+    "theme": "pronouns"
+  },
+  {
+    "key": "their-house-is-big-but-ours-is-small",
+    "en": "Their house is big, but ours is small.",
+    "also": [
+      "Their house is large, but ours is small.",
+      "Their house is big, and ours is small.",
+      "Their house is big, while ours is small.",
+      "Their house is large, and ours is small.",
+      "Their house is large, while ours is small."
+    ],
+    "vi": "Nhà của họ to, còn của chúng tôi thì nhỏ.",
+    "theme": "pronouns"
+  },
+  {
+    "key": "this-isnt-my-coat-mine-is-black",
+    "en": "This isn't my coat. Mine is black.",
+    "also": [
+      "This isn't my jacket. Mine is black.",
+      "This isn't my coat. My coat is black.",
+      "This isn't my coat. My jacket is black.",
+      "This isn't my jacket. My coat is black.",
+      "This isn't my jacket. My jacket is black."
+    ],
+    "vi": "Đây không phải áo khoác của tôi. Áo của tôi màu đen.",
+    "theme": "pronouns"
+  },
+  {
+    "key": "can-i-borrow-yours",
+    "en": "Can I borrow yours?",
+    "also": [
+      "Could I borrow yours?",
+      "May I borrow yours?"
+    ],
+    "vi": "Tôi mượn cái của bạn được không?",
+    "theme": "pronouns"
+  },
+  {
+    "key": "the-choice-is-yours",
+    "en": "The choice is yours.",
+    "also": [
+      "It's your choice.",
+      "It's up to you."
+    ],
+    "vi": "Quyền lựa chọn là của bạn.",
+    "theme": "pronouns"
+  },
+  {
+    "key": "whose-bag-is-this",
+    "en": "Whose bag is this?",
+    "also": [
+      "Whose is this bag?"
+    ],
+    "vi": "Đây là túi của ai?",
+    "theme": "whose",
+    "note": "<b>Whose</b> đứng đầu câu, ngay trước danh từ."
+  },
+  {
+    "key": "whose-is-this",
+    "en": "Whose is this?",
+    "also": [
+      "Who does this belong to?"
+    ],
+    "vi": "Cái này của ai?",
+    "theme": "whose"
+  },
+  {
+    "key": "whose-phone-is-ringing",
+    "en": "Whose phone is ringing?",
+    "also": [],
+    "vi": "Điện thoại của ai đang reo thế?",
+    "theme": "whose"
+  },
+  {
+    "key": "whose-keys-are-these",
+    "en": "Whose keys are these?",
+    "also": [
+      "Whose are these keys?"
+    ],
+    "vi": "Chùm chìa khóa này của ai?",
+    "theme": "whose"
+  },
+  {
+    "key": "whose-car-is-that",
+    "en": "Whose car is that?",
+    "also": [
+      "Whose is that car?"
+    ],
+    "vi": "Chiếc ô tô kia là của ai?",
+    "theme": "whose"
+  },
+  {
+    "key": "whose-shoes-are-these",
+    "en": "Whose shoes are these?",
+    "also": [
+      "Whose are these shoes?"
+    ],
+    "vi": "Đôi giày này của ai?",
+    "theme": "whose",
+    "note": "Trong tiếng Anh <b>shoes</b> là số nhiều, nên nói <b>these</b> và <b>are</b>."
+  },
+  {
+    "key": "whose-turn-is-it",
+    "en": "Whose turn is it?",
+    "also": [
+      "Whose go is it?"
+    ],
+    "vi": "Đến lượt ai rồi?",
+    "theme": "whose"
+  },
+  {
+    "key": "whose-idea-was-this",
+    "en": "Whose idea was this?",
+    "also": [
+      "Whose idea is this?",
+      "Whose idea was it?"
+    ],
+    "vi": "Đây là ý tưởng của ai?",
+    "theme": "whose"
+  },
+  {
+    "key": "whose-children-are-they",
+    "en": "Whose children are they?",
+    "also": [
+      "Whose kids are they?",
+      "Whose children are those?",
+      "Whose kids are those?"
+    ],
+    "vi": "Mấy đứa trẻ đó là con của ai?",
+    "theme": "whose"
+  },
+  {
+    "key": "whos-that",
+    "en": "Who's that?",
+    "also": [],
+    "vi": "Đó là ai?",
+    "theme": "whose",
+    "note": "<b>Who's</b> là <b>who is</b>, khác với <b>whose</b>."
+  },
+  {
+    "key": "do-you-know-whose-umbrella-this-is",
+    "en": "Do you know whose umbrella this is?",
+    "also": [],
+    "vi": "Bạn có biết cái ô này của ai không?",
+    "theme": "whose",
+    "note": "Trong câu hỏi gián tiếp, <b>this is</b> giữ nguyên thứ tự, không đảo."
+  },
+  {
+    "key": "its-cold",
+    "en": "It's cold.",
+    "also": [],
+    "vi": "Trời lạnh.",
+    "theme": "its-its",
+    "note": "<b>It's</b> ở đây là <b>it is</b>."
+  },
+  {
+    "key": "its-broken",
+    "en": "It's broken.",
+    "also": [],
+    "vi": "Nó bị hỏng rồi.",
+    "theme": "its-its"
+  },
+  {
+    "key": "its-my-birthday-today",
+    "en": "It's my birthday today.",
+    "also": [
+      "Today is my birthday.",
+      "Today it's my birthday."
+    ],
+    "vi": "Hôm nay là sinh nhật tôi.",
+    "theme": "its-its"
+  },
+  {
+    "key": "its-ten-oclock",
+    "en": "It's ten o'clock.",
+    "also": [
+      "It's 10 o'clock.",
+      "It's ten.",
+      "It's 10.",
+      "It's ten o'clock now.",
+      "It's 10 o'clock now.",
+      "It's now ten o'clock.",
+      "It's now 10 o'clock."
+    ],
+    "vi": "Bây giờ là mười giờ.",
+    "theme": "its-its"
+  },
+  {
+    "key": "the-cat-is-licking-its-paw",
+    "en": "The cat is licking its paw.",
+    "also": [
+      "The cat is licking its paws.",
+      "The cat is licking its foot.",
+      "The cat is licking its leg."
+    ],
+    "vi": "Con mèo đang liếm chân của nó.",
+    "theme": "its-its",
+    "note": "<b>Its</b> là của nó, không có dấu <b>'</b>."
+  },
+  {
+    "key": "the-dog-is-wagging-its-tail",
+    "en": "The dog is wagging its tail.",
+    "also": [],
+    "vi": "Con chó đang vẫy đuôi.",
+    "theme": "its-its",
+    "note": "Tiếng Việt không cần của nó, nhưng tiếng Anh cần <b>its</b>."
+  },
+  {
+    "key": "the-company-changed-its-name",
+    "en": "The company changed its name.",
+    "also": [
+      "The company has changed its name.",
+      "That company changed its name.",
+      "That company has changed its name."
+    ],
+    "vi": "Công ty đó đã đổi tên.",
+    "theme": "its-its"
+  },
+  {
+    "key": "the-tree-has-lost-all-its-leaves",
+    "en": "The tree has lost all its leaves.",
+    "also": [
+      "The tree has lost its leaves.",
+      "The tree has lost all of its leaves.",
+      "The tree lost all its leaves.",
+      "The tree lost its leaves.",
+      "The tree lost all of its leaves."
+    ],
+    "vi": "Cái cây đã rụng hết lá.",
+    "theme": "its-its"
+  },
+  {
+    "key": "every-country-has-its-own-flag",
+    "en": "Every country has its own flag.",
+    "also": [
+      "Each country has its own flag."
+    ],
+    "vi": "Mỗi nước đều có lá cờ riêng của mình.",
+    "theme": "its-its"
+  },
+  {
+    "key": "i-like-this-phone-but-its-battery-is-weak",
+    "en": "I like this phone, but its battery is weak.",
+    "also": [
+      "I like this phone, but its battery is bad.",
+      "I like this phone, but its battery is poor.",
+      "I like this phone, but its battery is not very good."
+    ],
+    "vi": "Tôi thích cái điện thoại này, nhưng pin của nó yếu.",
+    "theme": "its-its"
+  },
+  {
+    "key": "its-a-beautiful-city-its-old-town-is-very-famous",
+    "en": "It's a beautiful city. Its old town is very famous.",
+    "also": [
+      "It's a beautiful city. Its old town is really famous.",
+      "It's a beautiful city. Its old quarter is very famous.",
+      "It's a beautiful city. Its old quarter is really famous.",
+      "It's a lovely city. Its old town is very famous.",
+      "It's a lovely city. Its old town is really famous.",
+      "It's a lovely city. Its old quarter is very famous.",
+      "It's a lovely city. Its old quarter is really famous.",
+      "It's a nice city. Its old town is very famous.",
+      "It's a nice city. Its old town is really famous.",
+      "It's a nice city. Its old quarter is very famous.",
+      "It's a nice city. Its old quarter is really famous.",
+      "It's a pretty city. Its old town is very famous.",
+      "It's a pretty city. Its old town is really famous.",
+      "It's a pretty city. Its old quarter is very famous.",
+      "It's a pretty city. Its old quarter is really famous.",
+      "This is a beautiful city. Its old town is very famous.",
+      "This is a beautiful city. Its old town is really famous.",
+      "This is a beautiful city. Its old quarter is very famous.",
+      "This is a beautiful city. Its old quarter is really famous.",
+      "This is a lovely city. Its old town is very famous.",
+      "This is a lovely city. Its old town is really famous.",
+      "This is a lovely city. Its old quarter is very famous.",
+      "This is a lovely city. Its old quarter is really famous.",
+      "This is a nice city. Its old town is very famous.",
+      "This is a nice city. Its old town is really famous.",
+      "This is a nice city. Its old quarter is very famous.",
+      "This is a nice city. Its old quarter is really famous.",
+      "This is a pretty city. Its old town is very famous.",
+      "This is a pretty city. Its old town is really famous.",
+      "This is a pretty city. Its old quarter is very famous.",
+      "This is a pretty city. Its old quarter is really famous."
+    ],
+    "vi": "Đây là một thành phố đẹp. Phố cổ của nó rất nổi tiếng.",
+    "theme": "its-its",
+    "note": "Câu đầu là <b>it is</b>, câu sau là <b>its</b>, nghĩa là của nó."
+  }
+]

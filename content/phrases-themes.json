@@ -1,0 +1,32 @@
+[
+  {
+    "key": "greetings",
+    "label": "Greetings",
+    "vi": "Chào hỏi",
+    "rule_vi": "Cách chào khi gặp và khi chia tay. Người Anh thường chào ngắn gọn và thân mật."
+  },
+  {
+    "key": "meeting",
+    "label": "Meeting people",
+    "vi": "Làm quen",
+    "rule_vi": "Hỏi và trả lời về tên, quê quán và công việc khi mới quen."
+  },
+  {
+    "key": "politeness",
+    "label": "Politeness",
+    "vi": "Lịch sự",
+    "rule_vi": "Người Anh rất hay nói <b>please</b>, <b>thank you</b> và <b>sorry</b>. Thiếu những từ này, câu nói nghe hơi cộc."
+  },
+  {
+    "key": "getting-by",
+    "label": "Getting by",
+    "vi": "Xoay xở hằng ngày",
+    "rule_vi": "Những câu cần khi mua sắm, ăn uống, hỏi đường hoặc khi chưa nghe hiểu."
+  },
+  {
+    "key": "reactions",
+    "label": "Reactions",
+    "vi": "Đáp lại",
+    "rule_vi": "Những câu ngắn để đáp lại người khác trong lúc nói chuyện."
+  }
+]
