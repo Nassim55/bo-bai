@@ -56,6 +56,30 @@
 
 **How they were written.** Five agents wrote them from the standard etymologies (OED, Etymonline), with *perhaps* or *Nobody knows* where the origin is disputed, and never folk etymology. A native speaker should still check the Vietnamese relatives.
 
+## 2026-12-10 · Every origin reviewed, and a note on every word
+
+**Decision.** Nassim asked for every origin to be checked and every note to be right and good. He chose (on a question with two previews) the seals Il Mazzo actually uses: **where the word began, then the language it came into English through**, with the steps between in the label. For example, *chair* reads Greek → French, *Greek · via Latin and French*, *kathedra*. He also chose **a note on every word**, not only on the ~300 that had one.
+
+**Origins.** The rules, which `validateOrigins` checks at start-up:
+- Latin may be the second seal (*school*, Greek via Latin). This differs from Il Mazzo, where nothing reaches Italian *via* Latin.
+- English is never a route. `english`, `unknown`, `sound`, `named` and `roundtrip` stand alone.
+- A word built in English follows the word it was built on (*happiness* → Old Norse *happ*).
+- A word coined from foreign parts takes the first part's language (*television*, Greek).
+- The origins now live in one file per kind: `content/origins-{nouns,verbs,adjs,small}.json`.
+
+**Notes.** Every noun, verb, adjective and small word has a note, in Vietnamese, in Il Mazzo's plain style:
+- One to three short sentences, with English cited in `<b>`.
+- No quote marks, no colons, at most one `<br>` before a tip.
+- They give the trap that matters: countability, an irregular plural, a confusable pair, the preposition, a silent letter, British versus American, or an everyday phrase.
+- They never repeat the origin line, the example or the adjective's forms.
+- An irregular plural is now written in the note itself, rather than added by the build as *Số nhiều: …*.
+- `tests/bobai.test.js` checks that every word has a note and that the style holds.
+
+- **A phrase follows its main word**, as Il Mazzo's *di solito* follows *solitus*: *of course* is Latin *cursus* via French; *look for* is Old English *lōcian*. Phrases of native function words only (*at last*, *so far*) are *Made in English*.
+- **The root comes first**, as Il Mazzo's *facciata* → Latin *faciēs*: *million*, *façade* and *panettone* start at Latin, *bank* and *balcony* at Germanic. Where the root is uncertain (*pizza*, *rabbit*, *noise*), the first clear stage stands.
+
+**How.** Nine agents reviewed the words in batches of about 240, against a checker (style, plurals, no origin words in notes). They marked what they were unsure of, and I settled each. Five fresh agents then read the finished lines cold, looking only for errors, and found 20, all fixed. For example: *coffee*'s route is disputed (Dutch or Italian), *badly* and *well* after *feel* and *look*, *teach yourself* for tự học, and *the* with *century*.
+
 ## For the native speaker to check
 
 The translators flagged these as uncertain:

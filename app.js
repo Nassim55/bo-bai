@@ -4427,8 +4427,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
         if (!keys.has(key)) problems.push(`${kind}|${key}: not a word in ${ORIGIN_SECTIONS[kind].join('/')}`);
         if (!o.marks.length || o.marks.length > 2) problems.push(`${kind}|${key}: needs one or two marks`);
         if (o.marks.some(m => !ORIGIN_ICONS[m])) problems.push(`${kind}|${key}: unknown mark in ${o.marks.join(' ')}`);
-        if (o.marks[1] === 'latin') problems.push(`${kind}|${key}: Latin is never a route`);
-        if (o.marks.length === 2 && ['unknown', 'sound', 'roundtrip'].includes(o.marks[0])) problems.push(`${kind}|${key}: ${o.marks[0]} stands alone`);
+        if (o.marks[1] === 'english') problems.push(`${kind}|${key}: English is never a route`);   // Bộ Bài: Latin can be one (Greek via Latin)
+        if (o.marks.length === 2 && ['unknown', 'sound', 'roundtrip', 'named', 'english'].includes(o.marks[0])) problems.push(`${kind}|${key}: ${o.marks[0]} stands alone`);
         if (o.en.length > 3 || o.en.some(([w, r]) => !w || (r && !/^[A-Z][a-zç]+$/.test(r)))) problems.push(`${kind}|${key}: English relatives malformed`);
         if (o.word && (o.word !== o.word.trim() || o.word.split(' + ').some(p => !p))) problems.push(`${kind}|${key}: the word ${o.word} is malformed`);
       }
@@ -10204,7 +10204,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // caches; when they differ, a banner offers to reload. Checked a few seconds after opening, whenever the
   // page comes back into view, and every ten minutes while in view (where there's a service worker — a real
   // browser; the tests call checkForUpdate themselves).
-  const BUILD = '2026-12-10T20:56Z';
+  const BUILD = '2026-12-10T21:28Z';
   let updateDismissed = false;
   async function checkForUpdate() {
     if (updateDismissed || !/^https?:$/.test(location.protocol) || typeof fetch !== 'function') return;

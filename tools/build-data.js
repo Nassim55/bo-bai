@@ -29,9 +29,8 @@ if (nounsOut.length) {
     const key = n.answer.trim();
     keyOfCore.set(n.key, key);
     if (items.has(key)) continue;
-    const plural = n.plural ? `Số nhiều: <b>${n.plural}</b>.` : '';
     items.set(key, { en: n.vi, it: key, noun: key, g: 'n', count: n.count || 'c', alts: uniq(n.also || []).filter(a => a !== key),
-                     note: [n.note, plural].filter(Boolean).join('<br>') || null });
+                     note: n.note || null });   // an irregular plural is in the note itself (Dec 2026 review)
   }
   const keyOf = it => src.nounGloss[it] ? keyOfCore.get(core(src.nounGloss[it])) : null;
   blocks.NOUN_ITEMS = [...items.values()].map(({ note, ...n }) => (n.alts.length ? n : (({ alts, ...r }) => r)(n)));

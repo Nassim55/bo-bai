@@ -53,5 +53,16 @@ ok(!!d.querySelector('#feedback .origin'), 'the back shows where the word comes 
 const lacking = ev("Object.entries({ n: NOUN_ITEMS.map(n => n.noun), v: [...verbData, ...irregularVerbData].map(v => v.it), a: adjData.map(a => a.it), d: AVV_DATA.map(p => p.key) }).flatMap(([k, keys]) => keys.filter(x => !ORIGINS[k].has(String(x))).map(x => k + '|' + x))");
 ok(lacking.length === 0, `every word has an origin (${lacking.length} without: ${lacking.slice(0, 4).join(', ')})`);
 ok(ev("ORIGINS.n.get('house').marks[0]") === 'english' && ev("ORIGINS.n.get('house').word") === 'hūs', 'house: Old English hūs');
+// Notes (Dec 2026 review): every word has one, in Il Mazzo's plain style, and none repeats the origin line
+const notes = ev(`[...NOUN_ITEMS.map(n => ['n', n.noun, n.note]), ...[...verbData, ...irregularVerbData].map(v => ['v', v.it, VERB_NOTES[v.it] || IRREG_NOTES[v.it]]),
+  ...adjData.map(a => ['a', a.it, (a.note || '').replace(/(<br>)?<b>[^<]*<\\/b> → <b>[^<]*<\\/b> → <b>[^<]*<\\/b>$/, '')]), ...AVV_DATA.map(p => ['d', p.key, p.note])]`);
+const bare = notes.filter(([, , n]) => !n || !n.trim()).map(([k, w]) => `${k}|${w}`);
+ok(bare.length === 0, `every word has a note (${bare.length} without: ${bare.slice(0, 4).join(', ')})`);
+const plain = n => n.replace(/<br>/g, ' ').replace(/<\/?(b|em)>/g, '');
+const loud = notes.filter(([, , n]) => n && (/[:"“”«»]/.test(plain(n)) || (n.match(/<br>/g) || []).length > 1)).map(([k, w]) => `${k}|${w}`);
+ok(loud.length === 0, `notes are plain: no colons or quote marks, one line break at most (${loud.slice(0, 4).join(', ')})`);
+const told = notes.filter(([, , n]) => n && /Latinh|Hy Lạp|Anh cổ|Bắc Âu|nguồn gốc|bắt nguồn/i.test(plain(n))).map(([k, w]) => `${k}|${w}`);
+ok(told.length === 0, `no note repeats where the word comes from (${told.slice(0, 4).join(', ')})`);
+ok(ev("NOUN_ITEMS.find(n => n.noun === 'child').note").includes('<b>children</b>'), 'an irregular plural is in its note');
 ok(errors.length === 0, 'no runtime errors');
 done();

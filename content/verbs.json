@@ -9,7 +9,7 @@
   "he": "speaks",
   "past": "spoke",
   "pp": "spoken",
-  "note": "Nói một ngôn ngữ thì dùng <b>speak</b> (<b>speak English</b>), trò chuyện thì hay dùng <b>talk</b>."
+  "note": "Nói một ngôn ngữ thì dùng <b>speak</b>, như <b>speak English</b>, còn trò chuyện thì hay dùng <b>talk</b>."
  },
  {
   "key": "trovare",
@@ -18,7 +18,8 @@
   "vi": "tìm thấy",
   "he": "finds",
   "past": "found",
-  "pp": "found"
+  "pp": "found",
+  "note": "<b>find</b> là tìm thấy, còn đang tìm là <b>look for</b>.<br>Tìm ra một thông tin, một sự thật là <b>find out</b>."
  },
  {
   "key": "lavorare",
@@ -27,7 +28,8 @@
   "vi": "làm việc",
   "he": "works",
   "past": "worked",
-  "pp": "worked"
+  "pp": "worked",
+  "note": "Làm nghề gì là <b>work as</b>, như <b>work as a nurse</b>, làm cho công ty nào là <b>work for</b>.<br>Máy chạy được cũng là <b>work</b>, như <b>It doesn't work</b>."
  },
  {
   "key": "pensare",
@@ -36,7 +38,8 @@
   "vi": "nghĩ",
   "he": "thinks",
   "past": "thought",
-  "pp": "thought"
+  "pp": "thought",
+  "note": "Nghĩ về ai, điều gì là <b>think about</b> hoặc <b>think of</b>.<br>Phủ định thường đặt ở <b>think</b>, như <b>I don't think it's true</b>."
  },
  {
   "key": "portare",
@@ -56,7 +59,7 @@
   "he": "watches",
   "past": "watched",
   "pp": "watched",
-  "note": "<b>watch</b> là xem (phim, TV), <b>look at</b> là nhìn, <b>see</b> là thấy."
+  "note": "<b>watch</b> là xem phim, tivi, bóng đá, <b>look at</b> là nhìn, <b>see</b> là thấy.<br>Xem tivi là <b>watch TV</b>, không có <b>the</b>."
  },
  {
   "key": "chiamare",
@@ -65,7 +68,8 @@
   "vi": "gọi",
   "he": "calls",
   "past": "called",
-  "pp": "called"
+  "pp": "called",
+  "note": "Gọi điện cho ai không cần <b>to</b>, như <b>call me later</b>.<br>Người Anh cũng hay nói <b>ring</b>, như <b>I'll ring you</b>."
  },
  {
   "key": "arrivare",
@@ -74,7 +78,8 @@
   "vi": "đến nơi",
   "he": "arrives",
   "past": "arrived",
-  "pp": "arrived"
+  "pp": "arrived",
+  "note": "Đến một nơi nhỏ như nhà ga là <b>arrive at</b>, đến thành phố hay nước là <b>arrive in</b>.<br>Không nói <b>arrive to</b>, còn về đến nhà là <b>arrive home</b>."
  },
  {
   "key": "aspettare",
@@ -84,7 +89,7 @@
   "he": "waits",
   "past": "waited",
   "pp": "waited",
-  "note": "Đợi ai hay cái gì thì dùng <b>wait for</b> (<b>wait for me</b>)."
+  "note": "Đợi ai hay cái gì là <b>wait for</b>, như <b>wait for me</b>, không nói <b>wait me</b>."
  },
  {
   "key": "lasciare",
@@ -93,7 +98,8 @@
   "vi": "để lại",
   "he": "leaves",
   "past": "left",
-  "pp": "left"
+  "pp": "left",
+  "note": "Cũng nghĩa là rời đi, như <b>leave home</b>.<br><b>leave</b> có âm i dài, đừng đọc lẫn với <b>live</b>."
  },
  {
   "key": "cercare",
@@ -114,7 +120,8 @@
   "vi": "thử",
   "he": "tries",
   "past": "tried",
-  "pp": "tried"
+  "pp": "tried",
+  "note": "<b>try to do</b> là cố làm, còn <b>try doing</b> là làm thử xem sao.<br>Mặc thử quần áo là <b>try on</b>."
  },
  {
   "key": "amare",
@@ -123,7 +130,8 @@
   "vi": "yêu",
   "he": "loves",
   "past": "loved",
-  "pp": "loved"
+  "pp": "loved",
+  "note": "Phải lòng ai là <b>fall in love with</b>.<br>Nhận lời mời vui vẻ thì nói <b>I'd love to</b>."
  },
  {
   "key": "ricordare",
@@ -133,7 +141,7 @@
   "he": "remembers",
   "past": "remembered",
   "pp": "remembered",
-  "note": "Nhớ ai vì xa cách là <b>miss</b>, không phải <b>remember</b>."
+  "note": "Nhớ ai vì xa cách là <b>miss</b>, không phải <b>remember</b>.<br><b>remember to do</b> là nhớ phải làm, <b>remember doing</b> là nhớ đã từng làm."
  },
  {
   "key": "comprare",
@@ -142,7 +150,8 @@
   "vi": "mua",
   "he": "buys",
   "past": "bought",
-  "pp": "bought"
+  "pp": "bought",
+  "note": "Quá khứ <b>bought</b> dễ lẫn với <b>brought</b> của <b>bring</b>.<br>Mua cho ai là <b>buy me a coffee</b> hoặc <b>buy a coffee for me</b>."
  },
  {
   "key": "usare",
@@ -151,7 +160,8 @@
   "vi": "dùng",
   "he": "uses",
   "past": "used",
-  "pp": "used"
+  "pp": "used",
+  "note": "Động từ <b>use</b> đọc với âm z, danh từ <b>use</b> đọc với âm s.<br><b>used to</b> nghĩa là đã từng, như <b>I used to smoke</b>."
  },
  {
   "key": "ascoltare",
@@ -161,7 +171,7 @@
   "he": "listens",
   "past": "listened",
   "pp": "listened",
-  "note": "Nghe cái gì thì dùng <b>listen to</b> (<b>listen to music</b>)."
+  "note": "Nghe cái gì là <b>listen to</b>, như <b>listen to music</b>.<br>Chữ <b>t</b> không đọc."
  },
  {
   "key": "mangiare",
@@ -170,7 +180,8 @@
   "vi": "ăn",
   "he": "eats",
   "past": "ate",
-  "pp": "eaten"
+  "pp": "eaten",
+  "note": "Ăn một bữa thường nói <b>have</b>, như <b>have lunch</b>.<br>Quá khứ <b>ate</b> người Anh hay đọc giống <b>et</b>."
  },
  {
   "key": "cambiare",
@@ -179,7 +190,8 @@
   "vi": "thay đổi",
   "he": "changes",
   "past": "changed",
-  "pp": "changed"
+  "pp": "changed",
+  "note": "Đổi ý là <b>change your mind</b>.<br>Đổi tàu, đổi xe là <b>change trains</b>, danh từ để số nhiều."
  },
  {
   "key": "studiare",
@@ -203,7 +215,8 @@
   "vi": "trở về",
   "he": "returns",
   "past": "returned",
-  "pp": "returned"
+  "pp": "returned",
+  "note": "Không nói <b>return back</b>, vì <b>return</b> đã có nghĩa là quay lại.<br>Vé khứ hồi người Anh gọi là <b>a return</b>."
  },
  {
   "key": "domandare",
@@ -212,7 +225,8 @@
   "vi": "hỏi",
   "he": "asks",
   "past": "asked",
-  "pp": "asked"
+  "pp": "asked",
+  "note": "Hỏi ai không cần <b>to</b>, như <b>ask me</b>.<br>Xin cái gì là <b>ask for</b>, như <b>ask for help</b>."
  },
  {
   "key": "preparare",
@@ -221,7 +235,8 @@
   "vi": "chuẩn bị",
   "he": "prepares",
   "past": "prepared",
-  "pp": "prepared"
+  "pp": "prepared",
+  "note": "Chuẩn bị cho việc gì là <b>prepare for</b>, như <b>prepare for an exam</b>.<br><b>be prepared to</b> nghĩa là sẵn lòng làm."
  },
  {
   "key": "pagare",
@@ -230,7 +245,8 @@
   "vi": "trả tiền",
   "he": "pays",
   "past": "paid",
-  "pp": "paid"
+  "pp": "paid",
+  "note": "Trả tiền cho món gì là <b>pay for</b>, như <b>pay for the tickets</b>.<br>Quá khứ viết là <b>paid</b>, không phải <b>payed</b>."
  },
  {
   "key": "iniziare",
@@ -241,7 +257,8 @@
   "vi": "bắt đầu",
   "he": "starts",
   "past": "started",
-  "pp": "started"
+  "pp": "started",
+  "note": "<b>start</b> và <b>begin</b> đều đi được với <b>to</b> hoặc <b>-ing</b>.<br>Nổ máy xe là <b>start the car</b>, không dùng <b>begin</b>."
  },
  {
   "key": "mostrare",
@@ -250,7 +267,8 @@
   "vi": "cho xem",
   "he": "shows",
   "past": "showed",
-  "pp": "shown"
+  "pp": "shown",
+  "note": "Cho ai xem là <b>show me the photos</b> hoặc <b>show the photos to me</b>.<br>Dẫn ai đi xem một nơi là <b>show someone around</b>."
  },
  {
   "key": "abitare",
@@ -259,7 +277,8 @@
   "vi": "sống",
   "he": "lives",
   "past": "lived",
-  "pp": "lived"
+  "pp": "lived",
+  "note": "Sống ở thành phố, nước nào là <b>live in</b>, ở số nhà nào là <b>live at</b>.<br>Tính từ <b>live</b> như <b>live music</b> đọc khác, vần với <b>five</b>."
  },
  {
   "key": "cominciare",
@@ -270,7 +289,8 @@
   "vi": "bắt đầu",
   "he": "begins",
   "past": "began",
-  "pp": "begun"
+  "pp": "begun",
+  "note": "Dễ lẫn <b>began</b> với <b>begun</b>, như <b>It began at six</b>, <b>It has begun</b>.<br>Viết <b>beginning</b> với hai chữ <b>n</b>."
  },
  {
   "key": "mandare",
@@ -279,7 +299,8 @@
   "vi": "gửi",
   "he": "sends",
   "past": "sent",
-  "pp": "sent"
+  "pp": "sent",
+  "note": "Gửi cho ai là <b>send me a message</b> hoặc <b>send a message to me</b>.<br>Gửi thư qua bưu điện người Anh nói <b>post</b>, người Mỹ nói <b>mail</b>."
  },
  {
   "key": "continuare",
@@ -290,7 +311,8 @@
   "vi": "tiếp tục",
   "he": "continues",
   "past": "continued",
-  "pp": "continued"
+  "pp": "continued",
+  "note": "Sau <b>continue</b> dùng <b>to</b> hay <b>-ing</b> đều được, như <b>continue working</b>.<br>Khi nói chuyện, người ta hay dùng <b>go on</b>."
  },
  {
   "key": "entrare",
@@ -302,7 +324,8 @@
   "vi": "vào",
   "he": "enters",
   "past": "entered",
-  "pp": "entered"
+  "pp": "entered",
+  "note": "Vào phòng là <b>enter the room</b>, không có <b>into</b>.<br>Khi nói chuyện thường dùng <b>go in</b> hoặc <b>come in</b>."
  },
  {
   "key": "spiegare",
@@ -311,7 +334,8 @@
   "vi": "giải thích",
   "he": "explains",
   "past": "explained",
-  "pp": "explained"
+  "pp": "explained",
+  "note": "Nói <b>explain it to me</b>, không nói <b>explain me</b>.<br>Trong từ có <b>plain</b>, tức là làm cho rõ ràng."
  },
  {
   "key": "cantare",
@@ -320,7 +344,8 @@
   "vi": "hát",
   "he": "sings",
   "past": "sang",
-  "pp": "sung"
+  "pp": "sung",
+  "note": "Dễ lẫn <b>sang</b> với <b>sung</b>, như <b>She sang</b>, <b>She has sung</b>.<br>Hát theo là <b>sing along</b>."
  },
  {
   "key": "imparare",
@@ -330,7 +355,7 @@
   "he": "learns",
   "past": "learnt",
   "pp": "learnt",
-  "note": "Tiếng Anh Anh hay dùng <b>learnt</b>, tiếng Anh Mỹ dùng <b>learned</b>."
+  "note": "Tiếng Anh Anh hay dùng <b>learnt</b>, tiếng Anh Mỹ dùng <b>learned</b>.<br>Dạy ai là <b>teach</b>, đừng nói <b>learn me</b>."
  },
  {
   "key": "aiutare",
@@ -339,7 +364,8 @@
   "vi": "giúp",
   "he": "helps",
   "past": "helped",
-  "pp": "helped"
+  "pp": "helped",
+  "note": "Sau <b>help</b> có thể bỏ <b>to</b>, như <b>help me carry this</b>.<br><b>I can't help laughing</b> nghĩa là tôi không nhịn được cười."
  },
  {
   "key": "credere",
@@ -348,7 +374,8 @@
   "vi": "tin",
   "he": "believes",
   "past": "believed",
-  "pp": "believed"
+  "pp": "believed",
+  "note": "<b>believe in</b> là tin vào sự tồn tại hay giá trị của điều gì, như <b>believe in God</b>.<br>Viết <b>ie</b>, không phải <b>ei</b>."
  },
  {
   "key": "ricevere",
@@ -359,7 +386,8 @@
   "vi": "nhận được",
   "he": "receives",
   "past": "received",
-  "pp": "received"
+  "pp": "received",
+  "note": "Viết <b>ei</b> sau chữ <b>c</b>, không phải <b>ie</b>.<br>Biên lai là <b>receipt</b>, chữ <b>p</b> không đọc."
  },
  {
   "key": "vendere",
@@ -368,7 +396,8 @@
   "vi": "bán",
   "he": "sells",
   "past": "sold",
-  "pp": "sold"
+  "pp": "sold",
+  "note": "Hàng bán chạy thì nói <b>It sells well</b>.<br>Bán hết sạch là <b>sold out</b>."
  },
  {
   "key": "ripetere",
@@ -377,7 +406,8 @@
   "vi": "nhắc lại",
   "he": "repeats",
   "past": "repeated",
-  "pp": "repeated"
+  "pp": "repeated",
+  "note": "Không cần thêm <b>again</b>, vì <b>repeat</b> đã nghĩa là nói lại.<br>Nhờ ai nói lại thì hay hỏi <b>Sorry, could you say that again?</b>"
  },
  {
   "key": "temere",
@@ -386,7 +416,8 @@
   "vi": "sợ",
   "he": "fears",
   "past": "feared",
-  "pp": "feared"
+  "pp": "feared",
+  "note": "Động từ <b>fear</b> khá trang trọng.<br>Nói thường thì dùng <b>be afraid of</b> hoặc <b>be scared of</b>."
  },
  {
   "key": "sentire",
@@ -396,7 +427,7 @@
   "he": "hears",
   "past": "heard",
   "pp": "heard",
-  "note": "<b>hear</b> là nghe thấy, còn chủ động lắng nghe là <b>listen</b>."
+  "note": "<b>hear</b> là nghe thấy, còn chủ động lắng nghe là <b>listen</b>.<br>Quá khứ <b>heard</b> đọc vần với <b>bird</b>."
  },
  {
   "key": "dormire",
@@ -405,7 +436,8 @@
   "vi": "ngủ",
   "he": "sleeps",
   "past": "slept",
-  "pp": "slept"
+  "pp": "slept",
+  "note": "Đi ngủ là <b>go to bed</b>, chìm vào giấc ngủ là <b>fall asleep</b>.<br>Đang ngủ là <b>be asleep</b>."
  },
  {
   "key": "partire",
@@ -427,7 +459,8 @@
   "vi": "đi theo",
   "he": "follows",
   "past": "followed",
-  "pp": "followed"
+  "pp": "followed",
+  "note": "Đi theo ai không cần giới từ, như <b>follow me</b>.<br>Theo kịp lời ai cũng là <b>follow</b>, như <b>I don't follow you</b>."
  },
  {
   "key": "servire",
@@ -436,7 +469,8 @@
   "vi": "phục vụ",
   "he": "serves",
   "past": "served",
-  "pp": "served"
+  "pp": "served",
+  "note": "Dọn món ăn ra cũng là <b>serve</b>, như <b>Breakfast is served at eight</b>.<br><b>It serves you right</b> nghĩa là đáng đời."
  },
  {
   "key": "capire",
@@ -445,7 +479,8 @@
   "vi": "hiểu",
   "he": "understands",
   "past": "understood",
-  "pp": "understood"
+  "pp": "understood",
+  "note": "Thường không dùng dạng <b>-ing</b>, nói <b>I understand</b>, không nói <b>I'm understanding</b>."
  },
  {
   "key": "finire",
@@ -456,7 +491,8 @@
   "vi": "kết thúc",
   "he": "finishes",
   "past": "finished",
-  "pp": "finished"
+  "pp": "finished",
+  "note": "Sau <b>finish</b> động từ thêm <b>-ing</b>, như <b>finish eating</b>, không dùng <b>to</b>."
  },
  {
   "key": "preferire",
@@ -465,7 +501,8 @@
   "vi": "thích hơn",
   "he": "prefers",
   "past": "preferred",
-  "pp": "preferred"
+  "pp": "preferred",
+  "note": "Thích A hơn B là <b>prefer A to B</b>, như <b>I prefer tea to coffee</b>.<br>Nhấn âm thứ hai, <b>pre-FER</b>."
  },
  {
   "key": "pulire",
@@ -476,7 +513,8 @@
   "vi": "dọn dẹp",
   "he": "cleans",
   "past": "cleaned",
-  "pp": "cleaned"
+  "pp": "cleaned",
+  "note": "<b>clean</b> là làm sạch, còn dọn cho gọn là <b>tidy</b>, như <b>tidy your room</b>."
  },
  {
   "key": "costruire",
@@ -485,7 +523,8 @@
   "vi": "xây dựng",
   "he": "builds",
   "past": "built",
-  "pp": "built"
+  "pp": "built",
+  "note": "Chữ <b>u</b> không đọc, <b>build</b> đọc như <b>bild</b>."
  },
  {
   "key": "diventare",
@@ -494,7 +533,8 @@
   "vi": "trở thành",
   "he": "becomes",
   "past": "became",
-  "pp": "become"
+  "pp": "become",
+  "note": "Theo sau là danh từ hoặc tính từ, như <b>become a doctor</b>.<br>Khi nói chuyện, trước tính từ hay dùng <b>get</b>, như <b>get tired</b>."
  },
  {
   "key": "passare",
@@ -503,7 +543,8 @@
   "vi": "đi qua",
   "he": "passes",
   "past": "passed",
-  "pp": "passed"
+  "pp": "passed",
+  "note": "<b>pass an exam</b> là thi đỗ, còn đi thi là <b>take an exam</b>.<br>Đừng nhầm <b>passed</b> với <b>past</b>."
  },
  {
   "key": "sperare",
@@ -512,7 +553,8 @@
   "vi": "hy vọng",
   "he": "hopes",
   "past": "hoped",
-  "pp": "hoped"
+  "pp": "hoped",
+  "note": "<b>hope</b> là mong điều có thể xảy ra, còn <b>wish</b> là ước điều khó hay không có thật.<br>Đáp ngắn là <b>I hope so</b>."
  },
  {
   "key": "presentare",
@@ -521,7 +563,8 @@
   "vi": "giới thiệu",
   "he": "introduces",
   "past": "introduced",
-  "pp": "introduced"
+  "pp": "introduced",
+  "note": "Giới thiệu A với B là <b>introduce A to B</b>.<br>Tự giới thiệu là <b>Let me introduce myself</b>."
  },
  {
   "key": "dimenticare",
@@ -530,7 +573,8 @@
   "vi": "quên",
   "he": "forgets",
   "past": "forgot",
-  "pp": "forgotten"
+  "pp": "forgotten",
+  "note": "Để quên đồ ở đâu thì dùng <b>leave</b>, như <b>I left my bag on the bus</b>.<br>Đừng quên làm gì là <b>Don't forget to</b>."
  },
  {
   "key": "considerare",
@@ -539,7 +583,8 @@
   "vi": "xem xét",
   "he": "considers",
   "past": "considered",
-  "pp": "considered"
+  "pp": "considered",
+  "note": "Sau <b>consider</b> động từ thêm <b>-ing</b>, như <b>consider moving</b>.<br>Cũng nghĩa là coi như, như <b>I consider him a friend</b>."
  },
  {
   "key": "accettare",
@@ -548,7 +593,8 @@
   "vi": "chấp nhận",
   "he": "accepts",
   "past": "accepted",
-  "pp": "accepted"
+  "pp": "accepted",
+  "note": "Đọc gần giống <b>except</b> nghĩa là ngoại trừ, nên dễ viết nhầm.<br>Nhận lời mời là <b>accept an invitation</b>."
  },
  {
   "key": "desiderare",
@@ -559,7 +605,8 @@
   "vi": "mong muốn",
   "he": "wishes",
   "past": "wished",
-  "pp": "wished"
+  "pp": "wished",
+  "note": "<b>wish</b> là ước điều không thật, nên động từ sau lùi thì, như <b>I wish I were taller</b>.<br>Chúc ai may mắn là <b>wish you luck</b>."
  },
  {
   "key": "incontrare",
@@ -568,7 +615,8 @@
   "vi": "gặp",
   "he": "meets",
   "past": "met",
-  "pp": "met"
+  "pp": "met",
+  "note": "Gặp ai không cần <b>with</b>, như <b>meet a friend</b>.<br><b>Nice to meet you</b> chỉ dùng lần đầu, lần sau nói <b>Nice to see you</b>."
  },
  {
   "key": "tirare",
@@ -577,7 +625,8 @@
   "vi": "kéo",
   "he": "pulls",
   "past": "pulled",
-  "pp": "pulled"
+  "pp": "pulled",
+  "note": "Ngược nghĩa là <b>push</b>, hai chữ hay thấy trên cửa.<br><b>pull someone's leg</b> nghĩa là trêu ai."
  },
  {
   "key": "mancare",
@@ -587,7 +636,7 @@
   "he": "lacks",
   "past": "lacked",
   "pp": "lacked",
-  "note": "Nhớ ai thì dùng <b>miss</b> (<b>I miss you</b>), không dùng <b>lack</b>."
+  "note": "Động từ <b>lack</b> không cần giới từ, như <b>He lacks confidence</b>.<br>Danh từ thì có <b>of</b>, như <b>a lack of time</b>."
  },
  {
   "key": "giocare",
@@ -596,7 +645,8 @@
   "vi": "chơi",
   "he": "plays",
   "past": "played",
-  "pp": "played"
+  "pp": "played",
+  "note": "Chơi thể thao không có <b>the</b>, như <b>play football</b>, còn chơi nhạc cụ thì có, như <b>play the guitar</b>."
  },
  {
   "key": "accompagnare",
@@ -607,7 +657,8 @@
   "vi": "đi cùng",
   "he": "accompanies",
   "past": "accompanied",
-  "pp": "accompanied"
+  "pp": "accompanied",
+  "note": "Đi cùng ai là <b>accompany someone</b>, không có <b>with</b>.<br>Nói thường thì dùng <b>go with</b> hoặc <b>come with</b>."
  },
  {
   "key": "guidare",
@@ -616,7 +667,8 @@
   "vi": "lái xe",
   "he": "drives",
   "past": "drove",
-  "pp": "driven"
+  "pp": "driven",
+  "note": "Lái ô tô là <b>drive</b>, nhưng đi xe máy hay xe đạp là <b>ride</b>, như <b>ride a motorbike</b>."
  },
  {
   "key": "immaginare",
@@ -625,7 +677,8 @@
   "vi": "tưởng tượng",
   "he": "imagines",
   "past": "imagined",
-  "pp": "imagined"
+  "pp": "imagined",
+  "note": "Sau <b>imagine</b> động từ thêm <b>-ing</b>, như <b>imagine living there</b>."
  },
  {
   "key": "indicare",
@@ -636,7 +689,8 @@
   "vi": "chỉ",
   "he": "points",
   "past": "pointed",
-  "pp": "pointed"
+  "pp": "pointed",
+  "note": "Chỉ tay vào ai là <b>point at</b>.<br>Chỉ ra một lỗi, một điều là <b>point out</b>."
  },
  {
   "key": "saltare",
@@ -645,7 +699,8 @@
   "vi": "nhảy",
   "he": "jumps",
   "past": "jumped",
-  "pp": "jumped"
+  "pp": "jumped",
+  "note": "Nhảy qua là <b>jump over</b>.<br>Chen hàng người Anh gọi là <b>jump the queue</b>."
  },
  {
   "key": "camminare",
@@ -654,7 +709,8 @@
   "vi": "đi bộ",
   "he": "walks",
   "past": "walked",
-  "pp": "walked"
+  "pp": "walked",
+  "note": "Chữ <b>l</b> không đọc, <b>walk</b> vần với <b>talk</b>.<br>Đi dạo là <b>go for a walk</b>."
  },
  {
   "key": "suonare",
@@ -673,7 +729,8 @@
   "vi": "rửa",
   "he": "washes",
   "past": "washed",
-  "pp": "washed"
+  "pp": "washed",
+  "note": "Người Anh nói <b>wash up</b> là rửa bát, người Mỹ lại dùng cho rửa tay mặt.<br>Giặt đồ là <b>do the washing</b>."
  },
  {
   "key": "toccare",
@@ -682,7 +739,8 @@
   "vi": "chạm vào",
   "he": "touches",
   "past": "touched",
-  "pp": "touched"
+  "pp": "touched",
+  "note": "Giữ liên lạc là <b>keep in touch</b>, liên lạc với ai là <b>get in touch with</b>."
  },
  {
   "key": "controllare",
@@ -691,7 +749,8 @@
   "vi": "kiểm tra",
   "he": "checks",
   "past": "checked",
-  "pp": "checked"
+  "pp": "checked",
+  "note": "Ban đầu là nước chiếu tướng trong cờ vua, từ đó sinh ra nghĩa chặn lại, kiểm soát, rồi mới đến kiểm tra.<br>Nhận phòng khách sạn là <b>check in</b>."
  },
  {
   "key": "utilizzare",
@@ -712,7 +771,8 @@
   "vi": "hôn",
   "he": "kisses",
   "past": "kissed",
-  "pp": "kissed"
+  "pp": "kissed",
+  "note": "Hôn ai không cần giới từ, như <b>kiss me</b>.<br>Hôn tạm biệt là <b>kiss someone goodbye</b>."
  },
  {
   "key": "viaggiare",
@@ -721,7 +781,8 @@
   "vi": "đi du lịch",
   "he": "travels",
   "past": "travelled",
-  "pp": "travelled"
+  "pp": "travelled",
+  "note": "Người Anh viết <b>travelled</b>, <b>travelling</b> với hai chữ <b>l</b>.<br>Một chuyến đi là <b>a trip</b> hay <b>a journey</b>, không nói <b>a travel</b>."
  },
  {
   "key": "contare",
@@ -730,7 +791,8 @@
   "vi": "đếm",
   "he": "counts",
   "past": "counted",
-  "pp": "counted"
+  "pp": "counted",
+  "note": "Trông cậy vào ai là <b>count on</b>, như <b>You can count on me</b>."
  },
  {
   "key": "dichiarare",
@@ -739,7 +801,8 @@
   "vi": "tuyên bố",
   "he": "declares",
   "past": "declared",
-  "pp": "declared"
+  "pp": "declared",
+  "note": "Ở hải quan người ta hỏi <b>Anything to declare?</b>, tức có gì cần khai báo không."
  },
  {
   "key": "celebrare",
@@ -748,7 +811,8 @@
   "vi": "ăn mừng",
   "he": "celebrates",
   "past": "celebrated",
-  "pp": "celebrated"
+  "pp": "celebrated",
+  "note": "Nhấn âm đầu, <b>CEL-e-brate</b>.<br>Ăn mừng sinh nhật là <b>celebrate your birthday</b>."
  },
  {
   "key": "dimostrare",
@@ -759,7 +823,8 @@
   "vi": "chứng minh",
   "he": "proves",
   "past": "proved",
-  "pp": "proved"
+  "pp": "proved",
+  "note": "Đọc vần với <b>move</b>.<br>Phân từ ở Anh thường là <b>proved</b>, còn <b>proven</b> hay dùng như tính từ."
  },
  {
   "key": "osservare",
@@ -770,7 +835,8 @@
   "vi": "quan sát",
   "he": "observes",
   "past": "observed",
-  "pp": "observed"
+  "pp": "observed",
+  "note": "Trang trọng hơn <b>watch</b>.<br>Cũng nghĩa là tuân thủ, như <b>observe the rules</b>."
  },
  {
   "key": "rappresentare",
@@ -779,7 +845,8 @@
   "vi": "đại diện cho",
   "he": "represents",
   "past": "represented",
-  "pp": "represented"
+  "pp": "represented",
+  "note": "Không có <b>for</b> sau động từ, như <b>represent the school</b>."
  },
  {
   "key": "costare",
@@ -788,7 +855,8 @@
   "vi": "có giá",
   "he": "costs",
   "past": "cost",
-  "pp": "cost"
+  "pp": "cost",
+  "note": "Chủ ngữ là món đồ, như <b>It costs ten pounds</b>.<br>Quá khứ vẫn là <b>cost</b>, không thêm <b>-ed</b>."
  },
  {
   "key": "cucinare",
@@ -797,7 +865,8 @@
   "vi": "nấu ăn",
   "he": "cooks",
   "past": "cooked",
-  "pp": "cooked"
+  "pp": "cooked",
+  "note": "Người nấu ăn là <b>cook</b>, còn <b>cooker</b> là cái bếp."
  },
  {
   "key": "affermare",
@@ -809,7 +878,8 @@
   "vi": "khẳng định",
   "he": "states",
   "past": "stated",
-  "pp": "stated"
+  "pp": "stated",
+  "note": "Khá trang trọng, nói thường thì dùng <b>say</b>.<br>Danh từ là <b>statement</b>."
  },
  {
   "key": "salutare",
@@ -818,7 +888,8 @@
   "vi": "chào",
   "he": "greets",
   "past": "greeted",
-  "pp": "greeted"
+  "pp": "greeted",
+  "note": "Chào ai không cần giới từ, như <b>greet the guests</b>.<br>Nói thường thì dùng <b>say hello to</b>."
  },
  {
   "key": "vivere",
@@ -837,7 +908,8 @@
   "vi": "chạy",
   "he": "runs",
   "past": "ran",
-  "pp": "run"
+  "pp": "run",
+  "note": "Điều hành một cửa hàng, công ty cũng là <b>run</b>, như <b>run a shop</b>.<br>Hết sạch cái gì là <b>run out of</b>."
  },
  {
   "key": "perdere",
@@ -847,7 +919,7 @@
   "he": "loses",
   "past": "lost",
   "pp": "lost",
-  "note": "Thua trận cũng là <b>lose</b>, còn lỡ tàu là <b>miss</b>."
+  "note": "Thua trận cũng là <b>lose</b>, còn lỡ tàu là <b>miss</b>.<br>Đừng lẫn với <b>loose</b> nghĩa là lỏng, <b>lose</b> đọc với âm z."
  },
  {
   "key": "ridere",
@@ -856,7 +928,8 @@
   "vi": "cười",
   "he": "laughs",
   "past": "laughed",
-  "pp": "laughed"
+  "pp": "laughed",
+  "note": "Chữ <b>gh</b> đọc như <b>f</b>.<br><b>laugh at</b> là cười ai đó, thường là chế giễu."
  },
  {
   "key": "cadere",
@@ -865,7 +938,8 @@
   "vi": "ngã",
   "he": "falls",
   "past": "fell",
-  "pp": "fallen"
+  "pp": "fallen",
+  "note": "Quá khứ <b>fell</b> dễ lẫn với <b>felt</b> của <b>feel</b>.<br>Vấp ngã người Anh hay nói <b>fall over</b>."
  },
  {
   "key": "godere",
@@ -875,7 +949,7 @@
   "he": "enjoys",
   "past": "enjoyed",
   "pp": "enjoyed",
-  "note": "Sau <b>enjoy</b> động từ thêm -ing (<b>enjoy swimming</b>)."
+  "note": "Sau <b>enjoy</b> động từ thêm <b>-ing</b>, như <b>enjoy swimming</b>.<br>Cần một tân ngữ, như <b>I enjoyed it</b> hoặc <b>Enjoy yourself</b>."
  },
  {
   "key": "battere",
@@ -886,7 +960,8 @@
   "vi": "đánh bại",
   "he": "beats",
   "past": "beat",
-  "pp": "beaten"
+  "pp": "beaten",
+  "note": "Thắng một người hay một đội là <b>beat</b>, thắng trận là <b>win</b>, như <b>We beat them</b>."
  },
  {
   "key": "offrire",
@@ -895,7 +970,8 @@
   "vi": "đề nghị",
   "he": "offers",
   "past": "offered",
-  "pp": "offered"
+  "pp": "offered",
+  "note": "<b>offer</b> là ngỏ ý cho hay làm giúp, như <b>offer to help</b>.<br>Đề nghị một ý kiến thì dùng <b>suggest</b>."
  },
  {
   "key": "aprire",
@@ -904,7 +980,8 @@
   "vi": "mở",
   "he": "opens",
   "past": "opened",
-  "pp": "opened"
+  "pp": "opened",
+  "note": "Cửa hàng đang mở là <b>The shop is open</b>, không nói <b>is opened</b>."
  },
  {
   "key": "coprire",
@@ -913,7 +990,8 @@
   "vi": "che phủ",
   "he": "covers",
   "past": "covered",
-  "pp": "covered"
+  "pp": "covered",
+  "note": "Phủ bằng cái gì là <b>cover with</b>, như <b>covered with snow</b>."
  },
  {
   "key": "soffrire",
@@ -922,7 +1000,8 @@
   "vi": "đau khổ",
   "he": "suffers",
   "past": "suffered",
-  "pp": "suffered"
+  "pp": "suffered",
+  "note": "Mắc một bệnh là <b>suffer from</b>, như <b>suffer from headaches</b>."
  },
  {
   "key": "vestire",
@@ -933,7 +1012,8 @@
   "vi": "mặc quần áo",
   "he": "dresses",
   "past": "dressed",
-  "pp": "dressed"
+  "pp": "dressed",
+  "note": "Tự mặc quần áo thường nói <b>get dressed</b>.<br>Ăn diện là <b>dress up</b>."
  },
  {
   "key": "garantire",
@@ -942,7 +1022,8 @@
   "vi": "đảm bảo",
   "he": "guarantees",
   "past": "guaranteed",
-  "pp": "guaranteed"
+  "pp": "guaranteed",
+  "note": "Nhấn âm cuối, <b>gua-ran-TEE</b>, chữ <b>u</b> không đọc."
  },
  {
   "key": "suggerire",
@@ -952,7 +1033,7 @@
   "he": "suggests",
   "past": "suggested",
   "pp": "suggested",
-  "note": "Sau <b>suggest</b> không dùng to (<b>suggest going</b>, không nói <b>suggest to go</b>)."
+  "note": "Sau <b>suggest</b> không dùng <b>to</b>, nói <b>suggest going</b> hoặc <b>suggest that we go</b>.<br>Cũng không nói <b>suggest me</b>, mà nói <b>suggest to me</b>."
  },
  {
   "key": "sostituire",
@@ -963,7 +1044,8 @@
   "vi": "thay thế",
   "he": "replaces",
   "past": "replaced",
-  "pp": "replaced"
+  "pp": "replaced",
+  "note": "Thay A bằng B là <b>replace A with B</b>."
  },
  {
   "key": "vedere",
@@ -972,7 +1054,8 @@
   "vi": "nhìn thấy",
   "he": "sees",
   "past": "saw",
-  "pp": "seen"
+  "pp": "seen",
+  "note": "<b>I see</b> còn có nghĩa là tôi hiểu rồi.<br>Hẹn gặp lại là <b>See you</b>."
  },
  {
   "key": "sembrare",
@@ -981,7 +1064,8 @@
   "vi": "có vẻ",
   "he": "seems",
   "past": "seemed",
-  "pp": "seemed"
+  "pp": "seemed",
+  "note": "Theo sau là tính từ hoặc <b>to</b>, như <b>You seem tired</b>, <b>She seems to know</b>.<br>Không dùng dạng <b>-ing</b>."
  },
  {
   "key": "prendere",
@@ -990,7 +1074,8 @@
   "vi": "lấy",
   "he": "takes",
   "past": "took",
-  "pp": "taken"
+  "pp": "taken",
+  "note": "Mang đi chỗ khác là <b>take</b>, mang đến chỗ mình là <b>bring</b>.<br>Mất bao lâu thì nói <b>It takes two hours</b>."
  },
  {
   "key": "mettere",
@@ -1001,7 +1086,8 @@
   "vi": "đặt",
   "he": "puts",
   "past": "put",
-  "pp": "put"
+  "pp": "put",
+  "note": "Quá khứ và phân từ vẫn là <b>put</b>.<br>Mặc vào là <b>put on</b>, hoãn lại là <b>put off</b>."
  },
  {
   "key": "conoscere",
@@ -1010,7 +1096,8 @@
   "vi": "quen biết",
   "he": "knows",
   "past": "knew",
-  "pp": "known"
+  "pp": "known",
+  "note": "Chữ <b>k</b> không đọc, <b>know</b> đọc như <b>no</b>.<br>Dần quen biết ai là <b>get to know</b>."
  },
  {
   "key": "chiedere",
@@ -1021,7 +1108,8 @@
   "vi": "xin",
   "he": "asks for",
   "past": "asked for",
-  "pp": "asked for"
+  "pp": "asked for",
+  "note": "Xin cái gì là <b>ask for</b>, còn hỏi ai là <b>ask</b>.<br>Ở nhà hàng, xin hóa đơn là <b>ask for the bill</b>."
  },
  {
   "key": "restare",
@@ -1030,7 +1118,8 @@
   "vi": "ở lại",
   "he": "stays",
   "past": "stayed",
-  "pp": "stayed"
+  "pp": "stayed",
+  "note": "Ở tạm, như ở khách sạn hay nhà bạn, là <b>stay</b>, còn sống lâu dài là <b>live</b>.<br>Ở nhà bạn là <b>stay with friends</b>."
  },
  {
   "key": "scusare",
@@ -1041,7 +1130,8 @@
   "vi": "tha thứ",
   "he": "forgives",
   "past": "forgave",
-  "pp": "forgiven"
+  "pp": "forgiven",
+  "note": "Tha lỗi cho ai về việc gì là <b>forgive someone for</b>, như <b>Forgive me for being late</b>."
  },
  {
   "key": "trattare",
@@ -1050,7 +1140,8 @@
   "vi": "đối xử",
   "he": "treats",
   "past": "treated",
-  "pp": "treated"
+  "pp": "treated",
+  "note": "Đãi ai là <b>treat</b>, như <b>I'll treat you to lunch</b>.<br>Đối xử tốt với ai là <b>treat someone well</b>."
  },
  {
   "key": "pregare",
@@ -1059,7 +1150,8 @@
   "vi": "cầu nguyện",
   "he": "prays",
   "past": "prayed",
-  "pp": "prayed"
+  "pp": "prayed",
+  "note": "Cầu cho ai, điều gì là <b>pray for</b>.<br>Đọc giống hệt <b>prey</b> nghĩa là con mồi."
  },
  {
   "key": "significare",
@@ -1068,7 +1160,8 @@
   "vi": "có nghĩa là",
   "he": "means",
   "past": "meant",
-  "pp": "meant"
+  "pp": "meant",
+  "note": "Hỏi nghĩa của một từ là <b>What does this word mean?</b><br>Quá khứ <b>meant</b> đọc ngắn, vần với <b>sent</b>."
  },
  {
   "key": "rendere",
@@ -1079,7 +1172,8 @@
   "vi": "trả lại",
   "he": "gives back",
   "past": "gave back",
-  "pp": "given back"
+  "pp": "given back",
+  "note": "Với đại từ thì đặt nó ở giữa, như <b>give it back</b>, không nói <b>give back it</b>."
  },
  {
   "key": "scrivere",
@@ -1088,7 +1182,8 @@
   "vi": "viết",
   "he": "writes",
   "past": "wrote",
-  "pp": "written"
+  "pp": "written",
+  "note": "Chữ <b>w</b> không đọc, <b>write</b> đọc như <b>right</b>.<br>Viết cho ai là <b>write to someone</b>."
  },
  {
   "key": "rispondere",
@@ -1100,7 +1195,8 @@
   "vi": "trả lời",
   "he": "answers",
   "past": "answered",
-  "pp": "answered"
+  "pp": "answered",
+  "note": "Chữ <b>w</b> không đọc.<br>Trả lời không cần <b>to</b>, như <b>answer the question</b>, <b>answer the phone</b>."
  },
  {
   "key": "esistere",
@@ -1109,7 +1205,8 @@
   "vi": "tồn tại",
   "he": "exists",
   "past": "existed",
-  "pp": "existed"
+  "pp": "existed",
+  "note": "Danh từ là <b>existence</b>, viết <b>-ence</b>, không phải <b>-ance</b>."
  },
  {
   "key": "intendere",
@@ -1118,7 +1215,8 @@
   "vi": "định",
   "he": "intends",
   "past": "intended",
-  "pp": "intended"
+  "pp": "intended",
+  "note": "Theo sau là <b>to</b>, như <b>I intend to stay</b>.<br>Nói thường thì hay dùng <b>plan to</b> hoặc <b>be going to</b>."
  },
  {
   "key": "funzionare",
@@ -1130,7 +1228,6 @@
   "he": "works",
   "past": "worked",
   "pp": "worked",
-  "note": "Máy móc chạy được cũng là <b>work</b> (<b>it works</b>).",
   "dup": true
  },
  {
@@ -1140,7 +1237,8 @@
   "vi": "đọc",
   "he": "reads",
   "past": "read",
-  "pp": "read"
+  "pp": "read",
+  "note": "Quá khứ vẫn viết là <b>read</b> nhưng đọc như <b>red</b>."
  },
  {
   "key": "odiare",
@@ -1149,7 +1247,8 @@
   "vi": "ghét",
   "he": "hates",
   "past": "hated",
-  "pp": "hated"
+  "pp": "hated",
+  "note": "Theo sau là <b>-ing</b> hoặc <b>to</b>, như <b>I hate waiting</b>."
  },
  {
   "key": "uccidere",
@@ -1158,7 +1257,8 @@
   "vi": "giết",
   "he": "kills",
   "past": "killed",
-  "pp": "killed"
+  "pp": "killed",
+  "note": "Giết thời gian cũng nói <b>kill time</b>.<br><b>My feet are killing me</b> nghĩa là chân tôi đau lắm."
  },
  {
   "key": "chiudere",
@@ -1169,7 +1269,8 @@
   "vi": "đóng",
   "he": "closes",
   "past": "closed",
-  "pp": "closed"
+  "pp": "closed",
+  "note": "Động từ đọc với âm z.<br>Tính từ <b>close</b> nghĩa là gần thì đọc với âm s."
  },
  {
   "key": "vincere",
@@ -1179,7 +1280,7 @@
   "he": "wins",
   "past": "won",
   "pp": "won",
-  "note": "Thắng một người là <b>beat</b>, thắng một trận là <b>win</b>."
+  "note": "Thắng một người là <b>beat</b>, thắng một trận là <b>win</b>.<br>Quá khứ <b>won</b> đọc giống <b>one</b>."
  },
  {
   "key": "scoprire",
@@ -1190,7 +1291,8 @@
   "vi": "phát hiện",
   "he": "discovers",
   "past": "discovered",
-  "pp": "discovered"
+  "pp": "discovered",
+  "note": "Tìm ra thứ đã có sẵn là <b>discover</b>, còn tạo ra thứ mới là <b>invent</b>.<br>Hình ảnh là lật tấm che ra."
  },
  {
   "key": "creare",
@@ -1199,7 +1301,8 @@
   "vi": "tạo ra",
   "he": "creates",
   "past": "created",
-  "pp": "created"
+  "pp": "created",
+  "note": "Hay đi với <b>jobs</b>, <b>problems</b>, như <b>create jobs</b>.<br>Nhấn âm thứ hai, <b>cre-ATE</b>."
  },
  {
   "key": "permettere",
@@ -1212,7 +1315,7 @@
   "he": "allows",
   "past": "allowed",
   "pp": "allowed",
-  "note": "<b>allow</b> có to (<b>allow me to go</b>), còn <b>let</b> thì không (<b>let me go</b>)."
+  "note": "<b>allow</b> cần <b>to</b>, như <b>allow me to go</b>, còn <b>let</b> thì không, như <b>let me go</b>.<br><b>allow</b> vần với <b>how</b>, không phải <b>low</b>."
  },
  {
   "key": "fermare",
@@ -1221,7 +1324,8 @@
   "vi": "dừng lại",
   "he": "stops",
   "past": "stopped",
-  "pp": "stopped"
+  "pp": "stopped",
+  "note": "<b>stop doing</b> là thôi không làm nữa, còn <b>stop to do</b> là dừng lại để làm việc khác."
  },
  {
   "key": "girare",
@@ -1230,7 +1334,8 @@
   "vi": "rẽ",
   "he": "turns",
   "past": "turned",
-  "pp": "turned"
+  "pp": "turned",
+  "note": "Rẽ trái là <b>turn left</b>.<br>Bật, tắt là <b>turn on</b>, <b>turn off</b>, như <b>turn off the light</b>."
  },
  {
   "key": "raccontare",
@@ -1239,7 +1344,8 @@
   "vi": "kể",
   "he": "tells",
   "past": "told",
-  "pp": "told"
+  "pp": "told",
+  "note": "<b>tell</b> cần người nghe ngay sau, như <b>tell me</b>, còn <b>say</b> thì không.<br><b>tell the truth</b>, <b>tell a story</b>."
  },
  {
   "key": "decidere",
@@ -1248,7 +1354,8 @@
   "vi": "quyết định",
   "he": "decides",
   "past": "decided",
-  "pp": "decided"
+  "pp": "decided",
+  "note": "Theo sau là <b>to</b>, như <b>decide to leave</b>.<br>Hình ảnh là cắt đứt mọi lựa chọn khác."
  },
  {
   "key": "sparare",
@@ -1257,7 +1364,8 @@
   "vi": "bắn",
   "he": "shoots",
   "past": "shot",
-  "pp": "shot"
+  "pp": "shot",
+  "note": "Quay phim cũng là <b>shoot</b>, như <b>shoot a film</b>.<br><b>shoot at</b> là bắn về phía ai, chưa chắc trúng."
  },
  {
   "key": "ballare",
@@ -1266,7 +1374,8 @@
   "vi": "nhảy múa",
   "he": "dances",
   "past": "danced",
-  "pp": "danced"
+  "pp": "danced",
+  "note": "Nhảy với ai là <b>dance with</b>.<br>Người Anh đọc <b>dance</b> với âm a dài, như <b>dahns</b>."
  },
  {
   "key": "interessare",
@@ -1276,7 +1385,7 @@
   "he": "interests",
   "past": "interested",
   "pp": "interested",
-  "note": "Thường nói <b>be interested in</b> (<b>I am interested in art</b>)."
+  "note": "Thường nói <b>be interested in</b>, như <b>I'm interested in art</b>.<br>Đừng nhầm <b>interested</b> với <b>interesting</b>, nghĩa là thú vị."
  },
  {
   "key": "sposare",
@@ -1297,7 +1406,8 @@
   "vi": "tránh",
   "he": "avoids",
   "past": "avoided",
-  "pp": "avoided"
+  "pp": "avoided",
+  "note": "Sau <b>avoid</b> động từ thêm <b>-ing</b>, như <b>avoid eating late</b>."
  },
  {
   "key": "sbagliare",
@@ -1307,7 +1417,7 @@
   "he": "makes a mistake",
   "past": "made a mistake",
   "pp": "made a mistake",
-  "note": "Nói <b>make a mistake</b>, không nói <b>do a mistake</b>."
+  "note": "Nói <b>make a mistake</b>, không nói <b>do a mistake</b>.<br>Làm nhầm, vô tình là <b>by mistake</b>."
  },
  {
   "key": "smettere",
@@ -1319,7 +1429,8 @@
   "vi": "từ bỏ",
   "he": "gives up",
   "past": "gave up",
-  "pp": "given up"
+  "pp": "given up",
+  "note": "Theo sau là <b>-ing</b>, như <b>give up smoking</b>.<br>Với đại từ thì đặt ở giữa, như <b>give it up</b>."
  },
  {
   "key": "salvare",
@@ -1330,7 +1441,8 @@
   "vi": "cứu",
   "he": "saves",
   "past": "saved",
-  "pp": "saved"
+  "pp": "saved",
+  "note": "Cũng nghĩa là để dành, như <b>save money</b>, và lưu tệp, như <b>save the file</b>."
  },
  {
   "key": "occupare",
@@ -1341,7 +1453,8 @@
   "vi": "chiếm",
   "he": "occupies",
   "past": "occupied",
-  "pp": "occupied"
+  "pp": "occupied",
+  "note": "Trên cửa nhà vệ sinh, <b>occupied</b> nghĩa là đang có người.<br>Làm ai bận rộn là <b>keep someone occupied</b>."
  },
  {
   "key": "meritare",
@@ -1350,7 +1463,8 @@
   "vi": "xứng đáng",
   "he": "deserves",
   "past": "deserved",
-  "pp": "deserved"
+  "pp": "deserved",
+  "note": "Theo sau là danh từ hoặc <b>to</b>, như <b>You deserve a rest</b>, <b>She deserves to win</b>."
  },
  {
   "key": "scappare",
@@ -1361,7 +1475,8 @@
   "vi": "trốn thoát",
   "he": "escapes",
   "past": "escaped",
-  "pp": "escaped"
+  "pp": "escaped",
+  "note": "Hình ảnh là tuột khỏi áo choàng, để kẻ bắt chỉ nắm được cái áo.<br>Trốn khỏi đâu là <b>escape from</b>."
  },
  {
   "key": "raggiungere",
@@ -1370,7 +1485,8 @@
   "vi": "đến được",
   "he": "reaches",
   "past": "reached",
-  "pp": "reached"
+  "pp": "reached",
+  "note": "Đến nơi nào không cần <b>to</b>, như <b>reach London</b>.<br>Với tay lấy cái gì là <b>reach for</b>."
  },
  {
   "key": "ringraziare",
@@ -1379,7 +1495,8 @@
   "vi": "cảm ơn",
   "he": "thanks",
   "past": "thanked",
-  "pp": "thanked"
+  "pp": "thanked",
+  "note": "Cảm ơn ai về việc gì là <b>thank someone for</b>, như <b>Thank you for coming</b>."
  },
  {
   "key": "scendere",
@@ -1391,7 +1508,8 @@
   "vi": "đi xuống",
   "he": "goes down",
   "past": "went down",
-  "pp": "gone down"
+  "pp": "gone down",
+  "note": "Xuống tầng dưới là <b>go downstairs</b>.<br>Giá giảm cũng là <b>go down</b>, như <b>Prices went down</b>."
  },
  {
   "key": "combattere",
@@ -1400,7 +1518,8 @@
   "vi": "chiến đấu",
   "he": "fights",
   "past": "fought",
-  "pp": "fought"
+  "pp": "fought",
+  "note": "Đấu tranh vì điều gì là <b>fight for</b>, như <b>fight for freedom</b>.<br>Chữ <b>gh</b> trong <b>fought</b> không đọc."
  },
  {
   "key": "svegliare",
@@ -1411,7 +1530,8 @@
   "vi": "đánh thức",
   "he": "wakes up",
   "past": "woke up",
-  "pp": "woken up"
+  "pp": "woken up",
+  "note": "Đánh thức ai thì đặt người ở giữa, như <b>wake me up at seven</b>.<br>Tỉnh giấc là <b>wake up</b>, ra khỏi giường là <b>get up</b>."
  },
  {
   "key": "adorare",
@@ -1422,7 +1542,8 @@
   "vi": "yêu quý",
   "he": "adores",
   "past": "adored",
-  "pp": "adored"
+  "pp": "adored",
+  "note": "Mạnh hơn <b>love</b>, như <b>I adore my grandchildren</b>.<br>Tính từ <b>adorable</b> nghĩa là đáng yêu."
  },
  {
   "key": "affrontare",
@@ -1434,7 +1555,8 @@
   "vi": "đối mặt với",
   "he": "faces",
   "past": "faced",
-  "pp": "faced"
+  "pp": "faced",
+  "note": "Không có <b>with</b> sau động từ, như <b>face the problem</b>.<br>Nhưng nói <b>be faced with</b>."
  },
  {
   "key": "giurare",
@@ -1443,7 +1565,8 @@
   "vi": "thề",
   "he": "swears",
   "past": "swore",
-  "pp": "sworn"
+  "pp": "sworn",
+  "note": "Cũng nghĩa là chửi thề, nói tục, như <b>Don't swear!</b><br>Thề sẽ làm gì là <b>swear to</b>."
  },
  {
   "key": "puntare",
@@ -1452,7 +1575,8 @@
   "vi": "nhắm vào",
   "he": "aims",
   "past": "aimed",
-  "pp": "aimed"
+  "pp": "aimed",
+  "note": "Nhắm vào cái gì là <b>aim at</b>, nhắm tới làm gì là <b>aim to</b>."
  },
  {
   "key": "piangere",
@@ -1461,7 +1585,8 @@
   "vi": "khóc",
   "he": "cries",
   "past": "cried",
-  "pp": "cried"
+  "pp": "cried",
+  "note": "Cũng nghĩa là kêu to, như <b>cry for help</b>.<br><b>It's no use crying over spilt milk</b> nghĩa là chuyện đã rồi thì đừng tiếc."
  },
  {
   "key": "preoccupare",
@@ -1470,7 +1595,8 @@
   "vi": "lo lắng",
   "he": "worries",
   "past": "worried",
-  "pp": "worried"
+  "pp": "worried",
+  "note": "Lo về việc gì là <b>worry about</b>, như <b>Don't worry about it</b>.<br>Ban đầu từ này nghĩa là bóp cổ."
  },
  {
   "key": "crescere",
@@ -1481,7 +1607,8 @@
   "vi": "lớn lên",
   "he": "grows up",
   "past": "grew up",
-  "pp": "grown up"
+  "pp": "grown up",
+  "note": "Thường dùng cho người lớn lên, còn cây lớn thì là <b>grow</b>.<br><b>Grow up!</b> nghĩa là đừng trẻ con nữa."
  },
  {
   "key": "risolvere",
@@ -1492,7 +1619,8 @@
   "vi": "giải quyết",
   "he": "solves",
   "past": "solved",
-  "pp": "solved"
+  "pp": "solved",
+  "note": "Giải bài toán, vấn đề là <b>solve</b>, danh từ là <b>solution</b>.<br>Hình ảnh là gỡ một nút thắt."
  },
  {
   "key": "riconoscere",
@@ -1501,7 +1629,8 @@
   "vi": "nhận ra",
   "he": "recognises",
   "past": "recognised",
-  "pp": "recognised"
+  "pp": "recognised",
+  "note": "Người Anh hay viết <b>recognise</b>, người Mỹ viết <b>recognize</b>.<br>Nhấn âm đầu, <b>REC-og-nise</b>."
  },
  {
   "key": "aggiungere",
@@ -1510,7 +1639,8 @@
   "vi": "thêm",
   "he": "adds",
   "past": "added",
-  "pp": "added"
+  "pp": "added",
+  "note": "Thêm vào cái gì là <b>add to</b>.<br><b>It doesn't add up</b> nghĩa là nghe không hợp lý."
  },
  {
   "key": "gestire",
@@ -1521,7 +1651,8 @@
   "vi": "quản lý",
   "he": "manages",
   "past": "managed",
-  "pp": "managed"
+  "pp": "managed",
+  "note": "<b>manage to</b> là xoay xở làm được việc khó, như <b>I managed to finish</b>.<br>Ban đầu là điều khiển ngựa bằng tay."
  },
  {
   "key": "proteggere",
@@ -1530,7 +1661,8 @@
   "vi": "bảo vệ",
   "he": "protects",
   "past": "protected",
-  "pp": "protected"
+  "pp": "protected",
+  "note": "Bảo vệ khỏi cái gì là <b>protect from</b> hoặc <b>protect against</b>."
  },
  {
   "key": "nascondere",
@@ -1539,7 +1671,8 @@
   "vi": "giấu",
   "he": "hides",
   "past": "hid",
-  "pp": "hidden"
+  "pp": "hidden",
+  "note": "Trốn ai là <b>hide from</b>.<br>Trò trốn tìm là <b>hide-and-seek</b>."
  },
  {
   "key": "muovere",
@@ -1548,7 +1681,8 @@
   "vi": "di chuyển",
   "he": "moves",
   "past": "moved",
-  "pp": "moved"
+  "pp": "moved",
+  "note": "Chuyển nhà người Anh nói <b>move house</b>.<br><b>I was moved</b> nghĩa là tôi cảm động."
  },
  {
   "key": "ritornare",
@@ -1560,7 +1694,8 @@
   "vi": "quay lại",
   "he": "comes back",
   "past": "came back",
-  "pp": "come back"
+  "pp": "come back",
+  "note": "<b>come back</b> là quay lại chỗ người nói, còn quay lại nơi khác là <b>go back</b>."
  },
  {
   "key": "dipendere",
@@ -1570,7 +1705,7 @@
   "he": "depends",
   "past": "depended",
   "pp": "depended",
-  "note": "Luôn đi với <b>on</b> (<b>it depends on you</b>)."
+  "note": "Đi với <b>on</b>, không dùng <b>of</b>, như <b>It depends on you</b>.<br>Trả lời ngắn là <b>It depends</b>, nghĩa là còn tùy."
  },
  {
   "key": "riportare",
@@ -1581,7 +1716,8 @@
   "vi": "mang về",
   "he": "brings back",
   "past": "brought back",
-  "pp": "brought back"
+  "pp": "brought back",
+  "note": "Gợi lại kỷ niệm cũng là <b>bring back</b>, như <b>It brings back memories</b>."
  },
  {
   "key": "indossare",
@@ -1591,7 +1727,7 @@
   "he": "wears",
   "past": "wore",
   "pp": "worn",
-  "note": "<b>wear</b> là đang mặc, còn hành động mặc vào là <b>put on</b>."
+  "note": "<b>wear</b> là đang mặc, còn hành động mặc vào là <b>put on</b>.<br>Đeo kính, đội mũ cũng là <b>wear</b>."
  },
  {
   "key": "partecipare",
@@ -1603,7 +1739,8 @@
   "vi": "tham gia",
   "he": "takes part",
   "past": "took part",
-  "pp": "taken part"
+  "pp": "taken part",
+  "note": "Tham gia vào việc gì là <b>take part in</b>, như <b>take part in a race</b>."
  },
  {
   "key": "condividere",
@@ -1612,7 +1749,8 @@
   "vi": "chia sẻ",
   "he": "shares",
   "past": "shared",
-  "pp": "shared"
+  "pp": "shared",
+  "note": "Chia với ai là <b>share with</b>.<br>Ở chung căn hộ người Anh nói <b>share a flat</b>."
  },
  {
   "key": "tagliare",
@@ -1621,7 +1759,8 @@
   "vi": "cắt",
   "he": "cuts",
   "past": "cut",
-  "pp": "cut"
+  "pp": "cut",
+  "note": "Quá khứ và phân từ vẫn là <b>cut</b>.<br>Cắt giảm là <b>cut down on</b>, như <b>cut down on sugar</b>."
  },
  {
   "key": "ammettere",
@@ -1630,7 +1769,8 @@
   "vi": "thừa nhận",
   "he": "admits",
   "past": "admitted",
-  "pp": "admitted"
+  "pp": "admitted",
+  "note": "Theo sau là <b>-ing</b>, như <b>He admitted stealing it</b>.<br>Nhập viện người Anh nói <b>admitted to hospital</b>."
  },
  {
   "key": "alzare",
@@ -1641,7 +1781,8 @@
   "vi": "giơ lên",
   "he": "raises",
   "past": "raised",
-  "pp": "raised"
+  "pp": "raised",
+  "note": "<b>raise</b> cần tân ngữ, như <b>raise your hand</b>, còn tự lên, tự tăng là <b>rise</b>."
  },
  {
   "key": "rubare",
@@ -1660,7 +1801,8 @@
   "vi": "vượt qua",
   "he": "overcomes",
   "past": "overcame",
-  "pp": "overcome"
+  "pp": "overcome",
+  "note": "Vượt qua khó khăn không cần giới từ, như <b>overcome your fear</b>."
  },
  {
   "key": "richiedere",
@@ -1669,7 +1811,8 @@
   "vi": "đòi hỏi",
   "he": "requires",
   "past": "required",
-  "pp": "required"
+  "pp": "required",
+  "note": "Trang trọng hơn <b>need</b>.<br>Bắt buộc phải làm là <b>be required to</b>."
  },
  {
   "key": "insegnare",
@@ -1678,7 +1821,8 @@
   "vi": "dạy",
   "he": "teaches",
   "past": "taught",
-  "pp": "taught"
+  "pp": "taught",
+  "note": "Dạy ai cái gì là <b>teach me English</b>, dạy ai làm gì là <b>teach me to swim</b>.<br>Tự học là <b>teach yourself</b>, như <b>I taught myself French</b>."
  },
  {
   "key": "discutere",
@@ -1688,7 +1832,7 @@
   "he": "discusses",
   "past": "discussed",
   "pp": "discussed",
-  "note": "Không nói <b>discuss about</b>, chỉ nói <b>discuss</b> điều gì."
+  "note": "Không nói <b>discuss about</b>, chỉ nói <b>discuss the plan</b>.<br>Danh từ thì có <b>about</b>, như <b>a discussion about</b>."
  },
  {
   "key": "organizzare",
@@ -1697,7 +1841,8 @@
   "vi": "tổ chức",
   "he": "organises",
   "past": "organised",
-  "pp": "organised"
+  "pp": "organised",
+  "note": "Người Anh hay viết <b>organise</b>, người Mỹ viết <b>organize</b>."
  },
  {
   "key": "buttare",
@@ -1706,7 +1851,8 @@
   "vi": "ném",
   "he": "throws",
   "past": "threw",
-  "pp": "thrown"
+  "pp": "thrown",
+  "note": "<b>throw to</b> là ném cho ai bắt, còn <b>throw at</b> là ném vào ai.<br>Vứt đi là <b>throw away</b>."
  },
  {
   "key": "scherzare",
@@ -1715,7 +1861,8 @@
   "vi": "nói đùa",
   "he": "jokes",
   "past": "joked",
-  "pp": "joked"
+  "pp": "joked",
+  "note": "Đùa thôi mà là <b>I'm only joking</b> hoặc <b>just kidding</b>.<br>Đùa về cái gì là <b>joke about</b>."
  },
  {
   "key": "comprendere",
@@ -1724,7 +1871,8 @@
   "vi": "bao gồm",
   "he": "includes",
   "past": "included",
-  "pp": "included"
+  "pp": "included",
+  "note": "Không cần giới từ, như <b>The price includes breakfast</b>."
  },
  {
   "key": "promettere",
@@ -1733,7 +1881,8 @@
   "vi": "hứa",
   "he": "promises",
   "past": "promised",
-  "pp": "promised"
+  "pp": "promised",
+  "note": "Hứa làm gì là <b>promise to</b>, như <b>I promise to call</b>.<br>Giữ lời hứa là <b>keep a promise</b>."
  },
  {
   "key": "colpire",
@@ -1744,7 +1893,8 @@
   "vi": "đánh",
   "he": "hits",
   "past": "hit",
-  "pp": "hit"
+  "pp": "hit",
+  "note": "Quá khứ và phân từ vẫn là <b>hit</b>.<br><b>hit it off</b> nghĩa là vừa gặp đã hợp nhau."
  },
  {
   "key": "aumentare",
@@ -1753,7 +1903,8 @@
   "vi": "tăng",
   "he": "increases",
   "past": "increased",
-  "pp": "increased"
+  "pp": "increased",
+  "note": "Động từ nhấn âm sau, <b>in-CREASE</b>, danh từ nhấn âm đầu, <b>IN-crease</b>."
  },
  {
   "key": "confermare",
@@ -1762,7 +1913,8 @@
   "vi": "xác nhận",
   "he": "confirms",
   "past": "confirmed",
-  "pp": "confirmed"
+  "pp": "confirmed",
+  "note": "Hay dùng khi đặt chỗ, như <b>confirm a booking</b>."
  },
  {
   "key": "apprezzare",
@@ -1771,7 +1923,8 @@
   "vi": "trân trọng",
   "he": "appreciates",
   "past": "appreciated",
-  "pp": "appreciated"
+  "pp": "appreciated",
+  "note": "Cảm ơn lịch sự là <b>I really appreciate it</b>.<br>Nhờ vả lịch sự là <b>I'd appreciate it if you could help</b>."
  },
  {
   "key": "assicurare",
@@ -1780,7 +1933,8 @@
   "vi": "cam đoan",
   "he": "assures",
   "past": "assured",
-  "pp": "assured"
+  "pp": "assured",
+  "note": "<b>assure</b> là cam đoan với ai, như <b>I assure you</b>.<br>Đừng lẫn với <b>ensure</b>, nghĩa là bảo đảm việc gì xảy ra."
  },
  {
   "key": "rompere",
@@ -1789,7 +1943,8 @@
   "vi": "làm vỡ",
   "he": "breaks",
   "past": "broke",
-  "pp": "broken"
+  "pp": "broken",
+  "note": "Xe hỏng giữa đường là <b>break down</b>.<br>Nghỉ giải lao là <b>take a break</b>."
  },
  {
   "key": "attaccare",
@@ -1798,7 +1953,8 @@
   "vi": "tấn công",
   "he": "attacks",
   "past": "attacked",
-  "pp": "attacked"
+  "pp": "attacked",
+  "note": "Động từ không cần giới từ, như <b>attack the city</b>, còn danh từ có <b>on</b>, như <b>an attack on the city</b>."
  },
  {
   "key": "votare",
@@ -1807,7 +1963,8 @@
   "vi": "bỏ phiếu",
   "he": "votes",
   "past": "voted",
-  "pp": "voted"
+  "pp": "voted",
+  "note": "Bầu cho ai là <b>vote for</b>, chống lại là <b>vote against</b>."
  },
  {
   "key": "respirare",
@@ -1817,7 +1974,7 @@
   "he": "breathes",
   "past": "breathed",
   "pp": "breathed",
-  "note": "Động từ là <b>breathe</b>, còn danh từ hơi thở là <b>breath</b>."
+  "note": "Động từ là <b>breathe</b>, còn danh từ hơi thở là <b>breath</b>.<br><b>breathe</b> đọc âm i dài, <b>breath</b> đọc âm e ngắn."
  },
  {
   "key": "nascere",
@@ -1827,7 +1984,7 @@
   "he": "is born",
   "past": "was born",
   "pp": "been born",
-  "note": "Nói về ngày sinh luôn dùng quá khứ (<b>I was born in 1990</b>)."
+  "note": "Luôn ở dạng bị động, như <b>I was born in 1990</b>, không nói <b>I born</b>.<br>Ngày cụ thể thì dùng <b>on</b>, như <b>born on 5 May</b>."
  },
  {
   "key": "distruggere",
@@ -1836,7 +1993,8 @@
   "vi": "phá hủy",
   "he": "destroys",
   "past": "destroyed",
-  "pp": "destroyed"
+  "pp": "destroyed",
+  "note": "Phá hủy hoàn toàn là <b>destroy</b>, còn làm hư hại một phần là <b>damage</b>."
  },
  {
   "key": "notare",
@@ -1845,7 +2003,8 @@
   "vi": "để ý",
   "he": "notices",
   "past": "noticed",
-  "pp": "noticed"
+  "pp": "noticed",
+  "note": "Thấy ai đang làm gì là <b>notice someone doing</b>, như <b>I noticed him leaving</b>."
  },
  {
   "key": "rischiare",
@@ -1854,7 +2013,8 @@
   "vi": "mạo hiểm",
   "he": "risks",
   "past": "risked",
-  "pp": "risked"
+  "pp": "risked",
+  "note": "Sau <b>risk</b> động từ thêm <b>-ing</b>, như <b>risk losing everything</b>."
  },
  {
   "key": "guadagnare",
@@ -1863,7 +2023,8 @@
   "vi": "kiếm được",
   "he": "earns",
   "past": "earned",
-  "pp": "earned"
+  "pp": "earned",
+  "note": "Kiếm tiền bằng làm việc là <b>earn</b>, còn trúng, thắng tiền là <b>win</b>.<br>Kiếm sống là <b>earn a living</b>."
  },
  {
   "key": "volare",
@@ -1872,7 +2033,8 @@
   "vi": "bay",
   "he": "flies",
   "past": "flew",
-  "pp": "flown"
+  "pp": "flown",
+  "note": "Đi máy bay cũng là <b>fly</b>, như <b>We flew to Paris</b>.<br>Thời gian trôi nhanh là <b>Time flies</b>."
  },
  {
   "key": "migliorare",
@@ -1881,7 +2043,8 @@
   "vi": "cải thiện",
   "he": "improves",
   "past": "improved",
-  "pp": "improved"
+  "pp": "improved",
+  "note": "Dùng được cả khi tự tốt lên, như <b>My English has improved</b>.<br>Ban đầu nghĩa là làm cho sinh lời."
  },
  {
   "key": "assumere",
@@ -1894,7 +2057,8 @@
   "vi": "tuyển dụng",
   "he": "hires",
   "past": "hired",
-  "pp": "hired"
+  "pp": "hired",
+  "note": "Người Anh còn dùng <b>hire</b> cho thuê đồ ngắn hạn, như <b>hire a car</b>.<br>Thuê nhà thì dùng <b>rent</b>."
  },
  {
   "key": "rispettare",
@@ -1903,7 +2067,8 @@
   "vi": "tôn trọng",
   "he": "respects",
   "past": "respected",
-  "pp": "respected"
+  "pp": "respected",
+  "note": "Động từ không cần giới từ, như <b>respect your parents</b>, còn danh từ có <b>for</b>, như <b>respect for others</b>."
  },
  {
   "key": "riferire",
@@ -1914,7 +2079,8 @@
   "vi": "báo cáo",
   "he": "reports",
   "past": "reported",
-  "pp": "reported"
+  "pp": "reported",
+  "note": "Báo cáo với cấp trên là <b>report to</b>, báo cáo về việc gì là <b>report on</b>."
  },
  {
   "key": "scommettere",
@@ -1923,7 +2089,8 @@
   "vi": "cá cược",
   "he": "bets",
   "past": "bet",
-  "pp": "bet"
+  "pp": "bet",
+  "note": "Quá khứ và phân từ vẫn là <b>bet</b>.<br><b>I bet</b> còn nghĩa là tôi chắc chắn, như <b>I bet he's late</b>."
  },
  {
   "key": "agire",
@@ -1932,7 +2099,8 @@
   "vi": "hành động",
   "he": "acts",
   "past": "acted",
-  "pp": "acted"
+  "pp": "acted",
+  "note": "Cũng nghĩa là đóng phim, đóng kịch.<br>Cư xử như là <b>act like</b>, như <b>Stop acting like a child</b>."
  },
  {
   "key": "procedere",
@@ -1943,7 +2111,8 @@
   "vi": "tiến hành",
   "he": "proceeds",
   "past": "proceeded",
-  "pp": "proceeded"
+  "pp": "proceeded",
+  "note": "Tiếp tục việc gì là <b>proceed with</b>.<br>Viết <b>proceed</b> với <b>ee</b>, còn <b>procedure</b> bỏ bớt một chữ <b>e</b>."
  },
  {
   "key": "essere",
@@ -1963,7 +2132,7 @@
   "he": "has",
   "past": "had",
   "pp": "had",
-  "note": "Tiếng Anh Anh cũng hay nói <b>have got</b> (<b>I've got a car</b>)."
+  "note": "Tiếng Anh Anh cũng hay nói <b>have got</b>, như <b>I've got a car</b>."
  },
  {
   "key": "fare",
@@ -1975,7 +2144,7 @@
   "he": "does",
   "past": "did",
   "pp": "done",
-  "note": "<b>make</b> là tạo ra thứ gì (<b>make a cake</b>), <b>do</b> là làm một việc, hoạt động (<b>do homework</b>)."
+  "note": "<b>make</b> là tạo ra thứ gì, như <b>make a cake</b>, còn <b>do</b> là làm một việc, như <b>do homework</b>."
  },
  {
   "key": "potere",
@@ -1985,7 +2154,7 @@
   "he": "can",
   "past": "could",
   "pp": "been able to",
-  "note": "Sau <b>can</b> không thêm -s và không dùng to (<b>he can swim</b>)."
+  "note": "<b>can</b> không thêm <b>-s</b> và không đi với <b>to</b>, như <b>he can swim</b>.<br>Ở Anh, <b>can't</b> đọc với âm a dài, như <b>cahnt</b>."
  },
  {
   "key": "stare",
@@ -2005,7 +2174,7 @@
   "he": "says",
   "past": "said",
   "pp": "said",
-  "note": "<b>say</b> điều gì, còn <b>tell</b> ai đó điều gì (<b>tell me</b>)."
+  "note": "<b>say</b> điều gì, còn <b>tell</b> ai đó điều gì, như <b>tell me</b>.<br>Quá khứ <b>said</b> đọc như <b>sed</b>."
  },
  {
   "key": "andare",
@@ -2024,7 +2193,8 @@
   "vi": "muốn",
   "he": "wants",
   "past": "wanted",
-  "pp": "wanted"
+  "pp": "wanted",
+  "note": "Muốn ai làm gì là <b>want someone to</b>, như <b>I want you to stay</b>, không nói <b>I want you stay</b>.<br>Ban đầu từ này nghĩa là thiếu."
  },
  {
   "key": "sapere",
@@ -2046,7 +2216,7 @@
   "he": "must",
   "past": "had to",
   "pp": "had to",
-  "note": "Quá khứ của <b>must</b> là <b>had to</b> (<b>I had to go</b>)."
+  "note": "Quá khứ của <b>must</b> là <b>had to</b>, như <b>I had to go</b>.<br><b>mustn't</b> là không được làm, còn không cần làm là <b>don't have to</b>."
  },
  {
   "key": "venire",
@@ -2055,7 +2225,8 @@
   "vi": "đến",
   "he": "comes",
   "past": "came",
-  "pp": "come"
+  "pp": "come",
+  "note": "<b>come</b> là đến chỗ người nói hoặc người nghe, như <b>I'm coming!</b>, còn đi chỗ khác là <b>go</b>."
  },
  {
   "key": "dare",
@@ -2064,7 +2235,8 @@
   "vi": "cho",
   "he": "gives",
   "past": "gave",
-  "pp": "given"
+  "pp": "given",
+  "note": "Cho ai cái gì là <b>give me the book</b> hoặc <b>give the book to me</b>."
  },
  {
   "key": "piacere",
@@ -2073,7 +2245,8 @@
   "vi": "thích",
   "he": "likes",
   "past": "liked",
-  "pp": "liked"
+  "pp": "liked",
+  "note": "<b>I'd like</b> là cách nói lịch sự của <b>I want</b>, như <b>I'd like a coffee</b>.<br>Sau <b>like</b> hay dùng <b>-ing</b>, như <b>I like swimming</b>."
  },
  {
   "key": "riuscire",
@@ -2083,7 +2256,7 @@
   "he": "succeeds",
   "past": "succeeded",
   "pp": "succeeded",
-  "note": "Làm được một việc khó thì hay nói <b>manage to</b> (<b>I managed to finish</b>)."
+  "note": "Thành công trong việc gì là <b>succeed in</b> với <b>-ing</b>, như <b>She succeeded in passing</b>.<br>Nói thường thì hay dùng <b>manage to</b>."
  },
  {
   "key": "uscire",
@@ -2094,7 +2267,8 @@
   "vi": "ra ngoài",
   "he": "goes out",
   "past": "went out",
-  "pp": "gone out"
+  "pp": "gone out",
+  "note": "<b>go out with</b> ai là hẹn hò với người đó.<br>Đèn tắt, lửa tắt cũng là <b>go out</b>."
  },
  {
   "key": "tenere",
@@ -2103,7 +2277,8 @@
   "vi": "cầm",
   "he": "holds",
   "past": "held",
-  "pp": "held"
+  "pp": "held",
+  "note": "<b>Hold on</b> nghĩa là chờ một chút, hay dùng khi gọi điện.<br>Nắm tay nhau là <b>hold hands</b>."
  },
  {
   "key": "rimanere",
@@ -2112,7 +2287,8 @@
   "vi": "còn lại",
   "he": "remains",
   "past": "remained",
-  "pp": "remained"
+  "pp": "remained",
+  "note": "Trang trọng hơn <b>stay</b>, và có thể đi với tính từ, như <b>remain calm</b>."
  },
  {
   "key": "parere",
@@ -2134,7 +2310,7 @@
   "he": "dies",
   "past": "died",
   "pp": "died",
-  "note": "Động từ là <b>die</b>, còn tính từ chết là <b>dead</b> (<b>he is dead</b>)."
+  "note": "Động từ là <b>die</b>, còn tính từ chết là <b>dead</b>, như <b>he is dead</b>.<br>Chết vì bệnh gì là <b>die of</b>, như <b>die of cancer</b>."
  },
  {
   "key": "ottenere",
@@ -2155,7 +2331,8 @@
   "vi": "đáng giá",
   "he": "is worth",
   "past": "was worth",
-  "pp": "been worth"
+  "pp": "been worth",
+  "note": "Theo sau là danh từ hoặc <b>-ing</b>, như <b>It's worth visiting</b>.<br><b>It's not worth it</b> nghĩa là không đáng."
  },
  {
   "key": "scegliere",
@@ -2164,7 +2341,8 @@
   "vi": "chọn",
   "he": "chooses",
   "past": "chose",
-  "pp": "chosen"
+  "pp": "chosen",
+  "note": "Danh từ là <b>choice</b>.<br>Đừng lẫn <b>choose</b> ở hiện tại với <b>chose</b> ở quá khứ."
  },
  {
   "key": "sostenere",
@@ -2173,7 +2351,8 @@
   "vi": "ủng hộ",
   "he": "supports",
   "past": "supported",
-  "pp": "supported"
+  "pp": "supported",
+  "note": "Người Anh dùng <b>support</b> cho đội bóng mình hâm mộ, như <b>Which team do you support?</b>"
  },
  {
   "key": "mantenere",
@@ -2184,7 +2363,8 @@
   "vi": "duy trì",
   "he": "maintains",
   "past": "maintained",
-  "pp": "maintained"
+  "pp": "maintained",
+  "note": "Danh từ là <b>maintenance</b>, không phải <b>maintainance</b>.<br>Hình ảnh là giữ chặt trong tay."
  },
  {
   "key": "salire",
@@ -2196,7 +2376,8 @@
   "vi": "đi lên",
   "he": "goes up",
   "past": "went up",
-  "pp": "gone up"
+  "pp": "gone up",
+  "note": "Lên tầng trên là <b>go upstairs</b>.<br>Giá tăng là <b>go up</b>, giá giảm là <b>go down</b>."
  },
  {
   "key": "apparire",
@@ -2205,7 +2386,8 @@
   "vi": "xuất hiện",
   "he": "appears",
   "past": "appeared",
-  "pp": "appeared"
+  "pp": "appeared",
+  "note": "Cũng nghĩa là có vẻ, như <b>He appears to be ill</b>, giống <b>seem</b>.<br>Ngược nghĩa là <b>disappear</b>."
  },
  {
   "key": "proporre",
@@ -2216,7 +2398,8 @@
   "vi": "đề xuất",
   "he": "proposes",
   "past": "proposed",
-  "pp": "proposed"
+  "pp": "proposed",
+  "note": "Cầu hôn ai là <b>propose to someone</b>.<br>Theo nghĩa đề xuất thì trang trọng hơn <b>suggest</b>."
  },
  {
   "key": "produrre",
@@ -2225,7 +2408,8 @@
   "vi": "sản xuất",
   "he": "produces",
   "past": "produced",
-  "pp": "produced"
+  "pp": "produced",
+  "note": "Động từ nhấn âm sau, <b>pro-DUCE</b>.<br>Danh từ <b>PRO-duce</b> nhấn âm đầu, nghĩa là nông sản."
  },
  {
   "key": "contenere",
@@ -2234,7 +2418,8 @@
   "vi": "chứa",
   "he": "contains",
   "past": "contained",
-  "pp": "contained"
+  "pp": "contained",
+  "note": "Không dùng dạng <b>-ing</b>, nói <b>It contains sugar</b>.<br>Cái hộp, thùng để đựng là <b>container</b>."
  },
  {
   "key": "bere",
@@ -2243,7 +2428,8 @@
   "vi": "uống",
   "he": "drinks",
   "past": "drank",
-  "pp": "drunk"
+  "pp": "drunk",
+  "note": "Phân từ <b>drunk</b> cũng là tính từ, nghĩa là say rượu.<br>Ở Anh, <b>go for a drink</b> thường là đi uống bia rượu."
  },
  {
   "key": "porre",
@@ -2266,7 +2452,8 @@
   "vi": "cởi ra",
   "he": "takes off",
   "past": "took off",
-  "pp": "taken off"
+  "pp": "taken off",
+  "note": "Ngược nghĩa là <b>put on</b>.<br>Máy bay cất cánh cũng là <b>take off</b>."
  },
  {
   "key": "raccogliere",
@@ -2275,7 +2462,8 @@
   "vi": "nhặt",
   "he": "picks up",
   "past": "picked up",
-  "pp": "picked up"
+  "pp": "picked up",
+  "note": "Đón ai là <b>pick someone up</b>, như <b>I'll pick you up at six</b>.<br>Học lỏm được một ngôn ngữ cũng là <b>pick up</b>."
  },
  {
   "key": "ridurre",
@@ -2284,7 +2472,8 @@
   "vi": "giảm bớt",
   "he": "reduces",
   "past": "reduced",
-  "pp": "reduced"
+  "pp": "reduced",
+  "note": "Giảm cái gì là <b>reduce</b>, như <b>reduce costs</b>, còn tự giảm là <b>go down</b> hoặc <b>fall</b>."
  },
  {
   "key": "appartenere",
@@ -2293,7 +2482,8 @@
   "vi": "thuộc về",
   "he": "belongs",
   "past": "belonged",
-  "pp": "belonged"
+  "pp": "belonged",
+  "note": "Thuộc về ai là <b>belong to</b>, như <b>This bag belongs to me</b>.<br>Không dùng dạng <b>-ing</b>."
  },
  {
   "key": "dispiacere",
@@ -2302,7 +2492,8 @@
   "vi": "lấy làm tiếc",
   "he": "is sorry",
   "past": "was sorry",
-  "pp": "been sorry"
+  "pp": "been sorry",
+  "note": "Chia buồn là <b>I'm sorry to hear that</b>.<br>Thấy thương ai là <b>feel sorry for</b>."
  },
  {
   "key": "possedere",
@@ -2313,7 +2504,8 @@
   "vi": "sở hữu",
   "he": "owns",
   "past": "owned",
-  "pp": "owned"
+  "pp": "owned",
+  "note": "Cũng là tính từ, như <b>my own room</b>.<br>Một mình là <b>on my own</b>."
  },
  {
   "key": "condurre",
@@ -2322,7 +2514,8 @@
   "vi": "dẫn dắt",
   "he": "leads",
   "past": "led",
-  "pp": "led"
+  "pp": "led",
+  "note": "Quá khứ <b>led</b> đọc giống <b>lead</b> là kim loại chì.<br>Dẫn tới đâu là <b>lead to</b>."
  },
  {
   "key": "intervenire",
@@ -2333,7 +2526,8 @@
   "vi": "can thiệp",
   "he": "intervenes",
   "past": "intervened",
-  "pp": "intervened"
+  "pp": "intervened",
+  "note": "Can thiệp vào việc gì là <b>intervene in</b>.<br>Danh từ là <b>intervention</b>."
  },
  {
   "key": "imporre",
@@ -2342,7 +2536,8 @@
   "vi": "áp đặt",
   "he": "imposes",
   "past": "imposed",
-  "pp": "imposed"
+  "pp": "imposed",
+  "note": "Áp đặt lên ai là <b>impose on</b>, như <b>impose rules on</b>.<br><b>I don't want to impose</b> nghĩa là tôi không muốn làm phiền."
  },
  {
   "key": "disporre",
@@ -2351,7 +2546,8 @@
   "vi": "sắp xếp",
   "he": "arranges",
   "past": "arranged",
-  "pp": "arranged"
+  "pp": "arranged",
+  "note": "Thu xếp làm gì là <b>arrange to</b>, như <b>We arranged to meet at six</b>.<br>Hình ảnh là xếp thành hàng."
  },
  {
   "key": "provenire",
@@ -2360,7 +2556,8 @@
   "vi": "đến từ",
   "he": "comes from",
   "past": "came from",
-  "pp": "come from"
+  "pp": "come from",
+  "note": "Hỏi quê ai là <b>Where do you come from?</b>, dùng hiện tại đơn.<br><b>I'm coming from London</b> lại là đang trên đường từ London đến."
  },
  {
   "key": "convenire",
@@ -2370,7 +2567,7 @@
   "he": "agrees",
   "past": "agreed",
   "pp": "agreed",
-  "note": "Nói <b>I agree</b>, không nói <b>I am agree</b>."
+  "note": "Nói <b>I agree</b>, không nói <b>I am agree</b>.<br>Đồng ý với ai là <b>agree with</b>, chấp thuận việc gì là <b>agree to</b>."
  },
  {
   "key": "accogliere",
@@ -2379,7 +2576,8 @@
   "vi": "chào đón",
   "he": "welcomes",
   "past": "welcomed",
-  "pp": "welcomed"
+  "pp": "welcomed",
+  "note": "Đáp lời cảm ơn là <b>You're welcome</b>.<br>Chào mừng đến đâu là <b>Welcome to London</b>, có <b>to</b>."
  },
  {
   "key": "sedere",
@@ -2390,7 +2588,8 @@
   "vi": "ngồi",
   "he": "sits",
   "past": "sat",
-  "pp": "sat"
+  "pp": "sat",
+  "note": "Người Anh nói <b>sit an exam</b> là dự thi.<br>Mời ngồi là <b>Please sit down</b> hoặc <b>Have a seat</b>."
  },
  {
   "key": "tradurre",
@@ -2399,7 +2598,8 @@
   "vi": "dịch",
   "he": "translates",
   "past": "translated",
-  "pp": "translated"
+  "pp": "translated",
+  "note": "Dịch sang tiếng nào là <b>translate into</b>, như <b>translate it into English</b>."
  },
  {
   "key": "introdurre",
@@ -2432,7 +2632,8 @@
   "vi": "cho rằng",
   "he": "supposes",
   "past": "supposed",
-  "pp": "supposed"
+  "pp": "supposed",
+  "note": "<b>be supposed to</b> nghĩa là đáng lẽ phải, như <b>You're supposed to be at work</b>.<br>Đồng ý miễn cưỡng là <b>I suppose so</b>."
  },
  {
   "key": "cogliere",
@@ -2441,6 +2642,7 @@
   "vi": "hái",
   "he": "picks",
   "past": "picked",
-  "pp": "picked"
+  "pp": "picked",
+  "note": "Cũng nghĩa là chọn, như <b>pick a number</b>.<br>Hái hoa, hái quả là <b>pick flowers</b>, <b>pick apples</b>."
  }
 ]

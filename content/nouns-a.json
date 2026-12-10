@@ -4,14 +4,16 @@
   "answer": "year",
   "also": [],
   "vi": "năm (12 tháng)",
-  "count": "c"
+  "count": "c",
+  "note": "Nói <b>last year</b>, <b>this year</b>, <b>next year</b> mà không có <b>in</b> hay <b>the</b>.<br>Nói tuổi là <b>I'm twenty years old</b>, hoặc gọn hơn <b>I'm twenty</b>."
  },
  {
   "key": "day",
   "answer": "day",
   "also": [],
   "vi": "ngày",
-  "count": "c"
+  "count": "c",
+  "note": "Với một ngày cụ thể thì dùng <b>on</b>, như <b>on Monday</b>, <b>on my birthday</b>.<br><b>every day</b> là mỗi ngày, còn <b>everyday</b> viết liền là tính từ, nghĩa là thường ngày."
  },
  {
   "key": "time",
@@ -19,7 +21,7 @@
   "also": [],
   "vi": "thời gian",
   "count": "both",
-  "note": "Không đếm được khi là thời gian; <b>times</b> nghĩa là lần."
+  "note": "Nghĩa thời gian thì không đếm được, như <b>I don't have much time</b>. Nghĩa số lần thì đếm được, như <b>three times</b>.<br>Hỏi giờ là <b>What time is it?</b>"
  },
  {
   "key": "house",
@@ -27,7 +29,7 @@
   "also": [],
   "vi": "ngôi nhà",
   "count": "c",
-  "note": "<b>house</b> là ngôi nhà; nơi mình sống, tổ ấm, là <b>home</b>."
+  "note": "<b>house</b> là tòa nhà, còn <b>home</b> là nơi mình thuộc về.<br>Về nhà là <b>go home</b>, không có <b>to</b>."
  },
  {
   "key": "man",
@@ -36,14 +38,15 @@
   "vi": "người đàn ông",
   "count": "c",
   "plural": "men",
-  "note": "Số nhiều là <b>men</b>."
+  "note": "Số nhiều là <b>men</b>, không phải <b>mans</b>.<br>Nhà vệ sinh nam ở Anh thường ghi <b>Gents</b> hoặc <b>Men</b>."
  },
  {
   "key": "part",
   "answer": "part",
   "also": [],
   "vi": "phần",
-  "count": "c"
+  "count": "c",
+  "note": "<b>take part in</b> nghĩa là tham gia, như <b>take part in a competition</b>.<br>Làm bán thời gian là <b>work part-time</b>."
  },
  {
   "key": "life",
@@ -52,28 +55,31 @@
   "vi": "cuộc sống",
   "count": "both",
   "plural": "lives",
-  "note": "Số nhiều là <b>lives</b>."
+  "note": "Số nhiều là <b>lives</b>, không phải <b>lifes</b>.<br>Danh từ <b>lives</b> đọc là /laɪvz/, còn động từ trong <b>he lives</b> đọc là /lɪvz/."
  },
  {
   "key": "thing",
   "answer": "thing",
   "also": [],
   "vi": "thứ (đồ vật, điều)",
-  "count": "c"
+  "count": "c",
+  "note": "<b>thing</b> có mặt trong <b>something</b>, <b>anything</b>, <b>nothing</b>, <b>everything</b>.<br>Âm <b>th</b> đọc với đầu lưỡi đặt giữa hai hàm răng, khác âm th của tiếng Việt."
  },
  {
   "key": "way",
   "answer": "way",
   "also": [],
   "vi": "cách (làm)",
-  "count": "c"
+  "count": "c",
+  "note": "Cách làm việc gì là <b>the way to do</b> hoặc <b>the way of doing</b>, như <b>the best way to learn</b>.<br><b>by the way</b> nghĩa là nhân tiện."
  },
  {
   "key": "world",
   "answer": "world",
   "also": [],
   "vi": "thế giới",
-  "count": "c"
+  "count": "c",
+  "note": "Nói <b>in the world</b>, như <b>the biggest city in the world</b>.<br>Giọng Anh đọc /wɜːld/, chữ <b>r</b> không phát âm."
  },
  {
   "key": "woman",
@@ -82,7 +88,7 @@
   "vi": "người phụ nữ",
   "count": "c",
   "plural": "women",
-  "note": "Số nhiều <b>women</b> đọc là /ˈwɪmɪn/."
+  "note": "Số nhiều là <b>women</b>, đọc là /ˈwɪmɪn/, chữ <b>o</b> đọc như <b>i</b>.<br>Số ít <b>woman</b> đọc là /ˈwʊmən/."
  },
  {
   "key": "work",
@@ -90,35 +96,39 @@
   "also": [],
   "vi": "công việc",
   "count": "u",
-  "note": "Không đếm được, không nói <b>a work</b>; một công việc là <b>a job</b>."
+  "note": "Không đếm được khi nghĩa là công việc, nên không nói <b>a work</b>. Một công việc cụ thể là <b>a job</b>.<br>Đi làm là <b>go to work</b>, không có <b>the</b>."
  },
  {
   "key": "country",
   "answer": "country",
   "also": [],
   "vi": "đất nước",
-  "count": "c"
+  "count": "c",
+  "note": "<b>the country</b> còn có nghĩa là vùng quê, như <b>live in the country</b>.<br>Chữ <b>ou</b> đọc là /ʌ/, như trong <b>cut</b>."
  },
  {
   "key": "point",
   "answer": "point",
   "also": [],
   "vi": "điểm (chấm, vị trí)",
-  "count": "c"
+  "count": "c",
+  "note": "Số thập phân dùng dấu chấm, đọc là <b>point</b>, như 2.5 là <b>two point five</b>.<br><b>What's the point?</b> nghĩa là làm vậy thì có ích gì."
  },
  {
   "key": "hand",
   "answer": "hand",
   "also": [],
   "vi": "bàn tay",
-  "count": "c"
+  "count": "c",
+  "note": "<b>give someone a hand</b> nghĩa là giúp một tay.<br><b>on the other hand</b> nghĩa là mặt khác."
  },
  {
   "key": "case",
   "answer": "case",
   "also": [],
   "vi": "trường hợp",
-  "count": "c"
+  "count": "c",
+  "note": "<b>in case</b> nghĩa là phòng khi, như <b>take an umbrella in case it rains</b>.<br><b>in that case</b> nghĩa là nếu vậy thì."
  },
  {
   "key": "moment",
@@ -127,14 +137,16 @@
    "instant"
   ],
   "vi": "khoảnh khắc",
-  "count": "c"
+  "count": "c",
+  "note": "<b>at the moment</b> nghĩa là lúc này, hiện giờ.<br>Bảo ai đợi một chút là <b>Just a moment</b>."
  },
  {
   "key": "fact",
   "answer": "fact",
   "also": [],
   "vi": "sự việc có thật",
-  "count": "c"
+  "count": "c",
+  "note": "<b>in fact</b> nghĩa là thật ra, dùng để nói rõ hơn hoặc sửa lại ý vừa nói.<br><b>as a matter of fact</b> cũng có nghĩa như vậy."
  },
  {
   "key": "child",
@@ -143,42 +155,47 @@
   "vi": "đứa trẻ",
   "count": "c",
   "plural": "children",
-  "note": "Số nhiều là <b>children</b>."
+  "note": "Số nhiều là <b>children</b>, không phải <b>childs</b>.<br>Trong lúc nói chuyện, người ta hay dùng <b>kid</b>."
  },
  {
   "key": "friend",
   "answer": "friend",
   "also": [],
   "vi": "người bạn",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>i</b> không đọc, <b>friend</b> đọc là /frend/.<br>Kết bạn là <b>make friends</b>, như <b>make friends with someone</b>."
  },
  {
   "key": "city",
   "answer": "city",
   "also": [],
   "vi": "thành phố",
-  "count": "c"
+  "count": "c",
+  "note": "<b>city</b> là thành phố lớn, còn thị trấn nhỏ hơn là <b>town</b>.<br>Trung tâm thành phố ở Anh viết là <b>city centre</b>."
  },
  {
   "key": "water",
   "answer": "water",
   "also": [],
   "vi": "nước (uống)",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên nói <b>some water</b> hoặc <b>a glass of water</b>.<br>Nước máy là <b>tap water</b>."
  },
  {
   "key": "month",
   "answer": "month",
   "also": [],
   "vi": "tháng",
-  "count": "c"
+  "count": "c",
+  "note": "<b>month</b> có họ với <b>moon</b>, vì xưa tháng tính theo mặt trăng.<br>Chữ <b>o</b> đọc như trong <b>sun</b>, /mʌnθ/."
  },
  {
   "key": "eye",
   "answer": "eye",
   "also": [],
   "vi": "mắt",
-  "count": "c"
+  "count": "c",
+  "note": "<b>eye</b> đọc giống hệt <b>I</b>, /aɪ/.<br><b>keep an eye on</b> nghĩa là để mắt tới, trông chừng."
  },
  {
   "key": "hour",
@@ -186,105 +203,119 @@
   "also": [],
   "vi": "giờ (60 phút)",
   "count": "c",
-  "note": "Chữ h câm nên nói <b>an hour</b>."
+  "note": "Chữ <b>h</b> không đọc, nên nói <b>an hour</b>, và <b>hour</b> đọc giống <b>our</b>.<br>Nửa tiếng là <b>half an hour</b>."
  },
  {
   "key": "week",
   "answer": "week",
   "also": [],
   "vi": "tuần",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>at the weekend</b>, người Mỹ nói <b>on the weekend</b>.<br>Hai tuần ở Anh hay gọi là <b>a fortnight</b>."
  },
  {
   "key": "family",
   "answer": "family",
   "also": [],
   "vi": "gia đình",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh có thể nói <b>my family is</b> hoặc <b>my family are</b>, khi nghĩ tới từng người trong nhà.<br>Họ của một người là <b>surname</b> hoặc <b>family name</b>."
  },
  {
   "key": "night",
   "answer": "night",
   "also": [],
   "vi": "đêm",
-  "count": "c"
+  "count": "c",
+  "note": "<b>Good night</b> dùng khi chia tay buổi tối hoặc đi ngủ, còn lời chào khi gặp là <b>Good evening</b>.<br>Ban đêm là <b>at night</b>, không có <b>the</b>."
  },
  {
   "key": "word",
   "answer": "word",
   "also": [],
   "vi": "từ (ngữ)",
-  "count": "c"
+  "count": "c",
+  "note": "<b>in other words</b> nghĩa là nói cách khác.<br><b>keep your word</b> nghĩa là giữ lời."
  },
  {
   "key": "love",
   "answer": "love",
   "also": [],
   "vi": "tình yêu",
-  "count": "u"
+  "count": "u",
+  "note": "Phải lòng ai là <b>fall in love with</b>, dùng <b>with</b>.<br>Ở Anh, người bán hàng hay gọi khách là <b>love</b>, như <b>Thanks, love</b>."
  },
  {
   "key": "evening",
   "answer": "evening",
   "also": [],
   "vi": "buổi tối",
-  "count": "c"
+  "count": "c",
+  "note": "Buổi tối là <b>in the evening</b>, nhưng tối nay là <b>this evening</b>, không có <b>in</b>.<br>Đọc hai âm tiết, /ˈiːvnɪŋ/."
  },
  {
   "key": "morning",
   "answer": "morning",
   "also": [],
   "vi": "buổi sáng",
-  "count": "c"
+  "count": "c",
+  "note": "Buổi sáng là <b>in the morning</b>, nhưng với ngày cụ thể thì dùng <b>on</b>, như <b>on Monday morning</b>.<br>Sáng nay là <b>this morning</b>, không có giới từ."
  },
  {
   "key": "boy",
   "answer": "boy",
   "also": [],
   "vi": "cậu bé",
-  "count": "c"
+  "count": "c",
+  "note": "<b>boy</b> là cậu bé nói chung, còn con trai của bố mẹ là <b>son</b>.<br><b>boyfriend</b> là người yêu, không phải bạn bè bình thường."
  },
  {
   "key": "girl",
   "answer": "girl",
   "also": [],
   "vi": "cô gái",
-  "count": "c"
+  "count": "c",
+  "note": "<b>girl</b> là cô gái nói chung, còn con gái của bố mẹ là <b>daughter</b>.<br>Giọng Anh đọc /ɡɜːl/, chữ <b>r</b> không phát âm."
  },
  {
   "key": "car",
   "answer": "car",
   "also": [],
   "vi": "ô tô",
-  "count": "c"
+  "count": "c",
+  "note": "Đi bằng ô tô là <b>by car</b>, không có <b>a</b> hay <b>the</b>.<br>Bãi đỗ xe ở Anh là <b>car park</b>, người Mỹ nói <b>parking lot</b>."
  },
  {
   "key": "road",
   "answer": "road",
   "also": [],
   "vi": "con đường",
-  "count": "c"
+  "count": "c",
+  "note": "<b>road</b> là đường đi nói chung, còn <b>street</b> là phố có nhà hai bên.<br><b>road</b> có họ với động từ <b>ride</b>, đi ngựa, đi xe."
  },
  {
   "key": "book",
   "answer": "book",
   "also": [],
   "vi": "quyển sách",
-  "count": "c"
+  "count": "c",
+  "note": "<b>book</b> cũng là động từ, nghĩa là đặt trước, như <b>book a table</b>, <b>book a room</b>."
  },
  {
   "key": "name",
   "answer": "name",
   "also": [],
   "vi": "tên",
-  "count": "c"
+  "count": "c",
+  "note": "Tên là <b>first name</b>, họ là <b>surname</b>. Trong tiếng Anh, tên đứng trước họ."
  },
  {
   "key": "number",
   "answer": "number",
   "also": [],
   "vi": "con số",
-  "count": "c"
+  "count": "c",
+  "note": "<b>a number of</b> nghĩa là một số, đi với động từ số nhiều. <b>the number of</b> nghĩa là số lượng, đi với động từ số ít."
  },
  {
   "key": "mother",
@@ -293,7 +324,8 @@
    "mum"
   ],
   "vi": "mẹ",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh, mẹ thường được gọi là <b>mum</b>, người Mỹ nói <b>mom</b>.<br>Mẹ chồng hay mẹ vợ là <b>mother-in-law</b>."
  },
  {
   "key": "father",
@@ -302,21 +334,24 @@
    "dad"
   ],
   "vi": "bố",
-  "count": "c"
+  "count": "c",
+  "note": "Gọi thân mật là <b>dad</b> hoặc <b>daddy</b>.<br>Bố chồng hay bố vợ là <b>father-in-law</b>."
  },
  {
   "key": "son",
   "answer": "son",
   "also": [],
   "vi": "con trai (con của bố mẹ)",
-  "count": "c"
+  "count": "c",
+  "note": "<b>son</b> đọc giống hệt <b>sun</b>, /sʌn/.<br>Con rể là <b>son-in-law</b>."
  },
  {
   "key": "daughter",
   "answer": "daughter",
   "also": [],
   "vi": "con gái (con của bố mẹ)",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>gh</b> không đọc, <b>daughter</b> đọc là /ˈdɔːtə/.<br>Con dâu là <b>daughter-in-law</b>."
  },
  {
   "key": "people",
@@ -324,7 +359,7 @@
   "also": [],
   "vi": "những người, người ta",
   "count": "c",
-  "note": "<b>people</b> đã là số nhiều, nên nói <b>people are</b>."
+  "note": "<b>people</b> đã là số nhiều, nên nói <b>people are</b>. Một người là <b>a person</b>.<br><b>peoples</b> chỉ dùng với nghĩa các dân tộc."
  },
  {
   "key": "foot",
@@ -333,133 +368,151 @@
   "vi": "bàn chân",
   "count": "c",
   "plural": "feet",
-  "note": "Số nhiều là <b>feet</b>."
+  "note": "Số nhiều là <b>feet</b>, không phải <b>foots</b>.<br>Đi bộ là <b>on foot</b>, như <b>I go to school on foot</b>."
  },
  {
   "key": "head",
   "answer": "head",
   "also": [],
   "vi": "đầu",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>ea</b> đọc là /e/, <b>head</b> đọc là /hed/.<br>Đau đầu là <b>a headache</b>, có <b>a</b>."
  },
  {
   "key": "door",
   "answer": "door",
   "also": [],
   "vi": "cửa ra vào",
-  "count": "c"
+  "count": "c",
+  "note": "<b>next door</b> nghĩa là nhà bên cạnh, như <b>the people next door</b>.<br>Ra mở cửa khi có người gõ là <b>answer the door</b>."
  },
  {
   "key": "light",
   "answer": "light",
   "also": [],
   "vi": "ánh sáng",
-  "count": "both"
+  "count": "both",
+  "note": "Ánh sáng thì không đếm được, còn cái đèn thì đếm được, như <b>turn off the lights</b>.<br>Chữ <b>gh</b> không đọc, /laɪt/."
  },
  {
   "key": "place",
   "answer": "place",
   "also": [],
   "vi": "nơi, chỗ",
-  "count": "c"
+  "count": "c",
+  "note": "<b>take place</b> nghĩa là diễn ra, như <b>The meeting took place on Monday</b>.<br><b>at my place</b> nghĩa là ở nhà tôi."
  },
  {
   "key": "group",
   "answer": "group",
   "also": [],
   "vi": "nhóm",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>ou</b> đọc là /uː/, <b>group</b> đọc là /ɡruːp/.<br>Làm việc theo nhóm là <b>work in groups</b>."
  },
  {
   "key": "story",
   "answer": "story",
   "also": [],
   "vi": "câu chuyện",
-  "count": "c"
+  "count": "c",
+  "note": "<b>story</b> là câu chuyện, còn lịch sử là <b>history</b>.<br>Người Anh viết tầng nhà là <b>storey</b>, có <b>e</b>."
  },
  {
   "key": "heart",
   "answer": "heart",
   "also": [],
   "vi": "trái tim",
-  "count": "c"
+  "count": "c",
+  "note": "Học thuộc lòng là <b>learn by heart</b>.<br><b>heart</b> đọc là /hɑːt/, khác hẳn <b>hear</b>."
  },
  {
   "key": "school",
   "answer": "school",
   "also": [],
   "vi": "trường học",
-  "count": "c"
+  "count": "c",
+  "note": "Đi học là <b>go to school</b>, không có <b>the</b>.<br>Chữ <b>ch</b> ở đây đọc là /k/, /skuːl/."
  },
  {
   "key": "war",
   "answer": "war",
   "also": [],
   "vi": "chiến tranh",
-  "count": "both"
+  "count": "both",
+  "note": "<b>war</b> đọc là /wɔː/, giống <b>wore</b>, không giống <b>car</b>.<br><b>at war</b> nghĩa là đang có chiến tranh."
  },
  {
   "key": "law",
   "answer": "law",
   "also": [],
   "vi": "luật",
-  "count": "both"
+  "count": "both",
+  "note": "Học ngành luật là <b>study law</b>, không có <b>the</b>.<br>Phạm luật là <b>break the law</b>."
  },
  {
   "key": "body",
   "answer": "body",
   "also": [],
   "vi": "cơ thể",
-  "count": "c"
+  "count": "c",
+  "note": "<b>body</b> nằm trong <b>somebody</b>, <b>nobody</b>, <b>everybody</b>, và ở đó nó có nghĩa là người."
  },
  {
   "key": "minute",
   "answer": "minute",
   "also": [],
   "vi": "phút",
-  "count": "c"
+  "count": "c",
+  "note": "Danh từ đọc là /ˈmɪnɪt/. Tính từ <b>minute</b> nghĩa là rất nhỏ, đọc là /maɪˈnjuːt/.<br><b>Just a minute</b> nghĩa là đợi một chút."
  },
  {
   "key": "age",
   "answer": "age",
   "also": [],
   "vi": "tuổi",
-  "count": "c"
+  "count": "c",
+  "note": "Ở tuổi hai mươi là <b>at the age of twenty</b>.<br><b>for ages</b> nghĩa là rất lâu, như <b>I haven't seen you for ages</b>."
  },
  {
   "key": "sun",
   "answer": "sun",
   "also": [],
   "vi": "mặt trời",
-  "count": "c"
+  "count": "c",
+  "note": "Thường có <b>the</b>, như <b>the sun</b>. Ngồi ngoài nắng là <b>sit in the sun</b>.<br><b>sun</b> đọc giống hệt <b>son</b>."
  },
  {
   "key": "sea",
   "answer": "sea",
   "also": [],
   "vi": "biển",
-  "count": "c"
+  "count": "c",
+  "note": "<b>sea</b> đọc giống hệt <b>see</b>.<br>Ra biển chơi ở Anh là <b>go to the seaside</b>."
  },
  {
   "key": "office",
   "answer": "office",
   "also": [],
   "vi": "văn phòng",
-  "count": "c"
+  "count": "c",
+  "note": "Làm việc ở văn phòng là <b>work in an office</b>.<br>Bưu điện là <b>post office</b>."
  },
  {
   "key": "brother",
   "answer": "brother",
   "also": [],
   "vi": "anh trai, em trai",
-  "count": "c"
+  "count": "c",
+  "note": "Tiếng Anh không phân biệt anh với em, khi cần thì nói <b>older brother</b> hoặc <b>younger brother</b>.<br>Anh rể, em rể là <b>brother-in-law</b>."
  },
  {
   "key": "sister",
   "answer": "sister",
   "also": [],
   "vi": "chị gái, em gái",
-  "count": "c"
+  "count": "c",
+  "note": "Muốn rõ chị hay em thì nói <b>older sister</b> hoặc <b>younger sister</b>.<br>Chị dâu, em dâu là <b>sister-in-law</b>."
  },
  {
   "key": "line",
@@ -467,112 +520,127 @@
   "also": [],
   "vi": "đường kẻ",
   "count": "c",
-  "note": "Xếp hàng ở Anh là <b>queue</b>, không dùng <b>line</b>."
+  "note": "Xếp hàng ở Anh là <b>queue</b>, người Mỹ mới nói <b>line</b>.<br>Trên điện thoại, <b>Hold the line</b> nghĩa là xin giữ máy."
  },
  {
   "key": "problem",
   "answer": "problem",
   "also": [],
   "vi": "vấn đề",
-  "count": "c"
+  "count": "c",
+  "note": "Đáp lời cảm ơn có thể nói <b>No problem</b>.<br>Gặp rắc rối với cái gì là <b>have a problem with</b>."
  },
  {
   "key": "system",
   "answer": "system",
   "also": [],
   "vi": "hệ thống",
-  "count": "c"
+  "count": "c",
+  "note": "Trọng âm ở âm đầu, /ˈsɪstəm/. Sang <b>systematic</b> thì trọng âm chuyển xuống <b>-mat-</b>."
  },
  {
   "key": "result",
   "answer": "result",
   "also": [],
   "vi": "kết quả",
-  "count": "c"
+  "count": "c",
+  "note": "<b>as a result</b> nghĩa là vì thế, kết quả là.<br><b>result in</b> là dẫn đến, còn <b>result from</b> là do cái gì gây ra."
  },
  {
   "key": "question",
   "answer": "question",
   "also": [],
   "vi": "câu hỏi",
-  "count": "c"
+  "count": "c",
+  "note": "Đặt câu hỏi là <b>ask a question</b>, không nói <b>make a question</b>.<br><b>out of the question</b> nghĩa là không thể được."
  },
  {
   "key": "answer",
   "answer": "answer",
   "also": [],
   "vi": "câu trả lời",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>w</b> không đọc, <b>answer</b> đọc là /ˈɑːnsə/.<br>Câu trả lời cho câu hỏi là <b>the answer to</b>, dùng <b>to</b>."
  },
  {
   "key": "reason",
   "answer": "reason",
   "also": [],
   "vi": "lý do",
-  "count": "c"
+  "count": "c",
+  "note": "Lý do của việc gì là <b>the reason for</b>, như <b>the reason for the delay</b>.<br>Cũng hay nói <b>the reason why</b>."
  },
  {
   "key": "end",
   "answer": "end",
   "also": [],
   "vi": "sự kết thúc",
-  "count": "c"
+  "count": "c",
+  "note": "<b>at the end of</b> nghĩa là ở cuối, như <b>at the end of the film</b>, còn <b>in the end</b> nghĩa là rốt cuộc."
  },
  {
   "key": "sky",
   "answer": "sky",
   "also": [],
   "vi": "bầu trời",
-  "count": "c"
+  "count": "c",
+  "note": "Trên trời là <b>in the sky</b>, không nói <b>on the sky</b>.<br>Xưa chữ này có nghĩa là đám mây."
  },
  {
   "key": "earth",
   "answer": "earth",
   "also": [],
   "vi": "trái đất",
-  "count": "u"
+  "count": "u",
+  "note": "Trái đất thường viết là <b>the Earth</b>. Với nghĩa đất trồng thì không đếm được.<br><b>What on earth is that?</b> dùng để nhấn mạnh sự ngạc nhiên."
  },
  {
   "key": "wind",
   "answer": "wind",
   "also": [],
   "vi": "gió",
-  "count": "both"
+  "count": "both",
+  "note": "Danh từ <b>wind</b> đọc là /wɪnd/. Động từ <b>wind</b> nghĩa là quấn, lên dây, đọc là /waɪnd/."
  },
  {
   "key": "fire",
   "answer": "fire",
   "also": [],
   "vi": "lửa",
-  "count": "both"
+  "count": "both",
+  "note": "Đang cháy là <b>on fire</b>, bắt lửa là <b>catch fire</b>.<br>Nhóm lửa là <b>light a fire</b>."
  },
  {
   "key": "tree",
   "answer": "tree",
   "also": [],
   "vi": "cây (thân gỗ)",
-  "count": "c"
+  "count": "c",
+  "note": "Đừng nhầm <b>tree</b> với <b>three</b>.<br>Chim đậu trên cây là <b>in the tree</b>, còn quả mọc trên cây là <b>on the tree</b>."
  },
  {
   "key": "flower",
   "answer": "flower",
   "also": [],
   "vi": "hoa",
-  "count": "c"
+  "count": "c",
+  "note": "<b>flower</b> và <b>flour</b>, bột mì, đọc giống hệt nhau, và xưa vốn là một chữ."
  },
  {
   "key": "animal",
   "answer": "animal",
   "also": [],
   "vi": "động vật",
-  "count": "c"
+  "count": "c",
+  "note": "Trọng âm ở âm đầu, /ˈænɪməl/.<br>Thú nuôi trong nhà là <b>pet</b>, thú hoang là <b>wild animal</b>."
  },
  {
   "key": "food",
   "answer": "food",
   "also": [],
   "vi": "thức ăn",
-  "count": "u"
+  "count": "u",
+  "note": "Thường không đếm được, nên nói <b>some food</b>, không nói <b>a food</b>.<br>Đồ ăn nhanh là <b>fast food</b>."
  },
  {
   "key": "bread",
@@ -580,42 +648,47 @@
   "also": [],
   "vi": "bánh mì",
   "count": "u",
-  "note": "Không đếm được, nói <b>a loaf of bread</b> hoặc <b>some bread</b>."
+  "note": "Không đếm được, nên không nói <b>a bread</b>. Cả ổ là <b>a loaf of bread</b>, một lát là <b>a slice of bread</b>."
  },
  {
   "key": "wine",
   "answer": "wine",
   "also": [],
   "vi": "rượu vang",
-  "count": "both"
+  "count": "both",
+  "note": "Một ly rượu vang là <b>a glass of wine</b>.<br>Vang đỏ là <b>red wine</b>, vang trắng là <b>white wine</b>."
  },
  {
   "key": "coffee",
   "answer": "coffee",
   "also": [],
   "vi": "cà phê",
-  "count": "both"
+  "count": "both",
+  "note": "Gọi đồ uống có thể nói <b>a coffee</b>, như <b>Two coffees, please</b>.<br>Có sữa là <b>white coffee</b>, không sữa là <b>black coffee</b>."
  },
  {
   "key": "milk",
   "answer": "milk",
   "also": [],
   "vi": "sữa",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên nói <b>some milk</b> hoặc <b>a glass of milk</b>.<br>Ở Anh, sữa thường bán theo <b>pint</b>, hơn nửa lít một chút."
  },
  {
   "key": "table",
   "answer": "table",
   "also": [],
   "vi": "cái bàn",
-  "count": "c"
+  "count": "c",
+  "note": "Bày bàn ăn ở Anh là <b>lay the table</b>.<br><b>table</b> còn là bảng biểu, như <b>timetable</b> là thời khóa biểu."
  },
  {
   "key": "bed",
   "answer": "bed",
   "also": [],
   "vi": "giường",
-  "count": "c"
+  "count": "c",
+  "note": "Đi ngủ là <b>go to bed</b>, không có <b>the</b>.<br>Nằm trên giường là <b>in bed</b>, như <b>stay in bed</b>."
  },
  {
   "key": "phone",
@@ -626,84 +699,96 @@
    "mobile phone"
   ],
   "vi": "điện thoại",
-  "count": "c"
+  "count": "c",
+  "note": "Điện thoại di động ở Anh là <b>mobile</b>, người Mỹ nói <b>cell phone</b>.<br>Đang nói chuyện điện thoại là <b>on the phone</b>."
  },
  {
   "key": "letter",
   "answer": "letter",
   "also": [],
   "vi": "lá thư",
-  "count": "c"
+  "count": "c",
+  "note": "<b>letter</b> vừa là lá thư vừa là chữ cái, như <b>the letter A</b>.<br>Gửi thư ở Anh là <b>post a letter</b>, người Mỹ nói <b>mail</b>."
  },
  {
   "key": "student",
   "answer": "student",
   "also": [],
   "vi": "sinh viên",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh, <b>student</b> thường là sinh viên, còn học sinh nhỏ hay gọi là <b>pupil</b>."
  },
  {
   "key": "uncle",
   "answer": "uncle",
   "also": [],
   "vi": "chú, bác, cậu",
-  "count": "c"
+  "count": "c",
+  "note": "Chỉ một chữ <b>uncle</b> cho cả chú, bác, cậu và dượng.<br>Đứng trước tên thì viết hoa, như <b>Uncle Tom</b>."
  },
  {
   "key": "hotel",
   "answer": "hotel",
   "also": [],
   "vi": "khách sạn",
-  "count": "c"
+  "count": "c",
+  "note": "Trọng âm ở âm sau, /həʊˈtel/.<br><b>hotel</b>, <b>hostel</b> và <b>hospital</b> là anh em một nhà, đều là nơi đón khách."
  },
  {
   "key": "station",
   "answer": "station",
   "also": [],
   "vi": "nhà ga",
-  "count": "c"
+  "count": "c",
+  "note": "Ga tàu là <b>railway station</b> hoặc <b>train station</b>.<br>Trạm xăng ở Anh là <b>petrol station</b>, người Mỹ nói <b>gas station</b>."
  },
  {
   "key": "lady",
   "answer": "lady",
   "also": [],
   "vi": "quý bà",
-  "count": "c"
+  "count": "c",
+  "note": "Xưa <b>lady</b> là người nhào bột làm bánh mì, tức bà chủ nhà.<br><b>Ladies and gentlemen</b> nghĩa là thưa quý bà và quý ông."
  },
  {
   "key": "church",
   "answer": "church",
   "also": [],
   "vi": "nhà thờ",
-  "count": "c"
+  "count": "c",
+  "note": "Đi lễ nhà thờ là <b>go to church</b>, không có <b>the</b>.<br>Cả hai chữ <b>ch</b> đều đọc là /tʃ/."
  },
  {
   "key": "room",
   "answer": "room",
   "also": [],
   "vi": "căn phòng",
-  "count": "c"
+  "count": "c",
+  "note": "<b>room</b> còn có nghĩa là chỗ trống, khi đó không đếm được, như <b>Is there room for me?</b>"
  },
  {
   "key": "window",
   "answer": "window",
   "also": [],
   "vi": "cửa sổ",
-  "count": "c"
+  "count": "c",
+  "note": "Hình ảnh xưa là con mắt cho gió, như <b>wind</b> và <b>eye</b>.<br>Nhìn ra ngoài cửa sổ là <b>look out of the window</b>."
  },
  {
   "key": "dog",
   "answer": "dog",
   "also": [],
   "vi": "chó",
-  "count": "c"
+  "count": "c",
+  "note": "Chó con là <b>puppy</b>.<br>Mưa như trút nước là <b>It's raining cats and dogs</b>."
  },
  {
   "key": "cat",
   "answer": "cat",
   "also": [],
   "vi": "mèo",
-  "count": "c"
+  "count": "c",
+  "note": "Mèo con là <b>kitten</b>.<br><b>let the cat out of the bag</b> nghĩa là lỡ để lộ bí mật."
  },
  {
   "key": "journey",
@@ -713,21 +798,23 @@
   ],
   "vi": "chuyến đi",
   "count": "c",
-  "note": "<b>travel</b> không đếm được; một chuyến đi là <b>a journey</b> hoặc <b>a trip</b>."
+  "note": "Xưa <b>journey</b> là quãng đường đi được trong một ngày.<br><b>travel</b> không đếm được, nên một chuyến đi là <b>a journey</b> hoặc <b>a trip</b>."
  },
  {
   "key": "voice",
   "answer": "voice",
   "also": [],
   "vi": "giọng nói",
-  "count": "c"
+  "count": "c",
+  "note": "Nói to là <b>speak in a loud voice</b>, dùng <b>in</b>.<br>Bị mất tiếng là <b>lose your voice</b>."
  },
  {
   "key": "sugar",
   "answer": "sugar",
   "also": [],
   "vi": "đường ăn",
-  "count": "u"
+  "count": "u",
+  "note": "Chữ <b>s</b> đọc là /ʃ/, <b>sugar</b> đọc là /ˈʃʊɡə/. Không đếm được, nên nói <b>some sugar</b>.<br>Hỏi uống trà có đường không là <b>Do you take sugar?</b>"
  },
  {
   "key": "person",
@@ -736,7 +823,7 @@
   "vi": "người (một người)",
   "count": "c",
   "plural": "people",
-  "note": "Số nhiều thường dùng là <b>people</b>."
+  "note": "Số nhiều thường dùng là <b>people</b>. <b>persons</b> chỉ gặp trong văn bản trang trọng, như luật hay biển báo."
  },
  {
   "key": "grandfather",
@@ -746,7 +833,8 @@
    "grandpa"
   ],
   "vi": "ông (nội, ngoại)",
-  "count": "c"
+  "count": "c",
+  "note": "Tiếng Anh không phân biệt nội ngoại, ông nội và ông ngoại đều là <b>grandfather</b>.<br>Gọi thân mật là <b>grandad</b> hoặc <b>grandpa</b>."
  },
  {
   "key": "grandmother",
@@ -756,14 +844,16 @@
    "gran"
   ],
   "vi": "bà (nội, ngoại)",
-  "count": "c"
+  "count": "c",
+  "note": "Bà nội và bà ngoại đều là <b>grandmother</b>.<br>Gọi thân mật là <b>gran</b>, <b>granny</b> hoặc <b>grandma</b>."
  },
  {
   "key": "husband",
   "answer": "husband",
   "also": [],
   "vi": "chồng",
-  "count": "c"
+  "count": "c",
+  "note": "Xưa <b>husband</b> nghĩa là chủ nhà, phần đầu giống <b>house</b>.<br>Hai vợ chồng là <b>husband and wife</b>, chồng đứng trước."
  },
  {
   "key": "wife",
@@ -772,14 +862,15 @@
   "vi": "vợ",
   "count": "c",
   "plural": "wives",
-  "note": "Số nhiều là <b>wives</b>."
+  "note": "Số nhiều là <b>wives</b>, không phải <b>wifes</b>.<br>Vợ cũ là <b>ex-wife</b>."
  },
  {
   "key": "doctor",
   "answer": "doctor",
   "also": [],
   "vi": "bác sĩ",
-  "count": "c"
+  "count": "c",
+  "note": "<b>doctor</b> còn là tiến sĩ, viết tắt là <b>Dr</b>.<br>Đi khám bệnh ở Anh hay nói <b>go to the doctor's</b>."
  },
  {
   "key": "professor",
@@ -787,70 +878,79 @@
   "also": [],
   "vi": "giáo sư",
   "count": "c",
-  "note": "Ở Anh, <b>professor</b> chỉ là giáo sư đại học; thầy cô giáo là <b>teacher</b>."
+  "note": "Ở Anh, <b>professor</b> là bậc cao nhất của giảng viên đại học. Giảng viên nói chung là <b>lecturer</b>.<br>Trọng âm ở âm giữa, /prəˈfesə/."
  },
  {
   "key": "actor",
   "answer": "actor",
   "also": [],
   "vi": "diễn viên",
-  "count": "c"
+  "count": "c",
+  "note": "Nữ diễn viên là <b>actress</b>, nhưng nay nhiều người dùng <b>actor</b> cho cả nam lẫn nữ."
  },
  {
   "key": "president",
   "answer": "president",
   "also": [],
   "vi": "tổng thống",
-  "count": "c"
+  "count": "c",
+  "note": "Nước Anh không có tổng thống, người đứng đầu chính phủ là <b>Prime Minister</b>.<br><b>president</b> còn là chủ tịch một tổ chức."
  },
  {
   "key": "minister",
   "answer": "minister",
   "also": [],
   "vi": "bộ trưởng",
-  "count": "c"
+  "count": "c",
+  "note": "Thủ tướng là <b>Prime Minister</b>.<br>Ở Anh, bộ trưởng các bộ lớn thường gọi là <b>Secretary</b>, như <b>Home Secretary</b>."
  },
  {
   "key": "soldier",
   "answer": "soldier",
   "also": [],
   "vi": "người lính",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>di</b> đọc là /dʒ/, <b>soldier</b> đọc là /ˈsəʊldʒə/.<br>Xưa chữ này chỉ người đi lính để lấy tiền lương."
  },
  {
   "key": "enemy",
   "answer": "enemy",
   "also": [],
   "vi": "kẻ thù",
-  "count": "c"
+  "count": "c",
+  "note": "Hình ảnh xưa là người không phải bạn.<br>Gây thù chuốc oán là <b>make enemies</b>."
  },
  {
   "key": "face",
   "answer": "face",
   "also": [],
   "vi": "khuôn mặt",
-  "count": "c"
+  "count": "c",
+  "note": "<b>face to face</b> nghĩa là trực tiếp, mặt đối mặt.<br>Động từ <b>face</b> nghĩa là đối mặt, như <b>face a problem</b>."
  },
  {
   "key": "mouth",
   "answer": "mouth",
   "also": [],
   "vi": "miệng",
-  "count": "c"
+  "count": "c",
+  "note": "Âm <b>th</b> cuối đọc với đầu lưỡi giữa hai hàm răng, /maʊθ/.<br>Câu quen thuộc <b>Don't talk with your mouth full</b> nghĩa là đừng vừa ăn vừa nói."
  },
  {
   "key": "nose",
   "answer": "nose",
   "also": [],
   "vi": "mũi",
-  "count": "c"
+  "count": "c",
+  "note": "Xì mũi là <b>blow your nose</b>, sổ mũi là <b>a runny nose</b>."
  },
  {
   "key": "arm",
   "answer": "arm",
   "also": [],
   "vi": "cánh tay",
-  "count": "c"
+  "count": "c",
+  "note": "Tiếng Việt gọi chung là tay, nhưng <b>arm</b> là cánh tay, còn bàn tay là <b>hand</b>.<br>Khoác tay nhau là <b>arm in arm</b>."
  },
  {
   "key": "leg",
@@ -858,14 +958,15 @@
   "also": [],
   "vi": "chân",
   "count": "c",
-  "note": "<b>leg</b> là cả cái chân; bàn chân là <b>foot</b>."
+  "note": "<b>leg</b> là cả cái chân, còn bàn chân là <b>foot</b>.<br><b>Break a leg!</b> là lời chúc may mắn trước khi lên sân khấu."
  },
  {
   "key": "finger",
   "answer": "finger",
   "also": [],
   "vi": "ngón tay",
-  "count": "c"
+  "count": "c",
+  "note": "Ngón chân là <b>toe</b>, ngón cái là <b>thumb</b>.<br><b>Fingers crossed</b> nghĩa là cầu mong may mắn."
  },
  {
   "key": "hair",
@@ -873,7 +974,7 @@
   "also": [],
   "vi": "tóc",
   "count": "both",
-  "note": "Tóc trên đầu không đếm được, nói <b>my hair is</b>, không nói <b>hairs</b>."
+  "note": "Tóc trên đầu không đếm được, nên nói <b>my hair is long</b>, không nói <b>my hairs are</b>.<br>Một sợi tóc thì đếm được, như <b>a hair in my soup</b>."
  },
  {
   "key": "tooth",
@@ -882,21 +983,23 @@
   "vi": "răng",
   "count": "c",
   "plural": "teeth",
-  "note": "Số nhiều là <b>teeth</b>."
+  "note": "Số nhiều là <b>teeth</b>, không phải <b>tooths</b>.<br>Đánh răng là <b>brush your teeth</b>."
  },
  {
   "key": "tongue",
   "answer": "tongue",
   "also": [],
   "vi": "lưỡi (trong miệng)",
-  "count": "c"
+  "count": "c",
+  "note": "Đọc là /tʌŋ/, vần với <b>young</b>, phần <b>-ue</b> cuối không đọc.<br>Tiếng mẹ đẻ là <b>mother tongue</b>."
  },
  {
   "key": "skin",
   "answer": "skin",
   "also": [],
   "vi": "làn da",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được khi nói về làn da, như <b>dry skin</b>.<br>Vỏ chuối, vỏ khoai cũng gọi là <b>skin</b>."
  },
  {
   "key": "town square",
@@ -905,7 +1008,8 @@
    "town square"
   ],
   "vi": "quảng trường",
-  "count": "c"
+  "count": "c",
+  "note": "<b>square</b> cũng nghĩa là hình vuông, và mét vuông là <b>square metre</b>.<br>Ở quảng trường là <b>in the square</b>."
  },
  {
   "key": "garden",
@@ -913,112 +1017,127 @@
   "also": [],
   "vi": "khu vườn",
   "count": "c",
-  "note": "Ở Anh, khoảng sân trồng cỏ, hoa trước hay sau nhà cũng gọi là <b>garden</b>."
+  "note": "Ở Anh, khoảng đất trồng cỏ, trồng hoa trước hay sau nhà gọi là <b>garden</b>, người Mỹ gọi là <b>yard</b>."
  },
  {
   "key": "park",
   "answer": "park",
   "also": [],
   "vi": "công viên",
-  "count": "c"
+  "count": "c",
+  "note": "<b>park</b> cũng là động từ, nghĩa là đỗ xe.<br><b>a walk in the park</b> còn có nghĩa là việc rất dễ."
  },
  {
   "key": "bridge",
   "answer": "bridge",
   "also": [],
   "vi": "cây cầu",
-  "count": "c"
+  "count": "c",
+  "note": "Đi qua cầu là <b>cross the bridge</b>.<br><b>We'll cross that bridge when we come to it</b> nghĩa là chuyện đó tính sau."
  },
  {
   "key": "cinema",
   "answer": "cinema",
   "also": [],
   "vi": "rạp chiếu phim",
-  "count": "c"
+  "count": "c",
+  "note": "Đi xem phim ở Anh là <b>go to the cinema</b>, người Mỹ nói <b>go to the movies</b>."
  },
  {
   "key": "theatre",
   "answer": "theatre",
   "also": [],
   "vi": "nhà hát",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh viết <b>theatre</b>, người Mỹ viết <b>theater</b>.<br>Ở bệnh viện Anh, phòng mổ là <b>operating theatre</b>."
  },
  {
   "key": "restaurant",
   "answer": "restaurant",
   "also": [],
   "vi": "nhà hàng",
-  "count": "c"
+  "count": "c",
+  "note": "Xưa <b>restaurant</b> là món canh bồi bổ, cùng họ với <b>restore</b>.<br>Trọng âm ở âm đầu, và người Anh thường đọc gọn là /ˈrestrɒnt/."
  },
  {
   "key": "shop",
   "answer": "shop",
   "also": [],
   "vi": "cửa hàng",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>shop</b>, người Mỹ hay nói <b>store</b>.<br>Đi mua sắm là <b>go shopping</b>."
  },
  {
   "key": "market",
   "answer": "market",
   "also": [],
   "vi": "chợ",
-  "count": "c"
+  "count": "c",
+  "note": "Đi chợ là <b>go to the market</b>, còn siêu thị là <b>supermarket</b>.<br><b>on the market</b> nghĩa là đang được rao bán."
  },
  {
   "key": "bank",
   "answer": "bank",
   "also": [],
   "vi": "ngân hàng",
-  "count": "c"
+  "count": "c",
+  "note": "Xưa ngân hàng là chiếc bàn của người đổi tiền.<br><b>bank</b> còn nghĩa là bờ sông, như <b>the bank of the river</b>."
  },
  {
   "key": "hospital",
   "answer": "hospital",
   "also": [],
   "vi": "bệnh viện",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>in hospital</b>, không có <b>the</b>, như <b>She's in hospital</b>.<br>Người Mỹ nói <b>in the hospital</b>."
  },
  {
   "key": "airport",
   "answer": "airport",
   "also": [],
   "vi": "sân bay",
-  "count": "c"
+  "count": "c",
+  "note": "Ở sân bay là <b>at the airport</b>.<br>Ra sân bay đón ai là <b>pick someone up from the airport</b>."
  },
  {
   "key": "university",
   "answer": "university",
   "also": [],
   "vi": "trường đại học",
-  "count": "c"
+  "count": "c",
+  "note": "Nói <b>a university</b>, không phải <b>an</b>, vì âm đầu là /juː/.<br>Người Anh nói <b>go to university</b>, không có <b>the</b>, và gọi tắt là <b>uni</b>."
  },
  {
   "key": "mountain",
   "answer": "mountain",
   "also": [],
   "vi": "núi",
-  "count": "c"
+  "count": "c",
+  "note": "Ngọn đồi là <b>hill</b>, thấp hơn <b>mountain</b>.<br>Leo núi là <b>climb a mountain</b>."
  },
  {
   "key": "state",
   "answer": "state",
   "also": [],
   "vi": "nhà nước",
-  "count": "c"
+  "count": "c",
+  "note": "Trường công ở Anh là <b>state school</b>, trường tư là <b>private school</b>.<br><b>the States</b> là cách gọi tắt nước Mỹ."
  },
  {
   "key": "lake",
   "answer": "lake",
   "also": [],
   "vi": "hồ",
-  "count": "c"
+  "count": "c",
+  "note": "Tên hồ thường có <b>Lake</b> đứng trước và không có <b>the</b>, như <b>Lake Geneva</b>.<br>Ao, nhỏ hơn hồ, là <b>pond</b>."
  },
  {
   "key": "river",
   "answer": "river",
   "also": [],
   "vi": "sông",
-  "count": "c"
+  "count": "c",
+  "note": "Tên sông có <b>the</b>, như <b>the Thames</b>, <b>the Mekong</b>.<br>Xưa chữ này có nghĩa là bờ sông."
  },
  {
   "key": "island",
@@ -1026,28 +1145,31 @@
   "also": [],
   "vi": "hòn đảo",
   "count": "c",
-  "note": "Chữ s câm, đọc là /ˈaɪlənd/."
+  "note": "Chữ <b>s</b> không đọc, nên <b>island</b> đọc gần như <b>eye-land</b>.<br>Trên đảo là <b>on the island</b>."
  },
  {
   "key": "region",
   "answer": "region",
   "also": [],
   "vi": "vùng (miền)",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>g</b> đọc là /dʒ/, <b>region</b> đọc là /ˈriːdʒən/.<br><b>in the region of</b> còn có nghĩa là khoảng chừng, như <b>in the region of £500</b>."
  },
  {
   "key": "government",
   "answer": "government",
   "also": [],
   "vi": "chính phủ",
-  "count": "c"
+  "count": "c",
+  "note": "Hình ảnh xưa là người cầm lái con thuyền.<br>Chữ <b>o</b> đọc như trong <b>sun</b>, và chữ <b>n</b> giữa thường đọc rất nhẹ."
  },
  {
   "key": "second",
   "answer": "second",
   "also": [],
   "vi": "giây",
-  "count": "c"
+  "count": "c",
+  "note": "<b>second</b> vừa là giây vừa là thứ hai, vì giây là lần chia nhỏ thứ hai của giờ, sau phút.<br><b>Wait a second</b> nghĩa là đợi một chút."
  },
  {
   "key": "beginning",
@@ -1056,35 +1178,40 @@
    "start"
   ],
   "vi": "sự khởi đầu",
-  "count": "c"
+  "count": "c",
+  "note": "Nhân đôi chữ <b>n</b> trước <b>-ing</b>.<br><b>at the beginning of</b> là ở đầu, như <b>at the beginning of May</b>, còn <b>in the beginning</b> nghĩa là lúc đầu."
  },
  {
   "key": "memory",
   "answer": "memory",
   "also": [],
   "vi": "trí nhớ",
-  "count": "both"
+  "count": "both",
+  "note": "Trí nhớ là <b>memory</b>, như <b>a good memory</b>, còn những kỷ niệm là <b>memories</b>.<br>Đồ lưu niệm là <b>souvenir</b>, không phải <b>memory</b>."
  },
  {
   "key": "dream",
   "answer": "dream",
   "also": [],
   "vi": "giấc mơ",
-  "count": "c"
+  "count": "c",
+  "note": "Nằm mơ là <b>have a dream</b>, mơ về gì là <b>dream about</b> hoặc <b>dream of</b>.<br>Ở Anh, quá khứ hay dùng <b>dreamt</b>."
  },
  {
   "key": "fear",
   "answer": "fear",
   "also": [],
   "vi": "nỗi sợ",
-  "count": "both"
+  "count": "both",
+  "note": "Sợ cái gì là <b>fear of</b>, như <b>a fear of heights</b>.<br>Khi nói chuyện, người ta hay dùng <b>be afraid of</b> hoặc <b>be scared of</b>."
  },
  {
   "key": "pain",
   "answer": "pain",
   "also": [],
   "vi": "cơn đau",
-  "count": "both"
+  "count": "both",
+  "note": "Bị đau là <b>be in pain</b>.<br><b>a pain in the neck</b> nghĩa là người hay việc gây phiền."
  },
  {
   "key": "freedom",
@@ -1093,56 +1220,64 @@
    "liberty"
   ],
   "vi": "tự do",
-  "count": "u"
+  "count": "u",
+  "note": "Nói chung thì không đếm được, như <b>fight for freedom</b>.<br>Tự do ngôn luận là <b>freedom of speech</b>."
  },
  {
   "key": "truth",
   "answer": "truth",
   "also": [],
   "vi": "sự thật",
-  "count": "u"
+  "count": "u",
+  "note": "Nói thật là <b>tell the truth</b>, không nói <b>say the truth</b>.<br><b>To tell the truth</b> ở đầu câu nghĩa là thú thật thì."
  },
  {
   "key": "peace",
   "answer": "peace",
   "also": [],
   "vi": "hòa bình",
-  "count": "u"
+  "count": "u",
+  "note": "<b>peace</b> đọc giống hệt <b>piece</b>, nghĩa là một mẩu, một miếng.<br><b>Leave me in peace</b> nghĩa là để tôi yên."
  },
  {
   "key": "happiness",
   "answer": "happiness",
   "also": [],
   "vi": "hạnh phúc",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên không dùng <b>a</b> và không thêm <b>s</b>.<br>Xưa hạnh phúc là gặp may, cùng họ với <b>perhaps</b>."
  },
  {
   "key": "hope",
   "answer": "hope",
   "also": [],
   "vi": "hy vọng",
-  "count": "both"
+  "count": "both",
+  "note": "Mong điều có thể xảy ra thì dùng <b>hope</b>, như <b>I hope you're well</b>. Ước điều khó xảy ra thì dùng <b>wish</b>."
  },
  {
   "key": "summer",
   "answer": "summer",
   "also": [],
   "vi": "mùa hè",
-  "count": "c"
+  "count": "c",
+  "note": "Tên mùa không viết hoa, và dùng <b>in</b>, như <b>in summer</b> hoặc <b>in the summer</b>.<br>Kỳ nghỉ hè ở Anh là <b>summer holiday</b>, người Mỹ nói <b>summer vacation</b>."
  },
  {
   "key": "winter",
   "answer": "winter",
   "also": [],
   "vi": "mùa đông",
-  "count": "c"
+  "count": "c",
+  "note": "Với mùa thì dùng <b>in</b>, như <b>in winter</b>, nhưng <b>this winter</b>, <b>last winter</b> thì không có <b>in</b>."
  },
  {
   "key": "spring",
   "answer": "spring",
   "also": [],
   "vi": "mùa xuân",
-  "count": "c"
+  "count": "c",
+  "note": "Mùa xuân là lúc cây cối bật lên, như động từ <b>spring</b> nghĩa là bật, nhảy.<br><b>spring</b> còn nghĩa là lò xo và suối nước."
  },
  {
   "key": "autumn",
@@ -1150,21 +1285,23 @@
   "also": [],
   "vi": "mùa thu",
   "count": "c",
-  "note": "Ở Anh nói <b>autumn</b>; <b>fall</b> là cách nói của Mỹ."
+  "note": "Người Anh nói <b>autumn</b>, người Mỹ nói <b>fall</b>.<br>Chữ <b>n</b> cuối không đọc, /ˈɔːtəm/."
  },
  {
   "key": "key",
   "answer": "key",
   "also": [],
   "vi": "chìa khóa",
-  "count": "c"
+  "count": "c",
+  "note": "Chìa khóa của cửa là <b>the key to the door</b>, dùng <b>to</b>.<br><b>key</b> còn có nghĩa là chủ chốt, như <b>a key point</b>."
  },
  {
   "key": "pen",
   "answer": "pen",
   "also": [],
   "vi": "bút (bi, mực)",
-  "count": "c"
+  "count": "c",
+  "note": "Xưa người ta viết bằng lông chim, và chữ này vốn nghĩa là lông vũ.<br>Bút chì là <b>pencil</b>."
  },
  {
   "key": "paper",
@@ -1172,7 +1309,7 @@
   "also": [],
   "vi": "giấy",
   "count": "u",
-  "note": "Không đếm được, nói <b>a piece of paper</b> hoặc <b>a sheet of paper</b>."
+  "note": "Không đếm được, nên nói <b>a piece of paper</b> hoặc <b>a sheet of paper</b>.<br><b>a paper</b> lại là một tờ báo hoặc một bài nghiên cứu."
  },
  {
   "key": "newspaper",
@@ -1181,28 +1318,32 @@
    "paper"
   ],
   "vi": "tờ báo",
-  "count": "c"
+  "count": "c",
+  "note": "Đọc thấy trên báo là <b>in the newspaper</b>, dùng <b>in</b>.<br>Nói gọn là <b>paper</b>, như <b>today's paper</b>."
  },
  {
   "key": "music",
   "answer": "music",
   "also": [],
   "vi": "âm nhạc",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên không nói <b>a music</b>. Một bản nhạc là <b>a piece of music</b>.<br>Nghe nhạc là <b>listen to music</b>, có <b>to</b>."
  },
  {
   "key": "song",
   "answer": "song",
   "also": [],
   "vi": "bài hát",
-  "count": "c"
+  "count": "c",
+  "note": "Hát một bài là <b>sing a song</b>.<br>Tiếng chim hót cũng gọi là <b>song</b>, như <b>birdsong</b>."
  },
  {
   "key": "game",
   "answer": "game",
   "also": [],
   "vi": "trò chơi",
-  "count": "c"
+  "count": "c",
+  "note": "Chơi trò chơi là <b>play a game</b>.<br>Ở Anh, trận đấu thể thao hay gọi là <b>match</b>, như <b>a football match</b>."
  },
  {
   "key": "gift",
@@ -1211,14 +1352,16 @@
    "present"
   ],
   "vi": "món quà",
-  "count": "c"
+  "count": "c",
+  "note": "Trong nói chuyện hằng ngày, người Anh hay nói <b>present</b> hơn.<br><b>gift</b> còn nghĩa là năng khiếu, như <b>a gift for music</b>."
  },
  {
   "key": "price",
   "answer": "price",
   "also": [],
   "vi": "giá (tiền)",
-  "count": "c"
+  "count": "c",
+  "note": "Giá cao là <b>a high price</b>, không nói <b>an expensive price</b>.<br>Đừng nhầm với <b>prize</b>, nghĩa là giải thưởng."
  },
  {
   "key": "bill",
@@ -1226,63 +1369,71 @@
   "also": [],
   "vi": "hóa đơn tính tiền",
   "count": "c",
-  "note": "Trong nhà hàng ở Anh, gọi tính tiền là <b>Can I have the bill?</b>"
+  "note": "Ở nhà hàng Anh, gọi tính tiền là <b>Can I have the bill, please?</b><br>Người Mỹ nói <b>check</b>."
  },
  {
   "key": "bag",
   "answer": "bag",
   "also": [],
   "vi": "túi",
-  "count": "c"
+  "count": "c",
+  "note": "Túi xách của phụ nữ ở Anh là <b>handbag</b>, người Mỹ nói <b>purse</b>.<br>Túi ni lông là <b>plastic bag</b>."
  },
  {
   "key": "mirror",
   "answer": "mirror",
   "also": [],
   "vi": "gương",
-  "count": "c"
+  "count": "c",
+  "note": "Soi gương là <b>look in the mirror</b>, dùng <b>in</b>.<br>Chữ này có họ với <b>admire</b> và <b>miracle</b>, cùng ý ngắm nhìn, ngạc nhiên."
  },
  {
   "key": "chair",
   "answer": "chair",
   "also": [],
   "vi": "ghế",
-  "count": "c"
+  "count": "c",
+  "note": "Ngồi ghế thường là <b>sit on a chair</b>, còn ghế bành thì <b>sit in an armchair</b>.<br><b>chair</b> còn là động từ, nghĩa là chủ trì cuộc họp."
  },
  {
   "key": "dress",
   "answer": "dress",
   "also": [],
   "vi": "váy liền",
-  "count": "c"
+  "count": "c",
+  "note": "Váy liền là <b>dress</b>, còn chân váy là <b>skirt</b>.<br><b>get dressed</b> nghĩa là mặc quần áo."
  },
  {
   "key": "shoe",
   "answer": "shoe",
   "also": [],
   "vi": "giày",
-  "count": "c"
+  "count": "c",
+  "note": "Một đôi giày là <b>a pair of shoes</b>.<br>Đi giày vào là <b>put on your shoes</b>, cởi ra là <b>take off your shoes</b>."
  },
  {
   "key": "pasta",
   "answer": "pasta",
   "also": [],
   "vi": "mì Ý",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên nói <b>some pasta</b>.<br><b>pasta</b> là tên chung cho mì Ý, còn <b>spaghetti</b> chỉ là một loại sợi dài."
  },
  {
   "key": "pizza",
   "answer": "pizza",
   "also": [],
   "vi": "bánh pizza",
-  "count": "both"
+  "count": "both",
+  "note": "Cả cái bánh là <b>a pizza</b>, một miếng là <b>a slice of pizza</b>.<br>Chữ <b>zz</b> đọc là /ts/, /ˈpiːtsə/."
  },
  {
   "key": "meat",
   "answer": "meat",
   "also": [],
   "vi": "thịt",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên nói <b>some meat</b> hoặc <b>a piece of meat</b>.<br><b>meat</b> đọc giống hệt <b>meet</b>."
  },
  {
   "key": "fish",
@@ -1291,7 +1442,7 @@
   "vi": "cá",
   "count": "both",
   "plural": "fish",
-  "note": "Số nhiều thường vẫn là <b>fish</b>."
+  "note": "Số nhiều thường vẫn là <b>fish</b>, như <b>three fish</b>. Cá để ăn thì không đếm được.<br>Món quen thuộc ở Anh là <b>fish and chips</b>."
  },
  {
   "key": "fruit",
@@ -1299,21 +1450,23 @@
   "also": [],
   "vi": "hoa quả",
   "count": "both",
-  "note": "Thường không đếm được, nói <b>some fruit</b> hoặc <b>a piece of fruit</b>."
+  "note": "Thường không đếm được, nên nói <b>some fruit</b> hoặc <b>a piece of fruit</b>.<br>Chữ <b>i</b> không đọc, /fruːt/."
  },
  {
   "key": "apple",
   "answer": "apple",
   "also": [],
   "vi": "quả táo",
-  "count": "c"
+  "count": "c",
+  "note": "Nói <b>an apple</b>, vì từ này bắt đầu bằng nguyên âm.<br><b>the Big Apple</b> là biệt danh của New York."
  },
  {
   "key": "cheese",
   "answer": "cheese",
   "also": [],
   "vi": "pho mát",
-  "count": "both"
+  "count": "both",
+  "note": "Nói chung thì không đếm được, như <b>some cheese</b>, <b>a piece of cheese</b>.<br>Khi chụp ảnh, người Anh nói <b>Say cheese!</b>"
  },
  {
   "key": "oil",
@@ -1322,14 +1475,16 @@
    "cooking oil"
   ],
   "vi": "dầu ăn",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên nói <b>some oil</b>.<br><b>oil</b> có họ với <b>olive</b>, vì xưa chữ này chỉ dầu ô liu."
  },
  {
   "key": "salt",
   "answer": "salt",
   "also": [],
   "vi": "muối",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên nói <b>some salt</b> hoặc <b>a pinch of salt</b>.<br><b>take something with a pinch of salt</b> nghĩa là không tin hẳn."
  },
  {
   "key": "rice",
@@ -1337,91 +1492,103 @@
   "also": [],
   "vi": "cơm, gạo",
   "count": "u",
-  "note": "Không đếm được, dùng cho cả gạo và cơm."
+  "note": "Không đếm được, nên nói <b>some rice</b> hoặc <b>a bowl of rice</b>.<br>Chỉ một chữ <b>rice</b> cho cả lúa, gạo và cơm."
  },
  {
   "key": "ice cream",
   "answer": "ice cream",
   "also": [],
   "vi": "kem (để ăn)",
-  "count": "both"
+  "count": "both",
+  "note": "Kem để ăn là <b>ice cream</b>, còn kem bôi da là <b>cream</b>, kem đánh răng là <b>toothpaste</b>.<br>Kem que ở Anh là <b>ice lolly</b>."
  },
  {
   "key": "plate",
   "answer": "plate",
   "also": [],
   "vi": "đĩa (ăn)",
-  "count": "c"
+  "count": "c",
+  "note": "<b>plate</b> là đĩa ăn của từng người, còn <b>dish</b> là đĩa lớn đựng món chung.<br>Bát là <b>bowl</b>."
  },
  {
   "key": "glass",
   "answer": "glass",
   "also": [],
   "vi": "cốc thủy tinh",
-  "count": "c"
+  "count": "c",
+  "note": "Chất thủy tinh thì không đếm được, còn cái cốc thì đếm được, như <b>a glass of water</b>.<br>Số nhiều <b>glasses</b> còn nghĩa là kính đeo mắt."
  },
  {
   "key": "shirt",
   "answer": "shirt",
   "also": [],
   "vi": "áo sơ mi",
-  "count": "c"
+  "count": "c",
+  "note": "<b>shirt</b> và <b>skirt</b>, chân váy, là anh em, cùng chỉ một tấm áo ngắn.<br>Áo phông là <b>T-shirt</b>."
  },
  {
   "key": "jacket",
   "answer": "jacket",
   "also": [],
   "vi": "áo khoác ngắn",
-  "count": "c"
+  "count": "c",
+  "note": "<b>jacket</b> là áo khoác ngắn và nhẹ, còn áo khoác dài, dày là <b>coat</b>.<br>Ở Anh, <b>jacket potato</b> là khoai tây nướng nguyên vỏ."
  },
  {
   "key": "rain",
   "answer": "rain",
   "also": [],
   "vi": "mưa",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên nói <b>a lot of rain</b>. Trời đang mưa là <b>It's raining</b>.<br>Đi dưới mưa là <b>in the rain</b>."
  },
  {
   "key": "snow",
   "answer": "snow",
   "also": [],
   "vi": "tuyết",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên nói <b>a lot of snow</b>.<br>Trời đang có tuyết là <b>It's snowing</b>."
  },
  {
   "key": "cloud",
   "answer": "cloud",
   "also": [],
   "vi": "đám mây",
-  "count": "c"
+  "count": "c",
+  "note": "Xưa <b>cloud</b> nghĩa là khối đá, có lẽ vì đám mây trông giống tảng đá.<br>Trời nhiều mây là <b>cloudy</b>."
  },
  {
   "key": "star",
   "answer": "star",
   "also": [],
   "vi": "ngôi sao",
-  "count": "c"
+  "count": "c",
+  "note": "<b>star</b> còn là người nổi tiếng, như <b>a film star</b>.<br>Khách sạn năm sao là <b>a five-star hotel</b>, không có <b>s</b>."
  },
  {
   "key": "moon",
   "answer": "moon",
   "also": [],
   "vi": "mặt trăng",
-  "count": "c"
+  "count": "c",
+  "note": "Trăng tròn là <b>full moon</b>.<br>Tuần trăng mật là <b>honeymoon</b>."
  },
  {
   "key": "air",
   "answer": "air",
   "also": [],
   "vi": "không khí",
-  "count": "u"
+  "count": "u",
+  "note": "Đi bằng máy bay là <b>by air</b>.<br><b>in the open air</b> nghĩa là ngoài trời."
  },
  {
   "key": "beach",
   "answer": "beach",
   "also": [],
   "vi": "bãi biển",
-  "count": "c"
+  "count": "c",
+  "note": "Âm <b>ea</b> đọc dài, /biːtʃ/. Đọc ngắn sẽ thành một từ tục.<br>Nằm trên bãi biển là <b>on the beach</b>."
  },
  {
   "key": "photo",
@@ -1430,7 +1597,8 @@
    "photograph"
   ],
   "vi": "bức ảnh",
-  "count": "c"
+  "count": "c",
+  "note": "Phô tô tài liệu là <b>photocopy</b>, còn <b>photo</b> là bức ảnh.<br>Chụp ảnh là <b>take a photo</b>."
  },
  {
   "key": "motorcycle",
@@ -1439,35 +1607,40 @@
    "motorcycle"
   ],
   "vi": "xe máy",
-  "count": "c"
+  "count": "c",
+  "note": "Đi xe máy là <b>ride a motorbike</b>, không dùng <b>drive</b>.<br>Xe tay ga là <b>scooter</b>."
  },
  {
   "key": "radio",
   "answer": "radio",
   "also": [],
   "vi": "đài (radio)",
-  "count": "c"
+  "count": "c",
+  "note": "Nghe thấy trên đài là <b>hear it on the radio</b>, dùng <b>on</b>.<br>Nghe đài là <b>listen to the radio</b>, có <b>the</b>."
  },
  {
   "key": "aunt",
   "answer": "aunt",
   "also": [],
   "vi": "cô, dì, bác gái",
-  "count": "c"
+  "count": "c",
+  "note": "Chỉ một chữ <b>aunt</b> cho cả cô, dì, bác gái, mợ và thím.<br>Giọng Anh đọc /ɑːnt/, giọng Mỹ đọc giống <b>ant</b>."
  },
  {
   "key": "king",
   "answer": "king",
   "also": [],
   "vi": "vua",
-  "count": "c"
+  "count": "c",
+  "note": "Vương quốc là <b>kingdom</b>, như <b>the United Kingdom</b>.<br>Đứng trước tên thì viết hoa, như <b>King Charles</b>."
  },
  {
   "key": "queen",
   "answer": "queen",
   "also": [],
   "vi": "nữ hoàng",
-  "count": "c"
+  "count": "c",
+  "note": "<b>queen</b> vừa là nữ hoàng trị vì, vừa là hoàng hậu, tức vợ của vua."
  },
  {
   "key": "client",
@@ -1476,21 +1649,24 @@
    "client"
   ],
   "vi": "khách hàng",
-  "count": "c"
+  "count": "c",
+  "note": "Khách mua hàng là <b>customer</b>, khách của luật sư là <b>client</b>, còn khách đến nhà hay ở khách sạn là <b>guest</b>."
  },
  {
   "key": "journalist",
   "answer": "journalist",
   "also": [],
   "vi": "nhà báo",
-  "count": "c"
+  "count": "c",
+  "note": "<b>journalist</b> là nhà báo nói chung, còn phóng viên đi lấy tin là <b>reporter</b>.<br>Ngành báo chí là <b>journalism</b>."
  },
  {
   "key": "singer",
   "answer": "singer",
   "also": [],
   "vi": "ca sĩ",
-  "count": "c"
+  "count": "c",
+  "note": "<b>singer</b> đọc là /ˈsɪŋə/, không có âm /ɡ/, khác với <b>finger</b> /ˈfɪŋɡə/."
  },
  {
   "key": "writer",
@@ -1499,14 +1675,16 @@
    "author"
   ],
   "vi": "nhà văn",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>w</b> không đọc, <b>writer</b> đọc là /ˈraɪtə/.<br>Người viết tiểu thuyết là <b>novelist</b>."
  },
  {
   "key": "foreigner",
   "answer": "foreigner",
   "also": [],
   "vi": "người nước ngoài",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>g</b> không đọc, /ˈfɒrənə/.<br>Ra nước ngoài là <b>go abroad</b>, không nói <b>go to abroad</b>."
  },
  {
   "key": "young person",
@@ -1515,42 +1693,47 @@
   "vi": "người trẻ",
   "count": "c",
   "plural": "young people",
-  "note": "Số nhiều là <b>young people</b>."
+  "note": "Số nhiều là <b>young people</b>, không phải <b>young persons</b>.<br>Thanh thiếu niên từ 13 đến 19 tuổi là <b>teenagers</b>."
  },
  {
   "key": "neighbour",
   "answer": "neighbour",
   "also": [],
   "vi": "hàng xóm",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh viết <b>neighbour</b>, người Mỹ viết <b>neighbor</b>.<br>Chữ <b>gh</b> không đọc, /ˈneɪbə/."
  },
  {
   "key": "shoulder",
   "answer": "shoulder",
   "also": [],
   "vi": "vai",
-  "count": "c"
+  "count": "c",
+  "note": "<b>shoulder</b> đọc là /ˈʃəʊldə/, vần với <b>older</b>.<br>Nhún vai là <b>shrug your shoulders</b>."
  },
  {
   "key": "knee",
   "answer": "knee",
   "also": [],
   "vi": "đầu gối",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>k</b> không đọc, <b>knee</b> đọc là /niː/.<br>Quỳ một gối để cầu hôn là <b>get down on one knee</b>."
  },
  {
   "key": "neck",
   "answer": "neck",
   "also": [],
   "vi": "cổ",
-  "count": "c"
+  "count": "c",
+  "note": "Tiếng Việt nói cổ tay, cổ chân, nhưng tiếng Anh là <b>wrist</b> và <b>ankle</b>, không dùng <b>neck</b>."
  },
  {
   "key": "back",
   "answer": "back",
   "also": [],
   "vi": "lưng",
-  "count": "c"
+  "count": "c",
+  "note": "Đau lưng là <b>backache</b> hoặc <b>back pain</b>.<br><b>back</b> còn nghĩa là trở lại, như <b>come back</b>."
  },
  {
   "key": "belly",
@@ -1560,35 +1743,40 @@
    "tummy"
   ],
   "vi": "bụng",
-  "count": "c"
+  "count": "c",
+  "note": "Khi nói chuyện, người ta hay nói <b>stomach</b>, còn trẻ con nói <b>tummy</b>.<br>Đau bụng là <b>stomach ache</b>."
  },
  {
   "key": "lip",
   "answer": "lip",
   "also": [],
   "vi": "môi",
-  "count": "c"
+  "count": "c",
+  "note": "Son môi là <b>lipstick</b>.<br>Đọc khẩu hình là <b>lip-read</b>."
  },
  {
   "key": "bone",
   "answer": "bone",
   "also": [],
   "vi": "xương",
-  "count": "c"
+  "count": "c",
+  "note": "Gãy xương là <b>break a bone</b>.<br>Gầy trơ xương là <b>skin and bone</b>."
  },
  {
   "key": "blood",
   "answer": "blood",
   "also": [],
   "vi": "máu",
-  "count": "u"
+  "count": "u",
+  "note": "Chữ <b>oo</b> ở đây đọc là /ʌ/, <b>blood</b> đọc là /blʌd/, như <b>flood</b>.<br>Không đếm được, như <b>lose a lot of blood</b>."
  },
  {
   "key": "egg",
   "answer": "egg",
   "also": [],
   "vi": "quả trứng",
-  "count": "c"
+  "count": "c",
+  "note": "Nói <b>an egg</b>.<br>Trứng luộc là <b>boiled egg</b>, trứng ốp la là <b>fried egg</b>."
  },
  {
   "key": "potato",
@@ -1596,7 +1784,7 @@
   "also": [],
   "vi": "khoai tây",
   "count": "c",
-  "note": "Số nhiều là <b>potatoes</b>."
+  "note": "Số nhiều là <b>potatoes</b>, có <b>e</b>.<br>Khoai tây chiên ở Anh là <b>chips</b>, còn khoai tây lát đóng gói là <b>crisps</b>."
  },
  {
   "key": "tomato",
@@ -1604,21 +1792,23 @@
   "also": [],
   "vi": "cà chua",
   "count": "c",
-  "note": "Số nhiều là <b>tomatoes</b>."
+  "note": "Số nhiều là <b>tomatoes</b>, có <b>e</b>.<br>Giọng Anh đọc /təˈmɑːtəʊ/, giọng Mỹ đọc /təˈmeɪtoʊ/."
  },
  {
   "key": "onion",
   "answer": "onion",
   "also": [],
   "vi": "hành tây",
-  "count": "c"
+  "count": "c",
+  "note": "<b>onion</b> đọc là /ˈʌnjən/, chữ <b>o</b> đầu đọc như trong <b>sun</b>.<br>Hành lá ở Anh là <b>spring onion</b>."
  },
  {
   "key": "garlic",
   "answer": "garlic",
   "also": [],
   "vi": "tỏi",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được. Một tép tỏi là <b>a clove of garlic</b>, một củ là <b>a bulb of garlic</b>."
  },
  {
   "key": "lemon",
@@ -1626,14 +1816,15 @@
   "also": [],
   "vi": "chanh vàng",
   "count": "c",
-  "note": "Chanh vàng là <b>lemon</b>; chanh xanh hay dùng ở Việt Nam là <b>lime</b>."
+  "note": "Chanh vàng là <b>lemon</b>, còn chanh xanh quen thuộc ở Việt Nam là <b>lime</b>.<br>Ở Anh, <b>lemonade</b> thường là nước chanh có ga."
  },
  {
   "key": "orange",
   "answer": "orange",
   "also": [],
   "vi": "quả cam",
-  "count": "c"
+  "count": "c",
+  "note": "<b>orange</b> vừa là quả cam vừa là màu cam.<br>Nói <b>an orange</b>, vì từ này bắt đầu bằng nguyên âm."
  },
  {
   "key": "chicken",
@@ -1641,77 +1832,87 @@
   "also": [],
   "vi": "gà",
   "count": "both",
-  "note": "Thịt gà không đếm được (<b>some chicken</b>); con gà thì đếm được."
+  "note": "Thịt gà không đếm được, như <b>some chicken</b>, còn con gà thì đếm được.<br>Gà mái là <b>hen</b>, gà trống ở Anh là <b>cockerel</b>."
  },
  {
   "key": "ham",
   "answer": "ham",
   "also": [],
   "vi": "giăm bông",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên nói <b>some ham</b> hoặc <b>a slice of ham</b>.<br>Xưa chữ này chỉ khoeo chân, rồi thành phần đùi lợn."
  },
  {
   "key": "butter",
   "answer": "butter",
   "also": [],
   "vi": "bơ (làm từ sữa)",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được, nên nói <b>some butter</b>.<br>Quả bơ là <b>avocado</b>, không phải <b>butter</b>."
  },
  {
   "key": "beer",
   "answer": "beer",
   "also": [],
   "vi": "bia",
-  "count": "both"
+  "count": "both",
+  "note": "Gọi một cốc bia có thể nói <b>a beer</b>.<br>Ở quán rượu Anh, người ta hay gọi <b>a pint</b>, hơn nửa lít một chút."
  },
  {
   "key": "tea",
   "answer": "tea",
   "also": [],
   "vi": "trà",
-  "count": "both"
+  "count": "both",
+  "note": "Một tách trà là <b>a cup of tea</b>, gọi gọn là <b>a tea</b>.<br>Ở Anh, <b>tea</b> còn có thể là bữa ăn chiều hoặc bữa tối."
  },
  {
   "key": "cake",
   "answer": "cake",
   "also": [],
   "vi": "bánh ngọt",
-  "count": "both"
+  "count": "both",
+  "note": "Cả cái bánh là <b>a cake</b>, một miếng là <b>a piece of cake</b>.<br><b>It's a piece of cake</b> còn nghĩa là việc đó dễ ợt."
  },
  {
   "key": "sandwich",
   "answer": "sandwich",
   "also": [],
   "vi": "bánh mì kẹp",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>d</b> thường không đọc rõ, nghe như /ˈsænwɪtʃ/.<br>Bánh mì Việt Nam ở Anh thường được gọi luôn là <b>banh mi</b>."
  },
  {
   "key": "salad",
   "answer": "salad",
   "also": [],
   "vi": "rau trộn",
-  "count": "both"
+  "count": "both",
+  "note": "Rau xà lách là <b>lettuce</b>, còn <b>salad</b> là món rau trộn.<br>Hoa quả trộn là <b>fruit salad</b>."
  },
  {
   "key": "horse",
   "answer": "horse",
   "also": [],
   "vi": "ngựa",
-  "count": "c"
+  "count": "c",
+  "note": "Cưỡi ngựa dùng động từ <b>ride</b>, không dùng <b>drive</b>.<br>Ngựa nhỏ là <b>pony</b>, ngựa con mới sinh là <b>foal</b>."
  },
  {
   "key": "bird",
   "answer": "bird",
   "also": [],
   "vi": "chim",
-  "count": "c"
+  "count": "c",
+  "note": "<b>The early bird catches the worm</b> nghĩa là ai đến sớm sẽ được phần.<br>Chim non là <b>chick</b>."
  },
  {
   "key": "cow",
   "answer": "cow",
   "also": [],
   "vi": "con bò",
-  "count": "c"
+  "count": "c",
+  "note": "<b>cow</b> là bò cái, bò đực là <b>bull</b>.<br>Thịt bò là <b>beef</b>, không nói <b>cow meat</b>."
  },
  {
   "key": "pig",
@@ -1719,7 +1920,7 @@
   "also": [],
   "vi": "lợn",
   "count": "c",
-  "note": "Thịt lợn là <b>pork</b>."
+  "note": "Thịt lợn là <b>pork</b>, không nói <b>pig meat</b>.<br>Thịt lợn xông khói là <b>bacon</b>."
  },
  {
   "key": "sheep",
@@ -1728,14 +1929,15 @@
   "vi": "cừu",
   "count": "c",
   "plural": "sheep",
-  "note": "Số nhiều vẫn là <b>sheep</b>."
+  "note": "Số nhiều vẫn là <b>sheep</b>, không thêm <b>s</b>. Thịt cừu là <b>lamb</b> hoặc <b>mutton</b>.<br>Đừng nhầm với <b>ship</b>, âm /iː/ ở đây đọc dài."
  },
  {
   "key": "rabbit",
   "answer": "rabbit",
   "also": [],
   "vi": "thỏ",
-  "count": "c"
+  "count": "c",
+  "note": "Thỏ rừng chân dài là <b>hare</b>.<br>Ở Anh, động từ <b>rabbit on</b> nghĩa là nói lải nhải."
  },
  {
   "key": "mouse",
@@ -1744,28 +1946,31 @@
   "vi": "chuột",
   "count": "c",
   "plural": "mice",
-  "note": "Số nhiều là <b>mice</b>."
+  "note": "Số nhiều là <b>mice</b>, không phải <b>mouses</b>.<br>Chuột cống to hơn là <b>rat</b>."
  },
  {
   "key": "lion",
   "answer": "lion",
   "also": [],
   "vi": "sư tử",
-  "count": "c"
+  "count": "c",
+  "note": "Sư tử cái là <b>lioness</b>.<br><b>the lion's share</b> nghĩa là phần lớn nhất."
  },
  {
   "key": "bear",
   "answer": "bear",
   "also": [],
   "vi": "gấu",
-  "count": "c"
+  "count": "c",
+  "note": "<b>bear</b> đọc giống hệt <b>bare</b>, nghĩa là trần trụi.<br>Gấu bông là <b>teddy bear</b>."
  },
  {
   "key": "butterfly",
   "answer": "butterfly",
   "also": [],
   "vi": "bươm bướm",
-  "count": "c"
+  "count": "c",
+  "note": "Thấy nôn nao, hồi hộp trong bụng là <b>have butterflies in your stomach</b>.<br>Kiểu bơi bướm cũng gọi là <b>butterfly</b>."
  },
  {
   "key": "bicycle",
@@ -1774,14 +1979,16 @@
    "bike"
   ],
   "vi": "xe đạp",
-  "count": "c"
+  "count": "c",
+  "note": "Khi nói chuyện, người ta thường gọi là <b>bike</b>.<br>Đi xe đạp là <b>ride a bike</b>, đến bằng xe đạp là <b>by bike</b>."
  },
  {
   "key": "train",
   "answer": "train",
   "also": [],
   "vi": "tàu hỏa",
-  "count": "c"
+  "count": "c",
+  "note": "Đi tàu là <b>by train</b> hoặc <b>take the train</b>, lên tàu là <b>get on the train</b>.<br>Động từ <b>train</b> nghĩa là tập luyện, đào tạo."
  },
  {
   "key": "airplane",
@@ -1790,21 +1997,24 @@
    "aeroplane"
   ],
   "vi": "máy bay",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói đủ là <b>aeroplane</b>, người Mỹ là <b>airplane</b>.<br>Đi máy bay là <b>by plane</b>, hoặc chỉ cần nói <b>fly</b>."
  },
  {
   "key": "ship",
   "answer": "ship",
   "also": [],
   "vi": "tàu thủy",
-  "count": "c"
+  "count": "c",
+  "note": "<b>ship</b> là tàu lớn đi biển, còn thuyền nhỏ là <b>boat</b>.<br>Âm i ngắn, đừng đọc thành <b>sheep</b>, con cừu."
  },
  {
   "key": "skirt",
   "answer": "skirt",
   "also": [],
   "vi": "chân váy",
-  "count": "c"
+  "count": "c",
+  "note": "<b>skirt</b> chỉ là phần váy từ eo trở xuống, còn váy liền là <b>dress</b>."
  },
  {
   "key": "sweater",
@@ -1814,28 +2024,32 @@
    "pullover"
   ],
   "vi": "áo len",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>jumper</b>, người Mỹ nói <b>sweater</b>.<br>Ở Mỹ, <b>jumper</b> lại là váy yếm."
  },
  {
   "key": "coat",
   "answer": "coat",
   "also": [],
   "vi": "áo khoác dài",
-  "count": "c"
+  "count": "c",
+  "note": "<b>coat</b> là áo khoác dài và dày, áo khoác ngắn là <b>jacket</b>.<br><b>a coat of paint</b> là một lớp sơn."
  },
  {
   "key": "watch",
   "answer": "watch",
   "also": [],
   "vi": "đồng hồ đeo tay",
-  "count": "c"
+  "count": "c",
+  "note": "Đồng hồ đeo tay là <b>watch</b>, còn đồng hồ treo tường hay để bàn là <b>clock</b>."
  },
  {
   "key": "belt",
   "answer": "belt",
   "also": [],
   "vi": "thắt lưng",
-  "count": "c"
+  "count": "c",
+  "note": "Dây an toàn trên xe là <b>seat belt</b>, thắt vào là <b>fasten your seat belt</b>."
  },
  {
   "key": "wallet",
@@ -1844,14 +2058,16 @@
    "purse"
   ],
   "vi": "ví",
-  "count": "c"
+  "count": "c",
+  "note": "<b>wallet</b> là ví gấp đựng tiền và thẻ.<br>Ở Anh, ví nhỏ của phụ nữ là <b>purse</b>, còn ở Mỹ <b>purse</b> là túi xách."
  },
  {
   "key": "towel",
   "answer": "towel",
   "also": [],
   "vi": "khăn tắm",
-  "count": "c"
+  "count": "c",
+  "note": "Khăn tắm là <b>bath towel</b>, khăn lau tay là <b>hand towel</b>.<br>Chịu thua, bỏ cuộc là <b>throw in the towel</b>."
  },
  {
   "key": "soap",
@@ -1859,35 +2075,39 @@
   "also": [],
   "vi": "xà phòng",
   "count": "u",
-  "note": "Không đếm được, nói <b>a bar of soap</b>."
+  "note": "<b>soap</b> không đếm được, một bánh xà phòng là <b>a bar of soap</b>.<br>Phim truyền hình dài tập là <b>soap opera</b>."
  },
  {
   "key": "pillow",
   "answer": "pillow",
   "also": [],
   "vi": "gối",
-  "count": "c"
+  "count": "c",
+  "note": "<b>pillow</b> là gối để ngủ, còn gối tựa trên ghế là <b>cushion</b>.<br>Vỏ gối là <b>pillowcase</b>."
  },
  {
   "key": "lamp",
   "answer": "lamp",
   "also": [],
   "vi": "cái đèn",
-  "count": "c"
+  "count": "c",
+  "note": "<b>lamp</b> là cái đèn, còn bóng đèn là <b>light bulb</b>.<br>Đèn bàn là <b>desk lamp</b>."
  },
  {
   "key": "candle",
   "answer": "candle",
   "also": [],
   "vi": "nến",
-  "count": "c"
+  "count": "c",
+  "note": "Thổi nến sinh nhật là <b>blow out the candles</b>.<br>Bữa tối dưới ánh nến là <b>a candlelit dinner</b>."
  },
  {
   "key": "bottle",
   "answer": "bottle",
   "also": [],
   "vi": "chai",
-  "count": "c"
+  "count": "c",
+  "note": "Một chai nước là <b>a bottle of water</b>.<br>Cái mở nắp chai là <b>bottle opener</b>."
  },
  {
   "key": "cup",
@@ -1895,63 +2115,71 @@
   "also": [],
   "vi": "tách",
   "count": "c",
-  "note": "<b>cup</b> có quai, dùng cho đồ uống nóng; cốc thủy tinh là <b>glass</b>."
+  "note": "<b>cup</b> có quai, dùng cho đồ uống nóng, còn cốc thủy tinh là <b>glass</b>.<br>Một tách trà là <b>a cup of tea</b>."
  },
  {
   "key": "oven",
   "answer": "oven",
   "also": [],
   "vi": "lò nướng",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>o</b> đọc như trong <b>love</b>, /ˈʌvn/.<br>Lò vi sóng là <b>microwave</b>."
  },
  {
   "key": "joy",
   "answer": "joy",
   "also": [],
   "vi": "niềm vui",
-  "count": "both"
+  "count": "both",
+  "note": "Nhảy cẫng lên vì vui là <b>jump for joy</b>.<br>Khóc vì vui là <b>tears of joy</b>."
  },
  {
   "key": "sadness",
   "answer": "sadness",
   "also": [],
   "vi": "nỗi buồn",
-  "count": "u"
+  "count": "u",
+  "note": "Thường không đếm được.<br>Tính từ là <b>sad</b>, buồn vì chuyện gì là <b>sad about something</b>."
  },
  {
   "key": "anger",
   "answer": "anger",
   "also": [],
   "vi": "sự tức giận",
-  "count": "u"
+  "count": "u",
+  "note": "Tính từ là <b>angry</b>, như <b>angry with someone</b>.<br>Nổi nóng, mất bình tĩnh là <b>lose your temper</b>."
  },
  {
   "key": "surprise",
   "answer": "surprise",
   "also": [],
   "vi": "sự ngạc nhiên",
-  "count": "both"
+  "count": "both",
+  "note": "<b>What a surprise!</b> nghĩa là thật bất ngờ.<br>Tiệc bất ngờ là <b>a surprise party</b>."
  },
  {
   "key": "patience",
   "answer": "patience",
   "also": [],
   "vi": "sự kiên nhẫn",
-  "count": "u"
+  "count": "u",
+  "note": "Mất kiên nhẫn là <b>lose patience</b>.<br><b>patient</b> vừa là tính từ kiên nhẫn, vừa là danh từ bệnh nhân."
  },
  {
   "key": "courage",
   "answer": "courage",
   "also": [],
   "vi": "lòng dũng cảm",
-  "count": "u"
+  "count": "u",
+  "note": "Nhấn âm đầu, /ˈkʌrɪdʒ/, nhưng tính từ <b>courageous</b> nhấn âm giữa.<br>Lấy hết can đảm là <b>pluck up the courage</b>."
  },
  {
   "key": "pleasure",
   "answer": "pleasure",
   "also": [],
   "vi": "sự thích thú",
-  "count": "both"
+  "count": "both",
+  "note": "Đáp lại lời cảm ơn, người ta hay nói <b>My pleasure</b>, nghĩa là rất sẵn lòng.<br>Đọc là /ˈpleʒə/."
  },
  {
   "key": "health",
@@ -1959,7 +2187,7 @@
   "also": [],
   "vi": "sức khỏe",
   "count": "u",
-  "note": "Không đếm được, không nói <b>a good health</b>."
+  "note": "<b>health</b> không đếm được, nên không nói <b>a good health</b>.<br>Khỏe mạnh là <b>in good health</b>."
  },
  {
   "key": "illness",
@@ -1969,49 +2197,56 @@
    "sickness"
   ],
   "vi": "bệnh tật",
-  "count": "both"
+  "count": "both",
+  "note": "<b>illness</b> là tình trạng đau ốm, còn <b>disease</b> là một bệnh cụ thể, như <b>heart disease</b>.<br>Ở Anh, ốm là <b>ill</b>, còn <b>be sick</b> thường nghĩa là nôn."
  },
  {
   "key": "sleep",
   "answer": "sleep",
   "also": [],
   "vi": "giấc ngủ",
-  "count": "u"
+  "count": "u",
+  "note": "Thường không đếm được, nhưng nói <b>a good night's sleep</b>.<br>Đi ngủ là <b>go to bed</b>, ngủ thiếp đi là <b>fall asleep</b>."
  },
  {
   "key": "thought",
   "answer": "thought",
   "also": [],
   "vi": "suy nghĩ",
-  "count": "c"
+  "count": "c",
+  "note": "<b>thought</b> cũng là quá khứ của <b>think</b>.<br>Chữ <b>gh</b> không đọc, /θɔːt/."
  },
  {
   "key": "idea",
   "answer": "idea",
   "also": [],
   "vi": "ý tưởng",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm thứ hai, /aɪˈdɪə/.<br><b>I have no idea</b> nghĩa là tôi chịu, không biết."
  },
  {
   "key": "decision",
   "answer": "decision",
   "also": [],
   "vi": "quyết định",
-  "count": "c"
+  "count": "c",
+  "note": "Quyết định là <b>make a decision</b>, người Anh cũng nói <b>take a decision</b>, nhưng không dùng <b>do</b>."
  },
  {
   "key": "choice",
   "answer": "choice",
   "also": [],
   "vi": "sự lựa chọn",
-  "count": "c"
+  "count": "c",
+  "note": "Lựa chọn là <b>make a choice</b>.<br>Không còn cách nào khác là <b>have no choice</b>."
  },
  {
   "key": "danger",
   "answer": "danger",
   "also": [],
   "vi": "sự nguy hiểm",
-  "count": "both"
+  "count": "both",
+  "note": "Chữ <b>a</b> đọc như trong <b>day</b>, /ˈdeɪndʒə/.<br>Đang gặp nguy là <b>in danger</b>."
  },
  {
   "key": "woods",
@@ -2021,42 +2256,47 @@
   ],
   "vi": "khu rừng nhỏ",
   "count": "c",
-  "note": "Khu rừng nhỏ thường nói <b>the woods</b>; <b>wood</b> còn có nghĩa là gỗ."
+  "note": "Khu rừng nhỏ thường nói <b>the woods</b>, rừng lớn là <b>forest</b>.<br><b>wood</b> còn nghĩa là gỗ."
  },
  {
   "key": "hill",
   "answer": "hill",
   "also": [],
   "vi": "đồi",
-  "count": "c"
+  "count": "c",
+  "note": "<b>hill</b> thấp hơn <b>mountain</b>.<br>Lên dốc là <b>uphill</b>, xuống dốc là <b>downhill</b>."
  },
  {
   "key": "valley",
   "answer": "valley",
   "also": [],
   "vi": "thung lũng",
-  "count": "c"
+  "count": "c",
+  "note": "Số nhiều là <b>valleys</b>, giữ chữ <b>y</b>, không viết <b>vallies</b>."
  },
  {
   "key": "planet",
   "answer": "planet",
   "also": [],
   "vi": "hành tinh",
-  "count": "c"
+  "count": "c",
+  "note": "Người xưa gọi hành tinh là sao lang thang, vì chúng trôi đi giữa các vì sao đứng yên.<br>Trái Đất của chúng ta là <b>planet Earth</b>."
  },
  {
   "key": "ocean",
   "answer": "ocean",
   "also": [],
   "vi": "đại dương",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>c</b> đọc là /ʃ/, /ˈəʊʃn/.<br>Khi nói về biển, người Anh hay dùng <b>the sea</b> hơn."
  },
  {
   "key": "class",
   "answer": "class",
   "also": [],
   "vi": "lớp học",
-  "count": "c"
+  "count": "c",
+  "note": "Trong giờ học là <b>in class</b>, không có <b>the</b>.<br>Ở trường Anh, khối lớp gọi là <b>Year</b>, như <b>Year 7</b>, còn người Mỹ nói <b>grade</b>."
  },
  {
   "key": "exam",
@@ -2066,7 +2306,7 @@
   ],
   "vi": "kỳ thi",
   "count": "c",
-  "note": "Đi thi là <b>take an exam</b>; thi đỗ là <b>pass an exam</b>."
+  "note": "Đi thi là <b>take an exam</b>, người Anh cũng nói <b>sit an exam</b>.<br>Thi đỗ là <b>pass</b>, thi trượt là <b>fail</b>."
  },
  {
   "key": "grade",
@@ -2075,7 +2315,8 @@
    "grade"
   ],
   "vi": "điểm số",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>mark</b>, người Mỹ nói <b>grade</b>.<br>Điểm tuyệt đối là <b>full marks</b>."
  },
  {
   "key": "homework",
@@ -2083,21 +2324,23 @@
   "also": [],
   "vi": "bài tập về nhà",
   "count": "u",
-  "note": "Không đếm được, không nói <b>homeworks</b>."
+  "note": "<b>homework</b> không đếm được, nên không nói <b>homeworks</b>.<br>Làm bài tập về nhà là <b>do your homework</b>, không dùng <b>make</b>."
  },
  {
   "key": "course",
   "answer": "course",
   "also": [],
   "vi": "khóa học",
-  "count": "c"
+  "count": "c",
+  "note": "Đi học một khóa là <b>take a course</b> hoặc <b>do a course</b>.<br>Món chính trong bữa ăn là <b>main course</b>."
  },
  {
   "key": "study",
   "answer": "study",
   "also": [],
   "vi": "việc học",
-  "count": "both"
+  "count": "both",
+  "note": "Số nhiều <b>studies</b> chỉ việc học hành, như <b>after her studies</b>.<br><b>a study</b> còn là một công trình nghiên cứu, hoặc phòng đọc sách."
  },
  {
   "key": "company",
@@ -2106,105 +2349,120 @@
    "firm"
   ],
   "vi": "công ty",
-  "count": "c"
+  "count": "c",
+  "note": "Làm cho một công ty là <b>work for a company</b>.<br><b>company</b> còn là sự bầu bạn, như <b>keep someone company</b>."
  },
  {
   "key": "factory",
   "answer": "factory",
   "also": [],
   "vi": "nhà máy",
-  "count": "c"
+  "count": "c",
+  "note": "Nhà máy điện không gọi là <b>factory</b>, người Anh nói <b>power station</b>.<br>Làm việc ở nhà máy là <b>work in a factory</b>."
  },
  {
   "key": "fashion",
   "answer": "fashion",
   "also": [],
   "vi": "thời trang",
-  "count": "u"
+  "count": "u",
+  "note": "Hợp thời là <b>in fashion</b>, lỗi mốt là <b>out of fashion</b>."
  },
  {
   "key": "sport",
   "answer": "sport",
   "also": [],
   "vi": "thể thao",
-  "count": "both"
+  "count": "both",
+  "note": "Người Anh nói <b>I like sport</b>, người Mỹ hay nói <b>sports</b>.<br>Chơi thể thao là <b>play sport</b> hoặc <b>do sport</b>."
  },
  {
   "key": "century",
   "answer": "century",
   "also": [],
   "vi": "thế kỷ",
-  "count": "c"
+  "count": "c",
+  "note": "Nói thế kỷ thứ mấy thì có <b>the</b>, như <b>in the twenty-first century</b>.<br>Đọc là /ˈsentʃəri/."
  },
  {
   "key": "future",
   "answer": "future",
   "also": [],
   "vi": "tương lai",
-  "count": "c"
+  "count": "c",
+  "note": "Trong tương lai là <b>in the future</b>.<br>Người Anh còn nói <b>in future</b>, nghĩa là từ nay về sau."
  },
  {
   "key": "past",
   "answer": "past",
   "also": [],
   "vi": "quá khứ",
-  "count": "c"
+  "count": "c",
+  "note": "Trong quá khứ là <b>in the past</b>.<br>Đừng nhầm với <b>passed</b>, quá khứ của động từ <b>pass</b>."
  },
  {
   "key": "present",
   "answer": "present",
   "also": [],
   "vi": "hiện tại",
-  "count": "c"
+  "count": "c",
+  "note": "<b>present</b> còn là món quà, và động từ <b>present</b> thì nhấn âm sau.<br>Hiện giờ là <b>at present</b>."
  },
  {
   "key": "hunger",
   "answer": "hunger",
   "also": [],
   "vi": "cơn đói",
-  "count": "u"
+  "count": "u",
+  "note": "<b>hunger</b> không đếm được.<br>Đói bụng là <b>I'm hungry</b>, không nói <b>I have hunger</b>."
  },
  {
   "key": "thirst",
   "answer": "thirst",
   "also": [],
   "vi": "cơn khát",
-  "count": "u"
+  "count": "u",
+  "note": "<b>thirst</b> không đếm được.<br>Khát nước là <b>I'm thirsty</b>, không nói <b>I have thirst</b>."
  },
  {
   "key": "need",
   "answer": "need",
   "also": [],
   "vi": "nhu cầu",
-  "count": "c"
+  "count": "c",
+  "note": "<b>There's no need</b> nghĩa là không cần đâu.<br>Những người đang khó khăn là <b>people in need</b>."
  },
  {
   "key": "desire",
   "answer": "desire",
   "also": [],
   "vi": "khát khao",
-  "count": "c"
+  "count": "c",
+  "note": "Mong muốn làm gì là <b>a desire to do something</b>.<br>Động từ <b>desire</b> khá trang trọng, nói thường thì dùng <b>want</b>."
  },
  {
   "key": "right",
   "answer": "right",
   "also": [],
   "vi": "quyền",
-  "count": "c"
+  "count": "c",
+  "note": "Có quyền làm gì là <b>have the right to</b>, như <b>the right to vote</b>.<br>Nhân quyền là <b>human rights</b>."
  },
  {
   "key": "afternoon",
   "answer": "afternoon",
   "also": [],
   "vi": "buổi chiều",
-  "count": "c"
+  "count": "c",
+  "note": "Buổi chiều là <b>in the afternoon</b>, nhưng chiều thứ Hai là <b>on Monday afternoon</b>."
  },
  {
   "key": "midnight",
   "answer": "midnight",
   "also": [],
   "vi": "nửa đêm",
-  "count": "u"
+  "count": "u",
+  "note": "Lúc nửa đêm là <b>at midnight</b>, không có <b>the</b>."
  },
  {
   "key": "noon",
@@ -2213,14 +2471,16 @@
    "noon"
   ],
   "vi": "giữa trưa (12 giờ)",
-  "count": "u"
+  "count": "u",
+  "note": "Lúc giữa trưa là <b>at midday</b> hoặc <b>at noon</b>, không có <b>the</b>."
  },
  {
   "key": "date",
   "answer": "date",
   "also": [],
   "vi": "ngày tháng",
-  "count": "c"
+  "count": "c",
+  "note": "<b>date</b> còn là buổi hẹn hò, và quả chà là.<br>Người Anh viết ngày trước tháng như người Việt, còn người Mỹ viết tháng trước."
  },
  {
   "key": "instant",
@@ -2229,35 +2489,40 @@
    "moment"
   ],
   "vi": "chốc lát",
-  "count": "c"
+  "count": "c",
+  "note": "Trong một khoảnh khắc là <b>for an instant</b>.<br>Tính từ <b>instant</b> nghĩa là tức thì, như <b>instant coffee</b>, cà phê hòa tan."
  },
  {
   "key": "era",
   "answer": "era",
   "also": [],
   "vi": "thời đại",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh đọc /ˈɪərə/, âm đầu như <b>ear</b>.<br>Kỷ nguyên số là <b>the digital era</b>."
  },
  {
   "key": "pilot",
   "answer": "pilot",
   "also": [],
   "vi": "phi công",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>i</b> đọc là /aɪ/, /ˈpaɪlət/.<br>Dự án thí điểm là <b>a pilot project</b>."
  },
  {
   "key": "poet",
   "answer": "poet",
   "also": [],
   "vi": "nhà thơ",
-  "count": "c"
+  "count": "c",
+  "note": "Một bài thơ là <b>a poem</b>, còn thơ ca nói chung là <b>poetry</b>, không đếm được."
  },
  {
   "key": "artist",
   "answer": "artist",
   "also": [],
   "vi": "nghệ sĩ",
-  "count": "c"
+  "count": "c",
+  "note": "Người làm nghệ thuật nói chung là <b>artist</b>, còn họa sĩ vẽ tranh là <b>painter</b>."
  },
  {
   "key": "lawyer",
@@ -2289,7 +2554,7 @@
   ],
   "vi": "đầu bếp",
   "count": "c",
-  "note": "Người nấu là <b>cook</b>; <b>cooker</b> là cái bếp nấu."
+  "note": "Người nấu là <b>cook</b>, còn <b>cooker</b> là cái bếp nấu.<br>Đầu bếp nhà hàng thường gọi là <b>chef</b>."
  },
  {
   "key": "waiter",
@@ -2298,28 +2563,32 @@
    "waitress"
   ],
   "vi": "người phục vụ bàn",
-  "count": "c"
+  "count": "c",
+  "note": "Nữ phục vụ là <b>waitress</b>.<br>Phục vụ ai là <b>wait on someone</b>, nên người phục vụ là <b>waiter</b>."
  },
  {
   "key": "farmer",
   "answer": "farmer",
   "also": [],
   "vi": "nông dân",
-  "count": "c"
+  "count": "c",
+  "note": "<b>farmer</b> là người làm chủ hoặc làm việc ở <b>farm</b>, trang trại.<br>Chợ nông sản là <b>farmers' market</b>."
  },
  {
   "key": "nephew",
   "answer": "nephew",
   "also": [],
   "vi": "cháu trai (con anh chị em)",
-  "count": "c"
+  "count": "c",
+  "note": "Tiếng Việt chỉ có một chữ cháu.<br>Cháu gái con anh chị em là <b>niece</b>, còn cháu nội ngoại là <b>grandson</b>, <b>granddaughter</b>."
  },
  {
   "key": "cousin",
   "answer": "cousin",
   "also": [],
   "vi": "anh chị em họ",
-  "count": "c"
+  "count": "c",
+  "note": "<b>cousin</b> dùng cho cả nam lẫn nữ.<br>Đọc là /ˈkʌzn/, chữ <b>ou</b> như chữ <b>u</b> trong <b>cup</b>."
  },
  {
   "key": "fingernail",
@@ -2328,42 +2597,48 @@
    "nail"
   ],
   "vi": "móng tay",
-  "count": "c"
+  "count": "c",
+  "note": "Thường chỉ nói <b>nail</b>, móng chân là <b>toenail</b>.<br>Cắt móng tay là <b>cut your nails</b>."
  },
  {
   "key": "stomach",
   "answer": "stomach",
   "also": [],
   "vi": "dạ dày",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>ch</b> đọc là /k/, /ˈstʌmək/.<br>Đau bụng là <b>stomach ache</b>."
  },
  {
   "key": "cheek",
   "answer": "cheek",
   "also": [],
   "vi": "má (trên mặt)",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh, <b>cheek</b> còn là sự hỗn láo, như <b>What a cheek!</b><br>Tính từ <b>cheeky</b> nghĩa là láu lỉnh, hơi hỗn."
  },
  {
   "key": "wrist",
   "answer": "wrist",
   "also": [],
   "vi": "cổ tay",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>w</b> không đọc, /rɪst/.<br>Đồng hồ đeo tay còn gọi là <b>wristwatch</b>."
  },
  {
   "key": "ankle",
   "answer": "ankle",
   "also": [],
   "vi": "mắt cá chân",
-  "count": "c"
+  "count": "c",
+  "note": "Bị trẹo cổ chân là <b>sprain your ankle</b> hoặc <b>twist your ankle</b>.<br>Đừng nhầm với <b>uncle</b>, chú bác."
  },
  {
   "key": "chest",
   "answer": "chest",
   "also": [],
   "vi": "ngực",
-  "count": "c"
+  "count": "c",
+  "note": "<b>chest</b> còn là cái rương, và tủ ngăn kéo là <b>chest of drawers</b>.<br>Nói ra cho nhẹ lòng là <b>get it off your chest</b>."
  },
  {
   "key": "muscle",
@@ -2371,14 +2646,15 @@
   "also": [],
   "vi": "cơ bắp",
   "count": "c",
-  "note": "Chữ c câm, đọc là /ˈmʌsl/."
+  "note": "Chữ <b>c</b> không đọc, /ˈmʌsl/, nên đọc giống hệt <b>mussel</b>, con vẹm."
  },
  {
   "key": "brain",
   "answer": "brain",
   "also": [],
   "vi": "não",
-  "count": "c"
+  "count": "c",
+  "note": "Cố nghĩ cho ra là <b>rack your brains</b>.<br>Cùng nhau góp ý tưởng là <b>brainstorm</b>."
  },
  {
   "key": "bar",
@@ -2386,14 +2662,15 @@
   "also": [],
   "vi": "quán bar",
   "count": "c",
-  "note": "Quán rượu kiểu Anh truyền thống gọi là <b>pub</b>."
+  "note": "Quán rượu kiểu Anh truyền thống là <b>pub</b>.<br><b>bar</b> còn là một thanh, như <b>a bar of chocolate</b>."
  },
  {
   "key": "post office",
   "answer": "post office",
   "also": [],
   "vi": "bưu điện",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>post</b>, người Mỹ nói <b>mail</b>, như gửi qua bưu điện là <b>send it by post</b>."
  },
  {
   "key": "pharmacy",
@@ -2404,21 +2681,23 @@
   ],
   "vi": "hiệu thuốc",
   "count": "c",
-  "note": "Người Anh hay nói <b>the chemist's</b>."
+  "note": "Người Anh hay nói <b>the chemist's</b>, người Mỹ nói <b>drugstore</b>.<br>Dược sĩ là <b>pharmacist</b>."
  },
  {
   "key": "library",
   "answer": "library",
   "also": [],
   "vi": "thư viện",
-  "count": "c"
+  "count": "c",
+  "note": "Hiệu sách là <b>bookshop</b>, đừng nhầm với <b>library</b>.<br>Mượn sách thư viện là <b>borrow a book from the library</b>."
  },
  {
   "key": "museum",
   "answer": "museum",
   "also": [],
   "vi": "bảo tàng",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm thứ hai, /mjuˈziːəm/.<br>Đi thăm bảo tàng là <b>visit a museum</b>."
  },
  {
   "key": "swimming pool",
@@ -2427,14 +2706,16 @@
    "pool"
   ],
   "vi": "bể bơi",
-  "count": "c"
+  "count": "c",
+  "note": "Thường nói tắt là <b>pool</b>.<br>Đi bơi là <b>go swimming</b>, không có <b>to</b>."
  },
  {
   "key": "neighbourhood",
   "answer": "neighbourhood",
   "also": [],
   "vi": "khu phố",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh viết <b>neighbourhood</b>, người Mỹ viết <b>neighborhood</b>.<br>Chữ <b>gh</b> không đọc."
  },
  {
   "key": "city centre",
@@ -2443,35 +2724,40 @@
    "town centre"
   ],
   "vi": "trung tâm thành phố",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh viết <b>centre</b>, người Mỹ viết <b>center</b> và hay nói <b>downtown</b>.<br>Vào trung tâm là <b>go into town</b>."
  },
  {
   "key": "palace",
   "answer": "palace",
   "also": [],
   "vi": "cung điện",
-  "count": "c"
+  "count": "c",
+  "note": "Nơi ở của vua Anh ở London là <b>Buckingham Palace</b>.<br>Đọc là /ˈpælɪs/, âm sau đọc nhẹ."
  },
  {
   "key": "village",
   "answer": "village",
   "also": [],
   "vi": "làng",
-  "count": "c"
+  "count": "c",
+  "note": "<b>village</b> nhỏ hơn <b>town</b>, còn <b>town</b> nhỏ hơn <b>city</b>.<br>Đọc là /ˈvɪlɪdʒ/."
  },
  {
   "key": "plant",
   "answer": "plant",
   "also": [],
   "vi": "thực vật",
-  "count": "c"
+  "count": "c",
+  "note": "Động từ <b>plant</b> nghĩa là trồng, như <b>plant a tree</b>.<br><b>plant</b> còn là nhà máy, như <b>a chemical plant</b>."
  },
  {
   "key": "grass",
   "answer": "grass",
   "also": [],
   "vi": "cỏ",
-  "count": "u"
+  "count": "u",
+  "note": "<b>grass</b> không đếm được, một ngọn cỏ là <b>a blade of grass</b>.<br>Biển cấm giẫm lên cỏ là <b>Keep off the grass</b>."
  },
  {
   "key": "leaf",
@@ -2480,42 +2766,47 @@
   "vi": "lá cây",
   "count": "c",
   "plural": "leaves",
-  "note": "Số nhiều là <b>leaves</b>."
+  "note": "Số nhiều là <b>leaves</b>, không phải <b>leafs</b>.<br>Sửa mình, làm lại từ đầu là <b>turn over a new leaf</b>."
  },
  {
   "key": "branch",
   "answer": "branch",
   "also": [],
   "vi": "cành cây",
-  "count": "c"
+  "count": "c",
+  "note": "<b>branch</b> còn là chi nhánh, như <b>a bank branch</b>.<br>Cành nhỏ là <b>twig</b>."
  },
  {
   "key": "stone",
   "answer": "stone",
   "also": [],
   "vi": "hòn đá",
-  "count": "both"
+  "count": "both",
+  "note": "Ở Anh, cân nặng người hay tính bằng <b>stone</b>, khoảng 6,35 kg, như <b>ten stone</b>.<br>Một mũi tên trúng hai đích là <b>kill two birds with one stone</b>."
  },
  {
   "key": "sand",
   "answer": "sand",
   "also": [],
   "vi": "cát",
-  "count": "u"
+  "count": "u",
+  "note": "<b>sand</b> không đếm được, một hạt cát là <b>a grain of sand</b>.<br>Lâu đài cát là <b>sandcastle</b>."
  },
  {
   "key": "storm",
   "answer": "storm",
   "also": [],
   "vi": "cơn bão",
-  "count": "c"
+  "count": "c",
+  "note": "Bão nhiệt đới lớn là <b>hurricane</b> hoặc <b>typhoon</b>.<br>Dông có sấm sét là <b>thunderstorm</b>."
  },
  {
   "key": "shadow",
   "answer": "shadow",
   "also": [],
   "vi": "cái bóng",
-  "count": "c"
+  "count": "c",
+  "note": "<b>shadow</b> là cái bóng có hình rõ, còn bóng râm là <b>shade</b>, như <b>sit in the shade</b>."
  },
  {
   "key": "dessert",
@@ -2525,35 +2816,39 @@
   ],
   "vi": "món tráng miệng",
   "count": "both",
-  "note": "Đừng nhầm với <b>desert</b> (sa mạc), chỉ có một chữ s."
+  "note": "Đừng nhầm với <b>desert</b>, sa mạc. <b>dessert</b> có hai chữ s và nhấn âm sau.<br>Người Anh cũng hay gọi món tráng miệng là <b>pudding</b>."
  },
  {
   "key": "biscuit",
   "answer": "biscuit",
   "also": [],
   "vi": "bánh quy",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>biscuit</b>, người Mỹ nói <b>cookie</b>.<br>Chữ <b>u</b> không đọc, /ˈbɪskɪt/."
  },
  {
   "key": "chocolate",
   "answer": "chocolate",
   "also": [],
   "vi": "sô cô la",
-  "count": "both"
+  "count": "both",
+  "note": "Người Anh thường đọc hai âm tiết, /ˈtʃɒklət/.<br>Một thanh là <b>a bar of chocolate</b>, còn <b>chocolates</b> là từng viên kẹo trong hộp."
  },
  {
   "key": "honey",
   "answer": "honey",
   "also": [],
   "vi": "mật ong",
-  "count": "u"
+  "count": "u",
+  "note": "<b>honey</b> không đếm được, như <b>a jar of honey</b>.<br><b>honey</b> còn là tiếng gọi thân mật, như cưng ơi."
  },
  {
   "key": "grape",
   "answer": "grape",
   "also": [],
   "vi": "quả nho",
-  "count": "c"
+  "count": "c",
+  "note": "Nho khô là <b>raisin</b>, còn <b>grapefruit</b> là bưởi chùm, không phải nho.<br>Một chùm nho là <b>a bunch of grapes</b>."
  },
  {
   "key": "dinner",
@@ -2562,105 +2857,120 @@
    "supper"
   ],
   "vi": "bữa tối",
-  "count": "both"
+  "count": "both",
+  "note": "Ăn tối là <b>have dinner</b>, thường không có <b>a</b> hay <b>the</b>.<br>Ở nhiều vùng nước Anh, bữa tối gọi là <b>tea</b>, còn <b>dinner</b> có khi là bữa trưa."
  },
  {
   "key": "lunch",
   "answer": "lunch",
   "also": [],
   "vi": "bữa trưa",
-  "count": "both"
+  "count": "both",
+  "note": "Ăn trưa là <b>have lunch</b>, thường không có <b>a</b>.<br>Cơm trưa mang từ nhà đi là <b>a packed lunch</b>."
  },
  {
   "key": "breakfast",
   "answer": "breakfast",
   "also": [],
   "vi": "bữa sáng",
-  "count": "both"
+  "count": "both",
+  "note": "Bữa sáng phá đi (<b>break</b>) quãng nhịn ăn (<b>fast</b>) suốt đêm.<br>Đọc là /ˈbrekfəst/, âm đầu không giống <b>break</b>."
  },
  {
   "key": "spoon",
   "answer": "spoon",
   "also": [],
   "vi": "thìa",
-  "count": "c"
+  "count": "c",
+  "note": "Thìa cà phê là <b>teaspoon</b>, thìa canh là <b>tablespoon</b>.<br>Sinh ra đã giàu là <b>born with a silver spoon in your mouth</b>."
  },
  {
   "key": "fork",
   "answer": "fork",
   "also": [],
   "vi": "dĩa (nĩa)",
-  "count": "c"
+  "count": "c",
+  "note": "<b>fork</b> còn là ngã ba đường, như <b>a fork in the road</b>.<br>Dao và dĩa là <b>knife and fork</b>."
  },
  {
   "key": "hen",
   "answer": "hen",
   "also": [],
   "vi": "gà mái",
-  "count": "c"
+  "count": "c",
+  "note": "Gà trống ở Anh là <b>cock</b>, ở Mỹ là <b>rooster</b>, còn gà nói chung là <b>chicken</b>.<br>Tiệc chia tay đời độc thân của cô dâu là <b>hen party</b>."
  },
  {
   "key": "donkey",
   "answer": "donkey",
   "also": [],
   "vi": "con lừa",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh, <b>for donkey's years</b> nghĩa là đã rất lâu rồi.<br>Việc nặng nhọc, nhàm chán là <b>donkey work</b>."
  },
  {
   "key": "bee",
   "answer": "bee",
   "also": [],
   "vi": "ong",
-  "count": "c"
+  "count": "c",
+  "note": "Bận rộn như ong là <b>as busy as a bee</b>.<br>Ong bắp cày là <b>wasp</b>."
  },
  {
   "key": "fly",
   "answer": "fly",
   "also": [],
   "vi": "ruồi",
-  "count": "c"
+  "count": "c",
+  "note": "Danh từ <b>fly</b> là con ruồi, động từ <b>fly</b> là bay.<br>Số nhiều là <b>flies</b>."
  },
  {
   "key": "spider",
   "answer": "spider",
   "also": [],
   "vi": "nhện",
-  "count": "c"
+  "count": "c",
+  "note": "Mạng nhện là <b>spider's web</b>, còn mạng cũ bám bụi là <b>cobweb</b>.<br>Tên con vật gắn với động từ <b>spin</b>, nghĩa là kéo tơ, giăng tơ."
  },
  {
   "key": "snake",
   "answer": "snake",
   "also": [],
   "vi": "rắn",
-  "count": "c"
+  "count": "c",
+  "note": "Trò chơi cờ rắn ở Anh là <b>snakes and ladders</b>."
  },
  {
   "key": "elephant",
   "answer": "elephant",
   "also": [],
   "vi": "voi",
-  "count": "c"
+  "count": "c",
+  "note": "<b>the elephant in the room</b> là chuyện ai cũng thấy nhưng không ai dám nói ra.<br>Ngà voi là <b>ivory</b>."
  },
  {
   "key": "dolphin",
   "answer": "dolphin",
   "also": [],
   "vi": "cá heo",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>ph</b> đọc là /f/, /ˈdɒlfɪn/.<br>Tên tiếng Việt có chữ cá, nhưng tên tiếng Anh không có <b>fish</b>."
  },
  {
   "key": "shark",
   "answer": "shark",
   "also": [],
   "vi": "cá mập",
-  "count": "c"
+  "count": "c",
+  "note": "<b>shark</b> còn chỉ kẻ lừa lọc, như kẻ cho vay nặng lãi là <b>loan shark</b>."
  },
  {
   "key": "monkey",
   "answer": "monkey",
   "also": [],
   "vi": "khỉ",
-  "count": "c"
+  "count": "c",
+  "note": "Vượn lớn không đuôi như tinh tinh là <b>ape</b>, không phải <b>monkey</b>.<br>Chữ <b>o</b> đọc như trong <b>love</b>."
  },
  {
   "key": "wolf",
@@ -2669,21 +2979,23 @@
   "vi": "chó sói",
   "count": "c",
   "plural": "wolves",
-  "note": "Số nhiều là <b>wolves</b>."
+  "note": "Số nhiều là <b>wolves</b>, không phải <b>wolfs</b>.<br>Chữ <b>o</b> đọc như trong <b>wool</b>, /wʊlf/."
  },
  {
   "key": "fox",
   "answer": "fox",
   "also": [],
   "vi": "cáo",
-  "count": "c"
+  "count": "c",
+  "note": "Số nhiều thêm <b>-es</b>, thành <b>foxes</b>.<br>Kẻ ranh mãnh hay được gọi là <b>a sly fox</b>."
  },
  {
   "key": "bus",
   "answer": "bus",
   "also": [],
   "vi": "xe buýt",
-  "count": "c"
+  "count": "c",
+  "note": "Đi bằng xe này là <b>by bus</b> hoặc <b>take the bus</b>, lên xe là <b>get on the bus</b>.<br>Xe khách đường dài ở Anh là <b>coach</b>."
  },
  {
   "key": "taxi",
@@ -2692,7 +3004,8 @@
    "cab"
   ],
   "vi": "xe taxi",
-  "count": "c"
+  "count": "c",
+  "note": "Đi bằng xe này là <b>take a taxi</b>, vẫy xe ngoài đường là <b>hail a taxi</b>.<br>Xe màu đen truyền thống ở London gọi là <b>black cab</b>."
  },
  {
   "key": "truck",
@@ -2701,35 +3014,40 @@
    "truck"
   ],
   "vi": "xe tải",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>lorry</b>, người Mỹ nói <b>truck</b>.<br>Tài xế xe tải là <b>lorry driver</b>."
  },
  {
   "key": "boat",
   "answer": "boat",
   "also": [],
   "vi": "thuyền",
-  "count": "c"
+  "count": "c",
+  "note": "<b>boat</b> là thuyền hay tàu nhỏ, còn tàu lớn đi biển là <b>ship</b>.<br>Cùng chung cảnh ngộ là <b>in the same boat</b>."
  },
  {
   "key": "flight",
   "answer": "flight",
   "also": [],
   "vi": "chuyến bay",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>gh</b> không đọc, /flaɪt/.<br><b>a flight of stairs</b> là một dãy bậc cầu thang."
  },
  {
   "key": "ticket",
   "answer": "ticket",
   "also": [],
   "vi": "vé",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh, vé một chiều là <b>single</b>, vé khứ hồi là <b>return</b>.<br>Giấy phạt đỗ xe là <b>parking ticket</b>."
  },
  {
   "key": "suitcase",
   "answer": "suitcase",
   "also": [],
   "vi": "va li",
-  "count": "c"
+  "count": "c",
+  "note": "Hành lý nói chung là <b>luggage</b>, không đếm được.<br>Xếp đồ vào là <b>pack your suitcase</b>."
  },
  {
   "key": "backpack",
@@ -2738,35 +3056,40 @@
    "rucksack"
   ],
   "vi": "ba lô",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh cũng hay nói <b>rucksack</b>.<br>Đi du lịch bụi là <b>go backpacking</b>."
  },
  {
   "key": "hat",
   "answer": "hat",
   "also": [],
   "vi": "mũ",
-  "count": "c"
+  "count": "c",
+  "note": "<b>hat</b> là mũ nói chung, còn mũ lưỡi trai là <b>cap</b>.<br>Đang đội mũ là <b>wear a hat</b>, đội vào là <b>put on a hat</b>."
  },
  {
   "key": "t-shirt",
   "answer": "T-shirt",
   "also": [],
   "vi": "áo phông",
-  "count": "c"
+  "count": "c",
+  "note": "Gọi theo hình chữ <b>T</b> của chiếc áo khi trải ra.<br>Áo sơ mi có cổ và cúc là <b>shirt</b>."
  },
  {
   "key": "sock",
   "answer": "sock",
   "also": [],
   "vi": "tất (vớ)",
-  "count": "c"
+  "count": "c",
+  "note": "Một đôi tất là <b>a pair of socks</b>.<br>Quần tất của phụ nữ ở Anh là <b>tights</b>."
  },
  {
   "key": "glove",
   "answer": "glove",
   "also": [],
   "vi": "găng tay",
-  "count": "c"
+  "count": "c",
+  "note": "Một đôi găng là <b>a pair of gloves</b>.<br>Chữ <b>o</b> đọc như trong <b>love</b>, /ɡlʌv/."
  },
  {
   "key": "scarf",
@@ -2775,35 +3098,39 @@
   "vi": "khăn quàng cổ",
   "count": "c",
   "plural": "scarves",
-  "note": "Số nhiều là <b>scarves</b>."
+  "note": "Số nhiều thường là <b>scarves</b>, đôi khi viết <b>scarfs</b>.<br>Quàng khăn là <b>wear a scarf</b>."
  },
  {
   "key": "umbrella",
   "answer": "umbrella",
   "also": [],
   "vi": "ô (dù)",
-  "count": "c"
+  "count": "c",
+  "note": "Mở ô là <b>put up an umbrella</b>.<br>Người Anh còn gọi thân mật là <b>brolly</b>."
  },
  {
   "key": "tie",
   "answer": "tie",
   "also": [],
   "vi": "cà vạt",
-  "count": "c"
+  "count": "c",
+  "note": "Đang đeo cà vạt là <b>wear a tie</b>, thắt vào là <b>put on a tie</b>.<br>Nơ con bướm là <b>bow tie</b>."
  },
  {
   "key": "ring",
   "answer": "ring",
   "also": [],
   "vi": "nhẫn",
-  "count": "c"
+  "count": "c",
+  "note": "Nhẫn cưới là <b>wedding ring</b>, nhẫn đính hôn là <b>engagement ring</b>.<br>Ở Anh, <b>give someone a ring</b> nghĩa là gọi điện cho ai."
  },
  {
   "key": "necklace",
   "answer": "necklace",
   "also": [],
   "vi": "dây chuyền",
-  "count": "c"
+  "count": "c",
+  "note": "Âm cuối đọc nhẹ là /ləs/, không đọc như <b>lace</b>, nên cả từ là /ˈnekləs/."
  },
  {
   "key": "notebook",
@@ -2812,21 +3139,24 @@
    "exercise book"
   ],
   "vi": "quyển vở",
-  "count": "c"
+  "count": "c",
+  "note": "<b>notebook</b> là sổ ghi chép, còn vở bài tập ở trường Anh là <b>exercise book</b>."
  },
  {
   "key": "pencil",
   "answer": "pencil",
   "also": [],
   "vi": "bút chì",
-  "count": "c"
+  "count": "c",
+  "note": "Gọt bút chì là <b>sharpen a pencil</b>, cái gọt là <b>pencil sharpener</b>.<br>Hộp bút là <b>pencil case</b>."
  },
  {
   "key": "computer",
   "answer": "computer",
   "also": [],
   "vi": "máy tính",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm giữa, /kəmˈpjuːtə/.<br>Máy tính bỏ túi là <b>calculator</b>, máy tính xách tay là <b>laptop</b>."
  },
  {
   "key": "picture",
@@ -2835,21 +3165,24 @@
    "painting"
   ],
   "vi": "bức tranh",
-  "count": "c"
+  "count": "c",
+  "note": "<b>picture</b> là tranh hoặc ảnh, chụp ảnh là <b>take a picture</b>."
  },
  {
   "key": "wall",
   "answer": "wall",
   "also": [],
   "vi": "bức tường",
-  "count": "c"
+  "count": "c",
+  "note": "Treo trên tường là <b>on the wall</b>.<br>Vạn Lý Trường Thành là <b>the Great Wall</b>."
  },
  {
   "key": "wardrobe",
   "answer": "wardrobe",
   "also": [],
   "vi": "tủ quần áo",
-  "count": "c"
+  "count": "c",
+  "note": "<b>wardrobe</b> còn là toàn bộ quần áo của một người.<br>Người Mỹ hay nói <b>closet</b> cho tủ quần áo âm tường."
  },
  {
   "key": "sofa",
@@ -2858,35 +3191,40 @@
    "settee"
   ],
   "vi": "ghế sô pha",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh còn nói <b>settee</b> hoặc <b>couch</b>.<br>Ghế kéo ra thành giường là <b>sofa bed</b>."
  },
  {
   "key": "ball",
   "answer": "ball",
   "also": [],
   "vi": "quả bóng",
-  "count": "c"
+  "count": "c",
+  "note": "<b>ball</b> còn là buổi dạ vũ.<br><b>have a ball</b> nghĩa là vui hết cỡ."
  },
  {
   "key": "toy",
   "answer": "toy",
   "also": [],
   "vi": "đồ chơi",
-  "count": "c"
+  "count": "c",
+  "note": "Thú nhồi bông là <b>soft toy</b>.<br>Cửa hàng đồ chơi là <b>toyshop</b>."
  },
  {
   "key": "guitar",
   "answer": "guitar",
   "also": [],
   "vi": "đàn ghi ta",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm sau, /ɡɪˈtɑː/, chữ <b>u</b> không đọc.<br>Chơi đàn là <b>play the guitar</b>, có <b>the</b>."
  },
  {
   "key": "boredom",
   "answer": "boredom",
   "also": [],
   "vi": "sự buồn chán",
-  "count": "u"
+  "count": "u",
+  "note": "<b>boredom</b> không đếm được. <b>bored</b> là thấy chán, còn <b>boring</b> là gây chán.<br>Chán muốn chết là <b>die of boredom</b>."
  },
  {
   "key": "shame",
@@ -2894,35 +3232,39 @@
   "also": [],
   "vi": "sự xấu hổ",
   "count": "u",
-  "note": "<b>What a shame!</b> nghĩa là tiếc quá."
+  "note": "<b>What a shame!</b> nghĩa là tiếc quá, không phải xấu hổ quá.<br>Thấy xấu hổ là <b>feel ashamed</b>."
  },
  {
   "key": "pride",
   "answer": "pride",
   "also": [],
   "vi": "niềm tự hào",
-  "count": "u"
+  "count": "u",
+  "note": "Tính từ là <b>proud</b>, tự hào về điều gì là <b>proud of</b>.<br><b>pride</b> còn có thể là thói kiêu ngạo."
  },
  {
   "key": "curiosity",
   "answer": "curiosity",
   "also": [],
   "vi": "sự tò mò",
-  "count": "u"
+  "count": "u",
+  "note": "Tính từ là <b>curious</b>, tò mò về điều gì là <b>curious about</b>.<br>Tò mò hại thân là <b>Curiosity killed the cat</b>."
  },
  {
   "key": "passion",
   "answer": "passion",
   "also": [],
   "vi": "niềm đam mê",
-  "count": "both"
+  "count": "both",
+  "note": "Đam mê điều gì là <b>have a passion for</b>.<br>Chanh leo là <b>passion fruit</b>."
  },
  {
   "key": "respect",
   "answer": "respect",
   "also": [],
   "vi": "sự tôn trọng",
-  "count": "u"
+  "count": "u",
+  "note": "Tôn trọng ai là <b>respect someone</b> hoặc <b>show respect for someone</b>.<br><b>in this respect</b> nghĩa là về mặt này."
  },
  {
   "key": "doubt",
@@ -2930,21 +3272,23 @@
   "also": [],
   "vi": "sự nghi ngờ",
   "count": "both",
-  "note": "Chữ b câm, đọc là /daʊt/."
+  "note": "Chữ <b>b</b> không đọc, /daʊt/.<br><b>No doubt</b> nghĩa là chắc chắn rồi."
  },
  {
   "key": "tiredness",
   "answer": "tiredness",
   "also": [],
   "vi": "sự mệt mỏi",
-  "count": "u"
+  "count": "u",
+  "note": "<b>tiredness</b> không đếm được. <b>tired</b> là thấy mệt, còn <b>tiring</b> là làm cho mệt.<br>Chán ngấy điều gì là <b>be tired of</b>."
  },
  {
   "key": "noise",
   "answer": "noise",
   "also": [],
   "vi": "tiếng ồn",
-  "count": "both"
+  "count": "both",
+  "note": "<b>noise</b> thường là tiếng ồn khó chịu, còn âm thanh nói chung là <b>sound</b>.<br>Làm ồn là <b>make a noise</b>."
  },
  {
   "key": "kitchen",
@@ -2952,7 +3296,7 @@
   "also": [],
   "vi": "nhà bếp",
   "count": "c",
-  "note": "Đừng nhầm với <b>chicken</b> (gà)."
+  "note": "Đừng nhầm với <b>chicken</b>, con gà.<br>Chữ <b>t</b> không đọc, /ˈkɪtʃɪn/."
  },
  {
   "key": "bathroom",
@@ -2960,14 +3304,15 @@
   "also": [],
   "vi": "phòng tắm",
   "count": "c",
-  "note": "Nhà vệ sinh công cộng ở Anh gọi là <b>toilet</b> hoặc <b>loo</b>."
+  "note": "Ở Anh, <b>bathroom</b> là phòng có bồn tắm, còn nhà vệ sinh là <b>toilet</b> hoặc <b>loo</b>.<br>Người Mỹ dùng <b>bathroom</b> cho cả nhà vệ sinh."
  },
  {
   "key": "bedroom",
   "answer": "bedroom",
   "also": [],
   "vi": "phòng ngủ",
-  "count": "c"
+  "count": "c",
+  "note": "Nhà ba phòng ngủ là <b>a three-bedroom house</b>, không có <b>s</b>."
  },
  {
   "key": "living room",
@@ -2977,7 +3322,8 @@
    "lounge"
   ],
   "vi": "phòng khách",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh còn nói <b>sitting room</b> hoặc <b>lounge</b>."
  },
  {
   "key": "corridor",
@@ -2986,14 +3332,16 @@
    "hallway"
   ],
   "vi": "hành lang",
-  "count": "c"
+  "count": "c",
+  "note": "Trong nhà ở, hành lang thường gọi là <b>hall</b> hoặc <b>hallway</b>.<br><b>corridor</b> hay dùng cho trường học, khách sạn, bệnh viện."
  },
  {
   "key": "balcony",
   "answer": "balcony",
   "also": [],
   "vi": "ban công",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm đầu, /ˈbælkəni/.<br>Ở ngoài đó là <b>on the balcony</b>, dùng <b>on</b> chứ không dùng <b>in</b>."
  },
  {
   "key": "stairs",
@@ -3003,14 +3351,15 @@
   ],
   "vi": "cầu thang",
   "count": "c",
-  "note": "Thường dùng số nhiều, <b>the stairs</b>."
+  "note": "Thường dùng số nhiều, <b>the stairs</b>.<br>Lên tầng trên là <b>go upstairs</b>, xuống tầng dưới là <b>go downstairs</b>."
  },
  {
   "key": "garage",
   "answer": "garage",
   "also": [],
   "vi": "nhà để xe",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nhấn âm đầu, /ˈɡærɑːʒ/ hoặc /ˈɡærɪdʒ/, người Mỹ nhấn âm sau.<br><b>garage</b> còn là xưởng sửa xe."
  },
  {
   "key": "cellar",
@@ -3019,7 +3368,8 @@
    "basement"
   ],
   "vi": "hầm chứa đồ",
-  "count": "c"
+  "count": "c",
+  "note": "<b>cellar</b> là hầm chứa đồ, như hầm rượu <b>wine cellar</b>.<br>Tầng hầm để ở hay làm việc là <b>basement</b>."
  },
  {
   "key": "fridge",
@@ -3028,14 +3378,16 @@
    "refrigerator"
   ],
   "vi": "tủ lạnh",
-  "count": "c"
+  "count": "c",
+  "note": "Là cách nói ngắn của <b>refrigerator</b>, nhưng có thêm chữ <b>d</b>.<br>Tủ đông là <b>freezer</b>."
  },
  {
   "key": "shower",
   "answer": "shower",
   "also": [],
   "vi": "vòi hoa sen",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>have a shower</b>, người Mỹ hay nói <b>take a shower</b>.<br><b>shower</b> còn là cơn mưa rào."
  },
  {
   "key": "bathtub",
@@ -3044,14 +3396,16 @@
    "bathtub"
   ],
   "vi": "bồn tắm",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh gọi bồn tắm là <b>bath</b>, người Mỹ nói <b>bathtub</b>.<br>Tắm bồn là <b>have a bath</b>."
  },
  {
   "key": "roof",
   "answer": "roof",
   "also": [],
   "vi": "mái nhà",
-  "count": "c"
+  "count": "c",
+  "note": "Số nhiều là <b>roofs</b>, không đổi <b>f</b> thành <b>v</b>.<br>Trên mái nhà là <b>on the roof</b>."
  },
  {
   "key": "floor",
@@ -3059,14 +3413,15 @@
   "also": [],
   "vi": "sàn nhà",
   "count": "c",
-  "note": "<b>floor</b> còn là tầng nhà; tầng trệt ở Anh là <b>ground floor</b>, tầng hai là <b>first floor</b>."
+  "note": "<b>floor</b> còn là tầng nhà. Tầng trệt ở Anh là <b>ground floor</b>, tầng hai là <b>first floor</b>."
  },
  {
   "key": "ceiling",
   "answer": "ceiling",
   "also": [],
   "vi": "trần nhà",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>c</b> đọc là /s/, <b>ei</b> đọc là /iː/, /ˈsiːlɪŋ/.<br>Đèn gắn trần là <b>ceiling light</b>."
  },
  {
   "key": "pot",
@@ -3075,7 +3430,8 @@
    "saucepan"
   ],
   "vi": "nồi",
-  "count": "c"
+  "count": "c",
+  "note": "Nồi có cán dài là <b>saucepan</b>, ấm pha trà là <b>teapot</b>.<br><b>pot</b> còn là chậu cây, như <b>plant pot</b>."
  },
  {
   "key": "frying pan",
@@ -3084,49 +3440,56 @@
    "pan"
   ],
   "vi": "chảo",
-  "count": "c"
+  "count": "c",
+  "note": "Tránh vỏ dưa gặp vỏ dừa là <b>out of the frying pan into the fire</b>."
  },
  {
   "key": "desk",
   "answer": "desk",
   "also": [],
   "vi": "bàn làm việc",
-  "count": "c"
+  "count": "c",
+  "note": "Bàn học, bàn làm việc là <b>desk</b>, còn bàn ăn là <b>table</b>.<br>Quầy lễ tân là <b>reception</b> hoặc <b>front desk</b>."
  },
  {
   "key": "blanket",
   "answer": "blanket",
   "also": [],
   "vi": "chăn",
-  "count": "c"
+  "count": "c",
+  "note": "Đây là chăn dệt bằng len hay vải, còn chăn bông có vỏ bọc là <b>duvet</b>.<br>Đắp chăn cho trẻ đi ngủ là <b>tuck someone in</b>."
  },
  {
   "key": "mattress",
   "answer": "mattress",
   "also": [],
   "vi": "đệm (giường)",
-  "count": "c"
+  "count": "c",
+  "note": "Hai chữ <b>t</b> và hai chữ <b>s</b>, nhấn âm đầu, /ˈmætrəs/."
  },
  {
   "key": "meeting",
   "answer": "meeting",
   "also": [],
   "vi": "cuộc họp",
-  "count": "c"
+  "count": "c",
+  "note": "Họp là <b>have a meeting</b> hoặc <b>hold a meeting</b>.<br>Đang họp là <b>in a meeting</b>."
  },
  {
   "key": "project",
   "answer": "project",
   "also": [],
   "vi": "dự án",
-  "count": "c"
+  "count": "c",
+  "note": "Danh từ nhấn âm đầu, /ˈprɒdʒekt/, động từ <b>project</b> nhấn âm sau.<br>Làm dự án là <b>work on a project</b>."
  },
  {
   "key": "contract",
   "answer": "contract",
   "also": [],
   "vi": "hợp đồng",
-  "count": "c"
+  "count": "c",
+  "note": "Danh từ nhấn âm đầu, /ˈkɒntrækt/, động từ thì nhấn âm sau.<br>Ký hợp đồng là <b>sign a contract</b>."
  },
  {
   "key": "salary",
@@ -3135,21 +3498,24 @@
    "wage"
   ],
   "vi": "lương",
-  "count": "c"
+  "count": "c",
+  "note": "<b>salary</b> là lương tháng hay lương năm cố định, còn <b>wage</b> là tiền công theo giờ, theo tuần."
  },
  {
   "key": "deadline",
   "answer": "deadline",
   "also": [],
   "vi": "hạn chót",
-  "count": "c"
+  "count": "c",
+  "note": "Kịp hạn là <b>meet a deadline</b>, trễ hạn là <b>miss a deadline</b>."
  },
  {
   "key": "break",
   "answer": "break",
   "also": [],
   "vi": "giờ giải lao",
-  "count": "c"
+  "count": "c",
+  "note": "Nghỉ giải lao là <b>take a break</b> hoặc <b>have a break</b>.<br>Ở trường Anh, giờ ra chơi cũng gọi là <b>break</b>."
  },
  {
   "key": "job interview",
@@ -3158,21 +3524,24 @@
    "interview"
   ],
   "vi": "phỏng vấn xin việc",
-  "count": "c"
+  "count": "c",
+  "note": "Đi phỏng vấn là <b>go for an interview</b>.<br>Người phỏng vấn là <b>interviewer</b>, người được phỏng vấn là <b>interviewee</b>."
  },
  {
   "key": "boss",
   "answer": "boss",
   "also": [],
   "vi": "sếp",
-  "count": "c"
+  "count": "c",
+  "note": "<b>boss</b> là cách nói thường ngày, văn trang trọng hay dùng <b>manager</b>.<br>Sai khiến người khác là <b>boss someone around</b>."
  },
  {
   "key": "colleague",
   "answer": "colleague",
   "also": [],
   "vi": "đồng nghiệp",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>ue</b> cuối không đọc, /ˈkɒliːɡ/, nhấn âm đầu."
  },
  {
   "key": "goal",
@@ -3184,21 +3553,23 @@
   ],
   "vi": "mục tiêu",
   "count": "c",
-  "note": "Trong bóng đá, <b>goal</b> là bàn thắng."
+  "note": "Đạt mục tiêu là <b>achieve a goal</b>.<br>Trong bóng đá, <b>goal</b> là khung thành hoặc bàn thắng, ghi bàn là <b>score a goal</b>."
  },
  {
   "key": "presentation",
   "answer": "presentation",
   "also": [],
   "vi": "bài thuyết trình",
-  "count": "c"
+  "count": "c",
+  "note": "Thuyết trình là <b>give a presentation</b>.<br>Nhấn âm ở <b>-ta-</b>, /ˌpreznˈteɪʃn/."
  },
  {
   "key": "document",
   "answer": "document",
   "also": [],
   "vi": "tài liệu",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm đầu, /ˈdɒkjumənt/.<br>Phim tài liệu là <b>documentary</b>."
  },
  {
   "key": "message",
@@ -3207,21 +3578,24 @@
    "text"
   ],
   "vi": "tin nhắn",
-  "count": "c"
+  "count": "c",
+  "note": "Để lại lời nhắn là <b>leave a message</b>.<br>Tin nhắn điện thoại thường gọi là <b>text</b>, nhắn tin là <b>text someone</b>."
  },
  {
   "key": "signature",
   "answer": "signature",
   "also": [],
   "vi": "chữ ký",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>g</b> đọc rõ, khác với <b>sign</b>.<br>Chữ ký người nổi tiếng tặng người hâm mộ là <b>autograph</b>."
  },
  {
   "key": "budget",
   "answer": "budget",
   "also": [],
   "vi": "ngân sách",
-  "count": "c"
+  "count": "c",
+  "note": "Chi tiêu eo hẹp là <b>on a tight budget</b>.<br><b>budget</b> còn nghĩa là giá rẻ, như <b>budget airline</b>."
  },
  {
   "key": "money",
@@ -3229,21 +3603,23 @@
   "also": [],
   "vi": "tiền",
   "count": "u",
-  "note": "Không đếm được, nói <b>much money</b>, không nói <b>many money</b>."
+  "note": "<b>money</b> không đếm được, nên nói <b>a lot of money</b> hay <b>how much money</b>, không nói <b>many money</b>."
  },
  {
   "key": "payment",
   "answer": "payment",
   "also": [],
   "vi": "khoản thanh toán",
-  "count": "c"
+  "count": "c",
+  "note": "Thanh toán là <b>make a payment</b>.<br>Trả góp là <b>pay in instalments</b>, người Anh viết một chữ <b>l</b>."
  },
  {
   "key": "discount",
   "answer": "discount",
   "also": [],
   "vi": "giảm giá",
-  "count": "c"
+  "count": "c",
+  "note": "Giảm giá cho ai là <b>give someone a discount</b>.<br>Nhấn âm đầu, /ˈdɪskaʊnt/."
  },
  {
   "key": "change",
@@ -3251,7 +3627,7 @@
   "also": [],
   "vi": "tiền thừa",
   "count": "u",
-  "note": "Nghĩa tiền thừa, tiền lẻ thì không đếm được."
+  "note": "Nghĩa tiền thừa, tiền lẻ thì không đếm được.<br><b>Keep the change</b> nghĩa là khỏi trả lại tiền thừa."
  },
  {
   "key": "till receipt",
@@ -3261,42 +3637,47 @@
   ],
   "vi": "hóa đơn bán lẻ",
   "count": "c",
-  "note": "Chữ p câm, đọc là /rɪˈsiːt/."
+  "note": "Chữ <b>p</b> không đọc, /rɪˈsiːt/.<br>Đừng nhầm với <b>recipe</b>, công thức nấu ăn."
  },
  {
   "key": "coin",
   "answer": "coin",
   "also": [],
   "vi": "đồng xu",
-  "count": "c"
+  "count": "c",
+  "note": "Tiền giấy ở Anh là <b>note</b>, người Mỹ nói <b>bill</b>.<br>Tung đồng xu là <b>toss a coin</b>."
  },
  {
   "key": "invoice",
   "answer": "invoice",
   "also": [],
   "vi": "hóa đơn (thương mại)",
-  "count": "c"
+  "count": "c",
+  "note": "<b>invoice</b> là giấy đòi tiền gửi cho khách, còn <b>receipt</b> là biên lai sau khi đã trả.<br>Ở nhà hàng, hóa đơn là <b>the bill</b>."
  },
  {
   "key": "shopping",
   "answer": "shopping",
   "also": [],
   "vi": "mua sắm",
-  "count": "u"
+  "count": "u",
+  "note": "<b>shopping</b> không đếm được.<br>Đi mua sắm là <b>go shopping</b>, đi mua đồ ăn hằng tuần là <b>do the shopping</b>."
  },
  {
   "key": "offer",
   "answer": "offer",
   "also": [],
   "vi": "ưu đãi",
-  "count": "c"
+  "count": "c",
+  "note": "Đang khuyến mãi là <b>on offer</b>, hàng ưu đãi là <b>special offer</b>."
  },
  {
   "key": "list",
   "answer": "list",
   "also": [],
   "vi": "danh sách",
-  "count": "c"
+  "count": "c",
+  "note": "Có tên trong danh sách là <b>on the list</b>, dùng <b>on</b>.<br>Danh sách đồ cần mua là <b>shopping list</b>."
  },
  {
   "key": "shopping cart",
@@ -3305,28 +3686,32 @@
    "shopping trolley"
   ],
   "vi": "xe đẩy (siêu thị)",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>trolley</b>, người Mỹ nói <b>cart</b>, như <b>shopping cart</b>."
  },
  {
   "key": "box",
   "answer": "box",
   "also": [],
   "vi": "hộp",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh, đánh dấu vào ô là <b>tick the box</b>.<br>Số nhiều là <b>boxes</b>."
  },
  {
   "key": "purchase",
   "answer": "purchase",
   "also": [],
   "vi": "món đồ đã mua",
-  "count": "c"
+  "count": "c",
+  "note": "<b>purchase</b> trang trọng hơn <b>buy</b>.<br>Âm cuối đọc nhẹ, /ˈpɜːtʃəs/, không giống <b>chase</b>."
  },
  {
   "key": "product",
   "answer": "product",
   "also": [],
   "vi": "sản phẩm",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm đầu, /ˈprɒdʌkt/.<br>Động từ <b>produce</b> thì nhấn âm sau."
  },
  {
   "key": "till",
@@ -3335,7 +3720,8 @@
    "checkout"
   ],
   "vi": "quầy thu ngân",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>till</b>, người Mỹ hay nói <b>cash register</b>.<br>Trả tiền ở quầy là <b>pay at the till</b>."
  },
  {
   "key": "queue",
@@ -3343,14 +3729,15 @@
   "also": [],
   "vi": "hàng (người xếp hàng)",
   "count": "c",
-  "note": "Đọc giống chữ Q, /kjuː/."
+  "note": "Đọc giống chữ <b>Q</b>, /kjuː/, người Mỹ thì nói <b>line</b>.<br>Xếp hàng là <b>queue up</b>, chen ngang là <b>jump the queue</b>."
  },
  {
   "key": "supermarket",
   "answer": "supermarket",
   "also": [],
   "vi": "siêu thị",
-  "count": "c"
+  "count": "c",
+  "note": "Đi siêu thị là <b>go to the supermarket</b>, có <b>the</b>.<br>Cửa hàng nhỏ gần nhà ở Anh là <b>corner shop</b>."
  },
  {
   "key": "kilo",
@@ -3360,91 +3747,104 @@
    "kilogramme"
   ],
   "vi": "ki-lô-gam",
-  "count": "c"
+  "count": "c",
+  "note": "Là cách nói ngắn của <b>kilogram</b>, số nhiều là <b>kilos</b>.<br>Ở Anh, nhiều người vẫn cân bằng <b>pounds</b> và <b>stone</b>."
  },
  {
   "key": "clothing size",
   "answer": "size",
   "also": [],
   "vi": "cỡ (quần áo)",
-  "count": "c"
+  "count": "c",
+  "note": "Hỏi cỡ là <b>What size are you?</b><br>Cỡ giày, cỡ quần áo ở Anh khác với châu Âu và Mỹ."
  },
  {
   "key": "ear",
   "answer": "ear",
   "also": [],
   "vi": "tai",
-  "count": "c"
+  "count": "c",
+  "note": "Chơi nhạc không cần bản nhạc là <b>play by ear</b>.<br><b>play it by ear</b> còn nghĩa là tùy cơ ứng biến."
  },
  {
   "key": "forehead",
   "answer": "forehead",
   "also": [],
   "vi": "trán",
-  "count": "c"
+  "count": "c",
+  "note": "Thường đọc /ˈfɔːhed/, nhưng cách đọc cũ /ˈfɒrɪd/ vẫn đúng."
  },
  {
   "key": "chin",
   "answer": "chin",
   "also": [],
   "vi": "cằm",
-  "count": "c"
+  "count": "c",
+  "note": "<b>Chin up!</b> nghĩa là ngẩng lên, đừng nản."
  },
  {
   "key": "eyebrow",
   "answer": "eyebrow",
   "also": [],
   "vi": "lông mày",
-  "count": "c"
+  "count": "c",
+  "note": "Nhướng mày ngạc nhiên là <b>raise your eyebrows</b>.<br><b>brow</b> một mình cũng là lông mày, hoặc trán."
  },
  {
   "key": "beard",
   "answer": "beard",
   "also": [],
   "vi": "râu (ở cằm)",
-  "count": "c"
+  "count": "c",
+  "note": "<b>beard</b> là râu cằm, còn ria mép là <b>moustache</b>.<br>Đọc là /bɪəd/, không giống <b>bear</b>."
  },
  {
   "key": "elbow",
   "answer": "elbow",
   "also": [],
   "vi": "khuỷu tay",
-  "count": "c"
+  "count": "c",
+  "note": "<b>elbow grease</b> nghĩa là sức lao động chân tay vất vả, như khi lau chùi."
  },
  {
   "key": "fist",
   "answer": "fist",
   "also": [],
   "vi": "nắm đấm",
-  "count": "c"
+  "count": "c",
+  "note": "Nắm tay lại là <b>make a fist</b>, đấm là <b>punch</b>."
  },
  {
   "key": "thigh",
   "answer": "thigh",
   "also": [],
   "vi": "đùi",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>gh</b> không đọc, /θaɪ/, âm đầu như trong <b>think</b>."
  },
  {
   "key": "heel",
   "answer": "heel",
   "also": [],
   "vi": "gót chân",
-  "count": "c"
+  "count": "c",
+  "note": "<b>heel</b> đọc giống <b>heal</b>, chữa lành.<br>Giày cao gót là <b>high heels</b>."
  },
  {
   "key": "lung",
   "answer": "lung",
   "also": [],
   "vi": "phổi",
-  "count": "c"
+  "count": "c",
+  "note": "Thường nói số nhiều, <b>lungs</b>, vì có hai lá phổi.<br>Ung thư phổi là <b>lung cancer</b>."
  },
  {
   "key": "liver",
   "answer": "liver",
   "also": [],
   "vi": "gan",
-  "count": "both"
+  "count": "both",
+  "note": "Gan làm món ăn thường không đếm được, như món Anh <b>liver and onions</b>."
  },
  {
   "key": "tear",
@@ -3452,35 +3852,39 @@
   "also": [],
   "vi": "nước mắt",
   "count": "c",
-  "note": "Nghĩa này đọc là /tɪə/, khác với động từ <b>tear</b> (xé)."
+  "note": "Nghĩa này đọc là /tɪə/, khác với động từ <b>tear</b>, xé, đọc là /teə/.<br>Bật khóc là <b>burst into tears</b>."
  },
  {
   "key": "smile",
   "answer": "smile",
   "also": [],
   "vi": "nụ cười",
-  "count": "c"
+  "count": "c",
+  "note": "Mỉm cười với ai là <b>smile at someone</b>.<br>Cười thành tiếng là <b>laugh</b>."
  },
  {
   "key": "breath",
   "answer": "breath",
   "also": [],
   "vi": "hơi thở",
-  "count": "both"
+  "count": "both",
+  "note": "<b>breath</b> là danh từ, đọc /breθ/, còn động từ <b>breathe</b> đọc /briːð/.<br>Hít thật sâu là <b>take a deep breath</b>."
  },
  {
   "key": "digit",
   "answer": "digit",
   "also": [],
   "vi": "chữ số",
-  "count": "c"
+  "count": "c",
+  "note": "<b>digit</b> là từng chữ số từ 0 đến 9, như số có bốn chữ số là <b>a four-digit number</b>."
  },
  {
   "key": "artichoke",
   "answer": "artichoke",
   "also": [],
   "vi": "atisô",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm đầu, /ˈɑːtɪtʃəʊk/.<br>Phần lõi mềm ăn được là <b>artichoke heart</b>."
  },
  {
   "key": "customs",
@@ -3488,7 +3892,7 @@
   "also": [],
   "vi": "hải quan",
   "count": "u",
-  "note": "Hải quan luôn có <b>s</b>; <b>custom</b> là phong tục."
+  "note": "Hải quan luôn có <b>s</b>, còn <b>custom</b> là phong tục.<br>Qua cửa hải quan là <b>go through customs</b>."
  },
  {
   "key": "boot",
@@ -3496,7 +3900,7 @@
   "also": [],
   "vi": "giày bốt",
   "count": "c",
-  "note": "Ở Anh, <b>boot</b> còn là cốp xe ô tô."
+  "note": "Ở Anh, <b>boot</b> còn là cốp xe ô tô, người Mỹ gọi là <b>trunk</b>."
  },
  {
   "key": "pyjamas",
@@ -3504,7 +3908,7 @@
   "also": [],
   "vi": "bộ đồ ngủ",
   "count": "c",
-  "note": "Luôn ở số nhiều; kiểu Anh viết là <b>pyjamas</b>."
+  "note": "Luôn ở số nhiều, như <b>a pair of pyjamas</b>.<br>Người Anh viết <b>pyjamas</b>, người Mỹ viết <b>pajamas</b>."
  },
  {
   "key": "swimsuit",
@@ -3513,7 +3917,8 @@
    "swimming costume"
   ],
   "vi": "đồ bơi",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh còn nói <b>swimming costume</b>.<br>Quần bơi nam là <b>swimming trunks</b>."
  },
  {
   "key": "shoe heel",
@@ -3527,35 +3932,40 @@
   "answer": "sleeve",
   "also": [],
   "vi": "tay áo",
-  "count": "c"
+  "count": "c",
+  "note": "Áo ngắn tay là <b>short-sleeved</b>, dài tay là <b>long-sleeved</b>.<br>Có sẵn kế trong đầu là <b>have something up your sleeve</b>."
  },
  {
   "key": "pocket",
   "answer": "pocket",
   "also": [],
   "vi": "túi (áo, quần)",
-  "count": "c"
+  "count": "c",
+  "note": "Tiền tiêu vặt của trẻ con ở Anh là <b>pocket money</b>."
  },
  {
   "key": "button",
   "answer": "button",
   "also": [],
   "vi": "cúc áo",
-  "count": "c"
+  "count": "c",
+  "note": "<b>button</b> còn là nút bấm, như <b>press the button</b>.<br>Cài cúc áo là <b>do up your buttons</b>."
  },
  {
   "key": "zipper",
   "answer": "zip",
   "also": [],
   "vi": "khóa kéo",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>zip</b>, người Mỹ nói <b>zipper</b>.<br>Kéo khóa lên là <b>zip up</b>, mở ra là <b>unzip</b>."
  },
  {
   "key": "earring",
   "answer": "earring",
   "also": [],
   "vi": "khuyên tai",
-  "count": "c"
+  "count": "c",
+  "note": "Thường dùng số nhiều, <b>earrings</b>, vì đeo theo đôi."
  },
  {
   "key": "tuxedo",
@@ -3564,21 +3974,24 @@
    "tuxedo"
   ],
   "vi": "bộ lễ phục dạ tiệc (nam)",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>dinner jacket</b>, người Mỹ nói <b>tuxedo</b>.<br>Thiệp mời ghi <b>black tie</b> nghĩa là nam giới mặc bộ này."
  },
  {
   "key": "shape",
   "answer": "shape",
   "also": [],
   "vi": "hình dạng",
-  "count": "c"
+  "count": "c",
+  "note": "<b>in good shape</b> nghĩa là khỏe mạnh, sung sức.<br>Hỏi hình gì thì nói <b>What shape is it?</b>"
  },
  {
   "key": "circle",
   "answer": "circle",
   "also": [],
   "vi": "hình tròn",
-  "count": "c"
+  "count": "c",
+  "note": "Hai chữ <b>c</b> đọc khác nhau, chữ đầu như <b>s</b>, chữ sau như <b>k</b>.<br>Ngồi thành vòng tròn là <b>sit in a circle</b>."
  },
  {
   "key": "square",
@@ -3592,42 +4005,48 @@
   "answer": "triangle",
   "also": [],
   "vi": "hình tam giác",
-  "count": "c"
+  "count": "c",
+  "note": "<b>tri-</b> nghĩa là ba, như trong <b>tricycle</b>, xe ba bánh.<br>Tính từ là <b>triangular</b>."
  },
  {
   "key": "rectangle",
   "answer": "rectangle",
   "also": [],
   "vi": "hình chữ nhật",
-  "count": "c"
+  "count": "c",
+  "note": "Hình vuông là <b>square</b>, hình chữ nhật là <b>rectangle</b>.<br>Tính từ là <b>rectangular</b>."
  },
  {
   "key": "oval",
   "answer": "oval",
   "also": [],
   "vi": "hình bầu dục",
-  "count": "c"
+  "count": "c",
+  "note": "Hình bầu dục có dáng quả trứng.<br>Phòng làm việc của Tổng thống Mỹ là <b>the Oval Office</b>."
  },
  {
   "key": "sphere",
   "answer": "sphere",
   "also": [],
   "vi": "hình cầu",
-  "count": "c"
+  "count": "c",
+  "note": "<b>ph</b> đọc như <b>f</b>, nên <b>sphere</b> đọc là /sfɪə/.<br>Bán cầu là <b>hemisphere</b>."
  },
  {
   "key": "cube",
   "answer": "cube",
   "also": [],
   "vi": "hình lập phương",
-  "count": "c"
+  "count": "c",
+  "note": "Viên đá lạnh là <b>ice cube</b>.<br>Mét khối là <b>cubic metre</b>."
  },
  {
   "key": "cone",
   "answer": "cone",
   "also": [],
   "vi": "hình nón",
-  "count": "c"
+  "count": "c",
+  "note": "<b>cone</b> còn là quả thông, <b>pine cone</b>, và ốc quế kem, <b>ice-cream cone</b>.<br>Cọc nhựa hình nón chắn đường là <b>traffic cone</b>."
  },
  {
   "key": "rhombus",
@@ -3636,42 +4055,48 @@
    "diamond"
   ],
   "vi": "hình thoi",
-  "count": "c"
+  "count": "c",
+  "note": "Trong đời thường, hình thoi hay được gọi là <b>diamond</b>.<br>Quân rô trong bộ bài cũng là <b>diamonds</b>."
  },
  {
   "key": "pyramid",
   "answer": "pyramid",
   "also": [],
   "vi": "hình chóp",
-  "count": "c"
+  "count": "c",
+  "note": "Kim tự tháp Ai Cập cũng là <b>pyramid</b>.<br>Nhấn âm đầu, <b>PI-ra-mid</b>."
  },
  {
   "key": "angle",
   "answer": "angle",
   "also": [],
   "vi": "góc (hình học)",
-  "count": "c"
+  "count": "c",
+  "note": "Góc vuông là <b>right angle</b>.<br>Đừng nhầm với <b>angel</b>, thiên thần, đọc là /ˈeɪndʒl/."
  },
  {
   "key": "side",
   "answer": "side",
   "also": [],
   "vi": "cạnh (của hình)",
-  "count": "c"
+  "count": "c",
+  "note": "<b>side</b> còn là phía, bên, như <b>on the other side</b>.<br><b>side by side</b> nghĩa là sát cạnh nhau."
  },
  {
   "key": "colour",
   "answer": "colour",
   "also": [],
   "vi": "màu sắc",
-  "count": "c"
+  "count": "c",
+  "note": "Người Mỹ viết bỏ chữ <b>u</b>.<br>Hỏi màu gì là <b>What colour is it?</b>"
  },
  {
   "key": "red",
   "answer": "red",
   "also": [],
   "vi": "màu đỏ",
-  "count": "both"
+  "count": "both",
+  "note": "<b>red hair</b> là tóc màu hung, <b>red wine</b> là rượu vang đỏ.<br>Đỏ mặt vì ngượng là <b>go red</b>."
  },
  {
   "key": "blue",
@@ -3679,63 +4104,71 @@
   "also": [],
   "vi": "màu xanh dương",
   "count": "both",
-  "note": "Chữ xanh trong tiếng Việt ứng với cả <b>blue</b> và <b>green</b>."
+  "note": "Chữ xanh trong tiếng Việt ứng với cả <b>blue</b> và <b>green</b>.<br><b>feel blue</b> nghĩa là thấy buồn."
  },
  {
   "key": "green",
   "answer": "green",
   "also": [],
   "vi": "màu xanh lá cây",
-  "count": "both"
+  "count": "both",
+  "note": "<b>green</b> còn nghĩa là thân thiện với môi trường, như <b>green energy</b>.<br><b>green with envy</b> nghĩa là ghen tị."
  },
  {
   "key": "yellow",
   "answer": "yellow",
   "also": [],
   "vi": "màu vàng",
-  "count": "both"
+  "count": "both",
+  "note": "Đèn vàng giao thông ở Anh gọi là <b>amber</b>, không phải <b>yellow</b>.<br>Thẻ vàng trong bóng đá là <b>yellow card</b>."
  },
  {
   "key": "black",
   "answer": "black",
   "also": [],
   "vi": "màu đen",
-  "count": "both"
+  "count": "both",
+  "note": "Cà phê đen là <b>black coffee</b>.<br>Mắt thâm tím vì bị đánh là <b>a black eye</b>."
  },
  {
   "key": "white",
   "answer": "white",
   "also": [],
   "vi": "màu trắng",
-  "count": "both"
+  "count": "both",
+  "note": "Cà phê sữa ở Anh là <b>white coffee</b>.<br>Chữ <b>h</b> không đọc, /waɪt/."
  },
  {
   "key": "grey",
   "answer": "grey",
   "also": [],
   "vi": "màu xám",
-  "count": "both"
+  "count": "both",
+  "note": "Người Anh viết <b>grey</b>, người Mỹ viết <b>gray</b>.<br>Tóc bạc là <b>grey hair</b>."
  },
  {
   "key": "brown",
   "answer": "brown",
   "also": [],
   "vi": "màu nâu",
-  "count": "both"
+  "count": "both",
+  "note": "Gạo lứt là <b>brown rice</b>, bánh mì nguyên cám là <b>brown bread</b>.<br>Đường nâu là <b>brown sugar</b>."
  },
  {
   "key": "pink",
   "answer": "pink",
   "also": [],
   "vi": "màu hồng",
-  "count": "both"
+  "count": "both",
+  "note": "Hoa hồng là <b>rose</b>, còn <b>pink</b> chỉ là màu hồng."
  },
  {
   "key": "purple",
   "answer": "purple",
   "also": [],
   "vi": "màu tím",
-  "count": "both"
+  "count": "both",
+  "note": "<b>purple</b> là từ thông dụng nhất cho màu tím.<br>Tím nhạt là <b>lilac</b> hoặc <b>lavender</b>."
  },
  {
   "key": "light blue",
@@ -3744,14 +4177,16 @@
    "sky blue"
   ],
   "vi": "màu xanh da trời",
-  "count": "both"
+  "count": "both",
+  "note": "<b>light</b> trước tên màu nghĩa là nhạt, <b>dark</b> nghĩa là đậm, như <b>dark blue</b>.<br>Xanh tím than là <b>navy</b>."
  },
  {
   "key": "track",
   "answer": "platform",
   "also": [],
   "vi": "sân ga",
-  "count": "c"
+  "count": "c",
+  "note": "Đứng ở sân ga là <b>on the platform</b>. Tàu chạy từ sân ga số 4 là <b>from platform 4</b>."
  },
  {
   "key": "carriage",
@@ -3760,7 +4195,8 @@
    "coach"
   ],
   "vi": "toa tàu",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>carriage</b> hoặc <b>coach</b>, người Mỹ nói <b>car</b>.<br>Đọc hai âm tiết, /ˈkærɪdʒ/."
  },
  {
   "key": "coach",
@@ -3768,7 +4204,7 @@
   "also": [],
   "vi": "huấn luyện viên",
   "count": "c",
-  "note": "Ở Anh, <b>coach</b> còn là xe khách đường dài."
+  "note": "Ở Anh, <b>coach</b> còn là xe khách đường dài.<br>Động từ <b>coach</b> nghĩa là huấn luyện, kèm cặp."
  },
  {
   "key": "locomotive",
@@ -3777,7 +4213,8 @@
    "engine"
   ],
   "vi": "đầu máy (tàu hỏa)",
-  "count": "c"
+  "count": "c",
+  "note": "Trong đời thường người ta hay gọi là <b>engine</b>.<br>Nhấn âm thứ ba, <b>lo-co-MO-tive</b>."
  },
  {
   "key": "rail",
@@ -3786,14 +4223,16 @@
    "track"
   ],
   "vi": "đường ray",
-  "count": "c"
+  "count": "c",
+  "note": "Đi bằng tàu hỏa có thể nói <b>by rail</b>.<br>Đường sắt ở Anh là <b>railway</b>, ở Mỹ là <b>railroad</b>."
  },
  {
   "key": "tunnel",
   "answer": "tunnel",
   "also": [],
   "vi": "đường hầm",
-  "count": "c"
+  "count": "c",
+  "note": "<b>light at the end of the tunnel</b> nghĩa là tia hy vọng sau thời gian khó khăn.<br>Đường hầm dưới biển nối Anh với Pháp là <b>the Channel Tunnel</b>."
  },
  {
   "key": "pavement",
@@ -3801,14 +4240,15 @@
   "also": [],
   "vi": "vỉa hè",
   "count": "c",
-  "note": "Ở Anh, <b>pavement</b> là vỉa hè dành cho người đi bộ."
+  "note": "Ở Anh, <b>pavement</b> là vỉa hè cho người đi bộ. Người Mỹ nói <b>sidewalk</b>."
  },
  {
   "key": "turnstile",
   "answer": "turnstile",
   "also": [],
   "vi": "cửa quay (soát vé)",
-  "count": "c"
+  "count": "c",
+  "note": "Đi qua cửa quay là <b>go through the turnstile</b>.<br><b>stile</b> là bậc gỗ để trèo qua hàng rào ở đồng quê."
  },
  {
   "key": "entrance",
@@ -3817,7 +4257,8 @@
    "way in"
   ],
   "vi": "lối vào",
-  "count": "c"
+  "count": "c",
+  "note": "Lối vào chính là <b>the main entrance</b>. Kỳ thi đầu vào là <b>entrance exam</b>.<br>Biển ở Anh hay ghi <b>Way in</b>."
  },
  {
   "key": "exit",
@@ -3826,14 +4267,16 @@
    "way out"
   ],
   "vi": "lối ra",
-  "count": "c"
+  "count": "c",
+  "note": "Lối thoát hiểm là <b>emergency exit</b>.<br>Ở ga tàu điện ngầm London, biển lối ra thường ghi <b>Way out</b>."
  },
  {
   "key": "elevator",
   "answer": "lift",
   "also": [],
   "vi": "thang máy",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>lift</b>, người Mỹ nói <b>elevator</b>.<br><b>give someone a lift</b> nghĩa là cho ai đi nhờ xe."
  },
  {
   "key": "train window",
@@ -3849,7 +4292,8 @@
   "answer": "ticket office",
   "also": [],
   "vi": "phòng bán vé",
-  "count": "c"
+  "count": "c",
+  "note": "Quầy vé ở rạp hát, rạp phim lại gọi là <b>box office</b>."
  },
  {
   "key": "reservation",
@@ -3858,14 +4302,16 @@
    "booking"
   ],
   "vi": "sự đặt chỗ",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh hay nói <b>booking</b>, như <b>I've made a booking</b>.<br>Động từ là <b>reserve</b> hoặc <b>book</b>."
  },
  {
   "key": "season pass",
   "answer": "season ticket",
   "also": [],
   "vi": "vé tháng",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh, <b>season ticket</b> có thể là vé tuần, vé tháng hay vé năm.<br>Với bóng đá, đó là vé xem cả mùa giải."
  },
  {
   "key": "schedule",
@@ -3874,7 +4320,8 @@
    "schedule"
   ],
   "vi": "lịch trình (tàu, xe)",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>timetable</b>, người Mỹ hay nói <b>schedule</b>.<br>Thời khóa biểu ở trường cũng là <b>timetable</b>."
  },
  {
   "key": "departure board",
@@ -3883,7 +4330,8 @@
    "departures board"
   ],
   "vi": "bảng giờ khởi hành",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh hay nói <b>departures board</b>, có <b>s</b>.<br>Bảng giờ đến là <b>arrivals board</b>."
  },
  {
   "key": "newsstand",
@@ -3892,14 +4340,16 @@
    "news stand"
   ],
   "vi": "sạp báo",
-  "count": "c"
+  "count": "c",
+  "note": "Cửa hàng bán báo, kẹo và đồ lặt vặt ở Anh là <b>newsagent's</b>."
  },
  {
   "key": "announcement",
   "answer": "announcement",
   "also": [],
   "vi": "thông báo",
-  "count": "c"
+  "count": "c",
+  "note": "Đưa ra thông báo là <b>make an announcement</b>.<br>Động từ là <b>announce</b>."
  },
  {
   "key": "loudspeaker",
@@ -3908,70 +4358,80 @@
    "speaker"
   ],
   "vi": "loa",
-  "count": "c"
+  "count": "c",
+  "note": "Ngày nay người ta hay nói gọn là <b>speaker</b>.<br>Thông báo qua loa là <b>over the loudspeaker</b>."
  },
  {
   "key": "sign",
   "answer": "sign",
   "also": [],
   "vi": "biển báo",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>g</b> không đọc, /saɪn/, nhưng trong <b>signature</b> thì có đọc."
  },
  {
   "key": "departure",
   "answer": "departure",
   "also": [],
   "vi": "sự khởi hành",
-  "count": "c"
+  "count": "c",
+  "note": "Sảnh đi ở sân bay là <b>departures</b>, sảnh đến là <b>arrivals</b>.<br>Động từ là <b>depart</b>, trang trọng hơn <b>leave</b>."
  },
  {
   "key": "arrival",
   "answer": "arrival",
   "also": [],
   "vi": "sự đến nơi",
-  "count": "c"
+  "count": "c",
+  "note": "<b>on arrival</b> nghĩa là khi đến nơi.<br>Động từ <b>arrive</b> đi với <b>at</b> hoặc <b>in</b>, không dùng <b>to</b>."
  },
  {
   "key": "delay",
   "answer": "delay",
   "also": [],
   "vi": "sự chậm trễ",
-  "count": "c"
+  "count": "c",
+  "note": "Tàu bị trễ là <b>The train is delayed</b>.<br><b>without delay</b> nghĩa là ngay lập tức."
  },
  {
   "key": "stop",
   "answer": "stop",
   "also": [],
   "vi": "điểm dừng (xe)",
-  "count": "c"
+  "count": "c",
+  "note": "Điểm dừng xe buýt là <b>bus stop</b>.<br>Xuống ở điểm dừng tiếp theo là <b>get off at the next stop</b>."
  },
  {
   "key": "connection",
   "answer": "connection",
   "also": [],
   "vi": "sự kết nối",
-  "count": "c"
+  "count": "c",
+  "note": "Lỡ chuyến nối tiếp là <b>miss a connection</b>.<br>Mạng chập chờn là <b>a bad connection</b>."
  },
  {
   "key": "destination",
   "answer": "destination",
   "also": [],
   "vi": "điểm đến",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm thứ ba, <b>des-ti-NA-tion</b>.<br>Khác với <b>destiny</b>, nghĩa là số phận."
  },
  {
   "key": "passenger",
   "answer": "passenger",
   "also": [],
   "vi": "hành khách",
-  "count": "c"
+  "count": "c",
+  "note": "Ghế cạnh tài xế là <b>passenger seat</b>.<br>Nhấn âm đầu, <b>PAS-sen-ger</b>."
  },
  {
   "key": "commuter",
   "answer": "commuter",
   "also": [],
   "vi": "người đi làm xa hằng ngày",
-  "count": "c"
+  "count": "c",
+  "note": "Đi làm xa hằng ngày là <b>commute</b>, như <b>She commutes to London</b>."
  },
  {
   "key": "train chief",
@@ -3980,21 +4440,24 @@
    "guard"
   ],
   "vi": "trưởng tàu",
-  "count": "c"
+  "count": "c",
+  "note": "Ngày trước người Anh gọi là <b>guard</b>. Nhiều hãng tàu nay dùng <b>train manager</b> hoặc <b>conductor</b>."
  },
  {
   "key": "train driver",
   "answer": "train driver",
   "also": [],
   "vi": "người lái tàu",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>train driver</b>, người Mỹ nói <b>engineer</b>."
  },
  {
   "key": "ticket inspector",
   "answer": "ticket inspector",
   "also": [],
   "vi": "người soát vé",
-  "count": "c"
+  "count": "c",
+  "note": "Trên tàu, người soát vé hay nói <b>Tickets, please</b>.<br>Động từ <b>inspect</b> nghĩa là kiểm tra kỹ."
  },
  {
   "key": "luggage",
@@ -4004,28 +4467,31 @@
   ],
   "vi": "hành lý",
   "count": "u",
-  "note": "Không đếm được, nói <b>a piece of luggage</b>, không nói <b>luggages</b>."
+  "note": "Không đếm được, nói <b>a piece of luggage</b>, không nói <b>luggages</b>.<br>Người Mỹ hay nói <b>baggage</b>."
  },
  {
   "key": "crowd",
   "answer": "crowd",
   "also": [],
   "vi": "đám đông",
-  "count": "c"
+  "count": "c",
+  "note": "Trong đám đông là <b>in the crowd</b>.<br>Ở Anh, động từ theo sau có thể ở số ít hoặc số nhiều."
  },
  {
   "key": "match",
   "answer": "match",
   "also": [],
   "vi": "trận đấu",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh, trận bóng là <b>match</b>, người Mỹ hay nói <b>game</b>.<br><b>match</b> còn là que diêm, một từ khác hẳn."
  },
  {
   "key": "team",
   "answer": "team",
   "also": [],
   "vi": "đội",
-  "count": "c"
+  "count": "c",
+  "note": "Trong tiếng Anh Anh, <b>team</b> hay đi với động từ số nhiều, như <b>The team are playing well</b>."
  },
  {
   "key": "victory",
@@ -4034,7 +4500,8 @@
    "win"
   ],
   "vi": "chiến thắng",
-  "count": "c"
+  "count": "c",
+  "note": "Thắng ai là <b>victory over</b>, như <b>a victory over France</b>.<br>Trong thể thao người ta hay nói gọn là <b>win</b>."
  },
  {
   "key": "defeat",
@@ -4043,21 +4510,24 @@
    "loss"
   ],
   "vi": "trận thua",
-  "count": "c"
+  "count": "c",
+  "note": "<b>defeat</b> cũng là động từ, nghĩa là đánh bại.<br>Báo thể thao Anh hay viết <b>a 2-1 defeat to Arsenal</b>."
  },
  {
   "key": "draw",
   "answer": "draw",
   "also": [],
   "vi": "trận hòa",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>draw</b>, người Mỹ hay nói <b>tie</b>.<br>Hòa 1-1 là <b>a 1-1 draw</b>."
  },
  {
   "key": "tournament",
   "answer": "tournament",
   "also": [],
   "vi": "giải đấu",
-  "count": "c"
+  "count": "c",
+  "note": "Thời trung cổ, <b>tournament</b> là cuộc đấu thương trên lưng ngựa của các hiệp sĩ.<br>Vô địch giải là <b>win the tournament</b>."
  },
  {
   "key": "training",
@@ -4065,42 +4535,47 @@
   "also": [],
   "vi": "sự tập luyện",
   "count": "u",
-  "note": "Không đếm được, không nói <b>trainings</b>."
+  "note": "Không đếm được, không nói <b>trainings</b>.<br>Một buổi tập là <b>a training session</b>."
  },
  {
   "key": "player",
   "answer": "player",
   "also": [],
   "vi": "cầu thủ, người chơi",
-  "count": "c"
+  "count": "c",
+  "note": "Cầu thủ bóng đá ở Anh hay gọi là <b>footballer</b>.<br><b>player</b> còn là người chơi nhạc cụ, như <b>a piano player</b>."
  },
  {
   "key": "referee",
   "answer": "referee",
   "also": [],
   "vi": "trọng tài",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm cuối, <b>re-fe-REE</b>. Nói tắt là <b>ref</b>.<br>Trọng tài tennis và cricket là <b>umpire</b>."
  },
  {
   "key": "medal",
   "answer": "medal",
   "also": [],
   "vi": "huy chương",
-  "count": "c"
+  "count": "c",
+  "note": "Huy chương vàng là <b>gold medal</b>.<br>Đọc giống hệt <b>meddle</b>, nghĩa là xen vào chuyện người khác."
  },
  {
   "key": "champion",
   "answer": "champion",
   "also": [],
   "vi": "nhà vô địch",
-  "count": "c"
+  "count": "c",
+  "note": "Nói tắt là <b>champ</b>.<br>Giải vô địch là <b>championship</b>."
  },
  {
   "key": "captain",
   "answer": "captain",
   "also": [],
   "vi": "đội trưởng",
-  "count": "c"
+  "count": "c",
+  "note": "<b>captain</b> còn là thuyền trưởng và cơ trưởng máy bay.<br>Chữ <b>ai</b> đọc như <b>i</b> ngắn, /ˈkæptɪn/."
  },
  {
   "key": "ranking",
@@ -4109,7 +4584,8 @@
    "league table"
   ],
   "vi": "bảng xếp hạng",
-  "count": "c"
+  "count": "c",
+  "note": "Bảng xếp hạng thế giới thường ở số nhiều, <b>the world rankings</b>.<br>Bảng xếp hạng giải bóng đá ở Anh là <b>league table</b>."
  },
  {
   "key": "football",
@@ -4117,7 +4593,7 @@
   "also": [],
   "vi": "bóng đá",
   "count": "both",
-  "note": "Ở Anh, bóng đá là <b>football</b>; <b>soccer</b> là cách nói của Mỹ."
+  "note": "Ở Anh, bóng đá là <b>football</b>. <b>soccer</b> là cách nói của Mỹ.<br>Chơi bóng đá là <b>play football</b>, không có <b>the</b>."
  },
  {
   "key": "goalkeeper",
@@ -4127,14 +4603,16 @@
    "goalie"
   ],
   "vi": "thủ môn",
-  "count": "c"
+  "count": "c",
+  "note": "Nói ngắn là <b>keeper</b>. <b>goalie</b> là cách nói thân mật."
  },
  {
   "key": "foul",
   "answer": "foul",
   "also": [],
   "vi": "pha phạm lỗi",
-  "count": "c"
+  "count": "c",
+  "note": "Phạm lỗi là <b>commit a foul</b>.<br>Đừng nhầm với <b>fowl</b>, gia cầm, đọc y hệt."
  },
  {
   "key": "penalty kick",
@@ -4143,49 +4621,56 @@
    "penalty"
   ],
   "vi": "quả phạt đền",
-  "count": "c"
+  "count": "c",
+  "note": "Thường chỉ nói <b>penalty</b>.<br>Loạt sút luân lưu là <b>a penalty shoot-out</b>."
  },
  {
   "key": "card",
   "answer": "card",
   "also": [],
   "vi": "thẻ (vàng, đỏ)",
-  "count": "c"
+  "count": "c",
+  "note": "Thẻ vàng là <b>yellow card</b>, thẻ đỏ là <b>red card</b>.<br>Bị đuổi khỏi sân là <b>be sent off</b>."
  },
  {
   "key": "race",
   "answer": "race",
   "also": [],
   "vi": "cuộc đua",
-  "count": "c"
+  "count": "c",
+  "note": "Chạy đua là <b>run a race</b>, thắng cuộc đua là <b>win a race</b>.<br><b>race</b> còn nghĩa là chủng tộc, một từ khác hẳn."
  },
  {
   "key": "marathon",
   "answer": "marathon",
   "also": [],
   "vi": "cuộc chạy ma-ra-tông",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>th</b> đọc như trong <b>think</b>, không đọc thành <b>t</b>.<br>Chạy nửa chặng là <b>half marathon</b>."
  },
  {
   "key": "jump",
   "answer": "jump",
   "also": [],
   "vi": "cú nhảy",
-  "count": "c"
+  "count": "c",
+  "note": "Nhảy trong tiếng Việt vừa là <b>jump</b> vừa là <b>dance</b>. <b>jump</b> chỉ là bật người lên.<br>Nhảy xa là <b>long jump</b>, nhảy cao là <b>high jump</b>."
  },
  {
   "key": "finish line",
   "answer": "finishing line",
   "also": [],
   "vi": "vạch đích",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>finishing line</b>, người Mỹ nói <b>finish line</b>.<br>Về đích là <b>cross the finishing line</b>."
  },
  {
   "key": "tennis",
   "answer": "tennis",
   "also": [],
   "vi": "quần vợt",
-  "count": "u"
+  "count": "u",
+  "note": "Chơi quần vợt là <b>play tennis</b>, không có <b>the</b>.<br>Bóng bàn là <b>table tennis</b>."
  },
  {
   "key": "racket",
@@ -4194,56 +4679,64 @@
    "racquet"
   ],
   "vi": "vợt",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh viết cả <b>racket</b> và <b>racquet</b>.<br><b>racket</b> còn nghĩa là tiếng ồn ào, hoặc trò làm ăn bất chính."
  },
  {
   "key": "net",
   "answer": "net",
   "also": [],
   "vi": "lưới",
-  "count": "c"
+  "count": "c",
+  "note": "Trong bóng đá, ghi bàn đôi khi được nói là <b>find the net</b>.<br>Lưới đánh cá là <b>fishing net</b>."
  },
  {
   "key": "swimming",
   "answer": "swimming",
   "also": [],
   "vi": "bơi lội",
-  "count": "u"
+  "count": "u",
+  "note": "Đi bơi là <b>go swimming</b>.<br>Bể bơi là <b>swimming pool</b>, đồ bơi là <b>swimming costume</b> hoặc <b>swimsuit</b>."
  },
  {
   "key": "skiing",
   "answer": "skiing",
   "also": [],
   "vi": "trượt tuyết",
-  "count": "u"
+  "count": "u",
+  "note": "Viết hai chữ <b>i</b> liền nhau.<br>Đi trượt tuyết là <b>go skiing</b>."
  },
  {
   "key": "cycling",
   "answer": "cycling",
   "also": [],
   "vi": "đạp xe",
-  "count": "u"
+  "count": "u",
+  "note": "Đi đạp xe là <b>go cycling</b>.<br>Ở Anh, làn xe đạp là <b>cycle lane</b>."
  },
  {
   "key": "stadium",
   "answer": "stadium",
   "also": [],
   "vi": "sân vận động",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>a</b> đọc như ây, /ˈsteɪdiəm/.<br>Số nhiều thường là <b>stadiums</b>."
  },
  {
   "key": "gym",
   "answer": "gym",
   "also": [],
   "vi": "phòng tập thể dục",
-  "count": "c"
+  "count": "c",
+  "note": "<b>gym</b> là cách nói tắt của <b>gymnasium</b>.<br>Đi tập là <b>go to the gym</b>."
  },
  {
   "key": "bench",
   "answer": "bench",
   "also": [],
   "vi": "ghế dài",
-  "count": "c"
+  "count": "c",
+  "note": "Ghế dài thường thấy ở công viên hay sân ga, có thể không có tựa lưng.<br>Trong bóng đá, ghế dự bị cũng gọi bằng chính từ này."
  },
  {
   "key": "field",
@@ -4253,14 +4746,15 @@
   ],
   "vi": "sân bóng",
   "count": "c",
-  "note": "Sân bóng ở Anh là <b>pitch</b>; <b>field</b> thường là cánh đồng."
+  "note": "Người Anh nói <b>football pitch</b>, người Mỹ nói <b>field</b>.<br>Trên sân là <b>on the pitch</b>."
  },
  {
   "key": "strength",
   "answer": "strength",
   "also": [],
   "vi": "sức mạnh",
-  "count": "u"
+  "count": "u",
+  "note": "Tính từ là <b>strong</b>. Đọc /streŋθ/, có cả <b>ng</b> lẫn <b>th</b>.<br>Điểm mạnh là <b>strengths</b>, điểm yếu là <b>weaknesses</b>."
  },
  {
   "key": "trousers",
@@ -4268,21 +4762,23 @@
   "also": [],
   "vi": "quần dài",
   "count": "c",
-  "note": "Luôn ở số nhiều; <b>pants</b> ở Anh là quần lót."
+  "note": "Luôn ở số nhiều, nói <b>a pair of trousers</b>.<br>Người Mỹ nói <b>pants</b>, nhưng ở Anh <b>pants</b> là quần lót."
  },
  {
   "key": "jeans",
   "answer": "jeans",
   "also": [],
   "vi": "quần bò",
-  "count": "c"
+  "count": "c",
+  "note": "Luôn ở số nhiều, nói <b>a pair of jeans</b>.<br>Vải bò là <b>denim</b>."
  },
  {
   "key": "sweatshirt",
   "answer": "sweatshirt",
   "also": [],
   "vi": "áo nỉ",
-  "count": "c"
+  "count": "c",
+  "note": "<b>sweat</b> đọc là /swet/, vần với <b>wet</b>.<br>Áo nỉ có mũ là <b>hoodie</b>."
  },
  {
   "key": "waistcoat",
@@ -4290,14 +4786,15 @@
   "also": [],
   "vi": "áo gi lê",
   "count": "c",
-  "note": "Ở Anh, <b>vest</b> là áo lót ba lỗ, không phải áo gi lê."
+  "note": "Người Mỹ gọi áo gi lê là <b>vest</b>, nhưng ở Anh <b>vest</b> là áo lót ba lỗ."
  },
  {
   "key": "tracksuit",
   "answer": "tracksuit",
   "also": [],
   "vi": "bộ đồ thể thao",
-  "count": "c"
+  "count": "c",
+  "note": "Quần của bộ này là <b>tracksuit bottoms</b>."
  },
  {
   "key": "underwear",
@@ -4316,21 +4813,23 @@
   ],
   "vi": "quần lót",
   "count": "c",
-  "note": "Ở Anh, <b>pants</b> là quần lót; quần dài là <b>trousers</b>."
+  "note": "Ở Anh, <b>pants</b> là quần lót. Quần dài là <b>trousers</b>.<br>Người Mỹ lại dùng <b>pants</b> cho quần dài, nên dễ nhầm."
  },
  {
   "key": "sandal",
   "answer": "sandal",
   "also": [],
   "vi": "dép quai hậu",
-  "count": "c"
+  "count": "c",
+  "note": "Thường ở số nhiều, như <b>a pair of sandals</b>.<br>Dép xỏ ngón là <b>flip-flops</b>."
  },
  {
   "key": "slipper",
   "answer": "slipper",
   "also": [],
   "vi": "dép đi trong nhà",
-  "count": "c"
+  "count": "c",
+  "note": "Thường ở số nhiều, như <b>a pair of slippers</b>.<br>Dép này dễ xỏ vào, <b>slip on</b>."
  },
  {
   "key": "shoelace",
@@ -4339,7 +4838,8 @@
    "lace"
   ],
   "vi": "dây giày",
-  "count": "c"
+  "count": "c",
+  "note": "Buộc dây giày là <b>tie your shoelaces</b>.<br>Dây giày bị tuột là <b>Your shoelace is undone</b>."
  },
  {
   "key": "glasses",
@@ -4349,14 +4849,15 @@
   ],
   "vi": "kính mắt",
   "count": "c",
-  "note": "Luôn ở số nhiều, nói <b>a pair of glasses</b>."
+  "note": "Luôn ở số nhiều, nói <b>a pair of glasses</b>.<br>Kính râm là <b>sunglasses</b>, đeo kính là <b>wear glasses</b>."
  },
  {
   "key": "bracelet",
   "answer": "bracelet",
   "also": [],
   "vi": "vòng tay",
-  "count": "c"
+  "count": "c",
+  "note": "Đeo vòng là <b>wear a bracelet</b>.<br>Vòng cổ là <b>necklace</b>."
  },
  {
   "key": "handkerchief",
@@ -4365,14 +4866,16 @@
    "hanky"
   ],
   "vi": "khăn tay",
-  "count": "c"
+  "count": "c",
+  "note": "Đọc là /ˈhæŋkətʃɪf/, chữ <b>d</b> không đọc.<br>Nói thân mật là <b>hanky</b>."
  },
  {
   "key": "cap",
   "answer": "cap",
   "also": [],
   "vi": "mũ lưỡi trai",
-  "count": "c"
+  "count": "c",
+  "note": "Mũ có vành nói chung là <b>hat</b>.<br><b>cap</b> còn là nắp bút, nắp chai."
  },
  {
   "key": "keychain",
@@ -4381,21 +4884,24 @@
    "keyring"
   ],
   "vi": "móc chìa khóa",
-  "count": "c"
+  "count": "c",
+  "note": "Viết <b>key ring</b> hay <b>keyring</b> đều được.<br>Chùm chìa khóa là <b>a bunch of keys</b>."
  },
  {
   "key": "wool",
   "answer": "wool",
   "also": [],
   "vi": "len",
-  "count": "u"
+  "count": "u",
+  "note": "Chữ <b>oo</b> đọc ngắn như trong <b>good</b>.<br>Áo len ở Anh là <b>jumper</b>, ở Mỹ là <b>sweater</b>."
  },
  {
   "key": "silk",
   "answer": "silk",
   "also": [],
   "vi": "lụa",
-  "count": "u"
+  "count": "u",
+  "note": "Con tằm là <b>silkworm</b>.<br>Con đường tơ lụa là <b>the Silk Road</b>."
  },
  {
   "key": "knife",
@@ -4404,28 +4910,31 @@
   "vi": "dao",
   "count": "c",
   "plural": "knives",
-  "note": "Chữ k câm; số nhiều là <b>knives</b>."
+  "note": "Chữ <b>k</b> không đọc.<br>Số nhiều là <b>knives</b>, không phải <b>knifes</b>."
  },
  {
   "key": "microwave",
   "answer": "microwave",
   "also": [],
   "vi": "lò vi sóng",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>i</b> đọc là /aɪ/, /ˈmaɪkrəweɪv/.<br>Hâm bằng lò vi sóng cũng là <b>microwave</b>, như <b>microwave the soup</b>."
  },
  {
   "key": "washing machine",
   "answer": "washing machine",
   "also": [],
   "vi": "máy giặt",
-  "count": "c"
+  "count": "c",
+  "note": "Giặt giũ ở Anh là <b>do the washing</b>.<br><b>washing</b> cũng là quần áo cần giặt hoặc vừa giặt xong."
  },
  {
   "key": "dishwasher",
   "answer": "dishwasher",
   "also": [],
   "vi": "máy rửa bát",
-  "count": "c"
+  "count": "c",
+  "note": "Cho bát vào máy là <b>load the dishwasher</b>.<br>Rửa bát bằng tay ở Anh là <b>do the washing-up</b>."
  },
  {
   "key": "television",
@@ -4435,7 +4944,8 @@
    "telly"
   ],
   "vi": "ti vi",
-  "count": "both"
+  "count": "both",
+  "note": "Xem truyền hình là <b>watch TV</b>. Trên truyền hình là <b>on TV</b>.<br>Người Anh còn nói thân mật là <b>telly</b>."
  },
  {
   "key": "remote control",
@@ -4444,7 +4954,8 @@
    "remote"
   ],
   "vi": "điều khiển từ xa",
-  "count": "c"
+  "count": "c",
+  "note": "Nói tắt là <b>the remote</b>, như <b>Pass me the remote</b>."
  },
  {
   "key": "rug",
@@ -4453,14 +4964,16 @@
    "carpet"
   ],
   "vi": "thảm",
-  "count": "c"
+  "count": "c",
+  "note": "<b>rug</b> là thảm nhỏ trải một phần sàn. Thảm trải kín sàn là <b>carpet</b>."
  },
  {
   "key": "broom",
   "answer": "broom",
   "also": [],
   "vi": "chổi",
-  "count": "c"
+  "count": "c",
+  "note": "Chổi cán dài là <b>broom</b>, chổi cầm tay là <b>brush</b>.<br>Ban đầu <b>broom</b> là một loài cây bụi, cành dùng để bó chổi."
  },
  {
   "key": "vacuum cleaner",
@@ -4470,21 +4983,24 @@
    "vacuum"
   ],
   "vi": "máy hút bụi",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh hay gọi là <b>hoover</b>, theo tên một hãng.<br>Hút bụi là <b>hoover</b> hoặc <b>vacuum</b>."
  },
  {
   "key": "sponge",
   "answer": "sponge",
   "also": [],
   "vi": "miếng bọt biển",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>o</b> đọc như <b>u</b> trong <b>sun</b>, /spʌndʒ/.<br>Bánh bông lan ở Anh là <b>sponge cake</b>."
  },
  {
   "key": "drawer",
   "answer": "drawer",
   "also": [],
   "vi": "ngăn kéo",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh thường đọc giống hệt <b>draw</b>, /drɔː/.<br>Tủ nhiều ngăn kéo là <b>chest of drawers</b>."
  },
  {
   "key": "shelf",
@@ -4493,7 +5009,7 @@
   "vi": "giá (kệ)",
   "count": "c",
   "plural": "shelves",
-  "note": "Số nhiều là <b>shelves</b>."
+  "note": "Số nhiều là <b>shelves</b>, không phải <b>shelfs</b>.<br>Trên giá là <b>on the shelf</b>."
  },
  {
   "key": "hanger",
@@ -4503,7 +5019,8 @@
    "clothes hanger"
   ],
   "vi": "mắc áo",
-  "count": "c"
+  "count": "c",
+  "note": "Treo áo lên mắc là <b>put it on a hanger</b>.<br>Đừng nhầm với <b>hangar</b>, nhà để máy bay, đọc y hệt."
  },
  {
   "key": "light switch",
@@ -4512,7 +5029,8 @@
    "switch"
   ],
   "vi": "công tắc đèn",
-  "count": "c"
+  "count": "c",
+  "note": "Bật đèn là <b>switch on the light</b>, tắt đèn là <b>switch off the light</b>."
  },
  {
   "key": "door handle",
@@ -4521,35 +5039,40 @@
    "handle"
   ],
   "vi": "tay nắm cửa",
-  "count": "c"
+  "count": "c",
+  "note": "Tay nắm cửa tròn là <b>doorknob</b>."
  },
  {
   "key": "lock",
   "answer": "lock",
   "also": [],
   "vi": "ổ khóa",
-  "count": "c"
+  "count": "c",
+  "note": "Chìa của ổ khóa là <b>key</b>.<br>Ở Anh, từ này còn chỉ âu thuyền trên kênh đào."
  },
  {
   "key": "faucet",
   "answer": "tap",
   "also": [],
   "vi": "vòi nước",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>tap</b>, người Mỹ nói <b>faucet</b>.<br>Nước máy là <b>tap water</b>."
  },
  {
   "key": "doorbell",
   "answer": "doorbell",
   "also": [],
   "vi": "chuông cửa",
-  "count": "c"
+  "count": "c",
+  "note": "Bấm chuông là <b>ring the doorbell</b>."
  },
  {
   "key": "radiator",
   "answer": "radiator",
   "also": [],
   "vi": "lò sưởi (gắn tường)",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>a</b> đầu đọc là /eɪ/, /ˈreɪdieɪtə/.<br>Ở Anh, nhà thường sưởi bằng máy sưởi chạy nước nóng này."
  },
  {
   "key": "bathrobe",
@@ -4558,42 +5081,48 @@
    "dressing gown"
   ],
   "vi": "áo choàng tắm",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh hay nói <b>dressing gown</b>. <b>bathrobe</b> thường là loại vải bông mặc sau khi tắm."
  },
  {
   "key": "vinegar",
   "answer": "vinegar",
   "also": [],
   "vi": "giấm",
-  "count": "u"
+  "count": "u",
+  "note": "Nghĩa đen là rượu chua.<br>Ở Anh, người ta hay rưới giấm lên <b>fish and chips</b>."
  },
  {
   "key": "banana",
   "answer": "banana",
   "also": [],
   "vi": "quả chuối",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh đọc /bəˈnɑːnə/, chữ <b>a</b> giữa kéo dài.<br>Một nải chuối là <b>a bunch of bananas</b>."
  },
  {
   "key": "toothpaste",
   "answer": "toothpaste",
   "also": [],
   "vi": "kem đánh răng",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được. Một tuýp là <b>a tube of toothpaste</b>."
  },
  {
   "key": "toothbrush",
   "answer": "toothbrush",
   "also": [],
   "vi": "bàn chải đánh răng",
-  "count": "c"
+  "count": "c",
+  "note": "Dù đánh nhiều răng vẫn nói <b>toothbrush</b>, không phải <b>teethbrush</b>."
  },
  {
   "key": "shampoo",
   "answer": "shampoo",
   "also": [],
   "vi": "dầu gội",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được khi nói chung. Một chai là <b>a bottle of shampoo</b>.<br>Ban đầu từ này nghĩa là xoa bóp."
  },
  {
   "key": "body wash",
@@ -4602,14 +5131,16 @@
    "body wash"
   ],
   "vi": "sữa tắm",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được. Một chai là <b>a bottle of shower gel</b>.<br>Tắm vòi sen ở Anh là <b>have a shower</b>."
  },
  {
   "key": "razor",
   "answer": "razor",
   "also": [],
   "vi": "dao cạo râu",
-  "count": "c"
+  "count": "c",
+  "note": "Lưỡi dao cạo là <b>razor blade</b>.<br>Dao cạo điện là <b>electric razor</b> hoặc <b>shaver</b>."
  },
  {
   "key": "perfume",
@@ -4618,7 +5149,8 @@
    "scent"
   ],
   "vi": "nước hoa",
-  "count": "both"
+  "count": "both",
+  "note": "Ban đầu <b>perfume</b> là làn khói thơm từ trầm hương đốt lên.<br>Xịt nước hoa là <b>put on perfume</b>."
  },
  {
   "key": "cream",
@@ -4626,21 +5158,23 @@
   "also": [],
   "vi": "kem bôi da",
   "count": "both",
-  "note": "Kem lạnh để ăn là <b>ice cream</b>; <b>cream</b> còn là kem sữa."
+  "note": "Kem lạnh để ăn là <b>ice cream</b>. <b>cream</b> còn là kem sữa."
  },
  {
   "key": "deodorant",
   "answer": "deodorant",
   "also": [],
   "vi": "lăn khử mùi",
-  "count": "both"
+  "count": "both",
+  "note": "Nhấn âm thứ hai, <b>de-O-do-rant</b>.<br>Loại lăn là <b>roll-on</b>, loại xịt là <b>spray</b>."
  },
  {
   "key": "detergent",
   "answer": "detergent",
   "also": [],
   "vi": "chất tẩy rửa",
-  "count": "both"
+  "count": "both",
+  "note": "Bột giặt là <b>washing powder</b>, nước rửa bát ở Anh là <b>washing-up liquid</b>."
  },
  {
   "key": "napkin",
@@ -4649,7 +5183,8 @@
    "serviette"
   ],
   "vi": "khăn ăn",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói cả <b>napkin</b> và <b>serviette</b>.<br>Đuôi <b>-kin</b> nghĩa là nhỏ, nên đây là tấm khăn bàn nhỏ."
  },
  {
   "key": "dishcloth",
@@ -4658,14 +5193,16 @@
    "tea towel"
   ],
   "vi": "khăn lau bát",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh, khăn lau khô bát là <b>tea towel</b>, còn <b>dishcloth</b> thường dùng khi rửa."
  },
  {
   "key": "juice",
   "answer": "juice",
   "also": [],
   "vi": "nước ép",
-  "count": "both"
+  "count": "both",
+  "note": "Nước cam là <b>orange juice</b>.<br>Đọc là /dʒuːs/, chữ <b>i</b> không đọc."
  },
  {
   "key": "soft drink",
@@ -4674,7 +5211,8 @@
    "fizzy drink"
   ],
   "vi": "nước ngọt",
-  "count": "c"
+  "count": "c",
+  "note": "<b>soft</b> ở đây nghĩa là không có cồn.<br>Nước ngọt có ga ở Anh hay gọi là <b>fizzy drink</b>."
  },
  {
   "key": "package",
@@ -4683,14 +5221,16 @@
    "package"
   ],
   "vi": "bưu kiện",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>parcel</b>, người Mỹ hay nói <b>package</b>.<br>Gửi bưu kiện là <b>send a parcel</b>."
  },
  {
   "key": "medicine",
   "answer": "medicine",
   "also": [],
   "vi": "thuốc (chữa bệnh)",
-  "count": "both"
+  "count": "both",
+  "note": "Uống thuốc là <b>take medicine</b>, không nói <b>drink medicine</b>.<br>Người Anh thường đọc gọn hai âm tiết, /ˈmedsn/."
  },
  {
   "key": "band-aid",
@@ -4698,28 +5238,31 @@
   "also": [],
   "vi": "băng dán cá nhân",
   "count": "c",
-  "note": "<b>plaster</b> còn có nghĩa là vữa trát tường."
+  "note": "Người Mỹ gọi băng dán cá nhân là <b>Band-Aid</b>.<br><b>plaster</b> còn là vữa trát tường."
  },
  {
   "key": "magazine",
   "answer": "magazine",
   "also": [],
   "vi": "tạp chí",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh thường nhấn âm cuối, <b>ma-ga-ZINE</b>.<br>Ban đầu từ này nghĩa là kho chứa, nên băng đạn cũng là <b>magazine</b>."
  },
  {
   "key": "diaper",
   "answer": "nappy",
   "also": [],
   "vi": "bỉm (tã)",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh nói <b>nappy</b>, người Mỹ nói <b>diaper</b>.<br>Thay bỉm là <b>change a nappy</b>."
  },
  {
   "key": "volcano",
   "answer": "volcano",
   "also": [],
   "vi": "núi lửa",
-  "count": "c"
+  "count": "c",
+  "note": "Số nhiều thường là <b>volcanoes</b>, có chữ <b>e</b>.<br>Núi lửa phun trào là <b>the volcano erupts</b>."
  },
  {
   "key": "desert",
@@ -4727,28 +5270,31 @@
   "also": [],
   "vi": "sa mạc",
   "count": "c",
-  "note": "Đừng nhầm với <b>dessert</b> (món tráng miệng), có hai chữ s."
+  "note": "Đừng nhầm với <b>dessert</b>, món tráng miệng, có hai chữ <b>s</b>.<br><b>desert</b> nhấn âm đầu, <b>dessert</b> nhấn âm sau."
  },
  {
   "key": "meadow",
   "answer": "meadow",
   "also": [],
   "vi": "đồng cỏ",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>ea</b> đọc là /e/, như trong <b>bread</b>.<br><b>meadow</b> thường để cắt cỏ khô. Bãi chăn thả là <b>pasture</b>."
  },
  {
   "key": "waterfall",
   "answer": "waterfall",
   "also": [],
   "vi": "thác nước",
-  "count": "c"
+  "count": "c",
+  "note": "Thác lớn còn gọi là <b>falls</b>, như <b>Niagara Falls</b>."
  },
  {
   "key": "rock",
   "answer": "rock",
   "also": [],
   "vi": "đá (tảng đá, vách đá)",
-  "count": "both"
+  "count": "both",
+  "note": "Hòn đá nhỏ cầm ném được, người Anh gọi là <b>stone</b>. <b>rock</b> thường là đá lớn hay vách đá."
  },
  {
   "key": "peak",
@@ -4758,14 +5304,16 @@
    "top"
   ],
   "vi": "đỉnh nhọn (núi)",
-  "count": "c"
+  "count": "c",
+  "note": "Ngoài nghĩa đỉnh núi, <b>peak</b> còn là cao điểm.<br>Vé tàu ở Anh có loại <b>peak</b> và loại <b>off-peak</b> rẻ hơn."
  },
  {
   "key": "thunderstorm",
   "answer": "thunderstorm",
   "also": [],
   "vi": "cơn dông",
-  "count": "c"
+  "count": "c",
+  "note": "Sấm là <b>thunder</b>, chớp là <b>lightning</b>, cả cơn dông là <b>thunderstorm</b>."
  },
  {
   "key": "fog",
@@ -4774,14 +5322,16 @@
    "mist"
   ],
   "vi": "sương mù",
-  "count": "u"
+  "count": "u",
+  "note": "<b>fog</b> dày hơn <b>mist</b>.<br>Trời có sương mù là <b>It's foggy</b>."
  },
  {
   "key": "hail",
   "answer": "hail",
   "also": [],
   "vi": "mưa đá",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được. Một viên đá là <b>a hailstone</b>.<br>Trời mưa đá là <b>It's hailing</b>."
  },
  {
   "key": "lightning bolt",
@@ -4791,42 +5341,47 @@
   ],
   "vi": "tia chớp",
   "count": "u",
-  "note": "Không đếm được, nói <b>a flash of lightning</b>."
+  "note": "Không đếm được, nói <b>a flash of lightning</b>.<br>Đừng viết <b>lightening</b>, từ đó nghĩa là làm sáng hơn hoặc nhẹ hơn."
  },
  {
   "key": "thunder",
   "answer": "thunder",
   "also": [],
   "vi": "sấm",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được. Một tiếng sấm là <b>a clap of thunder</b>."
  },
  {
   "key": "rainbow",
   "answer": "rainbow",
   "also": [],
   "vi": "cầu vồng",
-  "count": "c"
+  "count": "c",
+  "note": "Nghĩa đen là cây cung của mưa.<br><b>bow</b> ở đây là cây cung, đọc vần với <b>go</b>."
  },
  {
   "key": "dew",
   "answer": "dew",
   "also": [],
   "vi": "sương (đọng trên lá)",
-  "count": "u"
+  "count": "u",
+  "note": "Người Anh đọc giống <b>due</b>, /djuː/.<br>Giọt sương là <b>dewdrop</b>."
  },
  {
   "key": "dawn",
   "answer": "dawn",
   "also": [],
   "vi": "bình minh",
-  "count": "both"
+  "count": "both",
+  "note": "Lúc bình minh là <b>at dawn</b>.<br>Từ sáng sớm đến tối mịt là <b>from dawn till dusk</b>."
  },
  {
   "key": "sunset",
   "answer": "sunset",
   "also": [],
   "vi": "hoàng hôn",
-  "count": "both"
+  "count": "both",
+  "note": "Lúc hoàng hôn là <b>at sunset</b>. Mặt trời mọc là <b>sunrise</b>."
  },
  {
   "key": "twilight",
@@ -4835,77 +5390,88 @@
    "dusk"
   ],
   "vi": "chạng vạng",
-  "count": "u"
+  "count": "u",
+  "note": "<b>twi-</b> nghĩa là hai, ánh sáng lưng chừng giữa ngày và đêm.<br>Lúc chạng vạng là <b>at twilight</b>."
  },
  {
   "key": "horizon",
   "answer": "horizon",
   "also": [],
   "vi": "đường chân trời",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm thứ hai, <b>ho-RI-zon</b>, nhưng <b>horizontal</b> lại nhấn <b>ho-ri-ZON-tal</b>.<br><b>on the horizon</b> nghĩa là sắp xảy ra."
  },
  {
   "key": "seed",
   "answer": "seed",
   "also": [],
   "vi": "hạt giống",
-  "count": "c"
+  "count": "c",
+  "note": "Gieo hạt là <b>sow seeds</b>.<br>Hạt nhỏ trong cam, táo là <b>pip</b>. Hạt cứng to là <b>stone</b>."
  },
  {
   "key": "root",
   "answer": "root",
   "also": [],
   "vi": "rễ cây",
-  "count": "c"
+  "count": "c",
+  "note": "Bén rễ là <b>take root</b>.<br>Nghĩa bóng là cội nguồn, như <b>my roots</b>."
  },
  {
   "key": "trunk",
   "answer": "trunk",
   "also": [],
   "vi": "thân cây",
-  "count": "c"
+  "count": "c",
+  "note": "<b>trunk</b> còn là vòi voi, và cốp xe ở Mỹ.<br>Người Anh gọi cốp xe là <b>boot</b>."
  },
  {
   "key": "mushroom",
   "answer": "mushroom",
   "also": [],
   "vi": "nấm",
-  "count": "c"
+  "count": "c",
+  "note": "Nấm ăn được là <b>mushroom</b>. Nấm dù độc thường gọi là <b>toadstool</b>."
  },
  {
   "key": "ice",
   "answer": "ice",
   "also": [],
   "vi": "băng (nước đá)",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được. Viên đá là <b>an ice cube</b>.<br>Kem lạnh là <b>ice cream</b>."
  },
  {
   "key": "wave",
   "answer": "wave",
   "also": [],
   "vi": "sóng",
-  "count": "c"
+  "count": "c",
+  "note": "<b>wave</b> còn là vẫy tay, như <b>wave goodbye</b>.<br>Đợt nắng nóng là <b>a heatwave</b>."
  },
  {
   "key": "mud",
   "answer": "mud",
   "also": [],
   "vi": "bùn",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được.<br>Lấm bùn là <b>muddy</b>, như <b>muddy boots</b>."
  },
  {
   "key": "cave",
   "answer": "cave",
   "also": [],
   "vi": "hang động",
-  "count": "c"
+  "count": "c",
+  "note": "Hang lớn và sâu là <b>cavern</b>.<br>Thám hiểm hang động là <b>caving</b>."
  },
  {
   "key": "forest",
   "answer": "forest",
   "also": [],
   "vi": "rừng",
-  "count": "c"
+  "count": "c",
+  "note": "Rừng nhỏ hơn là <b>wood</b> hoặc <b>the woods</b>.<br>Rừng mưa nhiệt đới là <b>rainforest</b>."
  },
  {
   "key": "path",
@@ -4914,7 +5480,8 @@
    "footpath"
   ],
   "vi": "đường mòn",
-  "count": "c"
+  "count": "c",
+  "note": "<b>path</b> là lối đi nhỏ. Đường cho xe là <b>road</b>.<br>Người Anh đọc /pɑːθ/, chữ <b>a</b> kéo dài."
  },
  {
   "key": "shore",
@@ -4923,35 +5490,40 @@
    "bank"
   ],
   "vi": "bờ (hồ, sông)",
-  "count": "c"
+  "count": "c",
+  "note": "Bờ biển hay bờ hồ là <b>shore</b>. Bờ sông thường là <b>bank</b>.<br>Lên bờ là <b>go ashore</b>."
  },
  {
   "key": "pond",
   "answer": "pond",
   "also": [],
   "vi": "ao",
-  "count": "c"
+  "count": "c",
+  "note": "<b>pond</b> nhỏ hơn <b>lake</b>.<br>Người Anh gọi đùa Đại Tây Dương là <b>the pond</b>, như <b>across the pond</b>."
  },
  {
   "key": "glacier",
   "answer": "glacier",
   "also": [],
   "vi": "sông băng",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh thường đọc /ˈɡlæsiə/, người Mỹ đọc /ˈɡleɪʃər/."
  },
  {
   "key": "plain",
   "answer": "plain",
   "also": [],
   "vi": "đồng bằng",
-  "count": "c"
+  "count": "c",
+  "note": "Đọc giống hệt <b>plane</b>, máy bay.<br>Tính từ <b>plain</b> nghĩa là trơn, đơn giản, như <b>plain yoghurt</b>."
  },
  {
   "key": "gorge",
   "answer": "gorge",
   "also": [],
   "vi": "hẻm núi",
-  "count": "c"
+  "count": "c",
+  "note": "Ban đầu <b>gorge</b> nghĩa là cổ họng, nên hẻm núi như cổ họng hẹp của núi.<br>Động từ <b>gorge</b> là ăn ngấu nghiến."
  },
  {
   "key": "summit",
@@ -4961,14 +5533,16 @@
    "top"
   ],
   "vi": "đỉnh núi",
-  "count": "c"
+  "count": "c",
+  "note": "<b>summit</b> còn là hội nghị thượng đỉnh, như <b>a G7 summit</b>.<br>Lên tới đỉnh là <b>reach the summit</b>."
  },
  {
   "key": "slope",
   "answer": "slope",
   "also": [],
   "vi": "sườn dốc",
-  "count": "c"
+  "count": "c",
+  "note": "Sườn dốc trượt tuyết là <b>ski slope</b>, hay gọi chung là <b>the slopes</b>."
  },
  {
   "key": "olive tree",
@@ -4977,49 +5551,56 @@
    "olive"
   ],
   "vi": "cây ô liu",
-  "count": "c"
+  "count": "c",
+  "note": "<b>olive</b> một mình có thể là cả cây lẫn quả.<br><b>offer an olive branch</b> nghĩa là chìa tay làm hòa."
  },
  {
   "key": "cypress",
   "answer": "cypress",
   "also": [],
   "vi": "cây bách",
-  "count": "c"
+  "count": "c",
+  "note": "Đọc giống hệt <b>Cyprus</b>, đảo Síp, /ˈsaɪprəs/."
  },
  {
   "key": "sunflower",
   "answer": "sunflower",
   "also": [],
   "vi": "hoa hướng dương",
-  "count": "c"
+  "count": "c",
+  "note": "Hạt hướng dương là <b>sunflower seeds</b>, dầu hướng dương là <b>sunflower oil</b>."
  },
  {
   "key": "poppy",
   "answer": "poppy",
   "also": [],
   "vi": "hoa anh túc",
-  "count": "c"
+  "count": "c",
+  "note": "Ở Anh, người ta cài hoa anh túc đỏ để tưởng nhớ người lính tử trận, nhất là quanh ngày 11 tháng Mười Một.<br>Ngày đó gọi là <b>Remembrance Day</b>."
  },
  {
   "key": "moss",
   "answer": "moss",
   "also": [],
   "vi": "rêu",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được.<br>Người sống lang bạt là <b>a rolling stone</b>, vì hòn đá lăn thì không bám rêu."
  },
  {
   "key": "bark",
   "answer": "bark",
   "also": [],
   "vi": "vỏ cây",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được khi nói về vỏ cây.<br><b>bark</b> còn nghĩa là chó sủa, một từ khác hẳn."
  },
  {
   "key": "breeze",
   "answer": "breeze",
   "also": [],
   "vi": "gió nhẹ",
-  "count": "c"
+  "count": "c",
+  "note": "Gió biển là <b>sea breeze</b>.<br><b>a breeze</b> còn nghĩa là việc rất dễ, như <b>It was a breeze</b>."
  },
  {
   "key": "darkness",
@@ -5028,7 +5609,8 @@
    "dark"
   ],
   "vi": "bóng tối",
-  "count": "u"
+  "count": "u",
+  "note": "Trong bóng tối thường nói <b>in the dark</b>.<br>Màn đêm buông xuống là <b>darkness falls</b>."
  },
  {
   "key": "ground",
@@ -5037,49 +5619,56 @@
    "soil"
   ],
   "vi": "mặt đất",
-  "count": "both"
+  "count": "both",
+  "note": "Ngã xuống đất là <b>fall to the ground</b>.<br>Tầng trệt ở Anh là <b>ground floor</b>. Người Mỹ gọi là <b>first floor</b>."
  },
  {
   "key": "lava",
   "answer": "lava",
   "also": [],
   "vi": "dung nham",
-  "count": "u"
+  "count": "u",
+  "note": "Không đếm được.<br>Đọc là /ˈlɑːvə/, chữ <b>a</b> đầu kéo dài."
  },
  {
   "key": "coast",
   "answer": "coast",
   "also": [],
   "vi": "bờ biển",
-  "count": "c"
+  "count": "c",
+  "note": "Ở bờ biển là <b>on the coast</b>.<br>Đi biển chơi ở Anh là <b>go to the seaside</b>."
  },
  {
   "key": "bay",
   "answer": "bay",
   "also": [],
   "vi": "vịnh",
-  "count": "c"
+  "count": "c",
+  "note": "<b>bay</b> thường nhỏ hơn <b>gulf</b>.<br>Vịnh Hạ Long là <b>Ha Long Bay</b>."
  },
  {
   "key": "gulf",
   "answer": "gulf",
   "also": [],
   "vi": "vịnh lớn",
-  "count": "c"
+  "count": "c",
+  "note": "Vịnh Bắc Bộ là <b>the Gulf of Tonkin</b>.<br><b>gulf</b> còn là hố sâu ngăn cách, như <b>the gulf between rich and poor</b>."
  },
  {
   "key": "peninsula",
   "answer": "peninsula",
   "also": [],
   "vi": "bán đảo",
-  "count": "c"
+  "count": "c",
+  "note": "Nghĩa đen là gần như một hòn đảo.<br>Nhấn âm thứ hai, <b>pe-NIN-su-la</b>."
  },
  {
   "key": "tide",
   "answer": "tide",
   "also": [],
   "vi": "thủy triều",
-  "count": "c"
+  "count": "c",
+  "note": "Triều lên là <b>high tide</b>, triều xuống là <b>low tide</b>.<br>Tục ngữ <b>Time and tide wait for no man</b> nghĩa là thời gian không chờ ai."
  },
  {
   "key": "marsh",
@@ -5088,7 +5677,8 @@
    "swamp"
   ],
   "vi": "đầm lầy",
-  "count": "c"
+  "count": "c",
+  "note": "<b>marsh</b> là đầm lầy cỏ. Đầm lầy có cây là <b>swamp</b>."
  },
  {
   "key": "mountain stream",
@@ -5098,7 +5688,8 @@
    "torrent"
   ],
   "vi": "suối trên núi",
-  "count": "c"
+  "count": "c",
+  "note": "<b>stream</b> là suối nói chung. Dòng nước chảy xiết là <b>torrent</b>."
  },
  {
   "key": "brook",
@@ -5107,7 +5698,8 @@
    "stream"
   ],
   "vi": "suối nhỏ",
-  "count": "c"
+  "count": "c",
+  "note": "<b>brook</b> là suối nhỏ, nhỏ hơn <b>stream</b>.<br>Ở miền Bắc nước Anh người ta còn nói <b>beck</b>."
  },
  {
   "key": "oasis",
@@ -5116,14 +5708,15 @@
   "vi": "ốc đảo",
   "count": "c",
   "plural": "oases",
-  "note": "Số nhiều là <b>oases</b>."
+  "note": "Số nhiều là <b>oases</b>, đọc /əʊˈeɪsiːz/.<br>Nghĩa bóng là chốn yên bình, như <b>an oasis of calm</b>."
  },
  {
   "key": "bush",
   "answer": "bush",
   "also": [],
   "vi": "bụi cây",
-  "count": "c"
+  "count": "c",
+  "note": "Nói vòng vo là <b>beat about the bush</b>."
  },
  {
   "key": "oak",
@@ -5132,7 +5725,8 @@
    "oak tree"
   ],
   "vi": "cây sồi",
-  "count": "c"
+  "count": "c",
+  "note": "Quả sồi là <b>acorn</b>.<br>Gỗ sồi cũng là <b>oak</b>, như <b>an oak table</b>."
  },
  {
   "key": "pine",
@@ -5141,7 +5735,8 @@
    "pine tree"
   ],
   "vi": "cây thông",
-  "count": "c"
+  "count": "c",
+  "note": "Quả thông là <b>pine cone</b>.<br>Động từ <b>pine</b> nghĩa là mòn mỏi nhớ mong, như <b>pine for home</b>."
  },
  {
   "key": "beech",
@@ -5150,7 +5745,8 @@
    "beech tree"
   ],
   "vi": "cây dẻ gai",
-  "count": "c"
+  "count": "c",
+  "note": "Đọc giống hệt <b>beach</b>, bãi biển."
  },
  {
   "key": "chestnut tree",
@@ -5159,112 +5755,128 @@
    "chestnut"
   ],
   "vi": "cây hạt dẻ",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>t</b> trong <b>chest</b> thường không đọc, /ˈtʃesnʌt/.<br>Hạt dẻ nướng là <b>roasted chestnuts</b>."
  },
  {
   "key": "earthquake",
   "answer": "earthquake",
   "also": [],
   "vi": "động đất",
-  "count": "c"
+  "count": "c",
+  "note": "Nói gọn là <b>quake</b>.<br>Động đất xảy ra là <b>an earthquake struck</b>."
  },
  {
   "key": "avalanche",
   "answer": "avalanche",
   "also": [],
   "vi": "tuyết lở",
-  "count": "c"
+  "count": "c",
+  "note": "Nghĩa bóng là dồn dập, như <b>an avalanche of emails</b>."
  },
  {
   "key": "hurricane",
   "answer": "hurricane",
   "also": [],
   "vi": "cuồng phong",
-  "count": "c"
+  "count": "c",
+  "note": "Bão ở Việt Nam là <b>typhoon</b>. <b>hurricane</b> là bão ở Đại Tây Dương."
  },
  {
   "key": "climate",
   "answer": "climate",
   "also": [],
   "vi": "khí hậu",
-  "count": "c"
+  "count": "c",
+  "note": "Biến đổi khí hậu là <b>climate change</b>.<br>Đừng nhầm với <b>weather</b>, thời tiết hằng ngày."
  },
  {
   "key": "monday",
   "answer": "Monday",
   "also": [],
   "vi": "thứ Hai",
-  "count": "c"
+  "count": "c",
+  "note": "Luôn viết hoa chữ đầu.<br>Vào thứ Hai là <b>on Monday</b>, không phải <b>in Monday</b>."
  },
  {
   "key": "tuesday",
   "answer": "Tuesday",
   "also": [],
   "vi": "thứ Ba",
-  "count": "c"
+  "count": "c",
+  "note": "Người Anh đọc /ˈtjuːzdeɪ/, có âm <b>y</b> nhẹ sau <b>t</b>.<br>Mỗi thứ Ba là <b>on Tuesdays</b>."
  },
  {
   "key": "wednesday",
   "answer": "Wednesday",
   "also": [],
   "vi": "thứ Tư",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>d</b> không đọc, <b>Wednesday</b> đọc là /ˈwenzdeɪ/."
  },
  {
   "key": "thursday",
   "answer": "Thursday",
   "also": [],
   "vi": "thứ Năm",
-  "count": "c"
+  "count": "c",
+  "note": "Chữ <b>th</b> đọc như trong <b>think</b>, /ˈθɜːzdeɪ/.<br>Vào thứ Năm là <b>on Thursday</b>."
  },
  {
   "key": "friday",
   "answer": "Friday",
   "also": [],
   "vi": "thứ Sáu",
-  "count": "c"
+  "count": "c",
+  "note": "Tối thứ Sáu là <b>on Friday night</b>.<br>Thứ Sáu ngày 13 là <b>Friday the 13th</b>, ngày bị coi là xui."
  },
  {
   "key": "saturday",
   "answer": "Saturday",
   "also": [],
   "vi": "thứ Bảy",
-  "count": "c"
+  "count": "c",
+  "note": "Cuối tuần ở Anh là <b>at the weekend</b>, ở Mỹ là <b>on the weekend</b>.<br>Sáng thứ Bảy là <b>on Saturday morning</b>."
  },
  {
   "key": "sunday",
   "answer": "Sunday",
   "also": [],
   "vi": "Chủ nhật",
-  "count": "c"
+  "count": "c",
+  "note": "Nghĩa đen là ngày của mặt trời.<br>Bữa trưa Chủ nhật truyền thống ở Anh là <b>Sunday roast</b>."
  },
  {
   "key": "season",
   "answer": "season",
   "also": [],
   "vi": "mùa",
-  "count": "c"
+  "count": "c",
+  "note": "<b>season</b> còn là mùa giải, như <b>the football season</b>.<br>Động từ <b>season</b> nghĩa là nêm gia vị."
  },
  {
   "key": "period",
   "answer": "period",
   "also": [],
   "vi": "khoảng thời gian",
-  "count": "c"
+  "count": "c",
+  "note": "Ở trường, <b>period</b> là một tiết học.<br>Người Mỹ gọi dấu chấm câu là <b>period</b>, người Anh gọi là <b>full stop</b>."
  },
  {
   "key": "duration",
   "answer": "duration",
   "also": [],
   "vi": "thời lượng",
-  "count": "u"
+  "count": "u",
+  "note": "Đây là từ trang trọng. Nói thường thì hỏi <b>How long does it last?</b>"
  },
  {
   "key": "decade",
   "answer": "decade",
   "also": [],
   "vi": "thập kỷ",
-  "count": "c"
+  "count": "c",
+  "note": "Nhấn âm đầu, /ˈdekeɪd/.<br>Hàng chục năm là <b>for decades</b>."
  },
  {
   "key": "millennium",
@@ -5273,14 +5885,15 @@
   "vi": "thiên niên kỷ",
   "count": "c",
   "plural": "millennia",
-  "note": "Số nhiều là <b>millennia</b>."
+  "note": "Số nhiều là <b>millennia</b> hoặc <b>millenniums</b>.<br>Viết hai chữ <b>l</b> và hai chữ <b>n</b>."
  },
  {
   "key": "calendar",
   "answer": "calendar",
   "also": [],
   "vi": "cuốn lịch",
-  "count": "c"
+  "count": "c",
+  "note": "Viết đuôi <b>-ar</b>, không phải <b>-er</b>.<br>Sổ ghi lịch hẹn ở Anh thường gọi là <b>diary</b>."
  },
  {
   "key": "alarm clock",
@@ -5289,7 +5902,8 @@
    "alarm"
   ],
   "vi": "đồng hồ báo thức",
-  "count": "c"
+  "count": "c",
+  "note": "Đặt báo thức là <b>set the alarm</b>. Chuông reo là <b>the alarm goes off</b>."
  },
  {
   "key": "appointment",
@@ -5297,21 +5911,23 @@
   "also": [],
   "vi": "cuộc hẹn",
   "count": "c",
-  "note": "Hẹn khám bệnh, hẹn công việc là <b>appointment</b>; hẹn hò là <b>date</b>."
+  "note": "Hẹn khám bệnh, hẹn công việc là <b>appointment</b>. Hẹn hò là <b>date</b>.<br>Đặt lịch hẹn là <b>make an appointment</b>."
  },
  {
   "key": "birthday",
   "answer": "birthday",
   "also": [],
   "vi": "sinh nhật",
-  "count": "c"
+  "count": "c",
+  "note": "Vào ngày sinh nhật là <b>on my birthday</b>.<br>Chúc mừng sinh nhật là <b>Happy birthday</b>."
  },
  {
   "key": "anniversary",
   "answer": "anniversary",
   "also": [],
   "vi": "ngày kỷ niệm",
-  "count": "c"
+  "count": "c",
+  "note": "Kỷ niệm ngày cưới là <b>wedding anniversary</b>.<br>Ngày sinh của người thì dùng <b>birthday</b>, không dùng <b>anniversary</b>."
  },
  {
   "key": "eve",
@@ -5327,7 +5943,7 @@
   "also": [],
   "vi": "kỳ nghỉ",
   "count": "c",
-  "note": "Ở Anh, đi nghỉ là <b>go on holiday</b>."
+  "note": "Ở Anh, đi nghỉ là <b>go on holiday</b>. Người Mỹ nói <b>vacation</b>.<br>Nghĩa đen là ngày thánh."
  },
  {
   "key": "type",
@@ -5337,7 +5953,8 @@
    "sort"
   ],
   "vi": "loại",
-  "count": "c"
+  "count": "c",
+  "note": "Sau <b>type of</b> thường không có mạo từ, như <b>this type of car</b>.<br>Nói thân mật hơn là <b>kind of</b> hoặc <b>sort of</b>."
  },
  {
   "key": "website",
@@ -5346,42 +5963,48 @@
    "site"
   ],
   "vi": "trang web",
-  "count": "c"
+  "count": "c",
+  "note": "Trên trang web là <b>on a website</b>, không dùng <b>in</b>."
  },
  {
   "key": "example",
   "answer": "example",
   "also": [],
   "vi": "ví dụ",
-  "count": "c"
+  "count": "c",
+  "note": "Ví dụ như là <b>for example</b>, viết tắt <b>e.g.</b><br>Làm gương là <b>set an example</b>."
  },
  {
   "key": "society",
   "answer": "society",
   "also": [],
   "vi": "xã hội",
-  "count": "both"
+  "count": "both",
+  "note": "Nói về xã hội nói chung thì không có <b>the</b>, như <b>in modern society</b>.<br>Nhấn âm thứ hai, /səˈsaɪəti/."
  },
  {
   "key": "service",
   "answer": "service",
   "also": [],
   "vi": "dịch vụ",
-  "count": "both"
+  "count": "both",
+  "note": "Phí phục vụ ở nhà hàng là <b>service charge</b>.<br>Trạm dừng nghỉ trên đường cao tốc ở Anh là <b>services</b>."
  },
  {
   "key": "video",
   "answer": "video",
   "also": [],
   "vi": "đoạn video",
-  "count": "c"
+  "count": "c",
+  "note": "Đọc là /ˈvɪdiəʊ/, nhấn âm đầu.<br>Quay một đoạn là <b>record a video</b> hoặc <b>film</b>."
  },
  {
   "key": "death",
   "answer": "death",
   "also": [],
   "vi": "cái chết",
-  "count": "both"
+  "count": "both",
+  "note": "Danh từ là <b>death</b>, tính từ là <b>dead</b>, động từ là <b>die</b>."
  },
  {
   "key": "base",
@@ -5391,20 +6014,23 @@
    "foundation"
   ],
   "vi": "nền tảng, cơ sở",
-  "count": "c"
+  "count": "c",
+  "note": "Dựa trên là <b>based on</b>, như <b>based on a true story</b>.<br><b>base</b> còn là căn cứ, như <b>an army base</b>."
  },
  {
   "key": "sense",
   "answer": "sense",
   "also": [],
   "vi": "giác quan",
-  "count": "c"
+  "count": "c",
+  "note": "Năm giác quan là <b>the five senses</b>.<br><b>make sense</b> nghĩa là hợp lý, dễ hiểu."
  },
  {
   "key": "cause",
   "answer": "cause",
   "also": [],
   "vi": "nguyên nhân",
-  "count": "c"
+  "count": "c",
+  "note": "Nguyên nhân của việc gì là <b>the cause of</b>, như <b>the cause of the fire</b>.<br>Lý do cho một quyết định thì dùng <b>reason</b>."
  }
 ]
