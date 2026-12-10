@@ -3979,7 +3979,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // whose note names no language has no line here and shows no marks.
   const ORIGIN_NAMES = { latin: 'Latin', greek: 'Greek', french: 'French', germanic: 'Germanic', arabic: 'Arabic', english: 'English',
     spanish: 'Spanish', persian: 'Persian', celtic: 'Celtic', americas: 'The Americas', turkish: 'Turkish', chinese: 'Chinese',
-    far: 'Farther afield', unknown: 'Nobody knows', named: 'Named after', sound: 'A sound', roundtrip: 'Round trip' };
+    far: 'Farther afield', unknown: 'Nobody knows', named: 'Named after', sound: 'A sound', roundtrip: 'Round trip', italian: 'Italian' };
   // → data.js: ORIGIN_ICONS
   const ORIGIN_KIND = { nouns: 'n', verbs: 'v', irregular: 'v', presente: 'v', adjectives: 'a', avverbi: 'd' };
   const ORIGIN_SECTIONS = { n: ['nouns'], v: ['verbs', 'irregular'], a: ['adjectives'], d: ['avverbi'] };
@@ -4027,12 +4027,12 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const srcLbl = cut > 0 ? full.slice(0, cut) : full, routeLbl = cut > 0 ? full.slice(cut + 3) : '';
     const kind = ORIGIN_KIND[card.subject || subject];
     const word = kind === 'v' || kind === 'a' ? String(card.noun) : String(card.italian || card.noun);
-    const italian = `<div class="origin-road"><span class="origin-road-lbl">Italian</span><span class="origin-road-body"><i lang="en-GB">${escapeHTML(word)}</i>${
+    const italian = `<div class="origin-road"><span class="origin-road-lbl">English</span><span class="origin-road-body"><i lang="en-GB">${escapeHTML(word)}</i>${
       route ? `<span class="origin-via" aria-hidden="true">→</span>${originSealHTML(route, ' is-route')}<span class="origin-road-via">${escapeHTML(routeLbl || `via ${ORIGIN_NAMES[route]}`)}</span>` : ''}</span></div>`;
     const routes = [...new Set(o.en.map(([, r]) => r).filter(r => r && ORIGIN_ICONS[r.toLowerCase()]))];
     const chips = o.en.map(([w, r]) => `<span class="origin-chip" lang="vi"><em>${escapeHTML(w)}</em>${
       r ? `<span class="origin-tag via">${originRouteHTML(r)}<span class="vh"> via ${escapeHTML(r)}</span></span>` : '<span class="origin-tag direct vh">direct</span>'}</span>`).join('');
-    const english = `<div class="origin-road origin-en"><span class="origin-road-lbl">English</span><span class="origin-road-body origin-chips">${chips}${
+    const english = `<div class="origin-road origin-en"><span class="origin-road-lbl">Vietnamese</span><span class="origin-road-body origin-chips">${chips}${
       routes.length ? `<span class="origin-via-lbl" aria-hidden="true">via ${routes.map(escapeHTML).join(' · ')}</span>` : ''}</span></div>`;
     const fork = '<svg class="origin-fork" viewBox="0 0 44 76" fill="none" aria-hidden="true" focusable="false"><path d="M0 38C18 38 18 14 40 14"></path><path d="M0 38C18 38 18 62 40 62"></path><path d="M35 10l5 4-5 4M35 58l5 4-5 4"></path></svg>';
     return `<div class="origin journey"><div class="origin-src">${originSealHTML(src)}<span class="origin-lbl">${escapeHTML(srcLbl)}</span>${originWordHTML(o)}</div>${fork}<div class="origin-roads">${italian}${english}</div></div>`;
@@ -10204,7 +10204,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // caches; when they differ, a banner offers to reload. Checked a few seconds after opening, whenever the
   // page comes back into view, and every ten minutes while in view (where there's a service worker — a real
   // browser; the tests call checkForUpdate themselves).
-  const BUILD = '2026-12-10T17:42Z';
+  const BUILD = '2026-12-10T17:59Z';
   let updateDismissed = false;
   async function checkForUpdate() {
     if (updateDismissed || !/^https?:$/.test(location.protocol) || typeof fetch !== 'function') return;

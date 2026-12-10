@@ -41,6 +41,21 @@
 
 **Dead code.** Il Mazzo's Italian engines (sentences, stories, the syllabifier, the Italian section data in `app.js`) are still in the file, unused. Removing them is a cleanup for later.
 
+## 2026-12-10 · Where each word comes from
+
+**Decision.** Nassim asked for the word etymologies, the way Il Mazzo shows them. The same origin line now sits on the back of every noun, verb, adjective and small-word card. It shows one or two seals (where the word began, and the language that brought it into English), a label, and the word it began as.
+
+**Data.** The origins live in `content/origins-*.json`, one object per word: `{ kind, key, marks, label, word, vi }`. `tools/build-data.js` writes them into `ORIGINS_TEXT` in Il Mazzo's line format. `validateOrigins` checks every line at start-up.
+
+**Marks.**
+- Native words use `english` with the label *Old English*. Compounds use `english` with *Made in English* and their parts (`rail + way`).
+- Norse and Dutch words use `germanic`, with the label naming which.
+- New: `italian`, a tricolour shield, for English's Italian loans (piano, balcony).
+
+**The two roads.** Il Mazzo's two roads read **English** (the word itself, with its route) and **Vietnamese**. The Vietnamese road lists Vietnamese words from the same source, mostly French loans (cà phê, xà phòng) and Chinese ones (trà). It only appears when the link is certain; most words have none.
+
+**How they were written.** Five agents wrote them from the standard etymologies (OED, Etymonline), with *perhaps* or *Nobody knows* where the origin is disputed, and never folk etymology. A native speaker should still check the Vietnamese relatives.
+
 ## For the native speaker to check
 
 The translators flagged these as uncertain:

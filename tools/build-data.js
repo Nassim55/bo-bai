@@ -158,7 +158,16 @@ for (const name of ['articles', 'possessives', 'pronouns', 'prepositions', 'be']
 blocks.EN_GRAMMAR = grammar;
 
 // Il Mazzo's origins and its word weights are Italian: none here yet
-blocks.ORIGINS_TEXT = '';
+// Where each word comes from: content/origins-*.json, one line a word in Il Mazzo's format, kind|key|marks|label|vi|word
+// (vi: the Vietnamese words from the same source, word:Route). Only lines for words still in the deck.
+{
+  const keys = { n: new Set(blocks.NOUN_ITEMS.map(n => n.noun)), v: new Set([...blocks.verbData, ...blocks.irregularVerbData].map(v => v.it)),
+                 a: new Set(blocks.adjData.map(a => a.it)), d: new Set(blocks.AVV_DATA.map(p => p.key)) };
+  const files = fs.readdirSync(path.join(ROOT, 'content')).filter(f => /^origins-.*\.json$/.test(f)).sort();
+  const seen = new Set();
+  blocks.ORIGINS_TEXT = files.flatMap(f => read(f)).filter(o => keys[o.kind] && keys[o.kind].has(o.key) && !seen.has(`${o.kind}|${o.key}`) && seen.add(`${o.kind}|${o.key}`))
+    .map(o => [o.kind, o.key, o.marks.join(' '), o.label || '', (o.vi || []).map(([w, r]) => (r ? `${w}:${r}` : w)).join(','), o.word || ''].join('|')).join('\n');
+}
 blocks.NUMERI_NOTES = {};
 
 // ---- Write: each block in place of its namesake (and the comments above it), new ones at the end ----

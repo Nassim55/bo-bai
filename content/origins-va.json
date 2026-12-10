@@ -1,0 +1,5621 @@
+[
+ {
+  "kind": "v",
+  "key": "speak",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "specan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "find",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "findan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "work",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wyrcan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "think",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "þencan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "bring",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "bringan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "watch",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wæccan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "call",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "kalla",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "arrive",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "ad + ripa",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "wait",
+  "marks": [
+   "germanic",
+   "french"
+  ],
+  "label": "Frankish · via Old French",
+  "word": "wahtōn",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "leave",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "lǣfan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "look for",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "lōcian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "try",
+  "marks": [
+   "french"
+  ],
+  "label": "Old French · origin unclear",
+  "word": "trier",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "love",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "lufian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "remember",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "rememorari",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "buy",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "bycgan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "use",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "uti",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "listen",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hlysnan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "eat",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "etan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "change",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Late Latin · via Old French",
+  "word": "cambiare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "study",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "studium",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "return",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "re + tornare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "ask",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "ascian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "prepare",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "praeparare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "pay",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "pacare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "start",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "styrtan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "show",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "scēawian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "live",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "lifian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "begin",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "beginnan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "send",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sendan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "continue",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "continuare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "enter",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "intrare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "explain",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "explanare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "sing",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "singan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "learn",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "leornian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "help",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "helpan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "believe",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "belȳfan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "receive",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "recipere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "sell",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sellan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "repeat",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "repetere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "fear",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "fǣran",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "hear",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hēran",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "sleep",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "slǣpan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "follow",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "folgian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "serve",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "servire",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "understand",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "understandan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "finish",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "finire",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "prefer",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "praeferre",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "clean",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "clǣne",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "build",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "byldan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "become",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "becuman",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "pass",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "passus",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "hope",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hopian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "introduce",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "introducere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "forget",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "forgietan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "consider",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "considerare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "accept",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "acceptare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "wish",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wȳscan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "meet",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "mētan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "pull",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "pullian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "lack",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Probably Middle Dutch",
+  "word": "lak",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "play",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "plegan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "accompany",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "companio",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "drive",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "drīfan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "imagine",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "imaginari",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "point",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "punctum",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "jump",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows · perhaps imitative",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "walk",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wealcan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "wash",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wascan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "touch",
+  "marks": [
+   "french"
+  ],
+  "label": "Old French · perhaps imitative",
+  "word": "tochier",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "check",
+  "marks": [
+   "persian",
+   "french"
+  ],
+  "label": "Persian · via Arabic and French",
+  "word": "shāh",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "kiss",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cyssan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "travel",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Probably Latin · via Old French",
+  "word": "tripalium",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "count",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "computare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "declare",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "declarare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "celebrate",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "celebrare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "prove",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "probare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "observe",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "observare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "represent",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "repraesentare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "cost",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "constare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "cook",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin · via Old English",
+  "word": "coquus",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "state",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "status",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "greet",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "grētan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "run",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "rinnan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "lose",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "losian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "laugh",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hlæhhan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "fall",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "feallan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "enjoy",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "gaudere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "beat",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "bēatan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "offer",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin · via Old English",
+  "word": "offerre",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "open",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "openian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "cover",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "cooperire",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "suffer",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Anglo-French",
+  "word": "sufferre",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "dress",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "directus",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "guarantee",
+  "marks": [
+   "germanic",
+   "french"
+  ],
+  "label": "Frankish · via French or Spanish",
+  "word": "warand",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "suggest",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "suggerere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "replace",
+  "marks": [
+   "latin"
+  ],
+  "label": "Made in English from Latin and French",
+  "word": "re + place",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "see",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sēon",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "seem",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "sœma",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "take",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "taka",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "put",
+  "marks": [
+   "english"
+  ],
+  "label": "Probably Old English",
+  "word": "putian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "know",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cnāwan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "ask for",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "ascian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "stay",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Anglo-French",
+  "word": "stare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "forgive",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "forgiefan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "treat",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "tractare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "pray",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "precari",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "mean",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "mǣnan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "give back",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "giefan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "write",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wrītan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "answer",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "andswarian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "exist",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "exsistere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "intend",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "intendere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "read",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "rǣdan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "hate",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hatian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "kill",
+  "marks": [
+   "english"
+  ],
+  "label": "Probably Old English",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "close",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "claudere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "win",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "winnan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "discover",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "discooperire",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "create",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "creare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "allow",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "allaudare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "stop",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin · via Old English",
+  "word": "stuppa",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "turn",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Latin and Old English",
+  "word": "tornos",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "tell",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "tellan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "decide",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "decidere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "shoot",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "scēotan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "dance",
+  "marks": [
+   "french"
+  ],
+  "label": "Old French · perhaps Frankish",
+  "word": "dancier",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "interest",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "interesse",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "marry",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "maritare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "avoid",
+  "marks": [
+   "french"
+  ],
+  "label": "Old French",
+  "word": "esvuidier",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "make a mistake",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "mistaka",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "give up",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "giefan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "save",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "salvare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "occupy",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "occupare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "deserve",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "deservire",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "escape",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old North French",
+  "word": "ex + cappa",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "reach",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "rǣcan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "thank",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "þancian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "go down",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "gān",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "fight",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "feohtan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "wake up",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wacian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "adore",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "adorare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "face",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "facies",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "swear",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "swerian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "aim",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "aestimare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "cry",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Probably Latin · via Old French",
+  "word": "quiritare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "worry",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wyrgan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "grow up",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "grōwan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "solve",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "solvere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "recognise",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "recognoscere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "add",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "addere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "manage",
+  "marks": [
+   "latin",
+   "italian"
+  ],
+  "label": "",
+  "word": "manus",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "protect",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "protegere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "hide",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hȳdan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "move",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "movere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "come back",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cuman",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "depend",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "dependere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "bring back",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "bringan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "wear",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "werian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "take part",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "pars, partis",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "share",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "scearu",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "cut",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows · perhaps Norse",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "admit",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "admittere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "raise",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "reisa",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "steal",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "stelan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "overcome",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "ofercuman",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "require",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "requirere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "teach",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "tǣcan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "discuss",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "discutere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "organise",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Greek · via Latin and French",
+  "word": "organon",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "throw",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "þrāwan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "joke",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "iocus",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "include",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "includere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "promise",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "promissum",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "hit",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "hitta",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "increase",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Anglo-French",
+  "word": "increscere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "confirm",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "confirmare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "appreciate",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "appretiare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "assure",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "securus",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "break",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "brecan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "attack",
+  "marks": [
+   "italian",
+   "french"
+  ],
+  "label": "",
+  "word": "attaccare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "vote",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "votum",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "breathe",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "brǣþ",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "destroy",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "destruere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "notice",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "notitia",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "risk",
+  "marks": [
+   "italian",
+   "french"
+  ],
+  "label": "",
+  "word": "risco",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "earn",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "earnian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "fly",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "flēogan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "improve",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Anglo-French",
+  "word": "prode",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "hire",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hȳrian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "respect",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "respicere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "report",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "reportare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "bet",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows · perhaps from abet",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "act",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "actus",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "proceed",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "procedere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "say",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "secgan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "want",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "vanta",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "come",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cuman",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "give",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "giefan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "like",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "līcian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "succeed",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "succedere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "go out",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "gān",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "hold",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "healdan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "remain",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "remanere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "die",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "deyja",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "get",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "geta",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "choose",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cēosan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "support",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "supportare",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "maintain",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "manus + tenere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "go up",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "gān",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "appear",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "apparere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "propose",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "proponere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "produce",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "producere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "contain",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "continere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "drink",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "drincan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "take off",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "taka",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "pick up",
+  "marks": [
+   "english"
+  ],
+  "label": "Probably Old English",
+  "word": "pīcian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "reduce",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "reducere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "belong",
+  "marks": [
+   "english"
+  ],
+  "label": "Middle English",
+  "word": "be + longen",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "own",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "āgen",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "lead",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "lǣdan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "intervene",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "intervenire",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "impose",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "imponere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "arrange",
+  "marks": [
+   "germanic",
+   "french"
+  ],
+  "label": "Frankish · via Old French",
+  "word": "hring",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "come from",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cuman",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "agree",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "gratus",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "welcome",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wilcumian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "sit",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sittan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "translate",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "translatus",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "suppose",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "supponere",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "pick",
+  "marks": [
+   "english"
+  ],
+  "label": "Probably Old English",
+  "word": "pīcian",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "be born",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "beran",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "be",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "bēon",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "have",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "habban",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "do",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "dōn",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "can",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cunnan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "go",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "gān",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "must",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "mōtan",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "be worth",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "weorþ",
+  "vi": []
+ },
+ {
+  "kind": "v",
+  "key": "be sorry",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sārig",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "big",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows · perhaps Norse",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "small",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "smæl",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "tall",
+  "marks": [
+   "english"
+  ],
+  "label": "Probably Old English",
+  "word": "getæl",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "low",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "lágr",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "long",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "lang",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "short",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sceort",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "thick",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "þicce",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "wide",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wīd",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "narrow",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "nearu",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "deep",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "dēop",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "light",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "lēoht",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "heavy",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hefig",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "good",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "gōd",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "bad",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows · perhaps Old English",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "beautiful",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "bellus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "ugly",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "uggligr",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "true",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "trēowe",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "fair",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "fæger",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "wrong",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "rangr",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "safe",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "salvus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "certain",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "certus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "new",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "nīwe",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "old",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "eald",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "first",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "fyrst",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "last",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "latost",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "young",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "geong",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "next",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "nēhsta",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "modern",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "modernus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "ancient",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "ante",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "hot",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hāt",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "cold",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cald",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "fast",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "fæst",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "slow",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "slāw",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "sweet",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "swēte",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "bitter",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "biter",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "salty",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sealt",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "hard",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "heard",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "soft",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sōfte",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "fresh",
+  "marks": [
+   "germanic",
+   "french"
+  ],
+  "label": "Frankish · via Old French",
+  "word": "frisk",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "strong",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "strang",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "weak",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "veikr",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "easy",
+  "marks": [
+   "french"
+  ],
+  "label": "Old French",
+  "word": "aise",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "difficult",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "difficultas",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "happy",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "happ",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "sad",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sæd",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "tired",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "tēorian",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "pleased",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "placere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "angry",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "angr",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "calm",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Probably Greek · via Italian and French",
+  "word": "kauma",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "nervous",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "nervus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "worried",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wyrgan",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "in love",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "lufu",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "rich",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "rīce",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "poor",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "pauper",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "expensive",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "expensa",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "full",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "full",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "empty",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "ǣmetta",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "open",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "open",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "closed",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "claudere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "clean",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "clǣne",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "dirty",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "drit",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "free",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "frēo",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "busy",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "bisig",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "comfortable",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "confortare",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "broken",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "brecan",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "healthy",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hǣlþ",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "ill",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "illr",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "alive",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "on + līfe",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "dead",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "dēad",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "white",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hwīt",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "black",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "blæc",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "red",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "rēad",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "green",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "grēne",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "yellow",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "geolu",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "blue",
+  "marks": [
+   "germanic",
+   "french"
+  ],
+  "label": "Frankish · via Old French",
+  "word": "blāo",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "grey",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "grǣg",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "pink",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows · from the flower's name",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "purple",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Latin and Old English",
+  "word": "porphyra",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "brown",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "brūn",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "kind",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "gecynde",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "nice",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "nescius",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "intelligent",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "intellegere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "important",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "importare",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "interesting",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "interesse",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "fun",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows · perhaps from fon, a fool",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "boring",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "serious",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "serius",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "cheerful",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Probably Greek · via Latin and French",
+  "word": "kara",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "shy",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "scēoh",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "honest",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "honestus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "generous",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "genus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "brave",
+  "marks": [
+   "italian",
+   "french"
+  ],
+  "label": "",
+  "word": "bravo",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "Italian",
+  "marks": [
+   "latin",
+   "italian"
+  ],
+  "label": "",
+  "word": "Italia",
+  "vi": [
+   [
+    "Ý",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "kind": "a",
+  "key": "French",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "Franca",
+  "vi": [
+   [
+    "Pháp",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "kind": "a",
+  "key": "English",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "Engle",
+  "vi": [
+   [
+    "Anh",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "kind": "a",
+  "key": "American",
+  "marks": [
+   "named"
+  ],
+  "label": "Named after Amerigo Vespucci",
+  "word": "",
+  "vi": [
+   [
+    "Mỹ",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "kind": "a",
+  "key": "German",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "Germanus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "Spanish",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "Hispania",
+  "vi": [
+   [
+    "Tây Ban Nha",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "kind": "a",
+  "key": "Chinese",
+  "marks": [
+   "chinese"
+  ],
+  "label": "Probably Chinese · via Persian",
+  "word": "Qín",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "Russian",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Perhaps Old Norse · via Slavic",
+  "word": "",
+  "vi": [
+   [
+    "Nga",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "kind": "a",
+  "key": "other",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "ōþer",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "same",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "sami",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "alone",
+  "marks": [
+   "english"
+  ],
+  "label": "Middle English",
+  "word": "all + one",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "better",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "betera",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "only",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "ānlic",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "second",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "secundus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "ready",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "rǣde",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "possible",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "possibilis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "third",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "þridda",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "different",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "differre",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "greater",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "grēat",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "skilled",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "skil",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "human",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "humanus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "perfect",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "perfectus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "excellent",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "excellere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "public",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "publicus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "strange",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "extraneus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "simple",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "simplex",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "clear",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "clarus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "special",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "species",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "fantastic",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Greek · via Latin and French",
+  "word": "phantastikos",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "present",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "praesens",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "necessary",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "necessarius",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "general",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "genus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "similar",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "similis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "official",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "officium",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "stupid",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "stupidus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "whole",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hāl",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "social",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "socius",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "close",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "clausus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "royal",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "rex, regis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "previous",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "praevius",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "upper",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "upp",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "normal",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "norma",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "quiet",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "quietus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "main",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "mægen",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "national",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "natio",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "local",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "locus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "exact",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "exactus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "far",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "feorr",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "secret",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "secretus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "crazy",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows · perhaps Norse",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "political",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Latin",
+  "word": "politikos",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "still",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "stille",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "careful",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "caru",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "private",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "privatus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "personal",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "persona",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "brief",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "brevis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "common",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "communis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "famous",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "fama",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "continuous",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "continuus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "impossible",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "impossibilis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "dangerous",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "dominus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "usual",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "usus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "incredible",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "incredibilis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "natural",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "natura",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "half",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "healf",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "military",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "miles, militis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "various",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "varius",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "civil",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "civis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "cheap",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cēap",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "internal",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "internus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "huge",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows · via Old French",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "worse",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wiersa",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "direct",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "directus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "complete",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "completus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "useless",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "usus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "well-known",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "well + known",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "positive",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "positivus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "wonderful",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "wundor",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "legal",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "lex, legis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "average",
+  "marks": [
+   "arabic",
+   "french"
+  ],
+  "label": "Perhaps Arabic · via Italian and French",
+  "word": "ʿawār",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "European",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Greek · via Latin and French",
+  "word": "Eurōpē",
+  "vi": [
+   [
+    "Âu",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "kind": "a",
+  "key": "terrible",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "terrere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "fourth",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "fēorþa",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "false",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "falsus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "ministerial",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "minister",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "regional",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "regio",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "capable",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "capere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "single",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "singulus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "silent",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "silere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "international",
+  "marks": [
+   "latin"
+  ],
+  "label": "Made in English by Jeremy Bentham",
+  "word": "inter + national",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "maximum",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "maximus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "central",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Greek · via Latin and French",
+  "word": "kentron",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "technical",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Latin",
+  "word": "tekhnikos",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "recent",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "recens",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "flat",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "flatr",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "final",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "finis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "sexual",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "sexus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "injured",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "iniuria",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "double",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "duplus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "hidden",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hȳdan",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "criminal",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "crimen",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "powerful",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "posse",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "fifth",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "fīfta",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "favourite",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Italian and French",
+  "word": "favor",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "scientific",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "scientia",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "cute",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin · shortened from acute",
+  "word": "acutus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "lucky",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Probably Middle Dutch",
+  "word": "luc",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "equal",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "aequalis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "available",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "valere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "unusual",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "usus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "historical",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Latin",
+  "word": "historia",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "negative",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "negare",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "global",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "globus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "absurd",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "absurdus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "even",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "efen",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "lesser",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "lǣssa",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "subsequent",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "subsequi",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "original",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "origo, originis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "minimum",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "minimus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "sixth",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sixta",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "commercial",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "commercium",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "sunny",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "sunne",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "punctual",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "punctum",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "extraordinary",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "extraordinarius",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "current",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "currere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "splendid",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "splendidus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "useful",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "usus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "pure",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "purus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "future",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "futurus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "obvious",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "obvius",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "electric",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Modern Latin",
+  "word": "ēlektron",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "female",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "femella",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "classic",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "classicus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "following",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "folgian",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "enough",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "genōg",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "ridiculous",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "ridiculus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "Japanese",
+  "marks": [
+   "chinese"
+  ],
+  "label": "Chinese · via Malay",
+  "word": "Rìběn",
+  "vi": [
+   [
+    "Nhật Bản",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "kind": "a",
+  "key": "opposite",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "opponere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "armed",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "arma",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "complicated",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "complicare",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "horrible",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "horrere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "specific",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "specificus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "sincere",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "sincerus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "fundamental",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "fundamentum",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "nuclear",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "nucleus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "violent",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "violentus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "foreign",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "foris",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "naked",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "nacod",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "typical",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Latin",
+  "word": "typos",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "awful",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "agi",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "federal",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "foedus, foederis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "responsible",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "respondere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "external",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "externus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "religious",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "religio",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "precious",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "pretium",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "suitable",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Anglo-French",
+  "word": "sequi",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "sacred",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "sacer",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "magnificent",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "magnificus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "financial",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "finis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "drunk",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "druncen",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "magic",
+  "marks": [
+   "persian",
+   "french"
+  ],
+  "label": "Old Persian · via Greek, Latin, French",
+  "word": "maguš",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "convinced",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "convincere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "innocent",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "innocens",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "rare",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "rarus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "total",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "totus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "valid",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "validus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "professional",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "professio",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "proud",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "prode",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "further",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "furþor",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "popular",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "populus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "absolute",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "absolutus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "illegal",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "illegalis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "evident",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "evidens",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "likely",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "líkligr",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "active",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "activus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "relative",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "relativus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "guilty",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "gylt",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "correct",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "corrigere",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "physical",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Latin",
+  "word": "physis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "mental",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "mens, mentis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "adult",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "adultus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "sudden",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "subitaneus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "stunning",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "tonare",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "practical",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Latin",
+  "word": "praktikos",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "Christian",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Latin",
+  "word": "Khristos",
+  "vi": [
+   [
+    "Cơ Đốc",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "kind": "a",
+  "key": "sporty",
+  "marks": [
+   "french"
+  ],
+  "label": "Old French",
+  "word": "desport",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "interested",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "interesse",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "complex",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "complexus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "curious",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "cura",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "quick",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cwic",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "digital",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "digitus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "lower",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "lágr",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "considerable",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "considerare",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "moral",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "mos, moris",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "fake",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows · perhaps German",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "noble",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "nobilis",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "romantic",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "Romanus",
+  "vi": [
+   [
+    "lãng mạn",
+    "Chinese"
+   ]
+  ]
+ },
+ {
+  "kind": "a",
+  "key": "domestic",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "domus",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "dark",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "deorc",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "unknown",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "cnāwan",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "school",
+  "marks": [
+   "greek"
+  ],
+  "label": "Greek · via Latin and Old English",
+  "word": "skholē",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "right",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "riht",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "chemical",
+  "marks": [
+   "arabic"
+  ],
+  "label": "Arabic · via Medieval Latin",
+  "word": "al-kīmiyā",
+  "vi": []
+ },
+ {
+  "kind": "a",
+  "key": "familiar",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "",
+  "word": "familia",
+  "vi": []
+ }
+]

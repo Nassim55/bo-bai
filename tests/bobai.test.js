@@ -47,5 +47,11 @@ d.getElementById('start-btn').click();
 ok(d.getElementById('prompt').textContent.includes('năm'), 'a card shows the Vietnamese');
 d.getElementById('answer').value = 'a year'; d.getElementById('submit').click();
 ok(d.getElementById('feedback').className.includes('correct') && !d.getElementById('feedback').className.includes('incorrect'), 'a year is right');
+ok(!!d.querySelector('#feedback .origin'), 'the back shows where the word comes from');
+
+// Where each word comes from: every noun, verb, adjective and small word has a line
+const lacking = ev("Object.entries({ n: NOUN_ITEMS.map(n => n.noun), v: [...verbData, ...irregularVerbData].map(v => v.it), a: adjData.map(a => a.it), d: AVV_DATA.map(p => p.key) }).flatMap(([k, keys]) => keys.filter(x => !ORIGINS[k].has(String(x))).map(x => k + '|' + x))");
+ok(lacking.length === 0, `every word has an origin (${lacking.length} without: ${lacking.slice(0, 4).join(', ')})`);
+ok(ev("ORIGINS.n.get('house').marks[0]") === 'english' && ev("ORIGINS.n.get('house').word") === 'hūs', 'house: Old English hūs');
 ok(errors.length === 0, 'no runtime errors');
 done();
