@@ -177,3 +177,11 @@ The translators flagged these as uncertain:
 - entry (*sự vào (lối vào)*)
 
 **Not yet working: Vietnamese voice in Hands-free.** It asks Il Mazzo's Worker for a `vi` voice, and the Worker has only `it` and `en`. The device's own Vietnamese voice is used meanwhile.
+
+## 2026-12-11 · The chips name their way in
+
+**Decision.** Passed here from Il Mazzo at Nassim's ask (its commit 9d981c0; canvas *Il Mazzo — naming the language on the English chips*, 16oPg5ZxP4qHhFfBybED8t, design B3). The seal alone was too small to tell which language it stood for. Each Vietnamese chip now shows its seal, then a small VIA stacked over the language's name in mono capitals, the two lines no taller than the seal (`originWayHTML`). Nassim: "just say via for all of them", so a relative straight from the source would say *via Latin* too. Every Vietnamese relative here has a route today (French, Chinese, English), so every chip reads *via French*, *via Chinese* or *via English*.
+- The words are English inside a Vietnamese chip, so `.origin-way` carries `lang="en-GB"`. A chip reads as one phrase: *ma-ra-tông via French*.
+- The seals lost their tooltips and hidden read-outs, since the words are in sight.
+- On a phone VIETNAMESE sits over the chips, so two fit a line.
+- `validateOrigins` now warns when a relative comes straight from a source that is no language (*Nobody knows*, a sound, a round trip), or from a *Named after* line with no name.

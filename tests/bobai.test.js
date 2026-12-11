@@ -97,6 +97,15 @@ ok(ev("ORIGIN_ICONS.dutch && ORIGIN_ICONS.italian && !/id=/.test(ORIGIN_ICONS.it
 const kin = band('marathon');
 ok(kin?.querySelector('.origin-en .origin-en-lbl')?.textContent === 'Vietnamese' && kin.querySelector('.origin-chip[lang="vi"] .origin-chip-seal'), 'marathon: the Vietnamese relatives, each with its way in');
 ok(stops(kin)[0]?.querySelector('.origin-lbl')?.textContent === 'Named after' && stops(kin)[0].querySelector('.origin-word')?.textContent === 'Marathon', 'named after: the name under the seal');
+// Dec 11 2026 (as Il Mazzo's B3): beside each seal, a small VIA over the language's name, in English — "via" on every chip
+const wayOf = chip => chip && [chip.querySelector('.origin-way-via')?.textContent.trim(), chip.querySelector('.origin-way-lang')?.textContent].join(' ');
+const chipIn = (el, w) => [...(el?.querySelectorAll('.origin-en .origin-chip') || [])].find(c => c.querySelector('em')?.textContent === w);
+ok(wayOf(chipIn(kin, 'ma-ra-tông')) === 'via French' && chipIn(kin, 'ma-ra-tông').querySelector('.origin-way')?.getAttribute('lang') === 'en-GB'
+  && chipIn(kin, 'ma-ra-tông').textContent === 'ma-ra-tông via French', 'ma-ra-tông via French: in sight, in English, read as one phrase');
+const teaBand = band('tea');
+ok(wayOf(chipIn(teaBand, 'trà')) === 'via Chinese' && chipIn(teaBand, 'trà').querySelector('.origin-chip-seal svg')?.innerHTML === ev('ORIGIN_ICONS.chinese'), 'trà via Chinese, under the Chinese seal');
+ok([...teaBand.querySelectorAll('.origin-chip')].every(c => /^via \S/.test(wayOf(c))) && !teaBand.querySelector('.origin-en [title], .origin-en .vh, .origin-route-txt'),
+  'every chip says via and its language: no tooltip, nothing hidden');
 ev("ORIGINS.n.get('decade').routeWord = ''");
 ok(stops(band('decade'))[1] && !stops(band('decade'))[1].querySelector('.origin-word'), 'without a route word, its stop shows the seal and the name');
 ev("ORIGINS.n.get('decade').routeWord = 'décade'");
