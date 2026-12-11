@@ -129,7 +129,7 @@
    "french"
   ],
   "label": "",
-  "word": "contrāta",
+  "word": "contrata",
   "vi": [],
   "route": "contree"
  },
@@ -163,8 +163,13 @@
    "french"
   ],
   "label": "",
-  "word": "cāsus",
-  "vi": [],
+  "word": "casus",
+  "vi": [
+   [
+    "ca",
+    "French"
+   ]
+  ],
   "route": "cas"
  },
  {
@@ -175,7 +180,7 @@
    "french"
   ],
   "label": "",
-  "word": "mōmentum",
+  "word": "momentum",
   "vi": [],
   "route": "moment"
  },
@@ -217,7 +222,7 @@
    "french"
   ],
   "label": "",
-  "word": "cīvitās, cīvitātis",
+  "word": "civitas, civitatis",
   "vi": [],
   "route": "cité"
  },
@@ -519,7 +524,7 @@
    "french"
   ],
   "label": "Probably Germanic · via Italian and French",
-  "word": "",
+  "word": "kruppaz",
   "vi": [],
   "route": "groupe"
  },
@@ -533,7 +538,7 @@
   "label": "Greek · via Latin and French",
   "word": "historia",
   "vi": [],
-  "route": "storie"
+  "route": "estorie"
  },
  {
   "kind": "n",
@@ -597,8 +602,9 @@
    "french"
   ],
   "label": "",
-  "word": "minūta",
-  "vi": []
+  "word": "minuta",
+  "vi": [],
+  "route": "minute"
  },
  {
   "kind": "n",
@@ -608,7 +614,7 @@
    "french"
   ],
   "label": "",
-  "word": "aetās, aetātis",
+  "word": "aetas, aetatis",
   "vi": [],
   "route": "aage"
  },
@@ -641,7 +647,8 @@
   ],
   "label": "",
   "word": "officium",
-  "vi": []
+  "vi": [],
+  "route": "office"
  },
  {
   "kind": "n",
@@ -670,7 +677,7 @@
    "latin"
   ],
   "label": "Latin, borrowed into Old English",
-  "word": "līnea",
+  "word": "linea",
   "vi": []
  },
  {
@@ -704,7 +711,7 @@
    "latin"
   ],
   "label": "",
-  "word": "resultāre",
+  "word": "resultare",
   "vi": []
  },
  {
@@ -715,7 +722,7 @@
    "french"
   ],
   "label": "",
-  "word": "quaestiō, quaestiōnis",
+  "word": "quaestio, quaestionis",
   "vi": [],
   "route": "questiun"
  },
@@ -737,8 +744,9 @@
    "french"
   ],
   "label": "",
-  "word": "ratiō, ratiōnis",
-  "vi": []
+  "word": "ratio, rationis",
+  "vi": [],
+  "route": "raisun"
  },
  {
   "kind": "n",
@@ -808,7 +816,7 @@
    "french"
   ],
   "label": "",
-  "word": "flōs, flōris",
+  "word": "flos, floris",
   "vi": [],
   "route": "flor"
  },
@@ -849,7 +857,7 @@
    "latin"
   ],
   "label": "Latin, borrowed into Old English",
-  "word": "vīnum",
+  "word": "vinum",
   "vi": [
    [
     "vang",
@@ -862,16 +870,17 @@
   "key": "coffee",
   "marks": [
    "arabic",
-   "turkish"
+   "dutch"
   ],
-  "label": "Arabic · via Turkish, then Dutch or Italian",
+  "label": "Arabic · via Turkish and Dutch",
   "word": "qahwa",
   "vi": [
    [
     "cà phê",
     "French"
    ]
-  ]
+  ],
+  "route": "koffie"
  },
  {
   "kind": "n",
@@ -913,7 +922,12 @@
   ],
   "label": "Made from Greek",
   "word": "tēle + phōnē",
-  "vi": []
+  "vi": [
+   [
+    "phôn",
+    "English"
+   ]
+  ]
  },
  {
   "kind": "n",
@@ -935,8 +949,9 @@
    "french"
   ],
   "label": "",
-  "word": "studēns, studentis",
-  "vi": []
+  "word": "studens, studentis",
+  "vi": [],
+  "route": "estudiant"
  },
  {
   "kind": "n",
@@ -958,7 +973,7 @@
    "french"
   ],
   "label": "",
-  "word": "hospitāle",
+  "word": "hospitale",
   "vi": [],
   "route": "hôtel"
  },
@@ -970,8 +985,9 @@
    "french"
   ],
   "label": "",
-  "word": "statiō, statiōnis",
-  "vi": []
+  "word": "statio, stationis",
+  "vi": [],
+  "route": "estation"
  },
  {
   "kind": "n",
@@ -992,7 +1008,8 @@
   ],
   "label": "Greek · via early Germanic",
   "word": "kyriakon",
-  "vi": []
+  "vi": [],
+  "route": "kirikā"
  },
  {
   "kind": "n",
@@ -1043,7 +1060,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "diurnum",
-  "vi": []
+  "vi": [],
+  "route": "jornee"
  },
  {
   "kind": "n",
@@ -1053,7 +1071,7 @@
    "french"
   ],
   "label": "",
-  "word": "vōx, vōcis",
+  "word": "vox, vocis",
   "vi": [],
   "route": "voiz"
  },
@@ -1077,7 +1095,7 @@
    "french"
   ],
   "label": "",
-  "word": "persōna",
+  "word": "persona",
   "vi": [],
   "route": "persone"
  },
@@ -1135,7 +1153,8 @@
     "đốc tờ",
     "French"
    ]
-  ]
+  ],
+  "route": "doctour"
  },
  {
   "kind": "n",
@@ -1146,7 +1165,8 @@
   ],
   "label": "",
   "word": "professor",
-  "vi": []
+  "vi": [],
+  "route": "proffessur"
  },
  {
   "kind": "n",
@@ -1155,7 +1175,7 @@
    "latin"
   ],
   "label": "",
-  "word": "āctor",
+  "word": "actor",
   "vi": []
  },
  {
@@ -1166,7 +1186,7 @@
    "french"
   ],
   "label": "",
-  "word": "praesidēns, praesidentis",
+  "word": "praesidens, praesidentis",
   "vi": [],
   "route": "president"
  },
@@ -1179,7 +1199,8 @@
   ],
   "label": "",
   "word": "minister",
-  "vi": []
+  "vi": [],
+  "route": "ministre"
  },
  {
   "kind": "n",
@@ -1201,7 +1222,7 @@
    "french"
   ],
   "label": "",
-  "word": "inimīcus",
+  "word": "inimicus",
   "vi": [],
   "route": "enemi"
  },
@@ -1213,7 +1234,7 @@
    "french"
   ],
   "label": "",
-  "word": "faciēs",
+  "word": "facies",
   "vi": [],
   "route": "face"
  },
@@ -1315,8 +1336,9 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "quadrāre",
-  "vi": []
+  "word": "ex + quadrare",
+  "vi": [],
+  "route": "esquarre"
  },
  {
   "kind": "n",
@@ -1334,11 +1356,11 @@
   "kind": "n",
   "key": "park",
   "marks": [
-   "latin",
+   "germanic",
    "french"
   ],
-  "label": "Medieval Latin · via French",
-  "word": "parricus",
+  "label": "Probably Germanic · via Latin and French",
+  "word": "parruk",
   "vi": [],
   "route": "parc"
  },
@@ -1366,7 +1388,8 @@
     "xi nê",
     "French"
    ]
-  ]
+  ],
+  "route": "cinéma"
  },
  {
   "kind": "n",
@@ -1388,7 +1411,7 @@
    "french"
   ],
   "label": "",
-  "word": "restaurāre",
+  "word": "restaurare",
   "vi": [],
   "route": "restaurant"
  },
@@ -1400,8 +1423,14 @@
    "french"
   ],
   "label": "Germanic · partly via Old French",
-  "word": "",
-  "vi": []
+  "word": "scoppa",
+  "vi": [
+   [
+    "sốp",
+    "English"
+   ]
+  ],
+  "route": "eschope"
  },
  {
   "kind": "n",
@@ -1411,8 +1440,9 @@
    "french"
   ],
   "label": "",
-  "word": "mercātus",
-  "vi": []
+  "word": "mercatus",
+  "vi": [],
+  "route": "markiet"
  },
  {
   "kind": "n",
@@ -1422,13 +1452,14 @@
    "french"
   ],
   "label": "Germanic · via Italian and French",
-  "word": "",
+  "word": "bank",
   "vi": [
    [
     "nhà băng",
     "French"
    ]
-  ]
+  ],
+  "route": "banque"
  },
  {
   "kind": "n",
@@ -1438,7 +1469,7 @@
    "french"
   ],
   "label": "",
-  "word": "hospitāle",
+  "word": "hospitale",
   "vi": [],
   "route": "hospital"
  },
@@ -1460,7 +1491,7 @@
    "french"
   ],
   "label": "",
-  "word": "ūniversitās, ūniversitātis",
+  "word": "universitas, universitatis",
   "vi": [],
   "route": "université"
  },
@@ -1472,7 +1503,7 @@
    "french"
   ],
   "label": "",
-  "word": "mōns, montis",
+  "word": "mons, montis",
   "vi": [],
   "route": "montaigne"
  },
@@ -1497,7 +1528,8 @@
   ],
   "label": "",
   "word": "lacus",
-  "vi": []
+  "vi": [],
+  "route": "lac"
  },
  {
   "kind": "n",
@@ -1507,7 +1539,7 @@
    "french"
   ],
   "label": "",
-  "word": "rīpa",
+  "word": "ripa",
   "vi": [],
   "route": "rivere"
  },
@@ -1529,8 +1561,9 @@
    "french"
   ],
   "label": "",
-  "word": "regiō, regiōnis",
-  "vi": []
+  "word": "regio, regionis",
+  "vi": [],
+  "route": "regiun"
  },
  {
   "kind": "n",
@@ -1638,7 +1671,7 @@
    "french"
   ],
   "label": "",
-  "word": "pāx, pācis",
+  "word": "pax",
   "vi": [],
   "route": "pes"
  },
@@ -1701,7 +1734,8 @@
   ],
   "label": "",
   "word": "autumnus",
-  "vi": []
+  "vi": [],
+  "route": "automne"
  },
  {
   "kind": "n",
@@ -1722,7 +1756,8 @@
   ],
   "label": "",
   "word": "penna",
-  "vi": []
+  "vi": [],
+  "route": "penne"
  },
  {
   "kind": "n",
@@ -1733,7 +1768,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "papyros",
-  "vi": []
+  "vi": [],
+  "route": "papier"
  },
  {
   "kind": "n",
@@ -1829,7 +1865,7 @@
    "french"
   ],
   "label": "",
-  "word": "mīrārī",
+  "word": "mirari",
   "vi": [],
   "route": "mireor"
  },
@@ -1853,8 +1889,9 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "dīrēctus",
-  "vi": []
+  "word": "directus",
+  "vi": [],
+  "route": "dresser"
  },
  {
   "kind": "n",
@@ -1875,7 +1912,12 @@
   ],
   "label": "Greek · via Latin and Italian",
   "word": "pastē",
-  "vi": [],
+  "vi": [
+   [
+    "pa-tê",
+    "French"
+   ]
+  ],
   "route": "pasta"
  },
  {
@@ -1916,7 +1958,7 @@
    "french"
   ],
   "label": "",
-  "word": "frūctus",
+  "word": "fructus",
   "vi": [],
   "route": "fruit"
  },
@@ -1937,7 +1979,7 @@
    "latin"
   ],
   "label": "Latin, borrowed into Old English",
-  "word": "cāseus",
+  "word": "caseus",
   "vi": []
  },
  {
@@ -1949,7 +1991,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "elaion",
-  "vi": []
+  "vi": [],
+  "route": "oile"
  },
  {
   "kind": "n",
@@ -1992,12 +2035,13 @@
   "kind": "n",
   "key": "plate",
   "marks": [
-   "latin",
+   "greek",
    "french"
   ],
-  "label": "Latin · via Old French",
-  "word": "plata",
-  "vi": []
+  "label": "Greek · via Latin and French",
+  "word": "platys",
+  "vi": [],
+  "route": "plate"
  },
  {
   "kind": "n",
@@ -2176,8 +2220,9 @@
    "french"
   ],
   "label": "",
-  "word": "cōnsuētūdō",
-  "vi": []
+  "word": "consuetudo",
+  "vi": [],
+  "route": "coustumier"
  },
  {
   "kind": "n",
@@ -2187,8 +2232,9 @@
    "french"
   ],
   "label": "",
-  "word": "diurnālis",
-  "vi": []
+  "word": "diurnalis",
+  "vi": [],
+  "route": "jornal"
  },
  {
   "kind": "n",
@@ -2218,8 +2264,9 @@
    "french"
   ],
   "label": "",
-  "word": "forīs",
-  "vi": []
+  "word": "foris",
+  "vi": [],
+  "route": "forain"
  },
  {
   "kind": "n",
@@ -2363,8 +2410,9 @@
    "french"
   ],
   "label": "",
-  "word": "ūniō, ūniōnis",
-  "vi": []
+  "word": "unio",
+  "vi": [],
+  "route": "oignon"
  },
  {
   "kind": "n",
@@ -2434,7 +2482,8 @@
     "bơ",
     "French"
    ]
-  ]
+  ],
+  "route": "butyrum"
  },
  {
   "kind": "n",
@@ -2444,19 +2493,14 @@
   ],
   "label": "Old English",
   "word": "bēor",
-  "vi": [
-   [
-    "bia",
-    "French"
-   ]
-  ]
+  "vi": []
  },
  {
   "kind": "n",
   "key": "tea",
   "marks": [
    "chinese",
-   "germanic"
+   "dutch"
   ],
   "label": "Min Chinese · via Malay and Dutch",
   "word": "tê",
@@ -2469,7 +2513,8 @@
     "chè",
     "Chinese"
    ]
-  ]
+  ],
+  "route": "thee"
  },
  {
   "kind": "n",
@@ -2487,8 +2532,8 @@
   "marks": [
    "named"
   ],
-  "label": "Named after the Earl of Sandwich",
-  "word": "",
+  "label": "Named after",
+  "word": "the Earl of Sandwich",
   "vi": []
  },
  {
@@ -2499,17 +2544,14 @@
    "french"
   ],
   "label": "",
-  "word": "sāl",
+  "word": "sal",
   "vi": [
    [
     "xà lách",
     "French"
-   ],
-   [
-    "sa lát",
-    "French"
    ]
-  ]
+  ],
+  "route": "salade"
  },
  {
   "kind": "n",
@@ -2565,11 +2607,13 @@
   "kind": "n",
   "key": "rabbit",
   "marks": [
+   "dutch",
    "french"
   ],
-  "label": "Probably Old French · perhaps Dutch",
-  "word": "",
-  "vi": []
+  "label": "Probably Middle Dutch · via Old French",
+  "word": "robbe",
+  "vi": [],
+  "route": "rabotte"
  },
  {
   "kind": "n",
@@ -2750,7 +2794,7 @@
    "latin"
   ],
   "label": "Latin, borrowed into Old English",
-  "word": "pulvīnus",
+  "word": "pulvinus",
   "vi": []
  },
  {
@@ -2772,7 +2816,7 @@
    "latin"
   ],
   "label": "Latin, borrowed into Old English",
-  "word": "candēla",
+  "word": "candela",
   "vi": []
  },
  {
@@ -2876,7 +2920,7 @@
    "french"
   ],
   "label": "",
-  "word": "cor, cordis",
+  "word": "cor",
   "vi": [],
   "route": "corage"
  },
@@ -2888,7 +2932,7 @@
    "french"
   ],
   "label": "",
-  "word": "placēre",
+  "word": "placere",
   "vi": [],
   "route": "plesir"
  },
@@ -2952,7 +2996,7 @@
    "french"
   ],
   "label": "",
-  "word": "dēcīsiō, dēcīsiōnis",
+  "word": "decisio",
   "vi": [],
   "route": "decision"
  },
@@ -2963,7 +3007,7 @@
    "germanic",
    "french"
   ],
-  "label": "Frankish · via Old French",
+  "label": "Germanic · via Old French",
   "word": "kausjan",
   "vi": [],
   "route": "chois"
@@ -3056,7 +3100,7 @@
    "french"
   ],
   "label": "",
-  "word": "exāminātiō",
+  "word": "examinatio",
   "vi": [],
   "route": "examinacion"
  },
@@ -3089,7 +3133,13 @@
   ],
   "label": "",
   "word": "cursus",
-  "vi": []
+  "vi": [
+   [
+    "cua",
+    "French"
+   ]
+  ],
+  "route": "cours"
  },
  {
   "kind": "n",
@@ -3111,8 +3161,9 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "compāniō",
-  "vi": []
+  "word": "companio",
+  "vi": [],
+  "route": "compaignie"
  },
  {
   "kind": "n",
@@ -3121,7 +3172,7 @@
    "latin"
   ],
   "label": "",
-  "word": "factōria",
+  "word": "factoria",
   "vi": []
  },
  {
@@ -3132,8 +3183,9 @@
    "french"
   ],
   "label": "",
-  "word": "factiō, factiōnis",
-  "vi": []
+  "word": "factio",
+  "vi": [],
+  "route": "façon"
  },
  {
   "kind": "n",
@@ -3143,8 +3195,9 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "portāre",
-  "vi": []
+  "word": "portare",
+  "vi": [],
+  "route": "desport"
  },
  {
   "kind": "n",
@@ -3164,7 +3217,7 @@
    "french"
   ],
   "label": "",
-  "word": "futūrus",
+  "word": "futurus",
   "vi": [],
   "route": "futur"
  },
@@ -3177,7 +3230,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "passus",
-  "vi": []
+  "vi": [],
+  "route": "passer"
  },
  {
   "kind": "n",
@@ -3187,7 +3241,7 @@
    "french"
   ],
   "label": "",
-  "word": "praesēns, praesentis",
+  "word": "praesens",
   "vi": [],
   "route": "present"
  },
@@ -3229,7 +3283,7 @@
    "french"
   ],
   "label": "",
-  "word": "dēsīderāre",
+  "word": "desiderare",
   "vi": [],
   "route": "desir"
  },
@@ -3282,7 +3336,12 @@
   ],
   "label": "",
   "word": "data",
-  "vi": [],
+  "vi": [
+   [
+    "đát",
+    "French"
+   ]
+  ],
   "route": "date"
  },
  {
@@ -3293,8 +3352,9 @@
    "french"
   ],
   "label": "",
-  "word": "īnstāns, īnstantis",
-  "vi": []
+  "word": "instans",
+  "vi": [],
+  "route": "instant"
  },
  {
   "kind": "n",
@@ -3315,7 +3375,8 @@
   ],
   "label": "Probably Greek · via Italian and French",
   "word": "pēdon",
-  "vi": []
+  "vi": [],
+  "route": "pilote"
  },
  {
   "kind": "n",
@@ -3337,7 +3398,7 @@
    "french"
   ],
   "label": "",
-  "word": "ars, artis",
+  "word": "ars",
   "vi": [],
   "route": "artiste"
  },
@@ -3380,7 +3441,8 @@
   ],
   "label": "Frankish · via Old French",
   "word": "wahtōn",
-  "vi": []
+  "vi": [],
+  "route": "waitier"
  },
  {
   "kind": "n",
@@ -3391,7 +3453,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "firma",
-  "vi": []
+  "vi": [],
+  "route": "fermier"
  },
  {
   "kind": "n",
@@ -3401,7 +3464,7 @@
    "french"
   ],
   "label": "",
-  "word": "nepōs, nepōtis",
+  "word": "nepos",
   "vi": [],
   "route": "neveu"
  },
@@ -3413,7 +3476,7 @@
    "french"
   ],
   "label": "",
-  "word": "cōnsōbrīnus",
+  "word": "consobrinus",
   "vi": [],
   "route": "cosin"
  },
@@ -3490,7 +3553,8 @@
   ],
   "label": "",
   "word": "musculus",
-  "vi": []
+  "vi": [],
+  "route": "muscle"
  },
  {
   "kind": "n",
@@ -3531,7 +3595,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "pharmakeia",
-  "vi": []
+  "vi": [],
+  "route": "pharmacie"
  },
  {
   "kind": "n",
@@ -3541,7 +3606,7 @@
    "french"
   ],
   "label": "",
-  "word": "librārium",
+  "word": "librarium",
   "vi": [],
   "route": "librarie"
  },
@@ -3595,7 +3660,7 @@
    "french"
   ],
   "label": "",
-  "word": "Palātium",
+  "word": "Palatium",
   "vi": [],
   "route": "palais"
  },
@@ -3607,7 +3672,7 @@
    "french"
   ],
   "label": "",
-  "word": "vīlla",
+  "word": "villa",
   "vi": [],
   "route": "village"
  },
@@ -3701,7 +3766,7 @@
    "french"
   ],
   "label": "",
-  "word": "servīre",
+  "word": "servire",
   "vi": [],
   "route": "dessert"
  },
@@ -3716,10 +3781,15 @@
   "word": "bis + coctus",
   "vi": [
    [
+    "bánh quy",
+    "French"
+   ],
+   [
     "bích quy",
     "French"
    ]
-  ]
+  ],
+  "route": "bescuit"
  },
  {
   "kind": "n",
@@ -3735,7 +3805,8 @@
     "sô cô la",
     "French"
    ]
-  ]
+  ],
+  "route": "chocolate"
  },
  {
   "kind": "n",
@@ -3767,7 +3838,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "iēiūnāre",
+  "word": "ieiunare",
   "vi": [],
   "route": "disner"
  },
@@ -3892,7 +3963,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "delphis, delphinos",
-  "vi": []
+  "vi": [],
+  "route": "dalphin"
  },
  {
   "kind": "n",
@@ -3948,7 +4020,8 @@
     "buýt",
     "French"
    ]
-  ]
+  ],
+  "route": "omnibus"
  },
  {
   "kind": "n",
@@ -3957,14 +4030,15 @@
    "latin",
    "french"
   ],
-  "label": "",
+  "label": "Latin · via German and French",
   "word": "taxa",
   "vi": [
    [
     "tắc xi",
     "French"
    ]
-  ]
+  ],
+  "route": "taximètre"
  },
  {
   "kind": "n",
@@ -4003,9 +4077,10 @@
    "germanic",
    "french"
   ],
-  "label": "Frankish · via Old French",
+  "label": "Frankish · via French",
   "word": "stikkan",
-  "vi": []
+  "vi": [],
+  "route": "estiquet"
  },
  {
   "kind": "n",
@@ -4137,7 +4212,7 @@
    "french"
   ],
   "label": "",
-  "word": "pēnicillus",
+  "word": "penicillus",
   "vi": [],
   "route": "pincel"
  },
@@ -4149,8 +4224,9 @@
    "french"
   ],
   "label": "",
-  "word": "computāre",
-  "vi": []
+  "word": "computare",
+  "vi": [],
+  "route": "computer"
  },
  {
   "kind": "n",
@@ -4159,7 +4235,7 @@
    "latin"
   ],
   "label": "",
-  "word": "pictūra",
+  "word": "pictura",
   "vi": []
  },
  {
@@ -4193,12 +4269,8 @@
   ],
   "label": "Arabic · via Turkish and French",
   "word": "ṣuffa",
-  "vi": [
-   [
-    "sô pha",
-    "French"
-   ]
-  ]
+  "vi": [],
+  "route": "sofa"
  },
  {
   "kind": "n",
@@ -4234,7 +4306,8 @@
     "ghi ta",
     "French"
    ]
-  ]
+  ],
+  "route": "guitare"
  },
  {
   "kind": "n",
@@ -4260,11 +4333,13 @@
   "kind": "n",
   "key": "pride",
   "marks": [
-   "english"
+   "latin",
+   "french"
   ],
-  "label": "Old English · probably from French",
-  "word": "prȳde",
-  "vi": []
+  "label": "Probably Latin · via Old French",
+  "word": "prode",
+  "vi": [],
+  "route": "prud"
  },
  {
   "kind": "n",
@@ -4274,8 +4349,9 @@
    "french"
   ],
   "label": "",
-  "word": "cūriōsitās, cūriōsitātis",
-  "vi": []
+  "word": "curiositas, curiositatis",
+  "vi": [],
+  "route": "curiouseté"
  },
  {
   "kind": "n",
@@ -4285,7 +4361,7 @@
    "french"
   ],
   "label": "",
-  "word": "passiō, passiōnis",
+  "word": "passio, passionis",
   "vi": [],
   "route": "passion"
  },
@@ -4309,7 +4385,7 @@
    "french"
   ],
   "label": "",
-  "word": "dubitāre",
+  "word": "dubitare",
   "vi": [],
   "route": "doute"
  },
@@ -4340,7 +4416,7 @@
    "latin"
   ],
   "label": "Latin, borrowed into Old English",
-  "word": "coquīna",
+  "word": "coquina",
   "vi": []
  },
  {
@@ -4399,7 +4475,8 @@
     "ban công",
     "French"
    ]
-  ]
+  ],
+  "route": "balcone"
  },
  {
   "kind": "n",
@@ -4425,7 +4502,8 @@
     "ga ra",
     "French"
    ]
-  ]
+  ],
+  "route": "garage"
  },
  {
   "kind": "n",
@@ -4435,7 +4513,7 @@
    "french"
   ],
   "label": "",
-  "word": "cellārium",
+  "word": "cellarium",
   "vi": [],
   "route": "celer"
  },
@@ -4446,7 +4524,7 @@
    "latin"
   ],
   "label": "",
-  "word": "refrīgerāre",
+  "word": "refrigerare",
   "vi": []
  },
  {
@@ -4497,8 +4575,9 @@
    "french"
   ],
   "label": "Probably Latin · via French",
-  "word": "caelāre",
-  "vi": []
+  "word": "celare",
+  "vi": [],
+  "route": "celer"
  },
  {
   "kind": "n",
@@ -4508,7 +4587,12 @@
   ],
   "label": "Late Latin · earlier origin unknown",
   "word": "pottus",
-  "vi": []
+  "vi": [
+   [
+    "bô",
+    "French"
+   ]
+  ]
  },
  {
   "kind": "n",
@@ -4541,7 +4625,8 @@
   ],
   "label": "Frankish · via Old French",
   "word": "blank",
-  "vi": []
+  "vi": [],
+  "route": "blanket"
  },
  {
   "kind": "n",
@@ -4562,8 +4647,13 @@
    "english"
   ],
   "label": "Old English",
-  "word": "mētan",
-  "vi": []
+  "word": "mēting",
+  "vi": [
+   [
+    "mít tinh",
+    "French"
+   ]
+  ]
  },
  {
   "kind": "n",
@@ -4572,7 +4662,7 @@
    "latin"
   ],
   "label": "",
-  "word": "prōiectum",
+  "word": "proiectum",
   "vi": []
  },
  {
@@ -4595,7 +4685,7 @@
    "french"
   ],
   "label": "",
-  "word": "salārium",
+  "word": "salarium",
   "vi": [],
   "route": "salarie"
  },
@@ -4633,7 +4723,7 @@
   "kind": "n",
   "key": "boss",
   "marks": [
-   "germanic"
+   "dutch"
   ],
   "label": "Dutch",
   "word": "baas",
@@ -4647,7 +4737,7 @@
    "french"
   ],
   "label": "",
-  "word": "collēga",
+  "word": "collega",
   "vi": [],
   "route": "collègue"
  },
@@ -4659,7 +4749,12 @@
   ],
   "label": "Nobody knows · perhaps Old English",
   "word": "",
-  "vi": []
+  "vi": [
+   [
+    "gôn",
+    "English"
+   ]
+  ]
  },
  {
   "kind": "n",
@@ -4669,8 +4764,9 @@
    "french"
   ],
   "label": "",
-  "word": "praesentātiō, praesentātiōnis",
-  "vi": []
+  "word": "praesentatio, praesentationis",
+  "vi": [],
+  "route": "presentation"
  },
  {
   "kind": "n",
@@ -4704,7 +4800,7 @@
    "french"
   ],
   "label": "",
-  "word": "signātūra",
+  "word": "signatura",
   "vi": [],
   "route": "signature"
  },
@@ -4716,7 +4812,7 @@
    "french"
   ],
   "label": "Gaulish · via Latin and French",
-  "word": "bulga",
+  "word": "bolgā",
   "vi": [],
   "route": "bougette"
  },
@@ -4728,7 +4824,7 @@
    "french"
   ],
   "label": "",
-  "word": "monēta",
+  "word": "moneta",
   "vi": [],
   "route": "moneie"
  },
@@ -4740,7 +4836,7 @@
    "french"
   ],
   "label": "",
-  "word": "pācāre",
+  "word": "pacare",
   "vi": [],
   "route": "paiement"
  },
@@ -4752,7 +4848,7 @@
    "french"
   ],
   "label": "",
-  "word": "discomputāre",
+  "word": "discomputare",
   "vi": [],
   "route": "descompte"
  },
@@ -4760,11 +4856,11 @@
   "kind": "n",
   "key": "change",
   "marks": [
-   "latin",
+   "celtic",
    "french"
   ],
-  "label": "Latin · via Old French",
-  "word": "cambiāre",
+  "label": "Probably Celtic · via Latin and Old French",
+  "word": "cambion",
   "vi": [],
   "route": "chaunge"
  },
@@ -4800,7 +4896,7 @@
    "french"
   ],
   "label": "",
-  "word": "inviāre",
+  "word": "inviare",
   "vi": [],
   "route": "envois"
  },
@@ -4812,8 +4908,9 @@
    "french"
   ],
   "label": "Germanic · partly via Old French",
-  "word": "",
-  "vi": []
+  "word": "scoppa",
+  "vi": [],
+  "route": "eschope"
  },
  {
   "kind": "n",
@@ -4867,7 +4964,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "captāre",
+  "word": "captare",
   "vi": [],
   "route": "purchas"
  },
@@ -4878,7 +4975,7 @@
    "latin"
   ],
   "label": "",
-  "word": "prōductum",
+  "word": "productum",
   "vi": []
  },
  {
@@ -4924,10 +5021,11 @@
   "word": "khīlioi",
   "vi": [
    [
-    "ki-lô",
+    "ki-lô-gam",
     "French"
    ]
-  ]
+  ],
+  "route": "kilo"
  },
  {
   "kind": "n",
@@ -4937,7 +5035,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "assidēre",
+  "word": "assidere",
   "vi": [],
   "route": "sise"
  },
@@ -5068,7 +5166,7 @@
    "germanic"
   ],
   "label": "Probably Scandinavian",
-  "word": "",
+  "word": "smile",
   "vi": []
  },
  {
@@ -5105,7 +5203,8 @@
     "atisô",
     "French"
    ]
-  ]
+  ],
+  "route": "articiocco"
  },
  {
   "kind": "n",
@@ -5115,8 +5214,9 @@
    "french"
   ],
   "label": "",
-  "word": "cōnsuētūdō",
-  "vi": []
+  "word": "consuetudo",
+  "vi": [],
+  "route": "custume"
  },
  {
   "kind": "n",
@@ -5142,12 +5242,8 @@
   ],
   "label": "Persian · via Hindi",
   "word": "pāy + jāma",
-  "vi": [
-   [
-    "pi-gia-ma",
-    "French"
-   ]
-  ]
+  "vi": [],
+  "route": "paijāmā"
  },
  {
   "kind": "n",
@@ -5278,7 +5374,8 @@
   ],
   "label": "",
   "word": "ovum",
-  "vi": []
+  "vi": [],
+  "route": "ovale"
  },
  {
   "kind": "n",
@@ -5313,7 +5410,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "kōnos",
-  "vi": []
+  "vi": [],
+  "route": "cone"
  },
  {
   "kind": "n",
@@ -5370,7 +5468,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "color",
-  "vi": []
+  "vi": [],
+  "route": "colour"
  },
  {
   "kind": "n",
@@ -5391,7 +5490,8 @@
   ],
   "label": "Frankish · via Old French",
   "word": "blāo",
-  "vi": []
+  "vi": [],
+  "route": "bleu"
  },
  {
   "kind": "n",
@@ -5440,7 +5540,7 @@
    "english"
   ],
   "label": "Old English",
-  "word": "grǣg",
+  "word": "grēg",
   "vi": []
  },
  {
@@ -5513,8 +5613,8 @@
   "marks": [
    "named"
   ],
-  "label": "Named after Kocs, a Hungarian village",
-  "word": "",
+  "label": "Named after",
+  "word": "Kocs, in Hungary",
   "vi": []
  },
  {
@@ -5536,12 +5636,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "regula",
-  "vi": [
-   [
-    "ray",
-    "French"
-   ]
-  ]
+  "vi": [],
+  "route": "reille"
  },
  {
   "kind": "n",
@@ -5551,13 +5647,9 @@
    "french"
   ],
   "label": "Probably Gaulish · via Latin and Old French",
-  "word": "",
-  "vi": [
-   [
-    "tuy-nen",
-    "French"
-   ]
-  ]
+  "word": "tunna",
+  "vi": [],
+  "route": "tonel"
  },
  {
   "kind": "n",
@@ -5588,7 +5680,7 @@
    "latin",
    "french"
   ],
-  "label": "Latin · via Old French",
+  "label": "Latin · via French",
   "word": "intrare",
   "vi": [],
   "route": "entrance"
@@ -5632,7 +5724,8 @@
   ],
   "label": "",
   "word": "reservatio",
-  "vi": []
+  "vi": [],
+  "route": "reservation"
  },
  {
   "kind": "n",
@@ -5683,7 +5776,8 @@
   ],
   "label": "",
   "word": "annuntiare",
-  "vi": []
+  "vi": [],
+  "route": "annoncement"
  },
  {
   "kind": "n",
@@ -5704,7 +5798,12 @@
   ],
   "label": "Latin · via Old French",
   "word": "signum",
-  "vi": [],
+  "vi": [
+   [
+    "xi nhan",
+    "French"
+   ]
+  ],
   "route": "signe"
  },
  {
@@ -5716,7 +5815,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "departire",
-  "vi": []
+  "vi": [],
+  "route": "departeure"
  },
  {
   "kind": "n",
@@ -5736,7 +5836,7 @@
   "marks": [
    "french"
   ],
-  "label": "Old French",
+  "label": "Old French · origin disputed",
   "word": "delaier",
   "vi": []
  },
@@ -5744,11 +5844,13 @@
   "kind": "n",
   "key": "stop",
   "marks": [
+   "greek",
    "latin"
   ],
-  "label": "Latin, borrowed early into Germanic",
-  "word": "stuppa",
-  "vi": []
+  "label": "Probably Greek · via Latin",
+  "word": "styppē",
+  "vi": [],
+  "route": "stuppare"
  },
  {
   "kind": "n",
@@ -5769,7 +5871,8 @@
   ],
   "label": "",
   "word": "destinatio",
-  "vi": []
+  "vi": [],
+  "route": "destination"
  },
  {
   "kind": "n",
@@ -5827,10 +5930,10 @@
   "kind": "n",
   "key": "luggage",
   "marks": [
-   "germanic"
+   "english"
   ],
-  "label": "Probably Norse · built in English on lug",
-  "word": "",
+  "label": "Made in English · on lug, probably Norse",
+  "word": "lug + -age",
   "vi": []
  },
  {
@@ -5884,7 +5987,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "disfacere",
-  "vi": []
+  "vi": [],
+  "route": "desfait"
  },
  {
   "kind": "n",
@@ -5900,11 +6004,11 @@
   "kind": "n",
   "key": "tournament",
   "marks": [
-   "latin",
+   "greek",
    "french"
   ],
-  "label": "Latin · via Old French",
-  "word": "tornare",
+  "label": "Greek · via Latin and French",
+  "word": "tornos",
   "vi": [],
   "route": "tornoiement"
  },
@@ -5917,7 +6021,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "trahere",
-  "vi": []
+  "vi": [],
+  "route": "train"
  },
  {
   "kind": "n",
@@ -5926,7 +6031,7 @@
    "english"
   ],
   "label": "Old English",
-  "word": "plegian",
+  "word": "plegere",
   "vi": []
  },
  {
@@ -5953,7 +6058,8 @@
     "mề đay",
     "French"
    ]
-  ]
+  ],
+  "route": "médaille"
  },
  {
   "kind": "n",
@@ -5988,7 +6094,8 @@
   ],
   "label": "Frankish · via Old French",
   "word": "hring",
-  "vi": []
+  "vi": [],
+  "route": "ranc"
  },
  {
   "kind": "n",
@@ -6008,12 +6115,7 @@
   ],
   "label": "Made in English",
   "word": "goal + keeper",
-  "vi": [
-   [
-    "gôn",
-    "French"
-   ]
-  ]
+  "vi": []
  },
  {
   "kind": "n",
@@ -6044,7 +6146,12 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "khartēs",
-  "vi": [],
+  "vi": [
+   [
+    "cạc",
+    "French"
+   ]
+  ],
   "route": "carte"
  },
  {
@@ -6063,8 +6170,8 @@
   "marks": [
    "named"
   ],
-  "label": "Named after Marathon in Greece",
-  "word": "",
+  "label": "Named after",
+  "word": "Marathon",
   "vi": [
    [
     "ma-ra-tông",
@@ -6156,7 +6263,8 @@
     "xích lô",
     "French"
    ]
-  ]
+  ],
+  "route": "bicycle"
  },
  {
   "kind": "n",
@@ -6198,8 +6306,8 @@
   "marks": [
    "english"
   ],
-  "label": "Middle English · origin unclear",
-  "word": "picchen",
+  "label": "Probably Old English",
+  "word": "piccan",
   "vi": []
  },
  {
@@ -6228,8 +6336,8 @@
   "marks": [
    "named"
   ],
-  "label": "Named after Genoa, in Italy",
-  "word": "",
+  "label": "Named after",
+  "word": "Genoa",
   "vi": []
  },
  {
@@ -6278,8 +6386,8 @@
   "marks": [
    "named"
   ],
-  "label": "Named after Pantalone of Italian comedy",
-  "word": "",
+  "label": "Named after",
+  "word": "Pantalone",
   "vi": []
  },
  {
@@ -6296,7 +6404,8 @@
     "xăng-đan",
     "French"
    ]
-  ]
+  ],
+  "route": "sandale"
  },
  {
   "kind": "n",
@@ -6332,11 +6441,11 @@
   "kind": "n",
   "key": "bracelet",
   "marks": [
-   "latin",
+   "greek",
    "french"
   ],
-  "label": "Latin · via Old French",
-  "word": "bracchium",
+  "label": "Greek · via Latin and French",
+  "word": "brakhiōn",
   "vi": [],
   "route": "bracelet"
  },
@@ -6396,7 +6505,7 @@
   "marks": [
    "germanic"
   ],
-  "label": "Old Norse",
+  "label": "Probably Old Norse",
   "word": "knífr",
   "vi": []
  },
@@ -6461,7 +6570,7 @@
   "marks": [
    "germanic"
   ],
-  "label": "Old Norse",
+  "label": "Probably Old Norse",
   "word": "rögg",
   "vi": []
  },
@@ -6616,9 +6725,10 @@
    "far",
    "spanish"
   ],
-  "label": "African · via Portuguese or Spanish",
-  "word": "",
-  "vi": []
+  "label": "Perhaps Wolof · via Portuguese or Spanish",
+  "word": "banaana",
+  "vi": [],
+  "route": "banana"
  },
  {
   "kind": "n",
@@ -6669,7 +6779,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "radere",
-  "vi": []
+  "vi": [],
+  "route": "rasour"
  },
  {
   "kind": "n",
@@ -6691,13 +6802,18 @@
    "french"
   ],
   "label": "Probably Gaulish · via Latin and Old French",
-  "word": "",
+  "word": "crama",
   "vi": [
    [
     "kem",
     "French"
+   ],
+   [
+    "cà rem",
+    "French"
    ]
-  ]
+  ],
+  "route": "cresme"
  },
  {
   "kind": "n",
@@ -6772,7 +6888,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "particula",
-  "vi": []
+  "vi": [],
+  "route": "parcelle"
  },
  {
   "kind": "n",
@@ -6819,7 +6936,8 @@
   ],
   "label": "Latin · via French, from napkin",
   "word": "mappa",
-  "vi": []
+  "vi": [],
+  "route": "nape"
  },
  {
   "kind": "n",
@@ -6861,8 +6979,8 @@
   "marks": [
    "english"
   ],
-  "label": "Made in English",
-  "word": "water + fall",
+  "label": "Old English",
+  "word": "wætergefeall",
   "vi": []
  },
  {
@@ -6994,7 +7112,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "horizōn",
-  "vi": []
+  "vi": [],
+  "route": "horizon"
  },
  {
   "kind": "n",
@@ -7035,9 +7154,10 @@
    "latin",
    "french"
   ],
-  "label": "Late Latin · via Old French",
+  "label": "Perhaps Late Latin · via Old French",
   "word": "mussirio",
-  "vi": []
+  "vi": [],
+  "route": "moisseron"
  },
  {
   "kind": "n",
@@ -7119,7 +7239,7 @@
   "marks": [
    "english"
   ],
-  "label": "Old English",
+  "label": "Probably Old English",
   "word": "pund",
   "vi": []
  },
@@ -7168,7 +7288,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "summum",
-  "vi": []
+  "vi": [],
+  "route": "somet"
  },
  {
   "kind": "n",
@@ -7253,7 +7374,7 @@
   "marks": [
    "spanish"
   ],
-  "label": "Probably Old Spanish",
+  "label": "Perhaps Old Spanish",
   "word": "briza",
   "vi": []
  },
@@ -7264,7 +7385,7 @@
    "english"
   ],
   "label": "Old English",
-  "word": "deorc",
+  "word": "deorcnes",
   "vi": []
  },
  {
@@ -7320,7 +7441,8 @@
   ],
   "label": "Greek · via Latin, Italian and French",
   "word": "kolpos",
-  "vi": []
+  "vi": [],
+  "route": "golfe"
  },
  {
   "kind": "n",
@@ -7581,7 +7703,8 @@
   ],
   "label": "",
   "word": "duratio",
-  "vi": []
+  "vi": [],
+  "route": "duracion"
  },
  {
   "kind": "n",
@@ -7636,7 +7759,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "punctum",
-  "vi": []
+  "vi": [],
+  "route": "appointement"
  },
  {
   "kind": "n",
@@ -7687,7 +7811,12 @@
   ],
   "label": "Greek · via Latin",
   "word": "typos",
-  "vi": [],
+  "vi": [
+   [
+    "típ",
+    "French"
+   ]
+  ],
   "route": "typus"
  },
  {
@@ -7770,7 +7899,8 @@
     "bazơ",
     "French"
    ]
-  ]
+  ],
+  "route": "base"
  },
  {
   "kind": "n",
@@ -7781,7 +7911,8 @@
   ],
   "label": "",
   "word": "sensus",
-  "vi": []
+  "vi": [],
+  "route": "sens"
  },
  {
   "kind": "n",
@@ -7817,7 +7948,7 @@
   "word": "series",
   "vi": [
    [
-    "sê-ri",
+    "xê-ri",
     "French"
    ]
   ]
@@ -7846,7 +7977,8 @@
   ],
   "label": "",
   "word": "situatio",
-  "vi": []
+  "vi": [],
+  "route": "situation"
  },
  {
   "kind": "n",
@@ -7881,12 +8013,8 @@
   ],
   "label": "",
   "word": "opera",
-  "vi": [
-   [
-    "ô-pê-ra",
-    "French"
-   ]
-  ]
+  "vi": [],
+  "route": "opera"
  },
  {
   "kind": "n",
@@ -7917,7 +8045,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "rupta",
-  "vi": []
+  "vi": [],
+  "route": "route"
  },
  {
   "kind": "n",
@@ -7928,7 +8057,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "medianus",
-  "vi": []
+  "vi": [],
+  "route": "meien"
  },
  {
   "kind": "n",
@@ -7939,7 +8069,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "zōnē",
-  "vi": []
+  "vi": [],
+  "route": "zone"
  },
  {
   "kind": "n",
@@ -7950,7 +8081,12 @@
   ],
   "label": "Latin · via Old French",
   "word": "motivus",
-  "vi": [],
+  "vi": [
+   [
+    "mô-típ",
+    "French"
+   ]
+  ],
   "route": "motif"
  },
  {
@@ -7961,7 +8097,12 @@
   ],
   "label": "Latin, borrowed into Old English",
   "word": "titulus",
-  "vi": []
+  "vi": [
+   [
+    "tít",
+    "French"
+   ]
+  ]
  },
  {
   "kind": "n",
@@ -7996,7 +8137,8 @@
   ],
   "label": "",
   "word": "realitas",
-  "vi": []
+  "vi": [],
+  "route": "réalité"
  },
  {
   "kind": "n",
@@ -8019,7 +8161,8 @@
   ],
   "label": "",
   "word": "circare",
-  "vi": []
+  "vi": [],
+  "route": "recerche"
  },
  {
   "kind": "n",
@@ -8030,7 +8173,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "informatio",
-  "vi": []
+  "vi": [],
+  "route": "informacion"
  },
  {
   "kind": "n",
@@ -8041,7 +8185,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "gradus",
-  "vi": []
+  "vi": [],
+  "route": "degré"
  },
  {
   "kind": "n",
@@ -8052,7 +8197,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "effectus",
-  "vi": []
+  "vi": [],
+  "route": "effect"
  },
  {
   "kind": "n",
@@ -8064,7 +8210,7 @@
   "label": "Latin · via Old French",
   "word": "relatio",
   "vi": [],
-  "route": "relacioun"
+  "route": "relacion"
  },
  {
   "kind": "n",
@@ -8133,7 +8279,8 @@
   ],
   "label": "",
   "word": "activitas",
-  "vi": []
+  "vi": [],
+  "route": "activité"
  },
  {
   "kind": "n",
@@ -8178,7 +8325,8 @@
   ],
   "label": "Latin · via Anglo-Norman",
   "word": "posse",
-  "vi": []
+  "vi": [],
+  "route": "poer"
  },
  {
   "kind": "n",
@@ -8189,7 +8337,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "proba",
-  "vi": []
+  "vi": [],
+  "route": "proeve"
  },
  {
   "kind": "n",
@@ -8217,7 +8366,8 @@
     "séc",
     "French"
    ]
-  ]
+  ],
+  "route": "eschec"
  },
  {
   "kind": "n",
@@ -8228,7 +8378,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "favor",
-  "vi": []
+  "vi": [],
+  "route": "favor"
  },
  {
   "kind": "n",
@@ -8321,7 +8472,8 @@
   ],
   "label": "",
   "word": "cultura",
-  "vi": []
+  "vi": [],
+  "route": "culture"
  },
  {
   "kind": "n",
@@ -8332,7 +8484,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "actio",
-  "vi": []
+  "vi": [],
+  "route": "accion"
  },
  {
   "kind": "n",
@@ -8387,7 +8540,13 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "tornos",
-  "vi": []
+  "vi": [
+   [
+    "tua",
+    "French"
+   ]
+  ],
+  "route": "tour"
  },
  {
   "kind": "n",
@@ -8398,7 +8557,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "reportare",
-  "vi": []
+  "vi": [],
+  "route": "report"
  },
  {
   "kind": "n",
@@ -8487,7 +8647,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "possibilitas",
-  "vi": []
+  "vi": [],
+  "route": "possibilite"
  },
  {
   "kind": "n",
@@ -8590,7 +8751,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "auctor",
-  "vi": []
+  "vi": [],
+  "route": "autor"
  },
  {
   "kind": "n",
@@ -8633,7 +8795,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "thema",
-  "vi": []
+  "vi": [],
+  "route": "teme"
  },
  {
   "kind": "n",
@@ -8690,7 +8853,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "occasio",
-  "vi": []
+  "vi": [],
+  "route": "occasiun"
  },
  {
   "kind": "n",
@@ -8722,8 +8886,8 @@
   "marks": [
    "named"
   ],
-  "label": "Named after Europe",
-  "word": "",
+  "label": "Named after",
+  "word": "Europe",
   "vi": []
  },
  {
@@ -8735,7 +8899,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "comparatio",
-  "vi": []
+  "vi": [],
+  "route": "comparaison"
  },
  {
   "kind": "n",
@@ -8828,7 +8993,8 @@
   ],
   "label": "Latin · via Anglo-Norman",
   "word": "vitellus",
-  "vi": []
+  "vi": [],
+  "route": "veel"
  },
  {
   "kind": "n",
@@ -8844,7 +9010,8 @@
     "xúc xích",
     "French"
    ]
-  ]
+  ],
+  "route": "sausiche"
  },
  {
   "kind": "n",
@@ -8854,8 +9021,13 @@
    "italian"
   ],
   "label": "",
-  "word": "sāl",
-  "vi": [],
+  "word": "sal",
+  "vi": [
+   [
+    "xúc xích",
+    "French"
+   ]
+  ],
   "route": "salami"
  },
  {
@@ -8876,8 +9048,8 @@
   "marks": [
    "named"
   ],
-  "label": "Named after Turkey, the country",
-  "word": "",
+  "label": "Named after",
+  "word": "Turkey",
   "vi": []
  },
  {
@@ -8901,7 +9073,8 @@
   ],
   "label": "Latin · via Anglo-Norman",
   "word": "salmo",
-  "vi": []
+  "vi": [],
+  "route": "saumon"
  },
  {
   "kind": "n",
@@ -8967,7 +9140,8 @@
   ],
   "label": "",
   "word": "cicer",
-  "vi": []
+  "vi": [],
+  "route": "chiche"
  },
  {
   "kind": "n",
@@ -8978,7 +9152,12 @@
   ],
   "label": "Latin · via Old French",
   "word": "lenticula",
-  "vi": [],
+  "vi": [
+   [
+    "đậu lăng",
+    "French"
+   ]
+  ],
   "route": "lentille"
  },
  {
@@ -9007,7 +9186,8 @@
     "cà rốt",
     "French"
    ]
-  ]
+  ],
+  "route": "carotte"
  },
  {
   "kind": "n",
@@ -9018,7 +9198,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "lactuca",
-  "vi": []
+  "vi": [],
+  "route": "laitues"
  },
  {
   "kind": "n",
@@ -9029,7 +9210,13 @@
   ],
   "label": "Persian · via Arabic and Old French",
   "word": "aspanākh",
-  "vi": []
+  "vi": [
+   [
+    "rau bina",
+    "French"
+   ]
+  ],
+  "route": "espinoche"
  },
  {
   "kind": "n",
@@ -9059,11 +9246,11 @@
   "kind": "n",
   "key": "aubergine",
   "marks": [
-   "persian",
+   "far",
    "french"
   ],
-  "label": "Persian · via Arabic, Catalan and French",
-  "word": "bādingān",
+  "label": "Sanskrit · via Persian, Arabic, Catalan and French",
+  "word": "vātiṅgaṇa",
   "vi": [],
   "route": "aubergine"
  },
@@ -9149,7 +9336,8 @@
     "ô liu",
     "French"
    ]
-  ]
+  ],
+  "route": "olive"
  },
  {
   "kind": "n",
@@ -9172,7 +9360,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "petroselinon",
-  "vi": []
+  "vi": [],
+  "route": "peresil"
  },
  {
   "kind": "n",
@@ -9252,7 +9441,8 @@
     "sơ ri",
     "French"
    ]
-  ]
+  ],
+  "route": "cherise"
  },
  {
   "kind": "n",
@@ -9263,7 +9453,8 @@
   ],
   "label": "Latin · via Greek, Arabic, Catalan and French",
   "word": "praecoquum",
-  "vi": []
+  "vi": [],
+  "route": "abricot"
  },
  {
   "kind": "n",
@@ -9328,8 +9519,8 @@
   "marks": [
    "named"
   ],
-  "label": "Named after Parma, in Italy",
-  "word": "",
+  "label": "Named after",
+  "word": "Parma",
   "vi": []
  },
  {
@@ -9341,7 +9532,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "flos, floris",
-  "vi": []
+  "vi": [],
+  "route": "flor"
  },
  {
   "kind": "n",
@@ -9377,7 +9569,8 @@
     "mù tạt",
     "French"
    ]
-  ]
+  ],
+  "route": "moustarde"
  },
  {
   "kind": "n",
@@ -9403,7 +9596,8 @@
     "lanh tô",
     "French"
    ]
-  ]
+  ],
+  "route": "lintel"
  },
  {
   "kind": "n",
@@ -9444,7 +9638,8 @@
   ],
   "label": "Latin · via Anglo-Norman",
   "word": "gutta",
-  "vi": []
+  "vi": [],
+  "route": "guttere"
  },
  {
   "kind": "n",
@@ -9492,8 +9687,8 @@
   "marks": [
    "named"
   ],
-  "label": "Named after Attica, in Greece",
-  "word": "",
+  "label": "Named after",
+  "word": "Attica",
   "vi": []
  },
  {
@@ -9542,7 +9737,8 @@
     "gioăng",
     "French"
    ]
-  ]
+  ],
+  "route": "joint"
  },
  {
   "kind": "n",
@@ -9553,18 +9749,20 @@
   ],
   "label": "Latin · via Old French",
   "word": "punctum",
-  "vi": []
+  "vi": [],
+  "route": "point"
  },
  {
   "kind": "n",
   "key": "brick",
   "marks": [
-   "germanic",
+   "dutch",
    "french"
   ],
   "label": "Middle Dutch · via French",
   "word": "bricke",
-  "vi": []
+  "vi": [],
+  "route": "brique"
  },
  {
   "kind": "n",
@@ -9580,17 +9778,20 @@
     "xi măng",
     "French"
    ]
-  ]
+  ],
+  "route": "ciment"
  },
  {
   "kind": "n",
   "key": "gravel",
   "marks": [
+   "celtic",
    "french"
   ],
-  "label": "Old French · probably Celtic",
-  "word": "grave",
-  "vi": []
+  "label": "Probably Celtic · via Old French",
+  "word": "grava",
+  "vi": [],
+  "route": "gravele"
  },
  {
   "kind": "n",
@@ -9646,11 +9847,13 @@
   "kind": "n",
   "key": "socket",
   "marks": [
+   "celtic",
    "french"
   ],
-  "label": "Anglo-Norman · probably Gaulish",
-  "word": "soc",
-  "vi": []
+  "label": "Probably Gaulish · via Latin and Anglo-Norman",
+  "word": "succos",
+  "vi": [],
+  "route": "soket"
  },
  {
   "kind": "n",
@@ -9670,7 +9873,12 @@
   ],
   "label": "Latin, borrowed into Old English",
   "word": "pipare",
-  "vi": []
+  "vi": [
+   [
+    "píp",
+    "French"
+   ]
+  ]
  },
  {
   "kind": "n",
@@ -9681,7 +9889,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "bullire",
-  "vi": []
+  "vi": [],
+  "route": "boillir"
  },
  {
   "kind": "n",
@@ -9782,7 +9991,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "plumbarius",
-  "vi": []
+  "vi": [],
+  "route": "plummier"
  },
  {
   "kind": "n",
@@ -9804,7 +10014,7 @@
    "french"
   ],
   "label": "Gaulish · via Latin and Anglo-Norman",
-  "word": "",
+  "word": "carbantos",
   "vi": [],
   "route": "carpenter"
  },
@@ -9817,7 +10027,8 @@
   ],
   "label": "Latin · via Anglo-Norman",
   "word": "supervidere",
-  "vi": []
+  "vi": [],
+  "route": "surveour"
  },
  {
   "kind": "n",
@@ -9840,7 +10051,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "quotare",
-  "vi": []
+  "vi": [],
+  "route": "coter"
  },
  {
   "kind": "n",
@@ -9941,7 +10153,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "taxare",
-  "vi": []
+  "vi": [],
+  "route": "taxe"
  },
  {
   "kind": "n",
@@ -9952,7 +10165,8 @@
   ],
   "label": "",
   "word": "declaratio",
-  "vi": []
+  "vi": [],
+  "route": "declaration"
  },
  {
   "kind": "n",
@@ -10121,7 +10335,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "mēkhanikos",
-  "vi": []
+  "vi": [],
+  "route": "mechanicus"
  },
  {
   "kind": "n",
@@ -10159,7 +10374,8 @@
     "mét",
     "French"
    ]
-  ]
+  ],
+  "route": "mètre"
  },
  {
   "kind": "n",
@@ -10175,7 +10391,8 @@
     "lít",
     "French"
    ]
-  ]
+  ],
+  "route": "litre"
  },
  {
   "kind": "n",
@@ -10191,7 +10408,8 @@
     "gam",
     "French"
    ]
-  ]
+  ],
+  "route": "gramme"
  },
  {
   "kind": "n",
@@ -10207,7 +10425,8 @@
     "xăng-ti-mét",
     "French"
    ]
-  ]
+  ],
+  "route": "centimètre"
  },
  {
   "kind": "n",
@@ -10332,7 +10551,8 @@
     "ki-lô-mét",
     "French"
    ]
-  ]
+  ],
+  "route": "kilomètre"
  },
  {
   "kind": "n",
@@ -10355,7 +10575,12 @@
   ],
   "label": "Latin · via Old French",
   "word": "duodecim",
-  "vi": [],
+  "vi": [
+   [
+    "tá",
+    "Chinese"
+   ]
+  ],
   "route": "dozaine"
  },
  {
@@ -10499,7 +10724,8 @@
   ],
   "label": "Greek · via Latin",
   "word": "symptōma",
-  "vi": []
+  "vi": [],
+  "route": "symptoma"
  },
  {
   "kind": "n",
@@ -10534,7 +10760,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "excutere",
-  "vi": []
+  "vi": [],
+  "route": "rescoure"
  },
  {
   "kind": "n",
@@ -10592,7 +10819,7 @@
   "kind": "n",
   "key": "screen",
   "marks": [
-   "germanic",
+   "dutch",
    "french"
   ],
   "label": "Probably Middle Dutch · via Old French",
@@ -10629,7 +10856,8 @@
   ],
   "label": "Latin · via French, shortened from application",
   "word": "applicatio",
-  "vi": []
+  "vi": [],
+  "route": "aplicacion"
  },
  {
   "kind": "n",
@@ -10657,7 +10885,8 @@
     "sạc",
     "French"
    ]
-  ]
+  ],
+  "route": "chargier"
  },
  {
   "kind": "n",
@@ -10678,7 +10907,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "premere",
-  "vi": []
+  "vi": [],
+  "route": "preinte"
  },
  {
   "kind": "n",
@@ -10694,7 +10924,8 @@
     "cáp",
     "French"
    ]
-  ]
+  ],
+  "route": "cable"
  },
  {
   "kind": "n",
@@ -10717,7 +10948,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "computare",
-  "vi": []
+  "vi": [],
+  "route": "aconte"
  },
  {
   "kind": "n",
@@ -10831,8 +11063,9 @@
    "italian"
   ],
   "label": "",
-  "word": "carnem levāre",
-  "vi": []
+  "word": "carnem levare",
+  "vi": [],
+  "route": "carnevale"
  },
  {
   "kind": "n",
@@ -10882,7 +11115,8 @@
     "phom",
     "French"
    ]
-  ]
+  ],
+  "route": "forme"
  },
  {
   "kind": "n",
@@ -10893,7 +11127,8 @@
   ],
   "label": "Probably Frankish · via Old French",
   "word": "fehu",
-  "vi": []
+  "vi": [],
+  "route": "fieu"
  },
  {
   "kind": "n",
@@ -10924,7 +11159,8 @@
   ],
   "label": "",
   "word": "certificatum",
-  "vi": []
+  "vi": [],
+  "route": "certificat"
  },
  {
   "kind": "n",
@@ -11016,7 +11252,8 @@
     "séc",
     "French"
    ]
-  ]
+  ],
+  "route": "eschec"
  },
  {
   "kind": "n",
@@ -11239,7 +11476,8 @@
   ],
   "label": "",
   "word": "directio",
-  "vi": []
+  "vi": [],
+  "route": "direccion"
  },
  {
   "kind": "n",
@@ -11260,7 +11498,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "limes, limitis",
-  "vi": []
+  "vi": [],
+  "route": "limite"
  },
  {
   "kind": "n",
@@ -11283,7 +11522,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "accessus",
-  "vi": []
+  "vi": [],
+  "route": "acces"
  },
  {
   "kind": "n",
@@ -11336,7 +11576,13 @@
   ],
   "label": "Latin · via Old French",
   "word": "catena",
-  "vi": []
+  "vi": [
+   [
+    "sên",
+    "French"
+   ]
+  ],
+  "route": "chaeine"
  },
  {
   "kind": "n",
@@ -11367,7 +11613,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "residere",
-  "vi": []
+  "vi": [],
+  "route": "resident"
  },
  {
   "kind": "n",
@@ -11407,7 +11654,7 @@
    "french"
   ],
   "label": "Probably Germanic · via Latin and French",
-  "word": "",
+  "word": "parrik",
   "vi": [],
   "route": "parc"
  },
@@ -11440,7 +11687,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "removere",
-  "vi": []
+  "vi": [],
+  "route": "removoir"
  },
  {
   "kind": "n",
@@ -11483,7 +11731,8 @@
   ],
   "label": "Probably Greek · via Latin",
   "word": "telōnion",
-  "vi": []
+  "vi": [],
+  "route": "tolonium"
  },
  {
   "kind": "n",
@@ -11584,17 +11833,20 @@
   ],
   "label": "Latin · via Old French",
   "word": "translatio",
-  "vi": []
+  "vi": [],
+  "route": "translacion"
  },
  {
   "kind": "n",
   "key": "stuff",
   "marks": [
+   "germanic",
    "french"
   ],
-  "label": "Old French · probably Germanic",
-  "word": "estoffe",
-  "vi": []
+  "label": "Probably Germanic · via Old French",
+  "word": "stopfōn",
+  "vi": [],
+  "route": "estoffe"
  },
  {
   "kind": "n",
@@ -11604,15 +11856,20 @@
    "latin"
   ],
   "label": "Semitic · via Greek and Latin",
-  "word": "",
-  "vi": [],
+  "word": "śaq",
+  "vi": [
+   [
+    "xắc",
+    "French"
+   ]
+  ],
   "route": "saccus"
  },
  {
   "kind": "n",
   "key": "luck",
   "marks": [
-   "germanic"
+   "dutch"
   ],
   "label": "Probably Middle Dutch",
   "word": "gelucke",
@@ -11723,7 +11980,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "incontra",
-  "vi": []
+  "vi": [],
+  "route": "encontre"
  },
  {
   "kind": "n",
@@ -11734,7 +11992,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "error",
-  "vi": []
+  "vi": [],
+  "route": "errour"
  },
  {
   "kind": "n",
@@ -11809,7 +12068,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "poinē",
-  "vi": []
+  "vi": [],
+  "route": "pénalité"
  },
  {
   "kind": "n",
@@ -11878,7 +12138,12 @@
   ],
   "label": "Old English",
   "word": "scēawian",
-  "vi": []
+  "vi": [
+   [
+    "sô",
+    "English"
+   ]
+  ]
  },
  {
   "kind": "n",
@@ -11899,7 +12164,8 @@
   ],
   "label": "",
   "word": "director",
-  "vi": []
+  "vi": [],
+  "route": "directeur"
  },
  {
   "kind": "n",
@@ -11909,7 +12175,7 @@
    "french"
   ],
   "label": "Gaulish · via Latin and French",
-  "word": "",
+  "word": "cambion",
   "vi": [],
   "route": "eschaunge"
  },
@@ -12020,7 +12286,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "pressura",
-  "vi": []
+  "vi": [],
+  "route": "pressure"
  },
  {
   "kind": "n",
@@ -12051,7 +12318,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "directus",
-  "vi": []
+  "vi": [],
+  "route": "adrecier"
  },
  {
   "kind": "n",
@@ -12060,7 +12328,7 @@
    "germanic",
    "french"
   ],
-  "label": "Probably Frankish · via Old French",
+  "label": "Probably Frankish · via Provençal and Old French",
   "word": "witan",
   "vi": [],
   "route": "guide"
@@ -12074,7 +12342,13 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "tornos",
-  "vi": []
+  "vi": [
+   [
+    "tua",
+    "French"
+   ]
+  ],
+  "route": "retorner"
  },
  {
   "kind": "n",
@@ -12104,7 +12378,7 @@
   "marks": [
    "germanic"
   ],
-  "label": "Old Norse",
+  "label": "Perhaps Old Norse",
   "word": "traust",
   "vi": []
  },
@@ -12142,7 +12416,8 @@
     "xi nhan",
     "French"
    ]
-  ]
+  ],
+  "route": "seignal"
  },
  {
   "kind": "n",
@@ -12165,7 +12440,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "oppositus",
-  "vi": []
+  "vi": [],
+  "route": "oposite"
  },
  {
   "kind": "n",
@@ -12176,7 +12452,12 @@
   ],
   "label": "Greek · via Latin, reinforced by French",
   "word": "tornos",
-  "vi": [],
+  "vi": [
+   [
+    "tua",
+    "French"
+   ]
+  ],
   "route": "tornare"
  },
  {
@@ -12188,7 +12469,8 @@
   ],
   "label": "Persian · shortened from caravan",
   "word": "kārwān",
-  "vi": []
+  "vi": [],
+  "route": "caravane"
  },
  {
   "kind": "n",
@@ -12330,7 +12612,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "prōpōnere",
+  "word": "proponere",
   "vi": [],
   "route": "purpos"
  },
@@ -12343,7 +12625,8 @@
   ],
   "label": "",
   "word": "assistere",
-  "vi": []
+  "vi": [],
+  "route": "assistant"
  },
  {
   "kind": "n",
@@ -12424,7 +12707,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "bellus",
-  "vi": []
+  "vi": [],
+  "route": "beauté"
  },
  {
   "kind": "n",
@@ -12457,7 +12741,8 @@
   ],
   "label": "Frankish · via Old French",
   "word": "wahtōn",
-  "vi": []
+  "vi": [],
+  "route": "waitier"
  },
  {
   "kind": "n",
@@ -12487,8 +12772,9 @@
    "french"
   ],
   "label": "Latin · via Italian and French",
-  "word": "mīlle",
-  "vi": []
+  "word": "mille",
+  "vi": [],
+  "route": "milion"
  },
  {
   "kind": "n",
@@ -12531,7 +12817,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "companio",
-  "vi": []
+  "vi": [],
+  "route": "compaignon"
  },
  {
   "kind": "n",
@@ -12616,7 +12903,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "cappa",
-  "vi": []
+  "vi": [],
+  "route": "escaper"
  },
  {
   "kind": "n",
@@ -12639,7 +12927,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "funus, funeris",
-  "vi": []
+  "vi": [],
+  "route": "funeraille"
  },
  {
   "kind": "n",
@@ -12855,11 +13144,13 @@
   "kind": "n",
   "key": "promise",
   "marks": [
-   "latin"
+   "latin",
+   "french"
   ],
-  "label": "",
+  "label": "Latin · via Old French",
   "word": "promissum",
-  "vi": []
+  "vi": [],
+  "route": "promesse"
  },
  {
   "kind": "n",
@@ -12880,7 +13171,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "proponere",
-  "vi": []
+  "vi": [],
+  "route": "proposer"
  },
  {
   "kind": "n",
@@ -12945,7 +13237,12 @@
   ],
   "label": "Latin · via Italian and French",
   "word": "modulus",
-  "vi": [],
+  "vi": [
+   [
+    "mô-đen",
+    "French"
+   ]
+  ],
   "route": "modelle"
  },
  {
@@ -12984,7 +13281,8 @@
     "cóp",
     "French"
    ]
-  ]
+  ],
+  "route": "copie"
  },
  {
   "kind": "n",
@@ -13034,7 +13332,8 @@
     "nốt",
     "French"
    ]
-  ]
+  ],
+  "route": "note"
  },
  {
   "kind": "n",
@@ -13055,7 +13354,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "abante",
-  "vi": []
+  "vi": [],
+  "route": "avancier"
  },
  {
   "kind": "n",
@@ -13143,7 +13443,7 @@
    "french"
   ],
   "label": "Latin · via Italian and French",
-  "word": "concertāre",
+  "word": "concertare",
   "vi": [],
   "route": "concert"
  },
@@ -13178,7 +13478,8 @@
   ],
   "label": "",
   "word": "materia",
-  "vi": []
+  "vi": [],
+  "route": "materiel"
  },
  {
   "kind": "n",
@@ -13199,7 +13500,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "opportunitas",
-  "vi": []
+  "vi": [],
+  "route": "opportunité"
  },
  {
   "kind": "n",
@@ -13259,7 +13561,8 @@
     "xì gà",
     "French"
    ]
-  ]
+  ],
+  "route": "cigarette"
  },
  {
   "kind": "n",
@@ -13344,7 +13647,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "advertere",
-  "vi": []
+  "vi": [],
+  "route": "advertir"
  },
  {
   "kind": "n",
@@ -13424,11 +13728,13 @@
   "kind": "n",
   "key": "bucket",
   "marks": [
+   "germanic",
    "french"
   ],
-  "label": "Anglo-French · perhaps Germanic",
-  "word": "buket",
-  "vi": []
+  "label": "Germanic · via Anglo-French",
+  "word": "būk",
+  "vi": [],
+  "route": "buket"
  },
  {
   "kind": "n",
@@ -13476,7 +13782,7 @@
   "kind": "n",
   "key": "snack",
   "marks": [
-   "germanic"
+   "dutch"
   ],
   "label": "Middle Dutch",
   "word": "snacken",
@@ -13491,7 +13797,13 @@
   ],
   "label": "Latin · via Old French",
   "word": "computare",
-  "vi": []
+  "vi": [
+   [
+    "công tơ",
+    "French"
+   ]
+  ],
+  "route": "conteor"
  },
  {
   "kind": "n",
@@ -13512,7 +13824,8 @@
   ],
   "label": "Probably Latin · via Old French",
   "word": "tripalium",
-  "vi": []
+  "vi": [],
+  "route": "travailler"
  },
  {
   "kind": "n",
@@ -13543,7 +13856,13 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "tornos",
-  "vi": []
+  "vi": [
+   [
+    "tua",
+    "French"
+   ]
+  ],
+  "route": "tour"
  },
  {
   "kind": "n",
@@ -13629,7 +13948,7 @@
    "italian"
   ],
   "label": "",
-  "word": "tractāre",
+  "word": "tractare",
   "vi": [],
   "route": "trattoria"
  },
@@ -13662,7 +13981,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "subiectum",
-  "vi": []
+  "vi": [],
+  "route": "suget"
  },
  {
   "kind": "n",
@@ -13670,7 +13990,7 @@
   "marks": [
    "unknown"
   ],
-  "label": "Nobody knows",
+  "label": "Nobody knows · perhaps Old English",
   "word": "",
   "vi": []
  },
@@ -13805,7 +14125,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "crusta",
-  "vi": []
+  "vi": [],
+  "route": "cruste"
  },
  {
   "kind": "n",
@@ -13877,7 +14198,7 @@
    "french"
   ],
   "label": "",
-  "word": "crēscere",
+  "word": "crescere",
   "vi": [],
   "route": "croissant"
  },
@@ -13885,11 +14206,13 @@
   "kind": "n",
   "key": "brioche",
   "marks": [
+   "germanic",
    "french"
   ],
-  "label": "",
-  "word": "brioche",
-  "vi": []
+  "label": "Frankish · via French",
+  "word": "brekan",
+  "vi": [],
+  "route": "brioche"
  },
  {
   "kind": "n",
@@ -13910,7 +14233,13 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "pastē",
-  "vi": []
+  "vi": [
+   [
+    "pa-tê",
+    "French"
+   ]
+  ],
+  "route": "paste"
  },
  {
   "kind": "n",
@@ -13941,11 +14270,13 @@
   "kind": "n",
   "key": "sfogliatella",
   "marks": [
+   "latin",
    "italian"
   ],
   "label": "",
-  "word": "sfogliatella",
-  "vi": []
+  "word": "folium",
+  "vi": [],
+  "route": "sfogliatella"
  },
  {
   "kind": "n",
@@ -13975,7 +14306,7 @@
    "italian"
   ],
   "label": "",
-  "word": "pānis",
+  "word": "panis",
   "vi": [],
   "route": "panettone"
  },
@@ -14053,7 +14384,7 @@
   "kind": "n",
   "key": "sprinkler",
   "marks": [
-   "germanic"
+   "dutch"
   ],
   "label": "Probably Middle Dutch",
   "word": "sprenkelen",
@@ -14118,7 +14449,8 @@
   ],
   "label": "",
   "word": "fertilis",
-  "vi": []
+  "vi": [],
+  "route": "fertile"
  },
  {
   "kind": "n",
@@ -14129,7 +14461,8 @@
   ],
   "label": "Latin · via Anglo-French",
   "word": "manus + operari",
-  "vi": []
+  "vi": [],
+  "route": "meinourer"
  },
  {
   "kind": "n",
@@ -14224,7 +14557,7 @@
    "latin"
   ],
   "label": "",
-  "word": "ros marinus",
+  "word": "ros + marinus",
   "vi": []
  },
  {
@@ -14259,7 +14592,7 @@
    "french"
   ],
   "label": "Medieval Latin · via Anglo-French",
-  "word": "lavandula",
+  "word": "lavendula",
   "vi": [],
   "route": "lavendre"
  },
@@ -14272,12 +14605,8 @@
   ],
   "label": "Persian · via Turkish, Latin and French",
   "word": "dulband",
-  "vi": [
-   [
-    "tuy líp",
-    "French"
-   ]
-  ]
+  "vi": [],
+  "route": "tulipe"
  },
  {
   "kind": "n",
@@ -14298,7 +14627,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "pepōn",
-  "vi": []
+  "vi": [],
+  "route": "pompon"
  },
  {
   "kind": "n",
@@ -14404,7 +14734,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "grossus",
-  "vi": []
+  "vi": [],
+  "route": "grossier"
  },
  {
   "kind": "n",
@@ -14523,14 +14854,15 @@
    "latin",
    "french"
   ],
-  "label": "",
+  "label": "Latin · via French or Dutch",
   "word": "capsa",
   "vi": [
    [
     "két",
     "French"
    ]
-  ]
+  ],
+  "route": "caissier"
  },
  {
   "kind": "n",
@@ -14635,7 +14967,8 @@
   ],
   "label": "",
   "word": "bellus",
-  "vi": []
+  "vi": [],
+  "route": "beauté"
  },
  {
   "kind": "n",
@@ -14646,7 +14979,8 @@
   ],
   "label": "Frankish · via Old French",
   "word": "gardo",
-  "vi": []
+  "vi": [],
+  "route": "gardinier"
  },
  {
   "kind": "n",
@@ -14667,7 +15001,8 @@
   ],
   "label": "Latin · via Italian and French",
   "word": "currere",
-  "vi": []
+  "vi": [],
+  "route": "courrier"
  },
  {
   "kind": "n",
@@ -14879,7 +15214,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "publicare",
-  "vi": []
+  "vi": [],
+  "route": "publier"
  },
  {
   "kind": "n",
@@ -14924,7 +15260,8 @@
   ],
   "label": "",
   "word": "circare",
-  "vi": []
+  "vi": [],
+  "route": "recercher"
  },
  {
   "kind": "n",
@@ -15035,7 +15372,8 @@
   ],
   "label": "Greek · via Modern Latin",
   "word": "psykhē + logos",
-  "vi": []
+  "vi": [],
+  "route": "psychologia"
  },
  {
   "kind": "n",
@@ -15046,7 +15384,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "translator",
-  "vi": []
+  "vi": [],
+  "route": "translatour"
  },
  {
   "kind": "n",
@@ -15099,7 +15438,8 @@
   ],
   "label": "Greek · via French",
   "word": "psykhē + iatros",
-  "vi": []
+  "vi": [],
+  "route": "psychiatrie"
  },
  {
   "kind": "n",
@@ -15110,7 +15450,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "programma",
-  "vi": []
+  "vi": [],
+  "route": "programme"
  },
  {
   "kind": "n",
@@ -15131,7 +15472,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "pharmakon",
-  "vi": []
+  "vi": [],
+  "route": "farmacie"
  },
  {
   "kind": "n",
@@ -15142,7 +15484,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "computare",
-  "vi": []
+  "vi": [],
+  "route": "acuntant"
  },
  {
   "kind": "n",
@@ -15153,7 +15496,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "turris",
-  "vi": []
+  "vi": [],
+  "route": "tour"
  },
  {
   "kind": "n",
@@ -15212,7 +15556,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "koimētērion",
-  "vi": []
+  "vi": [],
+  "route": "cimitiere"
  },
  {
   "kind": "n",
@@ -15223,7 +15568,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "columna",
-  "vi": []
+  "vi": [],
+  "route": "columne"
  },
  {
   "kind": "n",
@@ -15269,7 +15615,7 @@
    "french"
   ],
   "label": "Latin · via Italian and French",
-  "word": "faciēs",
+  "word": "facies",
   "vi": [],
   "route": "façade"
  },
@@ -15485,7 +15831,8 @@
     "xích lô",
     "French"
    ]
-  ]
+  ],
+  "route": "cycle"
  },
  {
   "kind": "n",
@@ -15571,10 +15918,10 @@
   "kind": "n",
   "key": "bin",
   "marks": [
-   "english"
+   "celtic"
   ],
-  "label": "Old English · perhaps Celtic",
-  "word": "binne",
+  "label": "Probably Celtic, borrowed into Old English",
+  "word": "benna",
   "vi": []
  },
  {
@@ -15606,7 +15953,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "seirēn",
-  "vi": []
+  "vi": [],
+  "route": "sereine"
  },
  {
   "kind": "n",
@@ -15625,14 +15973,15 @@
    "persian",
    "french"
   ],
-  "label": "Persian · via Turkish and French",
+  "label": "Persian · via Turkish, Italian and French",
   "word": "kūshk",
   "vi": [
    [
     "ki-ốt",
     "French"
    ]
-  ]
+  ],
+  "route": "kiosque"
  },
  {
   "kind": "n",

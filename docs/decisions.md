@@ -98,6 +98,32 @@ A wrong word is worse than none. Of the 877 two-seal lines, about 630 have a rou
 
 **Decision.** Passed here from Il Mazzo at Nassim's ask (its commits 62a3542, 9e76f83 and 4a85af5; canvas *Il Mazzo — the progress line as dots*, 83vvM3zSj5ar9ppWEi5fZs). The gold progress line is a dot a card: olive right, red missed (the map squares' colours), gold a free look, a ring for the card you're on. A done dot opens that card's back again, read-only, until the dot again, your card's ring, Esc, typing or the next card. On a phone every dot is drawn, bigger, in a row you swipe. A round past the edge gets a thin rail under the dots with the whole round in the dots' colours; click or drag along it to move there, and a computer adds arrows. No box on the rail and no Torna button: Nassim dropped both in Il Mazzo. Il Mazzo's `docs/decisions.md` (*The round as dots*) has the details. Tests: `tests/round-dots.test.js`.
 
+## 2026-12-11 · The journey on one road, and every origin audited
+
+**Decision.** Passed here from Il Mazzo at Nassim's ask (its commits 5e2bf49 and 79f0d5f; canvas *Il Mazzo — the route's word on the fork*, U4L1BL3AJcQguak3UKkmFd, design G1). The origin is one road of seals the same size: source → route → ENGLISH, each stop with its word under it. The Vietnamese relatives sit under a dashed rule, as chips. Each chip wears the seal of its way in. The Il Mazzo entry *The journey on one road* has the details.
+
+**Seals.**
+- Italian words (*pasta*, *cannolo*) wear Il Mazzo's tricolour banner.
+- Dutch has its own windmill seal (`dutch`): *boss*, *snack*, *luck*, *lucky*, *sprinkler*, *lack*. *Brick*, *screen* and *rabbit* take Dutch via French, and *tea* and *coffee* take it as the route.
+- A named line (*marathon*, *coach*) reads *Named after*, with the name as its word.
+
+**The audit, as Il Mazzo's.** Ten agents checked all 2,253 lines against Wiktionary, with Etymonline and Merriam-Webster where they could reach them. Three fresh agents then read the 441 changed lines cold and found 23 errors. 17 are fixed. The other six were derivatives or Vietnamese compounds that are true relatives.
+- **Every line has a word** except *Nobody knows* and sounds. Every two-seal line (951) has its route word. Tests check both.
+- **Latin is plain**, with no macrons (*mille*, not *mīlle*). No reconstructed form carries an asterisk.
+- **About 100 facts corrected.** For example:
+  - *change* is Gaulish *cambion* via Latin and Old French.
+  - *plate*, *bracelet* and *tournament* start at Greek.
+  - *promise*, *because* and *around* came through Old French.
+  - *stop* is probably Greek *styppē* via Latin *stuppare*.
+  - *aubergine* starts at Sanskrit.
+  - *pride*, *trust*, *knife* and *breeze* are now hedged where the sources disagree.
+  - The noun and the verb *stop* match, and so do *shop* and *shopping*.
+- **Vietnamese relatives.** Only true descendants of the source word count (*cà phê*, *xi nhan*, *mít tinh*, *tua*, *séc*, *rau bina*), each one checked on Wiktionary.
+  - Dropped, because they are only cousins or because they share only part of a compound: *bia*, *phô-tô*, *mô tô*, *gôn* (for *goalkeeper*), *tắc xi* (for *tax*), and *nhà băng* (for *banknote*).
+  - Dropped, because no dictionary lists them: *sô pha*, *pi-gia-ma*, *ray*, *tuy-nen*, *ô-pê-ra*.
+  - Dropped, because they only repeat the English word: *game*, *ship*, *video*, *tulip*.
+- **Phrases** keep the rule above. *At least*, *that is* and *so that* stay *Made in English*.
+
 ## For the native speaker to check
 
 The translators flagged these as uncertain:

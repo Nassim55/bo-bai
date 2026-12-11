@@ -197,7 +197,7 @@
    "french"
   ],
   "label": "",
-  "word": "fīnālis",
+  "word": "finis",
   "vi": [],
   "route": "final"
  },
@@ -209,7 +209,7 @@
    "french"
   ],
   "label": "",
-  "word": "ūsuālis",
+  "word": "usus",
   "vi": [],
   "route": "usuel"
  },
@@ -231,8 +231,9 @@
    "french"
   ],
   "label": "",
-  "word": "rārus",
-  "vi": []
+  "word": "rarus",
+  "vi": [],
+  "route": "rare"
  },
  {
   "kind": "d",
@@ -342,7 +343,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "frōns",
+  "word": "frons",
   "vi": [],
   "route": "front"
  },
@@ -410,11 +411,13 @@
   "kind": "d",
   "key": "around",
   "marks": [
-   "english"
+   "latin",
+   "french"
   ],
-  "label": "Made in English",
-  "word": "on + round",
-  "vi": []
+  "label": "Latin · via Old French",
+  "word": "rotundus",
+  "vi": [],
+  "route": "reont"
  },
  {
   "kind": "d",
@@ -424,7 +427,7 @@
    "french"
   ],
   "label": "",
-  "word": "vērus",
+  "word": "verus",
   "vi": [],
   "route": "verai"
  },
@@ -432,11 +435,13 @@
   "kind": "d",
   "key": "not-very",
   "marks": [
-   "english"
+   "latin",
+   "french"
   ],
-  "label": "Made in English",
-  "word": "not + very",
-  "vi": []
+  "label": "",
+  "word": "verus",
+  "vi": [],
+  "route": "verai"
  },
  {
   "kind": "d",
@@ -456,7 +461,7 @@
    "french"
   ],
   "label": "",
-  "word": "quiētus",
+  "word": "quietus",
   "vi": [],
   "route": "quite"
  },
@@ -628,7 +633,7 @@
    "french"
   ],
   "label": "",
-  "word": "quiētus",
+  "word": "quietus",
   "vi": [],
   "route": "quiet"
  },
@@ -660,7 +665,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "prōpōnere",
+  "word": "proponere",
   "vi": [],
   "route": "purpos"
  },
@@ -691,7 +696,7 @@
    "french"
   ],
   "label": "Old French",
-  "word": "aisié",
+  "word": "aise",
   "vi": []
  },
  {
@@ -742,7 +747,7 @@
    "french"
   ],
   "label": "",
-  "word": "reālis",
+  "word": "realis",
   "vi": [],
   "route": "real"
  },
@@ -754,7 +759,7 @@
    "french"
   ],
   "label": "",
-  "word": "iūstus",
+  "word": "iustus",
   "vi": [],
   "route": "juste"
  },
@@ -767,7 +772,12 @@
   ],
   "label": "",
   "word": "cursus",
-  "vi": [],
+  "vi": [
+   [
+    "cuốc",
+    "French"
+   ]
+  ],
   "route": "cours"
  },
  {
@@ -797,7 +807,7 @@
    "latin"
   ],
   "label": "",
-  "word": "fortūnātus",
+  "word": "fortunatus",
   "vi": []
  },
  {
@@ -817,7 +827,7 @@
    "latin"
   ],
   "label": "",
-  "word": "dēfīnītus",
+  "word": "definitus",
   "vi": []
  },
  {
@@ -828,7 +838,7 @@
    "french"
   ],
   "label": "",
-  "word": "probābilis",
+  "word": "probabilis",
   "vi": [],
   "route": "probable"
  },
@@ -910,7 +920,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "contrārius",
+  "word": "contrarius",
   "vi": [],
   "route": "contrarie"
  },
@@ -1142,7 +1152,7 @@
    "french"
   ],
   "label": "",
-  "word": "dēspectus",
+  "word": "despectus",
   "vi": [],
   "route": "despit"
  },
@@ -1244,8 +1254,13 @@
    "french"
   ],
   "label": "",
-  "word": "complētus",
-  "vi": [],
+  "word": "completus",
+  "vi": [
+   [
+    "com lê",
+    "French"
+   ]
+  ],
   "route": "complet"
  },
  {
@@ -1278,7 +1293,7 @@
    "french"
   ],
   "label": "",
-  "word": "absolūtus",
+  "word": "absolutus",
   "vi": [],
   "route": "absolut"
  },
@@ -1289,7 +1304,7 @@
    "latin"
   ],
   "label": "",
-  "word": "exāctus",
+  "word": "exactus",
   "vi": []
  },
  {
@@ -1306,11 +1321,13 @@
   "kind": "d",
   "key": "because",
   "marks": [
-   "english"
+   "latin",
+   "french"
   ],
-  "label": "Made in English",
-  "word": "by + cause",
-  "vi": []
+  "label": "Latin · via Old French",
+  "word": "causa",
+  "vi": [],
+  "route": "cause"
  },
  {
   "kind": "d",
@@ -1330,7 +1347,7 @@
    "french"
   ],
   "label": "",
-  "word": "particulāris",
+  "word": "particularis",
   "vi": [],
   "route": "particuler"
  },
@@ -1384,7 +1401,7 @@
    "french"
   ],
   "label": "",
-  "word": "speciālis",
+  "word": "specialis",
   "vi": [],
   "route": "especial"
  },
@@ -1392,11 +1409,13 @@
   "kind": "d",
   "key": "immediately",
   "marks": [
-   "latin"
+   "latin",
+   "french"
   ],
   "label": "",
-  "word": "immediātus",
-  "vi": []
+  "word": "immediatus",
+  "vi": [],
+  "route": "immediat"
  },
  {
   "kind": "d",
@@ -1407,7 +1426,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "praktikos",
-  "vi": []
+  "vi": [],
+  "route": "practique"
  },
  {
   "kind": "d",
@@ -1427,7 +1447,7 @@
    "french"
   ],
   "label": "",
-  "word": "clārus",
+  "word": "clarus",
   "vi": [],
   "route": "cler"
  },
@@ -1469,7 +1489,7 @@
    "french"
   ],
   "label": "",
-  "word": "nātūrālis",
+  "word": "naturalis",
   "vi": [],
   "route": "naturel"
  },
@@ -1503,7 +1523,7 @@
    "french"
   ],
   "label": "",
-  "word": "extrēmus",
+  "word": "extremus",
   "vi": [],
   "route": "extreme"
  },
@@ -1514,7 +1534,7 @@
    "latin"
   ],
   "label": "",
-  "word": "exclūsīvus",
+  "word": "exclusivus",
   "vi": []
  },
  {
@@ -1531,11 +1551,13 @@
   "kind": "d",
   "key": "subsequently",
   "marks": [
-   "latin"
+   "latin",
+   "french"
   ],
   "label": "",
-  "word": "subsequēns",
-  "vi": []
+  "word": "subsequi",
+  "vi": [],
+  "route": "subsequent"
  },
  {
   "kind": "d",
@@ -1545,7 +1567,7 @@
    "french"
   ],
   "label": "",
-  "word": "generālis",
+  "word": "genus",
   "vi": [],
   "route": "general"
  },
@@ -1567,8 +1589,9 @@
    "french"
   ],
   "label": "",
-  "word": "officiālis",
-  "vi": []
+  "word": "officium",
+  "vi": [],
+  "route": "official"
  },
  {
   "kind": "d",
@@ -1608,7 +1631,7 @@
    "french"
   ],
   "label": "",
-  "word": "tōtālis",
+  "word": "totus",
   "vi": [],
   "route": "total"
  },
@@ -1620,7 +1643,7 @@
    "french"
   ],
   "label": "",
-  "word": "sēriōsus",
+  "word": "serius",
   "vi": [],
   "route": "serieux"
  },
@@ -1642,7 +1665,7 @@
    "french"
   ],
   "label": "",
-  "word": "relātīvus",
+  "word": "relativus",
   "vi": [],
   "route": "relatif"
  },
@@ -1684,8 +1707,9 @@
    "french"
   ],
   "label": "",
-  "word": "recēns",
-  "vi": []
+  "word": "recens",
+  "vi": [],
+  "route": "récent"
  },
  {
   "kind": "d",
@@ -1695,7 +1719,7 @@
    "french"
   ],
   "label": "",
-  "word": "āctuālis",
+  "word": "actualis",
   "vi": [],
   "route": "actuel"
  },
@@ -1719,7 +1743,7 @@
    "french"
   ],
   "label": "",
-  "word": "persōnālis",
+  "word": "personalis",
   "vi": [],
   "route": "personal"
  },
@@ -1741,7 +1765,7 @@
    "french"
   ],
   "label": "",
-  "word": "litterālis",
+  "word": "litteralis",
   "vi": [],
   "route": "literal"
  },
@@ -1749,10 +1773,10 @@
   "kind": "d",
   "key": "slightly",
   "marks": [
-   "germanic"
+   "english"
   ],
-  "label": "Probably Dutch or Old Norse",
-  "word": "",
+  "label": "Probably Old English · perhaps Dutch or Old Norse",
+  "word": "sliht",
   "vi": []
  },
  {
@@ -1784,7 +1808,7 @@
    "latin"
   ],
   "label": "",
-  "word": "initiālis",
+  "word": "initialis",
   "vi": []
  },
  {
@@ -1795,7 +1819,7 @@
    "french"
   ],
   "label": "",
-  "word": "ēvidēns",
+  "word": "evidens",
   "vi": [],
   "route": "evident"
  },
@@ -1807,7 +1831,7 @@
    "french"
   ],
   "label": "",
-  "word": "differēns",
+  "word": "differre",
   "vi": [],
   "route": "different"
  },
@@ -1829,7 +1853,7 @@
    "french"
   ],
   "label": "",
-  "word": "necessārius",
+  "word": "necessarius",
   "vi": [],
   "route": "necessaire"
  },
@@ -1893,7 +1917,7 @@
    "french"
   ],
   "label": "",
-  "word": "cōnstāns",
+  "word": "constans",
   "vi": [],
   "route": "constant"
  },
@@ -1915,7 +1939,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "cāsus",
+  "word": "casus",
   "vi": [],
   "route": "cas"
  },
@@ -1946,7 +1970,7 @@
    "latin"
   ],
   "label": "",
-  "word": "normālis",
+  "word": "normalis",
   "vi": []
  },
  {
@@ -1957,7 +1981,7 @@
    "french"
   ],
   "label": "",
-  "word": "rēgulāris",
+  "word": "regularis",
   "vi": [],
   "route": "reguler"
  },
@@ -1968,7 +1992,7 @@
    "latin"
   ],
   "label": "",
-  "word": "respectīvus",
+  "word": "respectivus",
   "vi": []
  },
  {
@@ -2031,7 +2055,7 @@
    "french"
   ],
   "label": "",
-  "word": "subitāneus",
+  "word": "subitaneus",
   "vi": [],
   "route": "sodein"
  },
@@ -2043,8 +2067,9 @@
    "french"
   ],
   "label": "",
-  "word": "appārēns",
-  "vi": []
+  "word": "apparens",
+  "vi": [],
+  "route": "aparent"
  },
  {
   "kind": "d",
@@ -2070,7 +2095,8 @@
     "bazơ",
     "French"
    ]
-  ]
+  ],
+  "route": "base"
  },
  {
   "kind": "d",
@@ -2150,8 +2176,9 @@
    "french"
   ],
   "label": "",
-  "word": "praecīsus",
-  "vi": []
+  "word": "praecisus",
+  "vi": [],
+  "route": "précis"
  },
  {
   "kind": "d",
@@ -2180,7 +2207,7 @@
    "latin"
   ],
   "label": "",
-  "word": "essentiālis",
+  "word": "essentialis",
   "vi": []
  },
  {
@@ -2234,7 +2261,7 @@
    "latin"
   ],
   "label": "",
-  "word": "aequālis",
+  "word": "aequalis",
   "vi": []
  },
  {
@@ -2267,7 +2294,7 @@
    "french"
   ],
   "label": "",
-  "word": "commūnis",
+  "word": "communis",
   "vi": [],
   "route": "comun"
  },
@@ -2299,8 +2326,9 @@
    "french"
   ],
   "label": "",
-  "word": "sōlus",
-  "vi": []
+  "word": "solus",
+  "vi": [],
+  "route": "sol"
  },
  {
   "kind": "d",
@@ -2322,7 +2350,7 @@
    "french"
   ],
   "label": "",
-  "word": "orīginālis",
+  "word": "origo, originis",
   "vi": [],
   "route": "original"
  },
@@ -2334,7 +2362,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "sēcūrus",
+  "word": "securus",
   "vi": [],
   "route": "sur"
  },
@@ -2346,7 +2374,7 @@
    "french"
   ],
   "label": "",
-  "word": "pūblicus",
+  "word": "publicus",
   "vi": [],
   "route": "public"
  },
@@ -2357,7 +2385,7 @@
    "latin"
   ],
   "label": "",
-  "word": "fortūnātus",
+  "word": "fortunatus",
   "vi": []
  },
  {
@@ -2378,7 +2406,7 @@
    "latin"
   ],
   "label": "Greek · via Latin",
-  "word": "physikos",
+  "word": "physis",
   "vi": [],
   "route": "physicalis"
  },
@@ -2398,11 +2426,13 @@
   "kind": "d",
   "key": "considerably",
   "marks": [
-   "latin"
+   "latin",
+   "french"
   ],
   "label": "",
-  "word": "cōnsīderābilis",
-  "vi": []
+  "word": "considerare",
+  "vi": [],
+  "route": "considerer"
  },
  {
   "kind": "d",
@@ -2411,7 +2441,7 @@
    "latin"
   ],
   "label": "",
-  "word": "lēgālis",
+  "word": "legalis",
   "vi": []
  },
  {
@@ -2434,8 +2464,13 @@
    "latin"
   ],
   "label": "Greek · via Latin",
-  "word": "typikos",
-  "vi": [],
+  "word": "typos",
+  "vi": [
+   [
+    "típ",
+    "French"
+   ]
+  ],
   "route": "typicalis"
  },
  {
@@ -2446,7 +2481,7 @@
    "french"
   ],
   "label": "",
-  "word": "pūrus",
+  "word": "purus",
   "vi": [],
   "route": "pur"
  },
@@ -2454,11 +2489,13 @@
   "kind": "d",
   "key": "explicitly",
   "marks": [
-   "latin"
+   "latin",
+   "french"
   ],
   "label": "",
   "word": "explicitus",
-  "vi": []
+  "vi": [],
+  "route": "explicite"
  },
  {
   "kind": "d",
@@ -2467,7 +2504,7 @@
    "english"
   ],
   "label": "Old English",
-  "word": "cearful",
+  "word": "caru",
   "vi": []
  },
  {
@@ -2477,7 +2514,7 @@
    "latin"
   ],
   "label": "",
-  "word": "inēvītābilis",
+  "word": "inevitabilis",
   "vi": []
  },
  {
@@ -2487,7 +2524,7 @@
    "latin"
   ],
   "label": "",
-  "word": "potentiālis",
+  "word": "potentialis",
   "vi": []
  },
  {
@@ -2518,7 +2555,7 @@
    "french"
   ],
   "label": "",
-  "word": "āctīvus",
+  "word": "activus",
   "vi": [],
   "route": "actif"
  },
@@ -2540,7 +2577,7 @@
    "french"
   ],
   "label": "",
-  "word": "frequēns",
+  "word": "frequens",
   "vi": [],
   "route": "frequent"
  },
@@ -2562,8 +2599,9 @@
    "french"
   ],
   "label": "",
-  "word": "fōrmālis",
-  "vi": []
+  "word": "formalis",
+  "vi": [],
+  "route": "formel"
  },
  {
   "kind": "d",
@@ -2573,7 +2611,7 @@
    "french"
   ],
   "label": "",
-  "word": "praesūmere",
+  "word": "praesumere",
   "vi": [],
   "route": "presumer"
  },
@@ -2606,7 +2644,7 @@
    "latin"
   ],
   "label": "",
-  "word": "graduālis",
+  "word": "gradualis",
   "vi": []
  },
  {
@@ -2627,8 +2665,9 @@
    "french"
   ],
   "label": "",
-  "word": "dubitāre",
-  "vi": []
+  "word": "dubitare",
+  "vi": [],
+  "route": "douter"
  },
  {
   "kind": "d",
@@ -2644,11 +2683,13 @@
   "kind": "d",
   "key": "indirectly",
   "marks": [
-   "latin"
+   "latin",
+   "french"
   ],
   "label": "",
-  "word": "indīrēctus",
-  "vi": []
+  "word": "indirectus",
+  "vi": [],
+  "route": "indirect"
  },
  {
   "kind": "d",
@@ -2667,7 +2708,7 @@
    "latin"
   ],
   "label": "",
-  "word": "fundāmentālis",
+  "word": "fundamentum",
   "vi": []
  },
  {
@@ -2688,7 +2729,7 @@
    "french"
   ],
   "label": "",
-  "word": "trāditiō",
+  "word": "traditio",
   "vi": [],
   "route": "tradicion"
  },
@@ -2699,7 +2740,7 @@
    "latin"
   ],
   "label": "",
-  "word": "prōvidēre",
+  "word": "providere",
   "vi": []
  },
  {
@@ -2710,7 +2751,7 @@
    "french"
   ],
   "label": "From the Franks · via Latin and French",
-  "word": "",
+  "word": "frankō",
   "vi": [],
   "route": "franc"
  },
@@ -2718,10 +2759,10 @@
   "kind": "d",
   "key": "you-bet",
   "marks": [
-   "english"
+   "unknown"
   ],
-  "label": "Made in English",
-  "word": "you + bet",
+  "label": "Nobody knows · perhaps from abet",
+  "word": "",
   "vi": []
  },
  {
@@ -2766,8 +2807,9 @@
    "french"
   ],
   "label": "",
-  "word": "rigorōsus",
-  "vi": []
+  "word": "rigorosus",
+  "vi": [],
+  "route": "rigoreus"
  },
  {
   "kind": "d",
@@ -2787,7 +2829,7 @@
    "french"
   ],
   "label": "",
-  "word": "prōgressus",
+  "word": "progressus",
   "vi": [],
   "route": "progressif"
  },
@@ -2799,8 +2841,9 @@
    "french"
   ],
   "label": "",
-  "word": "voluntārius",
-  "vi": []
+  "word": "voluntarius",
+  "vi": [],
+  "route": "volontaire"
  },
  {
   "kind": "d",
@@ -2809,7 +2852,7 @@
    "latin"
   ],
   "label": "",
-  "word": "temporārius",
+  "word": "temporarius",
   "vi": []
  },
  {
@@ -2842,7 +2885,7 @@
    "french"
   ],
   "label": "",
-  "word": "positīvus",
+  "word": "positivus",
   "vi": [],
   "route": "positif"
  },
@@ -2864,7 +2907,7 @@
    "french"
   ],
   "label": "",
-  "word": "excessīvus",
+  "word": "excessivus",
   "vi": [],
   "route": "excessif"
  },
@@ -2887,7 +2930,7 @@
    "latin"
   ],
   "label": "",
-  "word": "rādīcālis",
+  "word": "radicalis",
   "vi": []
  },
  {
@@ -2908,7 +2951,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "in vānum",
+  "word": "in vanum",
   "vi": [],
   "route": "en vain"
  },
@@ -2928,8 +2971,8 @@
   "marks": [
    "english"
   ],
-  "label": "Made in English",
-  "word": "in + the + slightest",
+  "label": "Probably Old English · perhaps Dutch or Old Norse",
+  "word": "sliht",
   "vi": []
  },
  {
@@ -2940,7 +2983,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "dēspectus",
+  "word": "despectus",
   "vi": [],
   "route": "despit"
  },
@@ -2961,7 +3004,7 @@
    "latin"
   ],
   "label": "",
-  "word": "punctuālis",
+  "word": "punctum",
   "vi": []
  },
  {
@@ -3002,7 +3045,7 @@
    "french"
   ],
   "label": "",
-  "word": "terribilis",
+  "word": "terrere",
   "vi": [],
   "route": "terrible"
  },
@@ -3014,7 +3057,7 @@
    "french"
   ],
   "label": "",
-  "word": "prōmptus",
+  "word": "promptus",
   "vi": [],
   "route": "prompt"
  },
@@ -3025,7 +3068,7 @@
    "latin"
   ],
   "label": "",
-  "word": "dēspērātus",
+  "word": "desperatus",
   "vi": []
  },
  {
@@ -3048,7 +3091,7 @@
    "french"
   ],
   "label": "",
-  "word": "plānus",
+  "word": "planus",
   "vi": [],
   "route": "plain"
  },

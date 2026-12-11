@@ -148,7 +148,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "bellus",
-  "vi": []
+  "vi": [],
+  "route": "beauté"
  },
  {
   "kind": "a",
@@ -397,7 +398,8 @@
   ],
   "label": "Frankish · via Old French",
   "word": "frisk",
-  "vi": []
+  "vi": [],
+  "route": "fresche"
  },
  {
   "kind": "a",
@@ -478,7 +480,8 @@
   ],
   "label": "",
   "word": "placere",
-  "vi": []
+  "vi": [],
+  "route": "plaisir"
  },
  {
   "kind": "a",
@@ -563,7 +566,8 @@
   ],
   "label": "",
   "word": "expensa",
-  "vi": []
+  "vi": [],
+  "route": "expense"
  },
  {
   "kind": "a",
@@ -768,7 +772,12 @@
   ],
   "label": "Frankish · via Old French",
   "word": "blāo",
-  "vi": [],
+  "vi": [
+   [
+    "lơ",
+    "French"
+   ]
+  ],
   "route": "bleu"
  },
  {
@@ -866,7 +875,8 @@
   ],
   "label": "",
   "word": "interesse",
-  "vi": []
+  "vi": [],
+  "route": "interesse"
  },
  {
   "kind": "a",
@@ -943,7 +953,8 @@
   ],
   "label": "",
   "word": "genus",
-  "vi": []
+  "vi": [],
+  "route": "genereux"
  },
  {
   "kind": "a",
@@ -971,7 +982,8 @@
     "Ý",
     "Chinese"
    ]
-  ]
+  ],
+  "route": "italiano"
  },
  {
   "kind": "a",
@@ -1009,8 +1021,8 @@
   "marks": [
    "named"
   ],
-  "label": "Named after Amerigo Vespucci",
-  "word": "",
+  "label": "Named after",
+  "word": "Amerigo Vespucci",
   "vi": [
    [
     "Mỹ",
@@ -1042,18 +1054,25 @@
     "Tây Ban Nha",
     "Chinese"
    ]
-  ]
+  ],
+  "route": "Espaigne"
  },
  {
   "kind": "a",
   "key": "Chinese",
   "marks": [
    "chinese",
-   "persian"
+   "spanish"
   ],
-  "label": "Probably Chinese · via Sanskrit and Persian",
+  "label": "Probably Chinese · via Sanskrit, Persian and Portuguese",
   "word": "Qín",
-  "vi": []
+  "vi": [
+   [
+    "Tần",
+    "Chinese"
+   ]
+  ],
+  "route": "China"
  },
  {
   "kind": "a",
@@ -1063,13 +1082,14 @@
    "latin"
   ],
   "label": "Perhaps Norse · via Finnish, Slavic and Latin",
-  "word": "",
+  "word": "róðr",
   "vi": [
    [
     "Nga",
     "Chinese"
    ]
-  ]
+  ],
+  "route": "Russianus"
  },
  {
   "kind": "a",
@@ -1362,7 +1382,8 @@
   ],
   "label": "",
   "word": "officium",
-  "vi": []
+  "vi": [],
+  "route": "official"
  },
  {
   "kind": "a",
@@ -1537,7 +1558,7 @@
    "germanic"
   ],
   "label": "Probably Norse",
-  "word": "",
+  "word": "krasa",
   "vi": []
  },
  {
@@ -1634,8 +1655,7 @@
   "kind": "a",
   "key": "continuous",
   "marks": [
-   "latin",
-   "french"
+   "latin"
   ],
   "label": "",
   "word": "continuus",
@@ -1662,7 +1682,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "dominus",
-  "vi": []
+  "vi": [],
+  "route": "dangereus"
  },
  {
   "kind": "a",
@@ -1739,7 +1760,12 @@
   ],
   "label": "",
   "word": "civis",
-  "vi": [],
+  "vi": [
+   [
+    "xi-vin",
+    "French"
+   ]
+  ],
   "route": "civil"
  },
  {
@@ -1801,7 +1827,12 @@
   ],
   "label": "",
   "word": "completus",
-  "vi": [],
+  "vi": [
+   [
+    "com lê",
+    "French"
+   ]
+  ],
   "route": "complet"
  },
  {
@@ -1857,7 +1888,8 @@
   ],
   "label": "",
   "word": "lex, legis",
-  "vi": []
+  "vi": [],
+  "route": "legal"
  },
  {
   "kind": "a",
@@ -1885,7 +1917,8 @@
     "Âu",
     "Chinese"
    ]
-  ]
+  ],
+  "route": "européen"
  },
  {
   "kind": "a",
@@ -1918,7 +1951,8 @@
   ],
   "label": "",
   "word": "falsus",
-  "vi": []
+  "vi": [],
+  "route": "fals"
  },
  {
   "kind": "a",
@@ -1929,7 +1963,8 @@
   ],
   "label": "",
   "word": "ministerialis",
-  "vi": []
+  "vi": [],
+  "route": "ministeriel"
  },
  {
   "kind": "a",
@@ -1940,7 +1975,8 @@
   ],
   "label": "",
   "word": "regio",
-  "vi": []
+  "vi": [],
+  "route": "régional"
  },
  {
   "kind": "a",
@@ -2001,11 +2037,12 @@
   "key": "central",
   "marks": [
    "greek",
-   "french"
+   "latin"
   ],
-  "label": "Greek · via Latin and French",
+  "label": "Greek · via Latin",
   "word": "kentron",
-  "vi": []
+  "vi": [],
+  "route": "centralis"
  },
  {
   "kind": "a",
@@ -2028,7 +2065,8 @@
   ],
   "label": "",
   "word": "recens",
-  "vi": []
+  "vi": [],
+  "route": "récent"
  },
  {
   "kind": "a",
@@ -2083,7 +2121,12 @@
   ],
   "label": "",
   "word": "duplus",
-  "vi": [],
+  "vi": [
+   [
+    "đúp",
+    "French"
+   ]
+  ],
   "route": "doble"
  },
  {
@@ -2117,7 +2160,8 @@
   ],
   "label": "",
   "word": "posse",
-  "vi": []
+  "vi": [],
+  "route": "poeir"
  },
  {
   "kind": "a",
@@ -2150,7 +2194,8 @@
   ],
   "label": "",
   "word": "scientia",
-  "vi": []
+  "vi": [],
+  "route": "scientifique"
  },
  {
   "kind": "a",
@@ -2166,7 +2211,7 @@
   "kind": "a",
   "key": "lucky",
   "marks": [
-   "germanic"
+   "dutch"
   ],
   "label": "Probably Middle Dutch",
   "word": "gelucke",
@@ -2191,7 +2236,8 @@
   ],
   "label": "",
   "word": "valere",
-  "vi": []
+  "vi": [],
+  "route": "valoir"
  },
  {
   "kind": "a",
@@ -2238,7 +2284,8 @@
   ],
   "label": "",
   "word": "globus",
-  "vi": []
+  "vi": [],
+  "route": "globe"
  },
  {
   "kind": "a",
@@ -2323,7 +2370,8 @@
   ],
   "label": "",
   "word": "commercium",
-  "vi": []
+  "vi": [],
+  "route": "commercial"
  },
  {
   "kind": "a",
@@ -2503,7 +2551,8 @@
     "Nhật Bản",
     "Chinese"
    ]
-  ]
+  ],
+  "route": "Japão"
  },
  {
   "kind": "a",
@@ -2570,7 +2619,8 @@
   ],
   "label": "",
   "word": "sincerus",
-  "vi": []
+  "vi": [],
+  "route": "sincere"
  },
  {
   "kind": "a",
@@ -2657,7 +2707,8 @@
   ],
   "label": "",
   "word": "foedus, foederis",
-  "vi": []
+  "vi": [],
+  "route": "fédéral"
  },
  {
   "kind": "a",
@@ -2690,7 +2741,8 @@
   ],
   "label": "",
   "word": "religio",
-  "vi": []
+  "vi": [],
+  "route": "religius"
  },
  {
   "kind": "a",
@@ -2713,7 +2765,8 @@
   ],
   "label": "Latin · via Anglo-French",
   "word": "sequi",
-  "vi": []
+  "vi": [],
+  "route": "siute"
  },
  {
   "kind": "a",
@@ -2804,7 +2857,8 @@
   ],
   "label": "",
   "word": "rarus",
-  "vi": []
+  "vi": [],
+  "route": "rare"
  },
  {
   "kind": "a",
@@ -2851,7 +2905,8 @@
   ],
   "label": "Latin · probably via Old French",
   "word": "prode",
-  "vi": []
+  "vi": [],
+  "route": "prod"
  },
  {
   "kind": "a",
@@ -2872,7 +2927,8 @@
   ],
   "label": "",
   "word": "populus",
-  "vi": []
+  "vi": [],
+  "route": "populer"
  },
  {
   "kind": "a",
@@ -2895,7 +2951,8 @@
   ],
   "label": "",
   "word": "illegalis",
-  "vi": []
+  "vi": [],
+  "route": "illégal"
  },
  {
   "kind": "a",
@@ -2986,7 +3043,8 @@
   ],
   "label": "",
   "word": "mens, mentis",
-  "vi": []
+  "vi": [],
+  "route": "mental"
  },
  {
   "kind": "a",
@@ -2997,7 +3055,8 @@
   ],
   "label": "",
   "word": "adultus",
-  "vi": []
+  "vi": [],
+  "route": "adulte"
  },
  {
   "kind": "a",
@@ -3018,9 +3077,10 @@
    "latin",
    "french"
   ],
-  "label": "Latin · via Old French",
+  "label": "Perhaps Latin · via Old French",
   "word": "tonare",
-  "vi": []
+  "vi": [],
+  "route": "estoner"
  },
  {
   "kind": "a",
@@ -3031,7 +3091,8 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "praktikos",
-  "vi": []
+  "vi": [],
+  "route": "practique"
  },
  {
   "kind": "a",
@@ -3047,17 +3108,20 @@
     "Cơ Đốc",
     "Chinese"
    ]
-  ]
+  ],
+  "route": "Christianus"
  },
  {
   "kind": "a",
   "key": "sporty",
   "marks": [
+   "latin",
    "french"
   ],
-  "label": "Old French",
-  "word": "desport",
-  "vi": []
+  "label": "Latin · via Old French",
+  "word": "portare",
+  "vi": [],
+  "route": "desport"
  },
  {
   "kind": "a",
@@ -3068,17 +3132,20 @@
   ],
   "label": "",
   "word": "interesse",
-  "vi": []
+  "vi": [],
+  "route": "interesser"
  },
  {
   "kind": "a",
   "key": "complex",
   "marks": [
-   "latin"
+   "latin",
+   "french"
   ],
   "label": "",
   "word": "complexus",
-  "vi": []
+  "vi": [],
+  "route": "complexe"
  },
  {
   "kind": "a",
@@ -3131,7 +3198,8 @@
   ],
   "label": "",
   "word": "considerare",
-  "vi": []
+  "vi": [],
+  "route": "considerer"
  },
  {
   "kind": "a",
@@ -3181,7 +3249,8 @@
     "lãng mạn",
     "Chinese"
    ]
-  ]
+  ],
+  "route": "romant"
  },
  {
   "kind": "a",
@@ -3246,7 +3315,8 @@
   ],
   "label": "Probably Greek · via Arabic and Medieval Latin",
   "word": "khēmeia",
-  "vi": []
+  "vi": [],
+  "route": "chemicus"
  },
  {
   "kind": "a",
@@ -3257,6 +3327,7 @@
   ],
   "label": "",
   "word": "familiaris",
-  "vi": []
+  "vi": [],
+  "route": "familier"
  }
 ]

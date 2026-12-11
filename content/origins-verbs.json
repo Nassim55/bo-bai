@@ -195,7 +195,7 @@
    "french"
   ],
   "label": "Probably Celtic · via Latin and French",
-  "word": "",
+  "word": "cambion",
   "vi": [],
   "route": "changier"
  },
@@ -242,7 +242,8 @@
   ],
   "label": "",
   "word": "praeparare",
-  "vi": []
+  "vi": [],
+  "route": "preparer"
  },
  {
   "kind": "v",
@@ -485,7 +486,8 @@
   ],
   "label": "",
   "word": "finire",
-  "vi": []
+  "vi": [],
+  "route": "finir"
  },
  {
   "kind": "v",
@@ -629,9 +631,9 @@
   "kind": "v",
   "key": "lack",
   "marks": [
-   "germanic"
+   "dutch"
   ],
-  "label": "Probably Middle Dutch",
+  "label": "Perhaps Middle Dutch",
   "word": "lak",
   "vi": []
  },
@@ -654,7 +656,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "companio",
-  "vi": []
+  "vi": [],
+  "route": "acompagner"
  },
  {
   "kind": "v",
@@ -687,7 +690,8 @@
   ],
   "label": "",
   "word": "punctum",
-  "vi": []
+  "vi": [],
+  "route": "pointier"
  },
  {
   "kind": "v",
@@ -738,7 +742,13 @@
   ],
   "label": "Persian · via Arabic, Latin and French",
   "word": "shāh",
-  "vi": []
+  "vi": [
+   [
+    "séc",
+    "French"
+   ]
+  ],
+  "route": "eschec"
  },
  {
   "kind": "v",
@@ -759,7 +769,8 @@
   ],
   "label": "Probably Latin · via Old French",
   "word": "tripalium",
-  "vi": []
+  "vi": [],
+  "route": "travailler"
  },
  {
   "kind": "v",
@@ -862,7 +873,8 @@
   ],
   "label": "",
   "word": "status",
-  "vi": []
+  "vi": [],
+  "route": "estat"
  },
  {
   "kind": "v",
@@ -923,7 +935,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "gaudere",
-  "vi": []
+  "vi": [],
+  "route": "enjoier"
  },
  {
   "kind": "v",
@@ -1000,7 +1013,8 @@
   ],
   "label": "Frankish · via French or Spanish",
   "word": "warand",
-  "vi": []
+  "vi": [],
+  "route": "garantie"
  },
  {
   "kind": "v",
@@ -1016,11 +1030,13 @@
   "kind": "v",
   "key": "replace",
   "marks": [
-   "latin"
+   "greek",
+   "french"
   ],
-  "label": "Made in English from Latin and French",
-  "word": "re + place",
-  "vi": []
+  "label": "Greek · via Latin and French",
+  "word": "plateia",
+  "vi": [],
+  "route": "place"
  },
  {
   "kind": "v",
@@ -1089,9 +1105,10 @@
    "latin",
    "french"
   ],
-  "label": "Latin · via Anglo-French",
+  "label": "Probably Latin · via Anglo-French",
   "word": "stare",
-  "vi": []
+  "vi": [],
+  "route": "estaier"
  },
  {
   "kind": "v",
@@ -1112,7 +1129,8 @@
   ],
   "label": "",
   "word": "tractare",
-  "vi": []
+  "vi": [],
+  "route": "tretier"
  },
  {
   "kind": "v",
@@ -1217,7 +1235,7 @@
    "english"
   ],
   "label": "Probably Old English",
-  "word": "",
+  "word": "cyllan",
   "vi": []
  },
  {
@@ -1229,7 +1247,8 @@
   ],
   "label": "",
   "word": "claudere",
-  "vi": []
+  "vi": [],
+  "route": "clos"
  },
  {
   "kind": "v",
@@ -1272,17 +1291,20 @@
   ],
   "label": "Latin · via Old French",
   "word": "allaudare",
-  "vi": []
+  "vi": [],
+  "route": "alouer"
  },
  {
   "kind": "v",
   "key": "stop",
   "marks": [
+   "greek",
    "latin"
   ],
-  "label": "Latin, borrowed into Old English",
-  "word": "stuppa",
-  "vi": []
+  "label": "Probably Greek · via Latin",
+  "word": "styppē",
+  "vi": [],
+  "route": "stuppare"
  },
  {
   "kind": "v",
@@ -1293,7 +1315,12 @@
   ],
   "label": "Greek · via Latin, reinforced by French",
   "word": "tornos",
-  "vi": [],
+  "vi": [
+   [
+    "tua",
+    "French"
+   ]
+  ],
   "route": "tornare"
  },
  {
@@ -1347,7 +1374,8 @@
   ],
   "label": "",
   "word": "interesse",
-  "vi": []
+  "vi": [],
+  "route": "interesse"
  },
  {
   "kind": "v",
@@ -1369,7 +1397,7 @@
    "french"
   ],
   "label": "Latin · via Old French",
-  "word": "vacāre",
+  "word": "vocitare",
   "vi": [],
   "route": "avoider"
  },
@@ -1500,7 +1528,8 @@
   ],
   "label": "",
   "word": "adorare",
-  "vi": []
+  "vi": [],
+  "route": "adorer"
  },
  {
   "kind": "v",
@@ -1511,7 +1540,8 @@
   ],
   "label": "",
   "word": "facies",
-  "vi": []
+  "vi": [],
+  "route": "face"
  },
  {
   "kind": "v",
@@ -1532,7 +1562,8 @@
   ],
   "label": "Latin · via Old French",
   "word": "aestimare",
-  "vi": []
+  "vi": [],
+  "route": "aesmer"
  },
  {
   "kind": "v",
@@ -1585,7 +1616,8 @@
   ],
   "label": "",
   "word": "recognoscere",
-  "vi": []
+  "vi": [],
+  "route": "reconoistre"
  },
  {
   "kind": "v",
@@ -1724,7 +1756,8 @@
   ],
   "label": "",
   "word": "admittere",
-  "vi": []
+  "vi": [],
+  "route": "amettre"
  },
  {
   "kind": "v",
@@ -1797,7 +1830,12 @@
   ],
   "label": "Greek · via Latin and French",
   "word": "organon",
-  "vi": [],
+  "vi": [
+   [
+    "oóc-gan",
+    "English"
+   ]
+  ],
   "route": "organiser"
  },
  {
@@ -1839,7 +1877,8 @@
   ],
   "label": "",
   "word": "promissum",
-  "vi": []
+  "vi": [],
+  "route": "promesse"
  },
  {
   "kind": "v",
@@ -1911,11 +1950,11 @@
   "kind": "v",
   "key": "attack",
   "marks": [
-   "italian",
+   "germanic",
    "french"
   ],
-  "label": "",
-  "word": "attaccare",
+  "label": "Frankish · via Italian and French",
+  "word": "stakka",
   "vi": [],
   "route": "attaquer"
  },
@@ -1970,7 +2009,8 @@
   ],
   "label": "",
   "word": "notitia",
-  "vi": []
+  "vi": [],
+  "route": "notice"
  },
  {
   "kind": "v",
@@ -2035,7 +2075,8 @@
   ],
   "label": "",
   "word": "respicere",
-  "vi": []
+  "vi": [],
+  "route": "respect"
  },
  {
   "kind": "v",
@@ -2241,7 +2282,7 @@
   "marks": [
    "germanic"
   ],
-  "label": "Old Norse",
+  "label": "Probably Old Norse",
   "word": "deyja",
   "vi": []
  },
@@ -2352,7 +2393,12 @@
   ],
   "label": "",
   "word": "continere",
-  "vi": [],
+  "vi": [
+   [
+    "công-te-nơ",
+    "French"
+   ]
+  ],
   "route": "contenir"
  },
  {
@@ -2401,7 +2447,7 @@
   "marks": [
    "english"
   ],
-  "label": "Middle English",
+  "label": "Made in English",
   "word": "be + longen",
   "vi": []
  },
@@ -2466,7 +2512,8 @@
   ],
   "label": "Frankish · via Old French",
   "word": "hring",
-  "vi": []
+  "vi": [],
+  "route": "arengier"
  },
  {
   "kind": "v",
