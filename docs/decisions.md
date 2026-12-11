@@ -94,6 +94,10 @@
 
 A wrong word is worse than none. Of the 877 two-seal lines, about 630 have a route word. The rest stay empty where the sources disagree, the form is only reconstructed, or the route is uncertain. Four agents wrote the route words and two more checked them independently. No note named its route word, so no note needed changing. Along the way, a dozen origins were corrected (*line*, *pine*, *title*, *offer* are Latin borrowed into Old English; *connection*, *attention* and *secret* come straight from Latin; *shop* and *shopping* are alike).
 
+## 2026-12-11 · The round as dots
+
+**Decision.** Passed here from Il Mazzo at Nassim's ask (its commits 62a3542, 9e76f83 and 4a85af5; canvas *Il Mazzo — the progress line as dots*, 83vvM3zSj5ar9ppWEi5fZs). The gold progress line is a dot a card: olive right, red missed (the map squares' colours), gold a free look, a ring for the card you're on. A done dot opens that card's back again, read-only, until the dot again, your card's ring, Esc, typing or the next card. On a phone every dot is drawn, bigger, in a row you swipe. A round past the edge gets a thin rail under the dots with the whole round in the dots' colours; click or drag along it to move there, and a computer adds arrows. No box on the rail and no Torna button: Nassim dropped both in Il Mazzo. Il Mazzo's `docs/decisions.md` (*The round as dots*) has the details. Tests: `tests/round-dots.test.js`.
+
 ## For the native speaker to check
 
 The translators flagged these as uncertain:
