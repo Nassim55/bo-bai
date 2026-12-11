@@ -185,3 +185,7 @@ The translators flagged these as uncertain:
 - The seals lost their tooltips and hidden read-outs, since the words are in sight.
 - On a phone VIETNAMESE sits over the chips, so two fit a line.
 - `validateOrigins` now warns when a relative comes straight from a source that is no language (*Nobody knows*, a sound, a round trip), or from a *Named after* line with no name.
+
+## 2026-12-11 · ↻ Review lights its fading words
+
+**Decision.** Passed here from Il Mazzo at Nassim's ask (its commit 0b6cc96; canvas *Il Mazzo — Ripassa lights its fading words*, Cpq6m5TkjGrvwu8VWReuGG, design A). Pointing at a map row's ↻ Review card rings each fading square of that row in the card's gold, the squares' fade left as it is, so you see which words the round holds and how far each has gone. Tabbing onto the card does the same; on a touch screen there is no hover, so a tap only starts the round. CSS only (`.map-line:has(.map-ripassa:hover) .map-cell.fading` inside `(hover: hover)`, and the same with `:focus-visible`). Dropped on the canvas: the squares filled gold, the rest of the row dimmed, the squares back to green. Tests: `tests/map-ripassa.test.js`.
