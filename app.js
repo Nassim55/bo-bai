@@ -2768,7 +2768,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (phase === 'type') {
       return `${bar}<div class="rcw-in">
         <div class="rcw-head">${lab}</div>
-        <div class="rcw-row"><textarea class="rcw-input" id="rcw-input" rows="3" lang="en-GB" spellcheck="false" autocomplete="off" autocapitalize="sentences" aria-label="The paragraph in Italian" placeholder="In italiano…">${storyEsc(rcw.typed)}</textarea><button type="button" class="submit rcw-go" id="rcw-go" data-gloss="auto">Check</button></div>
+        <div class="rcw-row"><textarea class="rcw-input" id="rcw-input" rows="3" lang="en-GB" spellcheck="false" autocomplete="off" autocapitalize="sentences" aria-label="The paragraph in Italian" placeholder="In italiano…">${storyEsc(rcw.typed)}</textarea><button type="button" class="submit rcw-go" id="rcw-go">Check</button></div>
       </div>`;
     }
     const res = rcw.res, all = res.right === res.of;
@@ -2776,7 +2776,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     return `${bar}<div class="rcw-in">
       <div class="rcw-head">${lab}<span class="rcw-lab ${all ? 'is-good' : 'is-bad'}">${status}</span></div>
       <div class="rcw-marked">${rcwFeedbackHTML(res)}</div>
-      <div class="rcw-row rcw-next"><button type="button" class="submit rcw-go" id="rcw-go" data-gloss="auto">Next →</button></div>
+      <div class="rcw-row rcw-next"><button type="button" class="submit rcw-go" id="rcw-go">Next →</button></div>
     </div>`;
   }
   function rcwEndHTML(pr) {
@@ -4476,14 +4476,16 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
 
   // ===== The app's own Italian, explained (Dec 2026, Nassim chose A of the canvas "Il Mazzo — the Italian, explained",
   // Q165Da5tywscZsKCM7ENAe) =====
-  // The frame's Italian (Salta, Esci, La tua mano, the card's back labels…) stays Italian, marked [data-gloss] (no line
+  // The frame's Italian (Esci, La tua mano, the card's back labels…) stays Italian, marked [data-gloss] (no line
   // under it). Hover it with a mouse, or press and hold it on a touch screen, and a paper slip (#gloss-slip) gives
-  // the word, its meaning and what it does here. Keys are the label's own words as glossKey() reads them (lower case, no
-  // symbols, up to a ' · ' or ' — '): glossAttr(text) writes the attribute into a template only when there's an entry,
-  // glossMark(el) does the same for an element whose words were just set, and data-gloss="auto" (buttons whose words
-  // change: Controlla / Avanti / Riscrivi) looks its words up when asked. An entry is [English, what it does, the word
-  // shown]; with no `does` the slip reads the element's title (Salta's says when the skip is free). While the slip is
-  // up, the title is set aside (data-gloss-title) so the browser's own tooltip doesn't show as well.
+  // the word, its meaning and what it does here. Not on the round's own working parts (Dec 11 2026, Nassim; Bộ Bài
+  // as Il Mazzo): the card's hint (+ a / an / the…), the check button (Check / Next / Write it again) and Skip carry
+  // none — the pointer rests on them after a click, and the slip came up. Keys are the label's own words as glossKey()
+  // reads them (lower case, no symbols, up to a ' · ' or ' — '): glossAttr(text) writes the attribute into a template
+  // only when there's an entry, glossMark(el) does the same for an element whose words were just set, and
+  // data-gloss="auto" (buttons whose words change: Racconti's Leggi / Continua / Rileggi) looks its words up when asked. An entry is [English, what it does,
+  // the word shown]; with no `does` the slip reads the element's title, if it has one. While the slip is up, the title
+  // is set aside (data-gloss-title) so the browser's own tooltip doesn't show as well.
   const glossKey = t => String(t || '').split(' · ')[0].split(' — ')[0].replace(/’/g, "'").toLowerCase()
     .replace(/[^a-zàèéìíòóù' ]+/g, ' ').replace(/\s+/g, ' ').trim();
   const GLOSS = {   // Bộ Bài: the app's English labels, each with its Vietnamese meaning and what it does
@@ -4504,21 +4506,12 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     'hands free': ['rảnh tay', 'Bộ Bài reads your hand aloud, the English then the Vietnamese, on a loop. Nothing to type: for a walk or the washing-up.'],
     exit: ['thoát', 'Back to your cards.'],
     repeats: ['số lần lặp', 'How many times each card is said, the English then the Vietnamese. Tap for one more; after 10, back to 1.'],
-    skip: ['bỏ qua', 'Show the answer: it counts as wrong, then type it out.'],
     'this round': ['vòng này', 'How many cards, which way; shuffle, pick or save this deck.'],
     shuffle: ['xáo bài', 'Deal this deck again, in a new order.'],
     choose: ['chọn', 'Pick which of this deck’s cards to practise.'],
     save: ['lưu', 'Keep this exact deck, to pick up from To do next time.'],
     speak: ['nói', 'Say the answer in English instead of typing it (⇧ Enter).'],
-    check: ['kiểm tra', 'Check your answer.'],
-    next: ['tiếp theo', 'On to the next one.'],
-    'write it again': ['viết lại', 'Type the right answer out once, then on to the next card.'],
     correct: ['đúng', 'Your answer was right.'],
-    'a an the': ['mạo từ', 'Write the noun in English. A, an or the may come first, but it must be the right one.', '+ a / an / the'],
-    adjective: ['tính từ', 'Write the adjective in English.', '+ adjective'],
-    phrase: ['cụm từ', 'Write the whole phrase in English.', '+ phrase'],
-    'in vietnamese': ['bằng tiếng Việt', 'Answer in Vietnamese.'],
-    'the infinitive': ['động từ nguyên mẫu', 'The verb’s dictionary form, before its forms. Not scored.'],
     infinitive: ['động từ nguyên mẫu', 'Each verb’s infinitive first, not scored, then kept above its forms.'],
     'listen again': ['nghe lại', 'Hear the English again.'],
     'in words': ['bằng chữ', 'Write the number out in words: twenty-three, not 23.'],
@@ -4558,7 +4551,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   function glossSetTitlesAside(el) {
     for (const x of glossTitled(el)) if (x.hasAttribute('title')) { x.dataset.glossTitle = x.getAttribute('title'); x.removeAttribute('title'); }
   }
-  function glossPutTitlesBack() {   // a title the page set meanwhile (Salta's, on a new card) is the newer one: it stays
+  function glossPutTitlesBack() {   // a title the page set meanwhile is the newer one: it stays
     document.querySelectorAll('[data-gloss-title]').forEach(x => {
       if (!x.hasAttribute('title')) x.setAttribute('title', x.dataset.glossTitle);
       x.removeAttribute('data-gloss-title');
@@ -4595,7 +4588,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   const glossTarget = e => (e.target && e.target.closest ? e.target.closest('[data-gloss]') : null);
   // A mouse: the slip after a short rest on the word; leaving it, a press or a key puts it away. A finger or a pen: a
   // press held still for GLOSS_HOLD_MS shows it until the next touch, and the click that ends that press is let go
-  // (a long press never presses Salta). Other pointer events (the tests' plain ones) are left alone.
+  // (a long press never presses the button). Other pointer events (the tests' plain ones) are left alone.
   document.addEventListener('pointerover', e => {
     if (e.pointerType !== 'mouse') return;
     const t = glossTarget(e);
@@ -10097,7 +10090,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       <div class="verb-meta" id="verb-meta" style="display: none"></div>
       <div class="prompt" id="prompt"></div>
       <div class="natural-en" id="natural-en" hidden></div>
-      <div class="pronoun-hint" id="pronoun-hint" data-gloss="a an the">+ a / an / the</div>
+      <div class="pronoun-hint" id="pronoun-hint">+ a / an / the</div>
       <button type="button" class="card-speak" id="card-speak" aria-label="Hear the Italian" title="Hear the Italian" hidden>🔊</button>
       <span class="card-stamp" aria-hidden="true"></span>
       <div class="feedback hidden" id="feedback"></div>
@@ -10107,11 +10100,11 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
         <input type="text" class="answer" id="answer" placeholder="type the English noun…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" lang="en-GB">
         <button type="button" class="mic-btn" id="mic-btn" data-gloss="speak" aria-pressed="false" aria-label="Speak — say the answer in English" title="Speak — say it in English (⇧ Enter)" hidden><svg class="mic-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg><span class="mic-label">Speak</span></button>
       </div>
-      <button type="button" class="submit" id="submit" data-gloss="auto">Check</button>
+      <button type="button" class="submit" id="submit">Check</button>
     </div>
     <div class="answer-extras">
       <div class="accent-keys" role="group" aria-label="Accented letters"><button type="button" class="accent-key" data-ch="à" aria-label="Type à">à</button><button type="button" class="accent-key" data-ch="è" aria-label="Type è">è</button><button type="button" class="accent-key" data-ch="é" aria-label="Type é">é</button><button type="button" class="accent-key" data-ch="ì" aria-label="Type ì">ì</button><button type="button" class="accent-key" data-ch="ò" aria-label="Type ò">ò</button><button type="button" class="accent-key" data-ch="ù" aria-label="Type ù">ù</button><button type="button" class="accent-key" data-ch="'" aria-label="Type an apostrophe">’</button></div>
-      <button type="button" class="ghost skip-btn" id="skip-btn" data-gloss="skip" title="Show the answer — it counts as wrong, then type it out">Skip</button>
+      <button type="button" class="ghost skip-btn" id="skip-btn" title="Show the answer — it counts as wrong, then type it out">Skip</button>
     </div>
     <div class="speak-hint" id="speak-hint" aria-live="polite"></div>
   `;
@@ -10213,7 +10206,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // caches; when they differ, a banner offers to reload. Checked a few seconds after opening, whenever the
   // page comes back into view, and every ten minutes while in view (where there's a service worker — a real
   // browser; the tests call checkForUpdate themselves).
-  const BUILD = '2026-12-11T14:46Z';
+  const BUILD = '2026-12-11T14:55Z';
   let updateDismissed = false;
   async function checkForUpdate() {
     if (updateDismissed || !/^https?:$/.test(location.protocol) || typeof fetch !== 'function') return;
@@ -11249,7 +11242,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       if (!speak(sayText(card))) hintEl.textContent = 'no Italian voice found on this device';
     }
 
-    glossMark(hintEl);   // + articolo, in cifre… explained; io, tu or an English hint isn't
     const sub = document.getElementById('submit');
     const fb = document.getElementById('feedback');
     ans.value = '';

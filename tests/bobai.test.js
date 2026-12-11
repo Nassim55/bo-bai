@@ -45,6 +45,12 @@ ev("clearHand && clearHand()");
 ev("selectedNouns = new Set(['year']); updateReadout();");
 d.getElementById('start-btn').click();
 ok(d.getElementById('prompt').textContent.includes('năm'), 'a card shows the Vietnamese');
+// The round's own working parts carry no gloss slip (Dec 11 2026, as Il Mazzo 540ca08): the pointer rests on them after a click
+ok(['pronoun-hint', 'submit', 'skip-btn', 'skip-top'].every(id => !d.getElementById(id).hasAttribute('data-gloss')), 'the hint (+ a / an / the), Check and Skip (both) are not marked');
+ok(d.getElementById('change-btn').dataset.gloss === 'exit' && d.getElementById('round-menu-btn').dataset.gloss === 'this round', 'Exit and This round still are');
+ok(!ev("['skip', 'check', 'next', 'write it again', 'a an the'].some(k => k in GLOSS)"), 'and their entries are gone');
+const marks = [...d.querySelectorAll('[data-gloss]')].map(el => el.dataset.gloss).filter(k => k !== 'auto' && !ev(`${JSON.stringify(k)} in GLOSS`));
+ok(marks.length === 0, `every mark in a round has its entry (${marks.join(', ')})`);
 d.getElementById('answer').value = 'a year'; d.getElementById('submit').click();
 ok(d.getElementById('feedback').className.includes('correct') && !d.getElementById('feedback').className.includes('incorrect'), 'a year is right');
 ok(!!d.querySelector('#feedback .origin'), 'the back shows where the word comes from');

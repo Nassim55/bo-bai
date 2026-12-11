@@ -124,6 +124,10 @@ A wrong word is worse than none. Of the 877 two-seal lines, about 630 have a rou
   - Dropped, because they only repeat the English word: *game*, *ship*, *video*, *tulip*.
 - **Phrases** keep the rule above. *At least*, *that is* and *so that* stay *Made in English*.
 
+## 2026-12-11 · No gloss slip on the round's working parts
+
+As Il Mazzo (b2ad088, 540ca08; Nassim: the pointer rests on the card's hint, Check or Skip after a click, and the slip came up). The card's hint (every wording in that spot: *+ a / an / the*, *+ adjective*, *→ in Vietnamese*…; no `glossMark(hintEl)`), the check button (*Check* / *Next* / *Write it again*: `#submit` and the stories' `#rcw-go`) and *Skip* (`#skip-btn`, `#skip-top`) carry no `data-gloss`, and their `GLOSS` entries went with them. Their titles stay. `tests/bobai.test.js` checks they stay unmarked and that every mark in a round has its entry.
+
 ## For the native speaker to check
 
 The translators flagged these as uncertain:
