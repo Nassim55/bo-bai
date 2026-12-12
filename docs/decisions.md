@@ -189,3 +189,10 @@ The translators flagged these as uncertain:
 ## 2026-12-11 · ↻ Review lights its fading words
 
 **Decision.** Passed here from Il Mazzo at Nassim's ask (its commit 0b6cc96; canvas *Il Mazzo — Ripassa lights its fading words*, Cpq6m5TkjGrvwu8VWReuGG, design A). Pointing at a map row's ↻ Review card rings each fading square of that row in the card's gold, the squares' fade left as it is, so you see which words the round holds and how far each has gone. Tabbing onto the card does the same; on a touch screen there is no hover, so a tap only starts the round. CSS only (`.map-line:has(.map-ripassa:hover) .map-cell.fading` inside `(hover: hover)`, and the same with `:focus-visible`). Dropped on the canvas: the squares filled gold, the rest of the row dimmed, the squares back to green. Tests: `tests/map-ripassa.test.js`.
+
+## 2026-12-12 · My hand
+
+**Decision.** Passed here from Il Mazzo at Nassim's ask (*La tua mano* should be *la mia mano*). The hand's label is in the learner's own voice, as *My English* already was: **My hand**, not *Your hand*.
+- Everywhere the label shows: the heading (`.hand-title`), the hand bar on a phone, a mixed round's title and the tab's, the aria-labels.
+- The gloss key is `my hand` → *bài trên tay tôi* (the old *bài trên tay* with *tôi*, as *tiếng Anh của tôi*). For the Vietnamese reviewer: is *bài trên tay tôi* natural here, or would *bài của tôi* read better?
+- English prose still speaks to the learner (*Add whole topics … to your hand*).

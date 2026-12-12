@@ -4509,7 +4509,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     'irregular present': ['hiện tại bất quy tắc', 'The present simple of be, have, do, go and the modal verbs.'],
     'my english': ['tiếng Anh của tôi', 'How much you know so far: the words you understand and can say, how much of everyday English they cover, and this week. Each tile opens the details.'],
     'the rules': ['quy tắc', 'How this section’s words work, in tables and short notes.'],
-    'your hand': ['bài trên tay', 'The topics you’ve picked, held as cards. Start plays them together, from any section.'],
+    'my hand': ['bài trên tay tôi', 'The topics you’ve picked, held as cards. Start plays them together, from any section.'],
     'hands free': ['rảnh tay', 'Bộ Bài reads your hand aloud, the English then the Vietnamese, on a loop. Nothing to type: for a walk or the washing-up.'],
     exit: ['thoát', 'Back to your cards.'],
     repeats: ['số lần lặp', 'How many times each card is said, the English then the Vietnamese. Tap for one more; after 10, back to 1.'],
@@ -5303,7 +5303,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     return handSections().flatMap(s => inSection(s, () => passiveDeck().map(c => ({ ...c, key: `${s}:${c.key}`, subject: s }))));
   }
   function handLabels(parts) {
-    return { title: 'Your hand', subtitle: `Bộ Bài · ${parts.map(s => SECTION_SHORT[s] || SUBJECTS[s].title).join(' · ')}`, doc: 'Bộ Bài · Your hand' };
+    return { title: 'My hand', subtitle: `Bộ Bài · ${parts.map(s => SECTION_SHORT[s] || SUBJECTS[s].title).join(' · ')}`, doc: 'Bộ Bài · My hand' };
   }
   function startHand() {
     const parts = handSections();
@@ -7424,12 +7424,12 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
           </div>
         </header>
         <div class="it-strip" id="italiano-strip" role="region" aria-label="My English"></div>
-        <section class="table" id="table" aria-label="Your hand">
+        <section class="table" id="table" aria-label="My hand">
           <div class="table-panel" id="table-hand">
-            <section class="hand" id="hand" aria-label="Your hand">
+            <section class="hand" id="hand" aria-label="My hand">
               <div class="hand-fan" id="hand-fan"></div>
               <div class="hand-side">
-                <div class="deck-readout hand-count"><h2 class="hand-title" data-gloss="your hand">Your hand</h2><strong class="hand-big" id="selected-count">0</strong> <span class="hand-unit"><span id="hand-words">${cfg.itemWords || 'words'}</span><span class="hand-cards"> · <strong id="card-count">0</strong> <span id="card-unit">cards</span><span id="readout-scope"></span></span></span> <button type="button" class="ghost deck-clear" data-deck-clear>clear</button><span class="count-room" id="count-room" aria-hidden="true"><strong class="hand-big" data-room=""></strong><span class="hand-unit" data-room=""><span class="hand-cards" data-room=""></span></span></span></div>
+                <div class="deck-readout hand-count"><h2 class="hand-title" data-gloss="my hand">My hand</h2><strong class="hand-big" id="selected-count">0</strong> <span class="hand-unit"><span id="hand-words">${cfg.itemWords || 'words'}</span><span class="hand-cards"> · <strong id="card-count">0</strong> <span id="card-unit">cards</span><span id="readout-scope"></span></span></span> <button type="button" class="ghost deck-clear" data-deck-clear>clear</button><span class="count-room" id="count-room" aria-hidden="true"><strong class="hand-big" data-room=""></strong><span class="hand-unit" data-room=""><span class="hand-cards" data-room=""></span></span></span></div>
                 <div class="setup-options">
                   <div class="opt"><span class="opt-label">Direction</span><div class="mode-toggle" id="direction-toggle">
                     <button type="button" class="mode-option${direction === 'en-it' ? ' active' : ''}" data-direction="en-it">VI → EN</button>
@@ -10213,7 +10213,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // caches; when they differ, a banner offers to reload. Checked a few seconds after opening, whenever the
   // page comes back into view, and every ten minutes while in view (where there's a service worker — a real
   // browser; the tests call checkForUpdate themselves).
-  const BUILD = '2026-12-11T22:04Z';
+  const BUILD = '2026-12-12T14:59Z';
   let updateDismissed = false;
   async function checkForUpdate() {
     if (updateDismissed || !/^https?:$/.test(location.protocol) || typeof fetch !== 'function') return;
@@ -10546,7 +10546,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const cards = (document.getElementById('card-count') || {}).textContent || '0';
     const unit = (document.getElementById('hand-words') || {}).textContent || 'words', scope = (document.getElementById('readout-scope') || {}).textContent || '';
     bar.innerHTML = `<span class="hand-bar-fan" aria-hidden="true"><i></i><i></i><i></i></span>`
-      + `<div class="hand-bar-text"><span class="hand-bar-title">Your hand${label ? ` · ${escapeHTML(label)}` : ''}</span><span class="hand-bar-sub">${words} ${escapeHTML(unit)} · ${escapeHTML(cards)} cards${escapeHTML(scope)}</span></div>`
+      + `<div class="hand-bar-text"><span class="hand-bar-title">My hand${label ? ` · ${escapeHTML(label)}` : ''}</span><span class="hand-bar-sub">${words} ${escapeHTML(unit)} · ${escapeHTML(cards)} cards${escapeHTML(scope)}</span></div>`
       + `<button type="button" class="submit hand-bar-start" data-bar="start">▶ Start<span class="hand-bar-n"> · ${escapeHTML(cards)} cards</span></button>`;
     bar.hidden = !handBarWanted;
   }

@@ -36,7 +36,7 @@ ok(speak && speak.it === 'I spoke' && speak.phrase.itAlts.includes('spoke') && s
 ok(ev("new Set(SUBJECTS.participi.items.map(n => n.en)).size === SUBJECTS.participi.items.length"), 'no Vietnamese prompt twice in the past');
 
 // Labels: English, each with its Vietnamese meaning
-ok(ev("GLOSS['your hand'][0]") === 'bài trên tay', 'labels gloss into Vietnamese');
+ok(ev("GLOSS['my hand'][0]") === 'bài trên tay tôi', 'labels gloss into Vietnamese');
 ok(d.querySelector('.mast-title').textContent === 'Bộ Bài' && !/Il Mazzo|italiano/.test(d.querySelector('.mast-sub').textContent), 'the masthead is Bộ Bài’s');
 ok(!d.getElementById('mz-kb').textContent.match(/[àèìòù]/) && d.querySelector('.mz-space').textContent === 'space', 'the phone keyboard has no Italian accents');
 
