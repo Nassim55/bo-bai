@@ -1,0 +1,37 @@
+// My English (Il Mazzo's Il mio italiano), Dec 2026, from Il Mazzo: the two totals carry a line like This week's,
+// and the panel's By kind bars are drawn to one scale, so a big kind's bar is the longer one.
+const { boot, ok, done } = require('./harness');
+const { d, ev, errors, warns } = boot();
+ok(errors.length === 0 && warns.length === 0, 'loads cleanly');
+
+// Stand-in figures, a learner some weeks in (the counts themselves are Il Mazzo's engine, tested there)
+ev(`(() => {
+  const s = italianoFigures(), u = [0, 40, 95, 150, 210, 280, 360, 430, 520, 600, 652, 756];
+  const kinds = s.kinds.map((k, i) => ({ ...k, n: Math.round(k.total * [0.3, 0.6, 0.4, 0.2, 0][i]), say: Math.round(k.total * [0.25, 0.5, 0.3, 0.1, 0][i]) }));
+  window.__fig = { ...s, understood: 756, say: 640, week: 104, kinds, trend: s.trend.map((x, i) => ({ ...x, u: u[i], s: Math.round(u[i] * 0.85) })) };
+  italianoKept = () => window.__fig;
+  renderItalianoStrip();
+})()`);
+const s = ev('window.__fig');
+const words = () => [...d.querySelectorAll('#italiano-strip .it-words')];
+const points = el => (el.getAttribute('d').match(/[ML]/g) || []).length;
+ok(words().length === 2 && words().every(t => { const p = t.querySelector('svg.it-spark[aria-hidden="true"] path'); return p && points(p) === 12 && p.getAttribute('stroke') === 'var(--olive)'; }),
+   'Understood and You can say: a line each over twelve weeks, olive like This week\'s');
+ok(points(d.querySelector('#italiano-strip .it-week svg.it-spark path')) === 8, 'This week keeps its eight weeks');
+ok(/^Understood756 words$/.test(words()[0].textContent) && /^You can say640 words$/.test(words()[1].textContent) && !d.querySelector('#italiano-strip .it-long'),
+   'the tiles still read as before');
+ev("window.__fig.understood = 1234; renderItalianoStrip();");
+ok(d.querySelectorAll('#italiano-strip .it-words.it-long').length === 1, 'a four-figure total is marked long (its line gives way sooner)');
+
+// By kind, to one scale
+const view = () => d.getElementById('it-view');
+const most = Math.max(...s.kinds.map(k => k.total)), pc = x => `${parseFloat((x * 100).toFixed(1))}%`;   // as the style reads it back
+const bars = () => [...view().querySelectorAll('.it-row')].map(r => { const b = r.querySelector('.it-bar'); return { track: b.style.width, fill: b.firstElementChild.style.width }; });
+for (const [tile, key] of [['understood', 'n'], ['say', 'say']]) {
+  d.querySelector(`#italiano-strip [data-it-tile="${tile}"]`).click();
+  ok(bars().length === s.kinds.length && bars().every((b, i) => { const k = s.kinds[i]; return b.track === (k.total === most ? '' : pc(k.total / most)) && b.fill === pc(k[key] / k.total); }),
+     `${tile} by kind: each bar as long as its kind is big (${bars().map(b => b.track || '100%').join(', ')}), filled by the words known`);
+  d.getElementById('it-close').click();
+}
+ok(errors.length === 0, 'no errors');
+done();

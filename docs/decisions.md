@@ -196,3 +196,11 @@ The translators flagged these as uncertain:
 - Everywhere the label shows: the heading (`.hand-title`), the hand bar on a phone, a mixed round's title and the tab's, the aria-labels.
 - The gloss key is `my hand` → *bài trên tay tôi* (the old *bài trên tay* with *tôi*, as *tiếng Anh của tôi*). For the Vietnamese reviewer: is *bài trên tay tôi* natural here, or would *bài của tôi* read better?
 - English prose still speaks to the learner (*Add whole topics … to your hand*).
+
+## 2026-12-12 · A line on each total, and By kind to one scale
+
+**Decision.** Passed here from Il Mazzo at Nassim's ask (its commits 4c9933a and afdd877). Understood and You can say each carry a line like This week's, and the panel's By kind bars are drawn to one scale.
+- The line is each total over the twelve weeks of the panel's chart (`italianoSeries`' `u` and `s`), in olive like This week's (Nassim: the same colour for all three). This week keeps its eight weeks of `u`.
+- It is `flex: 0 1 64px` with a 32px floor, and drops out by container query when that won't fit: ≤130px for up to three figures, ≤150px for `.it-long` (1,000 or more). Phones keep it at 44×17, as This week's.
+- By kind (`itKindRows`): each bar's track is as long as its kind is big (its total over the largest total), filled by the words known, so lengths compare across rows. Before, each was a share of its own kind, so a big kind drew shorter than a small one. The milestones and grammar patterns stay shares, as there the share is the point.
+- Tests: `italiano` (new here; the engine's counts are tested in Il Mazzo).
