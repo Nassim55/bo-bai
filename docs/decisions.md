@@ -204,3 +204,12 @@ The translators flagged these as uncertain:
 - It is `flex: 0 1 64px` with a 32px floor, and drops out by container query when that won't fit: ≤130px for up to three figures, ≤150px for `.it-long` (1,000 or more). Phones keep it at 44×17, as This week's.
 - By kind (`itKindRows`): each bar's track is as long as its kind is big (its total over the largest total), filled by the words known, so lengths compare across rows. Before, each was a share of its own kind, so a big kind drew shorter than a small one. The milestones and grammar patterns stay shares, as there the share is the point.
 - Tests: `italiano` (new here; the engine's counts are tested in Il Mazzo).
+
+## 2026-12-12 · My English on a phone, two rows
+
+**Decision.** Passed here from Il Mazzo (its commit 31fbee0). Nassim chose A of the canvas *Il Mazzo and Bộ Bài — the figures on a phone* (SA8Wo6hZwQM6vbRLNJLzS3). On a phone the strip was one row you swiped, with two of the five figures in sight and nothing saying three more waited off the edge. It also sat flush on the card's foot.
+- At 600px and under, the strip is a 6-column grid. Understood and You can say span 3 each, with their lines. Everyday, This week and Grammar span 2, numbers only, under short captions (`.it-cap-more` holds the rest and is hidden there).
+- The band gets 14px under the strip, so it is about 214px tall at 390px (was 143).
+- The totals' line drops out at ≤116px (≤132px for four figures): it shows at 390px for any total, at 360px for up to three figures, at 320px not at all.
+- The desktop container queries now sit inside `@media (min-width: 601px)`. The path door stays hidden (`#path-door` is `display: none !important`), so it takes no cell.
+- Tests: `italiano` reads the phone's rules.
