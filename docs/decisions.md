@@ -256,3 +256,10 @@ The translators flagged these as uncertain:
   - *caraffa* is a jug (with *carafe*), *fornello* the hob (with *burner*, *gas ring*), *caffettiera* a coffee pot (with *moka pot*, *coffee maker*), *scatola* a box (with *tin*) and *fruttiera* the fruit bowl (with *bowl*).
   - *pepe* is the deck's pepper, shown as *hạt tiêu*.
 - Tests: `tests/scene.test.js` (new) and `csp` (three scripts).
+
+## 2026-12-12 · The bottle is a plain bottle, as Il Mazzo
+
+**Decision.** Passed here from Il Mazzo at Nassim's ask (its commit 7a9618b). In the kitchen, the bottle was dark green with a cream label and a wine-stained cork, so it read as a bottle of wine: Nassim named it *il vino* in Il Mazzo. It is now an empty bottle of clear glass with no label (the water jug's `gGlass`), with a pale glass lip and highlights, and the cork beside it is plain (`#b08a56`, not wine red). The unused `gWine` gradient is gone from the drawing's defs.
+- Rather than accept *wine* for it, the thing should look like its own word. No answers changed: the bottle is still only *bottle* (the oil keeps *a bottle* as another name, as Il Mazzo's olio keeps *la bottiglia*).
+- `tools/scenes/cucina.js` is Il Mazzo's 7a9618b copy, byte for byte; `scenes.js` rebuilt from it.
+- Tests: `tests/scene.test.js` checks the bottle stays plain (it uses `sc-gGlass`, has no wine or label colours, and the defs have no `sc-gWine`).

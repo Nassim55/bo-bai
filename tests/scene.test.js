@@ -30,6 +30,9 @@ const P_ = k => `bo-bai:${k}`;   // Bộ Bài's keys, as the device keeps them
   ok(drawn.length === 0, `every thing is drawn, as a group of its own${drawn.length ? ` — not: ${drawn.join(', ')}` : ''}`);
   ok(things.every(t => t.at[0] >= 0 && t.at[0] <= 1600 && t.at[1] >= 0 && t.at[1] <= 1000 && t.tag[0] - t.tag[2] / 2 >= 0 && t.tag[0] + t.tag[2] / 2 <= 1600 && t.tag[1] >= 8 && t.tag[1] <= 992),
      'every pin and every tag inside the picture');
+  const bottle = ev("SCENES[0].art.find(a => a.startsWith('<g data-thing=\"bottle\">'))");
+  ok(/url\(#sc-gGlass\)/.test(bottle) && !/gWine|#f2ead8|#7a1f1a/.test(bottle) && !ev("/sc-gWine/.test(SCENES[0].defs)"),
+     'the bottle is a plain bottle, empty clear glass with no label (Dec 12, as Il Mazzo 7a9618b: dark green and labelled, it read as wine)');
   const ownVi = ev("SCENES[0].things.filter(t => t.en !== NOUN_ITEMS.find(n => n.noun === t.noun).en).map(t => t.noun + ': ' + t.en)");
   ok(things.every(t => t.en) && ownVi.join() === 'pepper: hạt tiêu', `each thing has its Vietnamese, its card's own prompt — but the pepper, shown as peppercorns: hạt tiêu (${ownVi.join(', ')})`);
   ok(ev("SCENES[0].art.every(a => !/<script|\\son\\w+=|javascript:/i.test(a)) && !/<script|\\son\\w+=/i.test(SCENES[0].defs)"), 'the drawing is pictures only: no script, no on… handler');
