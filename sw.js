@@ -1,10 +1,10 @@
 // Bộ Bài's service worker (a copy of Il Mazzo's, Nov 2026): once opened, the app works offline. The page and its own files
-// (app.css, data.js, app.js — Dec 2026) come from the network when there is one — so a new version
+// (app.css, data.js, scenes.js, app.js — Dec 2026) come from the network when there is one — so a new version
 // arrives at once — and from the cache when there isn't; fonts and icons come from the cache first.
 // Progress syncing (the workers.dev server) and Google sign-in always go to the network and are never cached.
-const CACHE = 'bo-bai-v1';   // Il Mazzo's caches share this site: their names never start bo-bai-   // v2: version.json is left to the network; v3: the page's stylesheet and scripts are files of their own
-const SHELL = ['./', './index.html', './app.css', './data.js', './app.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
-const OWN = /\/(app\.css|data\.js|app\.js)$/;   // asked for as app.js?v=<build>; kept once each, under ./app.js
+const CACHE = 'bo-bai-v2';   // Il Mazzo's caches share this site: their names never start bo-bai-   // v2: version.json is left to the network; v3: the page's stylesheet and scripts are files of their own (Il Mazzo's); Bộ Bài's v2: Scenes' pictures (scenes.js)
+const SHELL = ['./', './index.html', './app.css', './data.js', './scenes.js', './app.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
+const OWN = /\/(app\.css|data\.js|scenes\.js|app\.js)$/;   // asked for as app.js?v=<build>; kept once each, under ./app.js
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));

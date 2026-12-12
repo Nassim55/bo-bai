@@ -1,4 +1,4 @@
-// Test harness: loads the app (index.html, with app.css, data.js and app.js) in jsdom and offers small helpers.
+// Test harness: loads the app (index.html, with app.css, data.js, scenes.js and app.js) in jsdom and offers small helpers.
 // Run one suite with `node tests/<name>.test.js`, or all of them with `npm test`.
 const { JSDOM, VirtualConsole } = require('jsdom');
 const { implForWrapper } = require('jsdom/lib/jsdom/living/generated/utils');

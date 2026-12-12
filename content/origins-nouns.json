@@ -16004,5 +16004,345 @@
   "label": "Made in English",
   "word": "small + table",
   "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "skirting board",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "skirting + board",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "vineyard",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "vine + yard",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "curtain",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "cortina",
+  "vi": [],
+  "route": "cortine"
+ },
+ {
+  "kind": "n",
+  "key": "geranium",
+  "marks": [
+   "greek",
+   "latin"
+  ],
+  "label": "Greek · via Latin",
+  "word": "geranion",
+  "vi": [],
+  "route": "geranium"
+ },
+ {
+  "kind": "n",
+  "key": "doormat",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "door + mat",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "tile",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin, borrowed into Old English",
+  "word": "tegula",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "cooker hood",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "cooker + hood",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "chilli",
+  "marks": [
+   "americas",
+   "spanish"
+  ],
+  "label": "Nahuatl · via Spanish",
+  "word": "chilli",
+  "vi": [],
+  "route": "chile"
+ },
+ {
+  "kind": "n",
+  "key": "pestle and mortar",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "mortarium",
+  "vi": [],
+  "route": "mortier"
+ },
+ {
+  "kind": "n",
+  "key": "ladle",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hlædel",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "whisk",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Probably Old Norse",
+  "word": "visk",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "grater",
+  "marks": [
+   "germanic",
+   "french"
+  ],
+  "label": "Frankish · via Old French, built in English",
+  "word": "kratton",
+  "vi": [],
+  "route": "grater"
+ },
+ {
+  "kind": "n",
+  "key": "knob",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Low German",
+  "word": "knobbe",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "dish rack",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "dish + rack",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "chopping board",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "chopping + board",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "lid",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hlid",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "steam",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "stēam",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "scales",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Old Norse",
+  "word": "skál",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "rolling pin",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "rolling + pin",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "drawing",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "draw + -ing",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "magnet",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Greek · via Latin and French",
+  "word": "magnēs",
+  "vi": [],
+  "route": "magnete"
+ },
+ {
+  "kind": "n",
+  "key": "jug",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "cork",
+  "marks": [
+   "spanish",
+   "dutch"
+  ],
+  "label": "Probably Spanish · via Dutch",
+  "word": "alcorque",
+  "vi": [],
+  "route": "kurk"
+ },
+ {
+  "kind": "n",
+  "key": "fruit bowl",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "fruit + bowl",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "saucer",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "salsa",
+  "vi": [],
+  "route": "saussier"
+ },
+ {
+  "kind": "n",
+  "key": "crate",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "clock",
+  "marks": [
+   "latin",
+   "dutch"
+  ],
+  "label": "Medieval Latin · via French and Dutch",
+  "word": "clocca",
+  "vi": [],
+  "route": "clocke"
+ },
+ {
+  "kind": "n",
+  "key": "vase",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via French",
+  "word": "vas",
+  "vi": [],
+  "route": "vase"
+ },
+ {
+  "kind": "n",
+  "key": "basket",
+  "marks": [
+   "unknown"
+  ],
+  "label": "Nobody knows",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "cupboard",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "cup + board",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "colander",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin · probably via Provençal",
+  "word": "colare",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "coat rack",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "coat + rack",
+  "vi": []
  }
 ]

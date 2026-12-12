@@ -2,7 +2,8 @@
 // Builds data.js's English course from content/*.json (Dec 2026). The content files are the source: fix a
 // translation there (the native speaker's corrections go there too), then run `node tools/build-data.js` and the
 // tests. Each block this script writes replaces the block of the same name in data.js, with the comments that
-// sat above it; blocks it doesn't write (the Italian sections bo-bai doesn't show yet) stay as they are.
+// sat above it; blocks it doesn't write (the Italian sections bo-bai doesn't show yet) stay as they are. It then runs
+// tools/scenes/build.js, which writes scenes.js, the Scenes' pictures, from the nouns just built.
 //
 // The content's keys for nouns, verbs, adjectives and small words are Il Mazzo's Italian ids: the order and the
 // topics come from Il Mazzo's (content/italian-source.json), mapped through each word's English answer.
@@ -35,10 +36,26 @@ if (nounsOut.length) {
   const keyOf = it => src.nounGloss[it] ? keyOfCore.get(core(src.nounGloss[it])) : null;
   blocks.NOUN_ITEMS = [...items.values()].map(({ note, ...n }) => (n.alts.length ? n : (({ alts, ...r }) => r)(n)));
   blocks.NOUN_NOTES = Object.fromEntries([...items.values()].filter(n => n.note).map(n => [n.noun, n.note]));
-  const order = uniq(src.nounOrder.map(keyOf));
+  // A noun Il Mazzo's frozen lists don't reach (Le scene's, Dec 2026) says where it goes itself: `topics`, Il Mazzo's
+  // topic keys it joins, and `after`, the noun it ranks just after (one that's new too is placed first; nouns that name
+  // the same one follow in file order)
+  const order = uniq(src.nounOrder.map(keyOf)), behind = {};
+  const known = new Set(src.nounThemes.map(t => t.key));
+  nounsOut.forEach(n => (n.topics || []).forEach(t => { if (!known.has(t)) throw new Error(`${n.answer}: no topic ${t}`); }));
+  let waiting = nounsOut.filter(n => n.after && !order.includes(n.answer.trim()));
+  while (waiting.length) {
+    const next = waiting.filter(n => !order.includes(behind[n.after] || n.after));
+    if (next.length === waiting.length) throw new Error(`no place to rank ${waiting.map(n => `${n.answer} (after ${n.after})`).join(', ')}`);
+    for (const n of waiting.filter(x => !next.includes(x))) {
+      order.splice(order.indexOf(behind[n.after] || n.after) + 1, 0, n.answer.trim());
+      behind[n.after] = n.answer.trim();
+    }
+    waiting = next;
+  }
   blocks.NOUN_FREQUENCY_ORDER = [...order, ...[...items.keys()].filter(k => !order.includes(k))];
   blocks.NOUN_THEMES = src.nounThemes.filter(t => NOUN_THEME_VI[t.en])
-    .map(t => ({ key: t.key, label: t.en, en: NOUN_THEME_VI[t.en], nouns: uniq(t.nouns.map(keyOf)) }));
+    .map(t => ({ key: t.key, label: t.en, en: NOUN_THEME_VI[t.en],
+                 nouns: uniq([...t.nouns.map(keyOf), ...nounsOut.filter(n => (n.topics || []).includes(t.key)).map(n => n.answer.trim())]) }));
 }
 
 // ---- Verbs: the present simple (Presente) and the past (the Participi slot) ----
@@ -206,3 +223,5 @@ vm.runInContext(out, ctx, { filename: 'data.js' });
 fs.writeFileSync(DATA, out);
 const count = v => (Array.isArray(v) ? v.length : Object.keys(v).length);
 console.log(Object.entries(blocks).map(([k, v]) => `${k} ${typeof v === 'string' ? '' : count(v)}`).join(' · '));
+// The Scenes' pictures carry their nouns' Vietnamese prompts, so scenes.js is built again from the new data.js (Dec 2026)
+require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'scenes', 'build.js')], { stdio: 'inherit' });

@@ -4462,7 +4462,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // and routes hang off them) but are English decks now: mipiace is Articles, sidice is Say it with be.
   const FAMILIES = [
     { key: 'parole', name: 'Words', en: 'từ vựng', color: 'var(--olive)', sections: ['nouns', 'adjectives', 'presente', 'participi', 'avverbi', 'numeri'],
-      folds: [{ key: 'verbi', name: 'Verbs', sections: ['presente', 'participi'] }] },
+      folds: [{ key: 'verbi', name: 'Verbs', sections: ['presente', 'participi'] }],
+      pages: { nouns: 'scene' } },   // Dec 2026: Scenes, a page (not a section), listed after Nouns
     { key: 'grammatica', name: 'Grammar', en: 'ngữ pháp', color: 'var(--terracotta)', sections: ['mipiace', 'possessives', 'pronomi', 'prepositions', 'sidice', 'phrases'] },
   ];
   const SECTION_DESC = {
@@ -4532,6 +4533,11 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     review: ['ôn lại'],
     progress: ['tiến bộ', 'How your words in this section are growing, over time.'],
     'the map': ['bản đồ', 'Every topic of this section, a square for each word.'],
+    scenes: ['các cảnh', 'Pictures full of things to name. Click one and name it in English: each is a noun of your deck, and naming it counts as a review of its card.'],
+    names: ['tên', 'The tags on what you’ve named. Hide them to see the picture as it is, or to test yourself again.'],
+    'start again': ['làm lại từ đầu', 'Takes every tag off this picture so you can name it all again. Your cards keep their reviews.'],
+    'first time': ['ngay lần đầu', 'Named right the first time.'],
+    'to review': ['cần ôn lại', 'Named after a miss or Skip: those cards are back in tomorrow’s daily review.'],
   };
   {   // the sections, by the names their heading shows (not the menu: Nassim, no slips there)
     const SECTION_EN = { nouns: 'danh từ', adjectives: 'tính từ', presente: 'thì hiện tại đơn', participi: 'thì quá khứ đơn',
@@ -4648,14 +4654,14 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // A family's menu (Nov 2026): its sections in order, by name only, a fold in place of the sections it holds (no
   // headings or descriptions since Dec 2026) — the one you're on with the green dot
   function familyMenuHTML(f, fam) {
-    const item = key => `<button type="button" class="mode-option${key === subject ? ' active' : ''}" data-subject="${key}" aria-pressed="${key === subject}"${key === subject ? ' aria-current="true"' : ''}>`
-      + `<span class="section-name">${key === subject ? '<span class="pill-dot" aria-hidden="true"></span>' : ''}${navLabel(key)}</span></button>`;
+    const item = key => { const on = key === subject && !sceneOn; return `<button type="button" class="mode-option${on ? ' active' : ''}" data-subject="${key}" aria-pressed="${on}"${on ? ' aria-current="true"' : ''}>`
+      + `<span class="section-name">${on ? '<span class="pill-dot" aria-hidden="true"></span>' : ''}${navLabel(key)}</span></button>`; };
     const nameHTML = f.short ? `${f.short}<span class="family-more">${f.name.slice(f.short.length)}</span>` : f.name;
     if (f.sections.length === 1) return `<div class="family-menu family-solo" data-family-menu="${f.key}"><button type="button" class="family family-go${f === fam ? ' active' : ''}" data-family="${f.key}" data-go="${f.sections[0]}"><span class="family-name">${nameHTML}</span></button></div>`;
     return `<div class="family-menu" data-family-menu="${f.key}">`
       + `<button type="button" class="family${f === fam ? ' active' : ''}" data-family="${f.key}" aria-haspopup="true" aria-expanded="false" aria-controls="family-list-${f.key}"><span class="family-name">${nameHTML}</span><svg class="family-chev" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>`
       + `<div class="family-list" id="family-list-${f.key}" role="group" aria-label="${f.name}" hidden>`
-      + f.sections.map(s => { const g = (f.folds || []).find(x => x.sections.includes(s)); return !g ? item(s) : s === g.sections[0] ? foldHTML(g, item) : ''; }).join('')
+      + f.sections.map(s => { const g = (f.folds || []).find(x => x.sections.includes(s)); return (!g ? item(s) : s === g.sections[0] ? foldHTML(g, item) : '') + (f.pages && f.pages[s] === 'scene' ? sceneMenuHTML() : ''); }).join('')
       + `</div></div>`;
   }
   const FAMILY_LAST_KEY = 'mazzo-family-last', TABLE_TAB_KEY = 'mazzo-table-tab';
@@ -6446,7 +6452,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const fam = familyOf(subject) || FAMILIES[0], menu = document.querySelector(`.family-menu[data-family-menu="${fam.key}"]`);
     closeFamilyMenus(menu);
     if (menu) setFamilyMenu(menu, true);
-    const cur = menu && menu.querySelector('.mode-option.active');
+    const cur = menu && menu.querySelector('.mode-option.active, .scene-go.active');   // your section, or Scenes
     if (focusCurrent && cur) cur.focus();
   }
   function closeSectionBar(focusPill) {
@@ -6500,7 +6506,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       if (btn.dataset.go) {   // a family of one section (Racconti): its name opens it
         btn.addEventListener('click', () => {
           closeSectionBar();
-          if (btn.dataset.go !== subject) { raccontoStopSpeaking(); applySubject(btn.dataset.go); showSetup(); }
+          if (btn.dataset.go !== subject || sceneOn) { raccontoStopSpeaking(); leaveScenes(); applySubject(btn.dataset.go); showSetup(); }
           const p = document.getElementById('section-pill');
           if (p) p.focus();
         });
@@ -6529,14 +6535,22 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     document.querySelectorAll('#subject-toggle .mode-option').forEach(btn => {
       btn.addEventListener('click', () => {
         closeSectionBar();
-        if (btn.dataset.subject !== subject) {
+        if (btn.dataset.subject !== subject || sceneOn) {
           raccontoStopSpeaking();
+          leaveScenes();
           applySubject(btn.dataset.subject);
           showSetup();
         }
         const p = document.getElementById('section-pill');   // back to the pill, now on the section chosen
         if (p) p.focus();
       });
+    });
+    const sceneGo = document.getElementById('scene-go');   // Scenes, after Nouns
+    if (sceneGo) sceneGo.addEventListener('click', () => {
+      closeSectionBar();
+      if (!sceneOn || container.dataset.view !== 'setup') openScenes();
+      const p = document.getElementById('section-pill');
+      if (p) p.focus();
     });
     const bell = document.getElementById('bell');
     if (bell) bell.addEventListener('click', e => { e.stopPropagation(); const todo = document.getElementById('todo'); if (todo && todo.hidden) openTodo(); else closeTodo(); });
@@ -7077,6 +7091,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (!pick || !pick.keys.length) return;
     const back = percorsoView || 'home';
     pcRemove();
+    leaveScenes();   // a stage played from over Scenes: its section's page under the round
     routeQuiet++;   // the section's page is only a step on the way: the round is the next address
     try {
       direction = PC_DIR;
@@ -7166,6 +7181,442 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (btn) btn.focus({ preventScroll: true });
     syncRoute();
   }
+  // ===== Scenes (Dec 2026, as Il Mazzo's Le scene, its commit c1ebaad: Nassim chose A, Cartellini, of the canvas
+  // "Il Mazzo — Le scene, name everything in the picture", LLPeKLng2ui6qdRhnNd8pT) =====
+  // A picture full of things (SCENES, in scenes.js, built by tools/scenes/build.js): click one and name it in English;
+  // named, it keeps a little tag, so a finished picture reads like a picture dictionary. Every thing is a noun of the
+  // deck, and naming it is a review of its card (Nouns, Vietnamese → English; sceneReview): right first time counts as
+  // right, a miss or Skip as wrong, and then the word is typed before the card closes and its tag is terracotta, back in
+  // tomorrow's daily review. Checked as the deck checks a noun (checkAnswer): a, an or the may come first or not, but a
+  // or an has to fit the word (an apple, a lemon) and never comes before what can't be counted (bread, steam) or a
+  // plural. The picture's other names (swallow for the bird) and its plurals, where it shows several, are right too.
+  // Scenes is a page in a section's place (sceneOn); a picture is played over it (view 'scena'). The address:
+  // #/scenes, #/scenes/<picture>.
+  // → scenes.js: SCENES
+  const SCENE_KEY = 'mazzo-scene-v1';   // Il Mazzo's name, under the prefix: { <picture>: { r: when it was last started afresh, n: { <noun>: [1 right first time, or 2 after a miss, when] } } }
+  const SCENE_W = 1600, SCENE_H = 1000, SCENE_CARD_W = 292;
+  let sceneOn = false, scenePlay = null;   // the page; the picture being played
+  const scEsc = k => String(k).replace(/["\\]/g, '\\$&');   // a noun, in an attribute selector
+  const sceneById = id => SCENES.find(s => s.id === id) || null;
+  let sceneNouns = null;
+  const sceneNoun = k => (sceneNouns || (sceneNouns = new Map(NOUN_ITEMS.map(n => [n.noun, n])))).get(k) || null;
+  const sceneIt = t => (sceneNoun(t.noun) || {}).it || t.noun;
+  const sceneFamily = () => FAMILIES.find(f => f.pages && Object.values(f.pages).includes('scene')) || FAMILIES[0];
+  function sceneStore() {
+    try { const o = JSON.parse(mzStore.getItem(SCENE_KEY) || '{}'); return o && typeof o === 'object' && !Array.isArray(o) ? o : {}; }
+    catch (e) { return {}; }
+  }
+  // What's named in a picture, { noun: 1 | 2 }: only what was named since it was last started afresh
+  function sceneNamed(id) {
+    const x = sceneStore()[id], out = {};
+    if (!x || typeof x !== 'object') return out;
+    const r = +x.r || 0;
+    for (const [k, v] of Object.entries(x.n && typeof x.n === 'object' ? x.n : {})) if (Array.isArray(v) && (v[0] === 1 || v[0] === 2) && (+v[1] || 0) > r) out[k] = v[0];
+    return out;
+  }
+  function sceneSave(id, change) {
+    const all = sceneStore(), was = all[id] && typeof all[id] === 'object' ? all[id] : {};
+    const x = { r: +was.r || 0, n: { ...(was.n && typeof was.n === 'object' ? was.n : {}) } };
+    change(x);
+    all[id] = x;
+    try { mzStore.setItem(SCENE_KEY, JSON.stringify(all)); } catch (e) { /* storage full */ }
+    syncTouched();
+  }
+  // Two devices' pictures together: the later fresh start of each picture stands, and everything named since on either
+  // device is kept, each thing as it was first named
+  function syncMergeScenes(base, local, remote) {
+    local = syncObj(local); remote = syncObj(remote);
+    const out = {};
+    for (const id of new Set([...Object.keys(local), ...Object.keys(remote)])) {
+      const L = syncObj(local[id]), R = syncObj(remote[id]), r = Math.max(+L.r || 0, +R.r || 0), n = {};
+      for (const side of [syncObj(L.n), syncObj(R.n)]) for (const [k, v] of Object.entries(side)) {
+        if (!Array.isArray(v) || !((+v[1] || 0) > r)) continue;
+        if (!n[k] || (+v[1] || 0) < (+n[k][1] || 0)) n[k] = v;
+      }
+      out[id] = { r, n };
+    }
+    return out;
+  }
+  // A thing named: a review of its noun's card, Vietnamese → English, as an answer in a round would be
+  function sceneReview(noun, correct) {
+    const dir = 'en-it';
+    srsAnswer('nouns', dir, noun, correct);
+    srsAnswerTwins('nouns', dir, noun, correct);
+    const st = readStats('nouns', dir), s = st[noun] || { seen: 0, wrong: 0 };
+    s.seen += 1;
+    if (!correct) s.wrong += 1;
+    st[noun] = s;
+    writeStats('nouns', dir, st);
+    histRecord('nouns', dir, correct);
+    if (subject === 'nouns' && direction === dir) stats = loadStats();   // Nouns' copy in memory, kept in step
+  }
+  // An answer for a thing: { ok, kind: 'main' | 'alt' | 'pl' } or { ok: false, reason: 'article' (a or an where it
+  // doesn't fit) | null }. The card's own word and its other names are checked as the deck checks them; the picture's
+  // other names can be counted unless the picture says not (mass), and a plural never takes a or an.
+  function sceneCheck(raw, t) {
+    const n = sceneNoun(t.noun);
+    if (!n || !String(raw || '').trim()) return { ok: false, reason: null };
+    let reason = null;
+    const asked = [['main', [n.it, ...(n.alts || [])].map(w => [w, n.count])],
+      ['alt', (t.alts || []).map(w => [w, (t.mass || []).includes(w) ? 'u' : 'c'])],
+      ['pl', (t.pl || []).map(w => [w, 'u'])]];
+    for (const [kind, list] of asked) {
+      for (const [it, count] of list) {
+        const r = checkAnswer(raw, { italian: it, count });
+        if (r.correct) return { ok: true, kind };
+        if (r.reason === 'wrong-article') reason = 'article';
+      }
+    }
+    return { ok: false, reason };
+  }
+  const sceneCount = (s, named) => {
+    let ok = 0, miss = 0;
+    for (const t of s.things) { if (named[t.noun] === 1) ok++; else if (named[t.noun] === 2) miss++; }
+    return { ok, miss, done: ok + miss, total: s.things.length };
+  };
+  const sceneSvgText = s => `<defs>${s.defs}</defs>`;
+  // The picture as an image, for the page of pictures: a still copy, light on the page (no element a thing)
+  const sceneThumbs = {};
+  function sceneThumb(s) {
+    if (sceneThumbs[s.id] !== undefined) return sceneThumbs[s.id];
+    let url = '';
+    try {
+      if (typeof URL.createObjectURL === 'function' && typeof Blob === 'function') {
+        url = URL.createObjectURL(new Blob([`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${SCENE_W} ${SCENE_H}">${sceneSvgText(s)}${s.art.join('')}</svg>`], { type: 'image/svg+xml' }));
+      }
+    } catch (e) { url = ''; }
+    return (sceneThumbs[s.id] = url);
+  }
+
+  // ---- The page of pictures, in a section's place (showSetup draws it while sceneOn) ----
+  function renderSceneHome() {
+    const cards = SCENES.map(s => {
+      const c = sceneCount(s, sceneNamed(s.id)), pct = Math.round(100 * c.done / c.total), img = sceneThumb(s);
+      return `<button type="button" class="sc-pick" data-scene-open="${escapeHTML(s.id)}" aria-label="${escapeHTML(`${s.title}: ${c.done} of ${c.total} named`)}">
+          <span class="sc-pick-pic">${img ? `<img src="${img}" alt="" width="${SCENE_W}" height="${SCENE_H}">` : ''}</span>
+          <span class="sc-pick-meta">
+            <span class="sc-pick-name"><span class="sc-pick-title" lang="en-GB">${escapeHTML(s.title)}</span><span class="sc-pick-en" lang="vi">${escapeHTML(s.en)}</span></span>
+            <span class="sc-pick-score"><span class="sc-pick-count"><strong>${c.done}</strong> / ${c.total}</span><span class="sc-bar" aria-hidden="true"><span style="width: ${pct}%"></span></span></span>
+            ${c.miss ? `<span class="sc-pick-line"><span>${c.ok}</span> <span data-gloss="first time">first time</span> · <span>${c.miss}</span> <span data-gloss="to review">to review</span></span>` : ''}
+          </span>
+        </button>`;
+    }).join('');
+    gameArea.innerHTML = `
+      <div class="sc-home" id="scene-home">
+        <div class="sc-home-head">
+          <h2 class="sc-home-title" data-gloss="scenes">Scenes</h2>
+          <p class="sc-home-tip">A picture full of things. Click one and name it in English. Every thing is a noun of your deck, and naming it counts as a review of its card.</p>
+        </div>
+        <div class="sc-picks">${cards}</div>
+      </div>`;
+    gameArea.querySelectorAll('[data-scene-open]').forEach(b => b.addEventListener('click', () => openScene(b.dataset.sceneOpen)));
+    document.title = 'Bộ Bài · Scenes';
+  }
+  function sceneMenuHTML() {   // in Words' list, after Nouns: a page, not a section — no .mode-option, as Verbs' fold isn't, so the section lists skip it
+    return `<button type="button" class="scene-go${sceneOn ? ' active' : ''}" id="scene-go" aria-pressed="${sceneOn}"${sceneOn ? ' aria-current="true"' : ''}>`
+      + `<span class="section-name">${sceneOn ? '<span class="pill-dot" aria-hidden="true"></span>' : ''}Scenes</span></button>`;
+  }
+  function openScenes() {   // from the menu: the page of pictures, in place of the section's
+    raccontoStopSpeaking();
+    closePercorso();
+    sceneOn = true;
+    showSetup();
+    window.scrollTo(0, 0);
+  }
+  function leaveScenes() { sceneOn = false; }
+
+  // ---- A picture, played ----
+  const sceneFloatQuery = typeof window.matchMedia === 'function' ? window.matchMedia('(min-width: 761px)') : null;
+  const sceneFloats = () => !ownKb() && (!sceneFloatQuery || sceneFloatQuery.matches);   // the card beside the thing; else a sheet below
+  function sceneTagSVG(t, mark) {
+    const [tx, ty, tw] = t.tag, h = 20, x0 = tx - tw / 2, y0 = ty - h / 2, [ax, ay] = t.at;
+    const inside = ax > x0 - 2 && ax < x0 + tw + 2 && ay > y0 - 2 && ay < y0 + h + 2;
+    const line = inside ? '' : `<line class="sc-tag-line" x1="${ax}" y1="${ay}" x2="${Math.min(x0 + tw - 6, Math.max(x0 + 6, ax))}" y2="${ay > ty ? y0 + h : y0}"/>`;
+    return `<g class="sc-tag${mark === 2 ? ' is-miss' : ''}" data-tag="${escapeHTML(t.noun)}">${line}<circle class="sc-tag-pin" cx="${ax}" cy="${ay}" r="3.6"/>`
+      + `<rect class="sc-tag-box" x="${x0}" y="${y0}" width="${tw}" height="${h}" rx="4"/><text class="sc-tag-text" x="${tx}" y="${ty + 5}" lang="en-GB">${escapeHTML(sceneIt(t))}</text></g>`;
+  }
+  function sceneArtHTML(s) {   // each thing's first group answers to the keyboard, by the Vietnamese (its card's prompt)
+    const seen = new Set();
+    return s.art.map(a => a.replace(/^<g data-thing="([^"]+)">/, (m, k) => {
+      if (seen.has(k)) return m;
+      seen.add(k);
+      const t = s.things.find(x => x.noun === k.replace(/&quot;/g, '"').replace(/&amp;/g, '&'));
+      return `<g data-thing="${k}" tabindex="0" role="button" lang="vi" aria-label="${escapeHTML(t ? t.en : k)}">`;
+    })).join('');
+  }
+  function openScene(id) {
+    const s = sceneById(id);
+    if (!s) return;
+    raccontoStopSpeaking();
+    sceneDetach();
+    sceneOn = true;
+    container.dataset.view = 'scena'; syncPinnedChart();
+    delete container.dataset.scCard;
+    scenePlay = { s, things: new Map(s.things.map(t => [t.noun, t])), sel: null, phase: 'ask', why: '', missed: new Set(), hover: null, tags: true, toastTimer: null };
+    const named = sceneNamed(s.id);
+    gameArea.innerHTML = `
+      <div class="sc-play" id="sc-play" data-scene="${escapeHTML(s.id)}">
+        <div class="sc-head">
+          <div class="sc-titles">
+            <div class="sc-eyebrow"><span data-gloss="scenes">Scenes</span></div>
+            <h2 class="sc-title" lang="en-GB">${escapeHTML(s.title)}</h2>
+            <p class="sc-tip">Click anything in the picture and name it in English.</p>
+          </div>
+          <div class="sc-score" aria-live="polite">
+            <div class="sc-count"><strong id="sc-done">0</strong><span class="sc-of">/ ${s.things.length}</span></div>
+            <span class="sc-bar" aria-hidden="true"><span id="sc-bar"></span></span>
+            <div class="sc-line"><span id="sc-ok">0</span> <span data-gloss="first time">first time</span> · <span id="sc-miss">0</span> <span data-gloss="to review">to review</span></div>
+          </div>
+          <div class="sc-tools">
+            <button type="button" class="sc-pill" id="sc-tags" aria-pressed="true"><span data-gloss="names">Names</span><span class="sc-pill-on">: on</span><span class="sc-pill-off">: off</span></button>
+            <button type="button" class="sc-pill" id="sc-restart" data-gloss="start again">Start again</button>
+            <button type="button" class="exit-btn sc-exit" id="sc-exit" data-gloss="exit" title="Back to Scenes"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M9 16l-4-4 4-4M5 12h11"/></svg><span>Exit</span></button>
+          </div>
+        </div>
+        <div class="sc-frame" id="sc-frame">
+          <div class="sc-stage" id="sc-stage">
+            <div class="sc-board" id="sc-board">
+              <svg class="sc-svg" id="sc-svg" viewBox="0 0 ${SCENE_W} ${SCENE_H}" role="group" aria-label="${escapeHTML(`${s.title}: ${s.things.length} things to name`)}">${sceneSvgText(s)}<g class="sc-art">${sceneArtHTML(s)}</g><g class="sc-tags" id="sc-tag-layer"></g></svg>
+            </div>
+          </div>
+          <div class="sc-toast" id="sc-toast" role="status" aria-live="polite" hidden></div>
+        </div>
+        <div class="sc-card" id="sc-card" role="dialog" aria-labelledby="sc-card-label" hidden>
+          <div class="sc-card-top"><span class="sc-card-label" id="sc-card-label">What’s this?</span><button type="button" class="sc-card-close" id="sc-close" aria-label="Close">×</button></div>
+          <div class="sc-card-answer" id="sc-card-answer" hidden><span class="sc-card-it" id="sc-card-it" lang="en-GB"></span><span class="sc-card-en" id="sc-card-en"></span></div>
+          <input type="text" class="sc-input" id="sc-answer" lang="en-GB" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="in English…" aria-label="Its name in English">
+          <div class="sc-hint" id="sc-hint" aria-live="polite"></div>
+          <div class="sc-card-foot"><button type="button" class="sc-skip" id="sc-skip">Skip</button><span class="sc-retype-note">Type it to go on</span><button type="button" class="submit sc-go" id="sc-go">Check ↵</button></div>
+        </div>
+        <div class="sc-foot">
+          <span class="sc-key-row"><i class="sc-dot"></i>Named first time</span>
+          <span class="sc-key-row"><i class="sc-dot is-miss"></i>Named after a miss or Skip: back in tomorrow’s daily review</span>
+          <span>Each thing is a noun of your deck: naming it counts as a review of its card.</span>
+        </div>
+      </div>`;
+    sceneDrawNamed(named);
+    sceneWire();
+    try { window.scrollTo(0, 0); } catch (e) { /* jsdom */ }
+    const stage = document.getElementById('sc-stage');   // a phone: the middle of the picture in view
+    if (stage && stage.scrollWidth > stage.clientWidth) stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2;
+    document.title = `Bộ Bài · ${s.title}`;
+    syncRoute();
+  }
+  // The named things' tags and the score, from what's saved (another device's names come in the same way)
+  function sceneDrawNamed(named = sceneNamed(scenePlay.s.id)) {
+    const s = scenePlay.s, layer = document.getElementById('sc-tag-layer');
+    if (!layer) return;
+    layer.innerHTML = s.things.filter(t => named[t.noun]).map(t => sceneTagSVG(t, named[t.noun])).join('');
+    gameArea.querySelectorAll('[data-thing]').forEach(g => g.classList.toggle('is-named', !!named[g.dataset.thing]));
+    const c = sceneCount(s, named);
+    document.getElementById('sc-done').textContent = c.done;
+    document.getElementById('sc-ok').textContent = c.ok;
+    document.getElementById('sc-miss').textContent = c.miss;
+    document.getElementById('sc-bar').style.width = `${Math.round(100 * c.done / c.total)}%`;
+    sceneHover(scenePlay.hover);
+  }
+  function sceneRefresh() { if (scenePlay && container.dataset.view === 'scena') sceneDrawNamed(); }
+  function sceneHover(k) {
+    if (!scenePlay) return;
+    scenePlay.hover = k || null;
+    gameArea.querySelectorAll('.sc-art .is-hover, .sc-tags .is-hover').forEach(g => g.classList.remove('is-hover'));
+    if (!k) return;
+    gameArea.querySelectorAll(`[data-thing="${scEsc(k)}"], [data-tag="${scEsc(k)}"]`).forEach(g => g.classList.add('is-hover'));
+  }
+  function sceneMarkSel() {
+    gameArea.querySelectorAll('.sc-art .is-sel').forEach(g => g.classList.remove('is-sel'));
+    if (scenePlay.sel) gameArea.querySelectorAll(`[data-thing="${scEsc(scenePlay.sel)}"]`).forEach(g => g.classList.add('is-sel'));
+  }
+  function sceneWire() {
+    const svg = document.getElementById('sc-svg'), input = document.getElementById('sc-answer');
+    svg.addEventListener('click', e => { const g = e.target.closest && e.target.closest('[data-thing]'); if (g) scenePick(g.dataset.thing); });
+    svg.addEventListener('keydown', e => {
+      const g = e.target.closest && e.target.closest('[data-thing]');
+      if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); scenePick(g.dataset.thing, true); }
+    });
+    svg.addEventListener('pointerover', e => { const g = e.target.closest && e.target.closest('[data-thing]'); sceneHover(g ? g.dataset.thing : null); });
+    svg.addEventListener('pointerleave', () => sceneHover(null));
+    svg.addEventListener('focusin', e => { const g = e.target.closest && e.target.closest('[data-thing]'); if (g) sceneHover(g.dataset.thing); });
+    svg.addEventListener('focusout', () => sceneHover(null));
+    document.getElementById('sc-go').addEventListener('click', () => sceneSubmit());
+    document.getElementById('sc-skip').addEventListener('click', () => sceneSkip());
+    document.getElementById('sc-close').addEventListener('click', () => sceneClose(true));
+    input.addEventListener('keydown', e => {
+      if (e.key === 'Enter') { e.preventDefault(); sceneSubmit(); }
+      else if (e.key === 'Escape') { e.preventDefault(); sceneClose(true); }
+    });
+    input.addEventListener('input', () => { if (scenePlay.phase === 'ask') sceneHint(''); });
+    syncOwnKeyboard();   // a phone: Bộ Bài's own keyboard, as in a round
+    document.getElementById('sc-tags').addEventListener('click', () => {
+      scenePlay.tags = !scenePlay.tags;
+      document.getElementById('sc-tags').setAttribute('aria-pressed', String(scenePlay.tags));
+      svg.classList.toggle('tags-off', !scenePlay.tags);
+    });
+    document.getElementById('sc-restart').addEventListener('click', () => sceneRestart());
+    document.getElementById('sc-exit').addEventListener('click', () => sceneExit());
+    scenePlay.onKey = e => { if (e.key === 'Escape' && scenePlay && scenePlay.sel && !e.defaultPrevented) sceneClose(true); };
+    scenePlay.onResize = () => { if (scenePlay && scenePlay.sel) scenePlace(); };
+    document.addEventListener('keydown', scenePlay.onKey);
+    window.addEventListener('resize', scenePlay.onResize);
+  }
+  function sceneOwnKb(on) {   // a phone: Bộ Bài's own keyboard types into the answer, so the phone's never opens
+    const a = document.getElementById('sc-answer');
+    if (!a) return;
+    if (on) { a.setAttribute('readonly', ''); a.setAttribute('inputmode', 'none'); a.setAttribute('tabindex', '-1'); if (document.activeElement === a) a.blur(); }
+    else { a.removeAttribute('readonly'); a.removeAttribute('inputmode'); a.removeAttribute('tabindex'); }
+  }
+  function sceneDetach() {   // leaving a picture: its listeners go with it
+    if (!scenePlay) return;
+    document.removeEventListener('keydown', scenePlay.onKey);
+    window.removeEventListener('resize', scenePlay.onResize);
+    clearTimeout(scenePlay.toastTimer);
+    scenePlay = null;
+    delete container.dataset.scCard;
+  }
+  function sceneExit() { sceneDetach(); showSetup(); window.scrollTo(0, 0); }   // Exit: back to the page of pictures
+  function sceneRestart() {
+    const s = scenePlay.s, c = sceneCount(s, sceneNamed(s.id));
+    if (c.done && typeof window.confirm === 'function' && !window.confirm(`Start ${s.title.toLowerCase()} afresh? The ${c.done} names go; your cards keep their reviews.`)) return;
+    sceneSave(s.id, x => { x.r = Date.now(); x.n = {}; });
+    scenePlay.missed.clear();
+    sceneClose(false);
+    sceneDrawNamed({});
+    sceneToast(null);
+  }
+  function scenePick(k, fromKey) {
+    const t = scenePlay.things.get(k);
+    if (!t) return;
+    const named = sceneNamed(scenePlay.s.id);
+    if (named[k]) {   // named already: its name, again
+      if (scenePlay.sel) sceneClose(false);
+      sceneToast({ mark: named[k] === 2 ? '↻' : '✓', miss: named[k] === 2, it: sceneIt(t), en: t.en, extra: named[k] === 2 ? 'named after a miss' : 'named' });
+      return;
+    }
+    scenePlay.sel = k;
+    scenePlay.phase = 'ask';
+    scenePlay.why = '';
+    scenePlay.fromKey = !!fromKey;
+    sceneToast(null);
+    sceneShowCard();
+  }
+  function sceneShowCard() {
+    const card = document.getElementById('sc-card'), input = document.getElementById('sc-answer'), t = scenePlay.things.get(scenePlay.sel);
+    const retype = scenePlay.phase === 'retype';
+    card.hidden = false;
+    card.classList.toggle('is-retype', retype);
+    container.dataset.scCard = '1';
+    document.getElementById('sc-card-label').textContent = retype ? 'It’s…' : 'What’s this?';
+    document.getElementById('sc-card-answer').hidden = !retype;
+    document.getElementById('sc-card-it').textContent = retype ? sceneIt(t) : '';
+    const en = document.getElementById('sc-card-en');
+    en.innerHTML = retype ? `<span lang="vi">${escapeHTML(t.en)}</span>${scenePlay.why ? ` · ${escapeHTML(scenePlay.why)}` : ''}` : '';
+    input.value = '';
+    input.placeholder = retype ? `Type ${sceneIt(t)}` : 'in English…';
+    input.classList.toggle('retype', retype);
+    sceneHint('');
+    sceneMarkSel();
+    scenePlace();
+    if (!ownKb()) { try { input.focus({ preventScroll: true }); } catch (e) { input.focus(); } }
+  }
+  // The card beside its thing (a wide screen), turned to whichever side has room; a sheet below the picture otherwise
+  function scenePlace() {
+    const card = document.getElementById('sc-card'), board = document.getElementById('sc-board'), play = document.getElementById('sc-play');
+    if (!card || !board || !play || !scenePlay || !scenePlay.sel) return;
+    const t = scenePlay.things.get(scenePlay.sel);
+    if (!sceneFloats()) {   // a sheet at the foot (over Bộ Bài's keyboard on a phone): the thing kept in sight above it
+      card.style.left = ''; card.style.top = ''; card.classList.remove('is-left');
+      const kb = document.getElementById('mz-kb'), kbH = ownKb() && kb ? kb.offsetHeight : 0;
+      card.style.bottom = kbH ? `${kbH}px` : '';
+      const g = gameArea.querySelector(`[data-thing="${scEsc(t.noun)}"]`), r = g && g.getBoundingClientRect ? g.getBoundingClientRect() : null;
+      const room = window.innerHeight - kbH - card.offsetHeight;
+      if (r && r.height && room > 80 && (r.top < 8 || r.bottom > room - 8)) {
+        try { window.scrollBy({ top: (r.top + r.bottom) / 2 - room / 2, behavior: 'smooth' }); } catch (e) { window.scrollBy(0, (r.top + r.bottom) / 2 - room / 2); }
+      }
+      return;
+    }
+    card.style.bottom = '';
+    const b = board.getBoundingClientRect(), p = play.getBoundingClientRect();
+    if (!b.width) return;   // not laid out (jsdom)
+    const k = b.width / SCENE_W, x = b.left - p.left + t.at[0] * k, y = b.top - p.top + t.at[1] * k;
+    const right = x + 26 + SCENE_CARD_W <= b.right - p.left - 8;
+    const left = right ? x + 26 : Math.max(b.left - p.left + 8, x - 26 - SCENE_CARD_W);
+    const h = card.offsetHeight || 240;
+    const top = Math.max(b.top - p.top + 8, Math.min(b.bottom - p.top - h - 8, y - 46));
+    card.style.left = `${Math.round(left)}px`;
+    card.style.top = `${Math.round(top)}px`;
+    card.classList.toggle('is-left', !right);
+  }
+  function sceneClose(refocus) {
+    if (!scenePlay) return;
+    const was = scenePlay.sel;
+    scenePlay.sel = null;
+    scenePlay.phase = 'ask';
+    const card = document.getElementById('sc-card');
+    if (card) card.hidden = true;
+    delete container.dataset.scCard;
+    sceneMarkSel();
+    if (refocus && was && scenePlay.fromKey) {   // from the keyboard: back to the thing
+      const g = gameArea.querySelector(`[data-thing="${scEsc(was)}"][tabindex]`);
+      if (g) try { g.focus({ preventScroll: true }); } catch (e) { g.focus(); }
+    }
+  }
+  function sceneHint(text) { const h = document.getElementById('sc-hint'); if (h) h.textContent = text; }
+  function sceneType(ch) {   // Bộ Bài's own keyboard on a phone
+    const a = document.getElementById('sc-answer');
+    if (!a || !scenePlay || !scenePlay.sel) return;
+    a.value = ch === 'del' ? a.value.slice(0, -1) : a.value + ch;
+    a.dispatchEvent(new Event('input', { bubbles: true }));
+    if (!ownKb()) { try { a.focus({ preventScroll: true }); } catch (e) { a.focus(); } }
+  }
+  function sceneName(k, mark) {
+    sceneSave(scenePlay.s.id, x => { x.n[k] = [mark, Date.now()]; });
+    sceneDrawNamed();
+  }
+  function sceneSubmit() {
+    if (!scenePlay || !scenePlay.sel) return;
+    const a = document.getElementById('sc-answer'), raw = a.value, k = scenePlay.sel, t = scenePlay.things.get(k);
+    if (!raw.trim()) return;   // an empty answer is never checked
+    const res = sceneCheck(raw, t);
+    if (scenePlay.phase === 'retype') {
+      if (res.ok) {
+        sceneName(k, 2);
+        sceneClose(true);
+        sceneToast({ mark: '↻', miss: true, it: sceneIt(t), en: t.en, extra: 'back in tomorrow’s daily review' });
+      } else {
+        a.value = '';
+        sceneHint(`Type it as above: ${sceneIt(t)}`);
+      }
+      return;
+    }
+    if (res.ok) {
+      const after = scenePlay.missed.has(k);   // missed earlier, then the card was closed: still a miss
+      if (!after) sceneReview(k, true);
+      sceneName(k, after ? 2 : 1);
+      sceneClose(true);
+      sceneToast({ mark: after ? '↻' : '✓', miss: after, it: sceneIt(t), en: t.en,
+        extra: res.kind === 'alt' ? `yes, and the card’s word is ${sceneIt(t)}` : after ? 'back in tomorrow’s daily review' : 'a review for its card' });
+      return;
+    }
+    const n = sceneNoun(k);
+    sceneMiss(k, res.reason !== 'article' ? '' : n && n.count === 'u' ? 'no a or an: it can’t be counted' : 'mind a and an');
+  }
+  function sceneSkip() { if (scenePlay && scenePlay.sel && scenePlay.phase === 'ask') sceneMiss(scenePlay.sel, ''); }
+  function sceneMiss(k, why) {   // a wrong answer or Skip: a wrong review (once a visit), and the word to type
+    if (!scenePlay.missed.has(k)) { sceneReview(k, false); scenePlay.missed.add(k); }
+    scenePlay.phase = 'retype';
+    scenePlay.why = why;
+    if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') { try { navigator.vibrate(35); } catch (e) { /* not allowed */ } }
+    sceneShowCard();
+  }
+  function sceneToast(x) {
+    const el = document.getElementById('sc-toast');
+    if (!el || !scenePlay) return;
+    clearTimeout(scenePlay.toastTimer);
+    if (!x) { el.hidden = true; return; }
+    el.innerHTML = `<span class="sc-toast-mark${x.miss ? ' is-miss' : ''}" aria-hidden="true">${x.mark}</span><span class="sc-toast-it" lang="en-GB">${escapeHTML(x.it)}</span><span class="sc-toast-en" lang="vi">${escapeHTML(x.en)}</span><span class="sc-toast-extra">${escapeHTML(x.extra)}</span>`;
+    el.hidden = false;
+    scenePlay.toastTimer = setTimeout(() => { if (el.isConnected) el.hidden = true; }, 5000);
+  }
   // A redraw that isn't yours — progress arriving from another device — waits while the section bar or Da fare is
   // open (it would close them under your mouse), and happens as soon as they close, keeping the pill's focus.
   let setupDraws = 0, setupRedrawWaiting = false;
@@ -7208,10 +7659,11 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   const ROUTE_SECTION = Object.fromEntries(Object.entries(ROUTE_SLUG).map(([s, slug]) => [slug, s]));
   const ROUTE_PAGES = ['giro', 'a-spasso', 'regole', 'leggi', 'scrivi'];   // never a topic's key or a story's id (the routing suite checks)
   let routeReady = false, routeQuiet = 0, routeSeen = null, routeBack = null, routeBackTimer = null;
-  const routeKind = r => !r ? 'none' : r.page === 'leggi' || r.page === 'scrivi' ? 'read' : r.page || 'setup';
+  const routeKind = r => !r ? 'none' : r.page === 'leggi' || r.page === 'scrivi' ? 'read' : r.page === 'scene' && r.view ? 'scena' : r.page || 'setup';
   function routeHash(r) {
     if (r.page === 'italiano') return `#/italiano${r.view ? `/${r.view}` : ''}`;
     if (r.page === 'percorso') return `#/percorso${r.view ? `/${r.view}` : ''}`;
+    if (r.page === 'scene') return `#/scenes${r.view ? `/${encodeURIComponent(r.view)}` : ''}`;
     return '#/' + [ROUTE_SLUG[r.s] || r.s, r.item, r.page].filter(Boolean).map(encodeURIComponent).join('/');
   }
   function parseRoute(hash) {   // null: no address, or one that names nothing here
@@ -7219,6 +7671,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (!parts.length) return null;
     if (parts[0] === 'italiano') return { page: 'italiano', view: IT_VIEW_HTML[parts[1]] ? parts[1] : null };
     if (parts[0] === 'percorso') return { page: 'percorso', view: PC_STAGES.some(s => s.key === parts[1]) ? parts[1] : null };
+    if (parts[0] === 'scenes') return { page: 'scene', view: sceneById(parts[1]) ? parts[1] : null };
     let s = ROUTE_SECTION[parts[0].toLowerCase()] || (SUBJECTS[parts[0]] ? parts[0] : null);
     if (!s) return null;
     if (RETIRED[s]) s = RETIRED[s];
@@ -7235,6 +7688,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (document.getElementById('italiano-panel')) { const v = document.getElementById('it-view'); return { page: 'italiano', view: (v && v.dataset.view) || null }; }
     if (document.getElementById('percorso-panel')) return { page: 'percorso', view: percorsoView };
     const view = container.dataset.view;
+    if (sceneOn && (view === 'setup' || (view === 'scena' && scenePlay))) return { page: 'scene', view: view === 'scena' ? scenePlay.s.id : null };
     if (view === 'racconto' && raccontoState) return { s: 'racconti', item: raccontoState.s.id, page: raccontoState.mode === 'en' ? 'scrivi' : 'leggi' };
     const s = (reviewMode && reviewReturn) || subject, cfg = SUBJECTS[s];
     if (!cfg) return null;
@@ -7274,8 +7728,11 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     try {
       if (r.page === 'giro' && (view === 'game' || view === 'complete')) return;   // still in it
       if (r.page === 'a-spasso' && view === 'passive') return;
+      if (r.page === 'scene' && r.view && view === 'scena' && scenePlay && scenePlay.s.id === r.view) return;   // on that picture already
       if (r.page !== 'italiano') closeItaliano();
       if (r.page !== 'percorso') closePercorso();
+      const leaveScene = r.page !== 'scene' && sceneOn;
+      if (leaveScene) leaveScenes();
       const reading = routeKind(r) === 'read';
       if (reading && view === 'racconto' && raccontoState && raccontoState.s.id === r.item) { raccontoSetMode(r.page === 'scrivi' ? 'en' : 'it'); return; }
       if (r.page !== 'regole') closeChart({ keepPin: true });   // Le regole, from the page (a round's chart goes with the round)
@@ -7286,9 +7743,13 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       const cfg = SUBJECTS[subject];
       if (cfg.racconti) { if ((r.item || null) !== (raccontiOpen || null)) { raccontiOpen = r.item || null; draw = true; } }
       else if (cfg.map && (r.item || null) !== mapOpen) { mapOpen = r.item || null; draw = true; }
-      if (draw) showSetup();
+      if (draw || leaveScene) showSetup();
       if (reading) openRacconto(r.item, r.page === 'leggi' ? raccontoPlace(r.item) : 0, null, r.page === 'scrivi' ? 'en' : 'it');
       else if (r.page === 'regole') { const ov = document.getElementById('chart-overlay'); if (!ov || ov.hidden) openRules(); }
+      else if (r.page === 'scene' && !document.getElementById('signin-gate')) {   // never over the landing page
+        if (!sceneOn) { sceneOn = true; showSetup(); }
+        if (r.view && container.dataset.view !== 'scena') openScene(r.view);
+      }
       else if (r.page === 'percorso' && !document.getElementById('signin-gate')) {   // never over the landing page
         if (!document.getElementById('percorso-panel')) openPercorso(r.view);
         else if ((r.view || null) !== percorsoView) showPercorso(r.view);
@@ -7323,6 +7784,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     routeQuiet++;
     try {
       if (r && r.s) { const cfg = SUBJECTS[r.s]; if (cfg.racconti) raccontiOpen = r.item || null; else if (cfg.map) mapOpen = r.item || null; }
+      if (r && r.page === 'scene') sceneOn = true;   // a picture's link: the page of pictures under it, as the step back
       showSetup();
     } finally { routeQuiet--; }
     routeReady = true;
@@ -7394,6 +7856,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     }
     if (RETIRED[subject]) applySubject(RETIRED[subject]);   // a section no longer in the menus: its successor's page
     container.dataset.view = 'setup'; syncPinnedChart();
+    sceneDetach();   // a picture left (Exit, the Back button, the menu)
+    if (sceneOn) container.dataset.page = 'scene'; else delete container.dataset.page;   // Scenes, in the section's place
     sessionPool = null;    // returning to setup resets the session layers
     sessionMaxDeck = null;
     sessionIsReview = false;
@@ -7418,9 +7882,9 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
           <div class="mast-tools">
             <button type="button" class="path-btn" id="path-btn" aria-label="The path" data-gloss="the path"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="2"/><path d="M8 19h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/><path d="M16 3v8"/><path d="M16 3l4 1.5L16 6"/></svg><span class="path-label">The path</span></button>
             <nav class="sections" aria-label="Sections">
-              <button type="button" class="section-pill" id="section-pill" aria-haspopup="true" aria-expanded="false" aria-controls="section-bar" aria-label="Section: ${navLabel(subject)} — open the sections"><span class="pill-dot" aria-hidden="true"></span><span class="pill-name">${navLabel(subject)}</span><svg class="family-chev" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+              <button type="button" class="section-pill" id="section-pill" aria-haspopup="true" aria-expanded="false" aria-controls="section-bar" aria-label="Section: ${sceneOn ? 'Scenes' : navLabel(subject)} — open the sections"><span class="pill-dot" aria-hidden="true"></span><span class="pill-name">${sceneOn ? 'Scenes' : navLabel(subject)}</span><svg class="family-chev" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
               <div class="section-bar" id="section-bar" hidden>
-                <div class="family-row" id="subject-toggle" role="group" aria-label="Families">${FAMILIES.map(f => familyMenuHTML(f, fam)).join('')}</div>
+                <div class="family-row" id="subject-toggle" role="group" aria-label="Families">${FAMILIES.map(f => familyMenuHTML(f, sceneOn ? sceneFamily() : fam)).join('')}</div>
                 <button type="button" class="bar-close" id="section-bar-close" aria-label="Close the sections"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
               </div>
             </nav>
@@ -7463,6 +7927,14 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       stats = loadStats();
     }
     syncOnSetup();
+    if (sceneOn) {   // Scenes (Dec 2026): the page of pictures, in the section's place
+      wireSubjectToggle();
+      wireTable();
+      renderRipasso();
+      renderSceneHome();
+      syncRoute();
+      return;
+    }
     if (cfg.racconti) {
       wireSubjectToggle();
       wireTable();
@@ -9448,7 +9920,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   const BACKUP_APP = 'bo-bai';
 
   function storageKeys() {
-    const keys = new Set([SUBJECT_KEY, AUDIO_KEY, RIPASSO_DIR_KEY, RACCONTI_WORDS_KEY, RACCONTI_READ_KEY, RACCONTI_WRITE_KEY, PATTERNS_KEY, VERB_PERSONS_KEY, LAST_DECK_KEY, HAND_KEY, FREE_LOOK_KEY]);
+    const keys = new Set([SUBJECT_KEY, AUDIO_KEY, RIPASSO_DIR_KEY, RACCONTI_WORDS_KEY, RACCONTI_READ_KEY, RACCONTI_WRITE_KEY, PATTERNS_KEY, VERB_PERSONS_KEY, LAST_DECK_KEY, HAND_KEY, FREE_LOOK_KEY, SCENE_KEY]);
     for (const s of Object.values(SUBJECTS)) {
       if (!s.statsKeys) continue;   // Presente: its parts' stores
       Object.values(s.statsKeys).forEach(k => { keys.add(k); keys.add(`${k}:srs`); if (s.map) keys.add(`${k}:hist`); });
@@ -9527,6 +9999,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     keys.set(SAVED_DECK_KEY, 'latest');    // the saved deck: the newer snapshot wins
     keys.set(LAST_DECK_KEY, 'latest');     // L'ultimo mazzo: the round played last, on any device
     keys.set(FREE_LOOK_KEY, 'latest');     // the new words whose one free skip was taken, on any device
+    keys.set(SCENE_KEY, 'scene');          // Scenes: what's named in each picture, since it was last started afresh
     return keys;
   }
   const syncIsObj = v => !!v && typeof v === 'object' && !Array.isArray(v);
@@ -9628,7 +10101,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     }
     return out;
   }
-  const SYNC_MERGERS = { counters: syncMergeCounters, schedule: syncMergeSchedule, assoc: syncMergeAssoc, latest: syncMergeLatest, history: (b, l, r) => syncMergeHistory(b, l, r), write: syncMergeWrite, patterns: syncMergePatterns };
+  const SYNC_MERGERS = { counters: syncMergeCounters, schedule: syncMergeSchedule, assoc: syncMergeAssoc, latest: syncMergeLatest, history: (b, l, r) => syncMergeHistory(b, l, r), write: syncMergeWrite, patterns: syncMergePatterns, scene: syncMergeScenes };
   // Each side is { storage key: { v: value, e: epoch } }; returns the merged copy
   function syncMergeAll(base, local, remote) {
     base = syncObj(base); local = syncObj(local); remote = syncObj(remote);
@@ -9682,6 +10155,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     syncSaveMeta(meta);
     raccontiRebuild();   // marks from another device: the stories' deck, rebuilt
     redrawSetup();
+    sceneRefresh();   // a picture open: its names from the other device too
   }
   // A reset or restore here should win over other devices' copies at the next sync
   function syncMarkReset(keys) {
@@ -10223,7 +10697,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // caches; when they differ, a banner offers to reload. Checked a few seconds after opening, whenever the
   // page comes back into view, and every ten minutes while in view (where there's a service worker — a real
   // browser; the tests call checkForUpdate themselves).
-  const BUILD = '2026-12-12T16:18Z';
+  const BUILD = '2026-12-12T17:18Z';
   let updateDismissed = false;
   async function checkForUpdate() {
     if (updateDismissed || !/^https?:$/.test(location.protocol) || typeof fetch !== 'function') return;
@@ -10258,6 +10732,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   function syncOwnKeyboard() {
     const on = ownKb();
     container.classList.toggle('own-kb', on);
+    sceneOwnKb(on);   // Scenes' answer box too
     const a = document.getElementById('answer');
     if (!a) return;
     if (on) {
@@ -10303,7 +10778,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     setTimeout(() => b.classList.remove('down'), Math.max(0, 80 - held));
   }
   function kbType(ch) {
-    if (container.dataset.view === 'racconto') { rcwKbType(ch); return; }   // writing a story back (Nov 30)
+    if (container.dataset.view === 'racconto') { rcwKbType(ch); return; }
+    if (container.dataset.view === 'scena') { sceneType(ch); return; }   // naming a thing in Scenes (Dec 2026)   // writing a story back (Nov 30)
     const a = document.getElementById('answer');
     if (!a || a.dataset.locked || a.disabled || container.dataset.view !== 'game') return;
     a.value = ch === 'del' ? a.value.slice(0, -1) : a.value + ch;
@@ -10324,14 +10800,16 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       if (!b) return;
       if (tickPending) { tickPending = false; keyTick(); }
       const k = b.dataset.k;
-      if (k === 'go') { const s = document.getElementById(container.dataset.view === 'racconto' ? 'rcw-go' : 'submit'); if (s) s.click(); return; }
+      if (k === 'go') { const v = container.dataset.view, s = document.getElementById(v === 'racconto' ? 'rcw-go' : v === 'scena' ? 'sc-go' : 'submit'); if (s) s.click(); return; }
       kbType(k === 'space' ? ' ' : k);
     });
   })();
   document.addEventListener('keydown', e => {   // a hardware keyboard on a phone still types into the answer box
-    if (!ownKb() || container.dataset.view !== 'game' || e.metaKey || e.ctrlKey || e.altKey) return;
-    if (e.target && e.target.matches && e.target.matches('textarea, input:not(#answer), [contenteditable="true"]')) return;   // a word association, say
-    if (e.key === 'Backspace') { e.preventDefault(); kbType('del'); }
+    const view = container.dataset.view;
+    if (!ownKb() || (view !== 'game' && !(view === 'scena' && container.dataset.scCard)) || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.target && e.target.matches && e.target.matches('textarea, input:not(#answer):not(#sc-answer), [contenteditable="true"]')) return;   // a word association, say
+    if (view === 'scena' && e.key === 'Enter') { if (!e.defaultPrevented) { e.preventDefault(); sceneSubmit(); } }
+    else if (e.key === 'Backspace') { e.preventDefault(); kbType('del'); }
     else if (e.key.length === 1 && /[\p{L}\p{N}' ’,:/.]/u.test(e.key)) { e.preventDefault(); kbType(e.key === '’' ? "'" : e.key); }
   });
   // ===== The next card (Nov 2026, "Nuova carta") =====

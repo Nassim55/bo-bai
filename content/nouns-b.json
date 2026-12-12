@@ -6046,5 +6046,422 @@
   "vi": "bàn nhỏ (ở quán cà phê)",
   "count": "c",
   "note": "Đặt bàn ở quán là <b>book a table</b>, như <b>a table for two</b>."
+ },
+ {
+  "key": "skirting board",
+  "answer": "skirting board",
+  "also": [],
+  "vi": "len chân tường",
+  "count": "c",
+  "note": "Gờ gỗ chạy dọc chân tường, sát sàn nhà.<br>Người Mỹ gọi là <b>baseboard</b>.",
+  "topics": [
+   "casa",
+   "ristrutturazione"
+  ],
+  "after": "fruit bowl"
+ },
+ {
+  "key": "vineyard",
+  "answer": "vineyard",
+  "also": [],
+  "vi": "vườn nho",
+  "count": "c",
+  "note": "Cây nho là <b>vine</b>, còn quả nho là <b>grape</b>.<br>Đọc là /ˈvɪnjəd/, chữ <b>i</b> ngắn như trong <b>win</b>.",
+  "topics": [
+   "natura"
+  ],
+  "after": "parmesan"
+ },
+ {
+  "key": "curtain",
+  "answer": "curtain",
+  "also": [],
+  "vi": "rèm cửa",
+  "count": "c",
+  "note": "Thường ở số nhiều vì rèm có hai tấm, như <b>open the curtains</b>, <b>close the curtains</b>.<br>Kéo rèm lại cũng nói là <b>draw the curtains</b>.",
+  "topics": [
+   "casa"
+  ],
+  "after": "cheque"
+ },
+ {
+  "key": "geranium",
+  "answer": "geranium",
+  "also": [],
+  "vi": "hoa phong lữ",
+  "count": "c",
+  "note": "Loài hoa đỏ hay trồng trong chậu ở bậu cửa sổ.<br>Đọc là /dʒəˈreɪniəm/, nhấn vào âm thứ hai.",
+  "topics": [
+   "giardino-orto"
+  ],
+  "after": "cutting"
+ },
+ {
+  "key": "doormat",
+  "answer": "doormat",
+  "also": [],
+  "vi": "thảm chùi chân",
+  "count": "c",
+  "note": "Chùi giày trước khi vào nhà là <b>wipe your feet on the doormat</b>.<br>Nói ai đó là <b>a doormat</b> là chê người để mặc người khác chà đạp.",
+  "topics": [
+   "casa"
+  ],
+  "after": "apricot"
+ },
+ {
+  "key": "tile",
+  "answer": "tile",
+  "also": [],
+  "vi": "gạch men (ốp lát)",
+  "count": "c",
+  "note": "Gạch ốp tường hay lát sàn đều là <b>tile</b>, còn ngói lợp mái là <b>roof tile</b>.<br>Bếp ốp gạch men là <b>a tiled kitchen</b>.",
+  "topics": [
+   "casa",
+   "ristrutturazione"
+  ],
+  "after": "deodorant"
+ },
+ {
+  "key": "cooker hood",
+  "answer": "cooker hood",
+  "also": [
+   "extractor hood",
+   "hood"
+  ],
+  "vi": "máy hút mùi",
+  "count": "c",
+  "note": "Người Anh nói <b>cooker hood</b> hoặc <b>extractor hood</b>, người Mỹ nói <b>range hood</b>.<br>Cái bếp có cả lò nướng là <b>cooker</b>, còn <b>cook</b> là người nấu.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "land registry"
+ },
+ {
+  "key": "chilli",
+  "answer": "chilli",
+  "also": [
+   "chilli pepper"
+  ],
+  "vi": "ớt",
+  "count": "c",
+  "note": "Số nhiều là <b>chillies</b>. Người Mỹ viết <b>chili</b>.<br>Ớt chuông là <b>pepper</b>, còn ớt bột là <b>chilli powder</b>.",
+  "topics": [
+   "cibo",
+   "cucina-tavola"
+  ],
+  "after": "moss"
+ },
+ {
+  "key": "pestle and mortar",
+  "answer": "pestle and mortar",
+  "also": [
+   "mortar and pestle"
+  ],
+  "vi": "cối và chày (để giã)",
+  "count": "c",
+  "note": "Người Anh hay nói <b>pestle and mortar</b>, người Mỹ nói ngược lại là <b>mortar and pestle</b>.<br>Cái cối là <b>mortar</b>, cái chày là <b>pestle</b>, chữ <b>t</b> không đọc.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "crumb"
+ },
+ {
+  "key": "ladle",
+  "answer": "ladle",
+  "also": [],
+  "vi": "cái muôi (múc canh)",
+  "count": "c",
+  "note": "Múc canh ra bát cũng dùng <b>ladle</b> như động từ, như <b>ladle the soup into bowls</b>.<br>Thìa gỗ to để khuấy là <b>wooden spoon</b>.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "dishcloth"
+ },
+ {
+  "key": "whisk",
+  "answer": "whisk",
+  "also": [],
+  "vi": "cây đánh trứng",
+  "count": "c",
+  "note": "<b>whisk</b> cũng là động từ đánh trứng, như <b>whisk the eggs</b>.<br>Máy đánh trứng chạy điện là <b>electric whisk</b>.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "delivery man"
+ },
+ {
+  "key": "grater",
+  "answer": "grater",
+  "also": [],
+  "vi": "cái nạo (bào)",
+  "count": "c",
+  "note": "Bào pho mát là <b>grate the cheese</b>, pho mát bào là <b>grated cheese</b>.<br>Đừng nhầm với <b>greater</b>, lớn hơn, đọc gần giống.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "narrowing"
+ },
+ {
+  "key": "knob",
+  "answer": "knob",
+  "also": [],
+  "vi": "núm vặn",
+  "count": "c",
+  "note": "Chữ <b>k</b> không đọc, /nɒb/.<br>Núm cửa tròn là <b>doorknob</b>, còn tay nắm dài là <b>handle</b>.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "geranium"
+ },
+ {
+  "key": "dish rack",
+  "answer": "dish rack",
+  "also": [
+   "draining rack",
+   "plate rack",
+   "dish drainer"
+  ],
+  "vi": "giá úp bát",
+  "count": "c",
+  "note": "Người Anh cũng nói <b>draining rack</b> hay <b>plate rack</b>.<br>Rửa bát là <b>do the washing-up</b>.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "skirting board"
+ },
+ {
+  "key": "chopping board",
+  "answer": "chopping board",
+  "also": [],
+  "vi": "cái thớt",
+  "count": "c",
+  "note": "Người Mỹ nói <b>cutting board</b>.<br>Thái nhỏ là <b>chop</b>, như <b>chop the onions</b>.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "delicatessen owner"
+ },
+ {
+  "key": "lid",
+  "answer": "lid",
+  "also": [],
+  "vi": "cái nắp (nồi, hộp)",
+  "count": "c",
+  "note": "Nắp nồi, nắp hộp là <b>lid</b>, còn nắp chai vặn là <b>top</b> hay <b>cap</b>.<br>Mí mắt là <b>eyelid</b>.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "cucumber"
+ },
+ {
+  "key": "steam",
+  "answer": "steam",
+  "also": [],
+  "vi": "hơi nước",
+  "count": "u",
+  "note": "Không đếm được, như <b>a cloud of steam</b>.<br><b>steam</b> cũng là động từ hấp, như <b>steamed fish</b>.",
+  "topics": [
+   "natura"
+  ],
+  "after": "lorry"
+ },
+ {
+  "key": "scales",
+  "answer": "scales",
+  "also": [
+   "kitchen scales",
+   "weighing scales"
+  ],
+  "vi": "cái cân",
+  "count": "c",
+  "note": "Ở Anh thường dùng số nhiều, như <b>kitchen scales</b>, <b>bathroom scales</b>.<br>Cân lên là <b>weigh</b>, như <b>weigh the flour</b>.",
+  "topics": [
+   "misure",
+   "cucina-tavola"
+  ],
+  "after": "newsstand"
+ },
+ {
+  "key": "rolling pin",
+  "answer": "rolling pin",
+  "also": [],
+  "vi": "cây cán bột",
+  "count": "c",
+  "note": "Cán bột là <b>roll out the dough</b>.<br><b>pin</b> ở đây là cái trục tròn, không phải cái ghim.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "grater"
+ },
+ {
+  "key": "drawing",
+  "answer": "drawing",
+  "also": [],
+  "vi": "bức vẽ",
+  "count": "c",
+  "note": "Tranh vẽ bằng bút chì hay bút mực là <b>drawing</b>, tranh vẽ màu là <b>painting</b>.<br>Đừng nhầm với <b>drawer</b>, ngăn kéo.",
+  "topics": [
+   "oggetti"
+  ],
+  "after": "rescue"
+ },
+ {
+  "key": "magnet",
+  "answer": "magnet",
+  "also": [
+   "fridge magnet"
+  ],
+  "vi": "nam châm",
+  "count": "c",
+  "note": "Nam châm dán tủ lạnh là <b>fridge magnet</b>.<br>Chữ <b>g</b> vẫn đọc, /ˈmæɡnət/.",
+  "topics": [
+   "oggetti"
+  ],
+  "after": "spade"
+ },
+ {
+  "key": "jug",
+  "answer": "jug",
+  "also": [
+   "carafe",
+   "water jug"
+  ],
+  "vi": "cái bình (rót nước)",
+  "count": "c",
+  "note": "Bình nước trên bàn ăn là <b>a jug of water</b>.<br>Người Mỹ hay nói <b>pitcher</b>, còn bình rót rượu vang là <b>carafe</b>.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "knob"
+ },
+ {
+  "key": "cork",
+  "answer": "cork",
+  "also": [],
+  "vi": "nút chai (bằng bần)",
+  "count": "c",
+  "note": "<b>cork</b> cũng là chất liệu bần, nghĩa này không đếm được.<br>Cái mở nút chai là <b>corkscrew</b>.",
+  "topics": [
+   "oggetti",
+   "cucina-tavola"
+  ],
+  "after": "bed sheet"
+ },
+ {
+  "key": "fruit bowl",
+  "answer": "fruit bowl",
+  "also": [],
+  "vi": "bát đựng hoa quả",
+  "count": "c",
+  "note": "Hoa quả nằm trong bát, nên nói <b>in the fruit bowl</b>.<br>Bát đựng salad là <b>salad bowl</b>.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "rolling pin"
+ },
+ {
+  "key": "saucer",
+  "answer": "saucer",
+  "also": [],
+  "vi": "đĩa lót tách",
+  "count": "c",
+  "note": "Tách và đĩa lót đi cùng nhau là <b>a cup and saucer</b>.<br>Đĩa bay là <b>flying saucer</b>.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "jug"
+ },
+ {
+  "key": "crate",
+  "answer": "crate",
+  "also": [],
+  "vi": "thùng gỗ (đựng hàng)",
+  "count": "c",
+  "note": "Thùng thưa đựng hoa quả hay chai, như <b>a crate of beer</b>.<br>Hộp các-tông là <b>cardboard box</b>.",
+  "topics": [
+   "oggetti"
+  ],
+  "after": "pothole"
+ },
+ {
+  "key": "clock",
+  "answer": "clock",
+  "also": [],
+  "vi": "đồng hồ (treo tường)",
+  "count": "c",
+  "note": "Đồng hồ treo tường hay để bàn là <b>clock</b>, còn đeo tay là <b>watch</b>.<br>Ba giờ đúng là <b>three o'clock</b>.",
+  "topics": [
+   "casa",
+   "oggetti"
+  ],
+  "after": "watch"
+ },
+ {
+  "key": "vase",
+  "answer": "vase",
+  "also": [],
+  "vi": "lọ hoa",
+  "count": "c",
+  "note": "Người Anh đọc /vɑːz/, người Mỹ đọc /veɪs/.<br>Cắm hoa vào lọ là <b>put the flowers in a vase</b>.",
+  "topics": [
+   "casa",
+   "oggetti"
+  ],
+  "after": "jar"
+ },
+ {
+  "key": "basket",
+  "answer": "basket",
+  "also": [
+   "bread basket"
+  ],
+  "vi": "cái giỏ",
+  "count": "c",
+  "note": "Giỏ đi chợ là <b>shopping basket</b>, giỏ đựng bánh mì là <b>bread basket</b>.<br>Bóng rổ là <b>basketball</b>.",
+  "topics": [
+   "casa",
+   "oggetti"
+  ],
+  "after": "wastepaper bin"
+ },
+ {
+  "key": "cupboard",
+  "answer": "cupboard",
+  "also": [
+   "kitchen cupboard"
+  ],
+  "vi": "tủ bếp (tủ chạn)",
+  "count": "c",
+  "note": "Chữ <b>p</b> không đọc, /ˈkʌbəd/.<br>Người Mỹ hay nói <b>cabinet</b>, còn tủ quần áo là <b>wardrobe</b>.",
+  "topics": [
+   "casa",
+   "cucina-tavola"
+  ],
+  "after": "wardrobe"
+ },
+ {
+  "key": "colander",
+  "answer": "colander",
+  "also": [],
+  "vi": "cái rổ (để ráo nước)",
+  "count": "c",
+  "note": "Đổ mì vào rổ cho ráo là <b>drain the pasta in a colander</b>.<br>Rây lỗ nhỏ để rây bột là <b>sieve</b>.",
+  "topics": [
+   "cucina-tavola"
+  ]
+ },
+ {
+  "key": "coat hanger",
+  "answer": "coat rack",
+  "also": [
+   "coat stand",
+   "coat hooks"
+  ],
+  "vi": "giá treo áo khoác",
+  "count": "c",
+  "note": "Giá có móc ở hành lang là <b>coat rack</b>, loại đứng trên sàn là <b>coat stand</b>.<br>Cái mắc áo trong tủ là <b>hanger</b>.",
+  "topics": [
+   "casa"
+  ]
  }
 ]

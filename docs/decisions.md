@@ -176,6 +176,11 @@ The translators flagged these as uncertain:
 - boulder (*tảng đá lớn*)
 - entry (*sự vào (lối vào)*)
 
+**Scenes (Dec 12): the 32 new nouns' prompts, and the labels**
+- len chân tường (skirting board), gạch men (ốp lát) (tile), máy hút mùi (cooker hood), cối và chày (để giã) (pestle and mortar), cái muôi (múc canh) (ladle), cây đánh trứng (whisk), cái nạo (bào) (grater), núm vặn (knob), giá úp bát (dish rack), cái bình (rót nước) (jug), nút chai (bằng bần) (cork), thùng gỗ (đựng hàng) (crate), tủ bếp (tủ chạn) (cupboard), cái rổ (để ráo nước) (colander), đồng hồ (treo tường) (clock)
+- the pepper in the picture is shown as *hạt tiêu* (peppercorns), not the card's prompt
+- the glosses *các cảnh* (Scenes), *ngay lần đầu* (first time), *cần ôn lại* (to review), *làm lại từ đầu* (Start again)
+
 **Not yet working: Vietnamese voice in Hands-free.** It asks Il Mazzo's Worker for a `vi` voice, and the Worker has only `it` and `en`. The device's own Vietnamese voice is used meanwhile.
 
 ## 2026-12-11 · The chips name their way in
@@ -229,3 +234,25 @@ The translators flagged these as uncertain:
 - Wording: the tile reads *Everyday English* (*Everyday* on a phone), and so do the tab, the view (*of everyday English*, how often English speakers use a word, *be* against *breadcrumbs*, *the*, *of* and *that*) and the *+n%* titles.
 - Limits: wordfreq counts spellings, not senses, so *fine* (the noun, a penalty) takes the adjective's uses too, as Il Mazzo's words do. *piadina*, *cannolo* and *sfogliatella* have no English count. Regenerate the table if words are added.
 - Tests: `italiano` checks that every weight is a Bộ Bài word, that little words and phrases weigh nothing, that the ceiling is 40–55%, and that the tile and view never say Italian.
+
+## 2026-12-12 · Scenes: a kitchen full of things to name in English, as Il Mazzo
+
+**Decision.** Passed here from Il Mazzo (its commit c1ebaad, *Le scene*; Nassim chose A, Cartellini, of the canvas *Il Mazzo — Le scene, name everything in the picture*, LLPeKLng2ui6qdRhnNd8pT). The kitchen is Il Mazzo's 1600 × 1000 drawing with 133 things. Click one and name it in English; it keeps a little tag, gold if right first time, terracotta after a miss or Skip.
+- Every thing is a deck noun, and naming it is a review of its Nouns card (Vietnamese → English). A miss or Skip counts wrong once, then the word is typed before the card closes, and the card is back in tomorrow's daily review.
+- Checked as the deck checks a noun (`checkAnswer`): *a*, *an*, *the* or *some* may come first or not, but *a* or *an* has to fit (*an apple*, not *a apple*) and never comes before an uncountable noun (*a bread*) or a plural (*an apples*). Those are misses, with *mind a and an* or *no a or an: it can't be counted*. Il Mazzo's missing-article hint has no place here, as the deck never asks for an article.
+- The picture's other names count (*a swallow* for the bird, *a gas ring* for the hob), as do its plurals where it shows several (*the clouds*). The other names can be counted unless the picture says not (`mass`: *olive oil*, *spaghetti*).
+- On the menu, Scenes sits in Words after Nouns. It is a page, not a section. Addresses: `#/scenes`, `#/scenes/kitchen`. On a phone the card is a sheet over Bộ Bài's own keyboard, and the picture scrolls sideways. There are no accent keys.
+- Labels are English with Vietnamese glosses: *Scenes*, *Names: on/off*, *Start again*, *first time*, *to review*, *Exit*. The card asks *What's this?*; a thing's screen-reader name is its card's Vietnamese.
+- Saved in `mazzo-scene-v1`, Il Mazzo's name, under the `bo-bai:` prefix, as every store here keeps Il Mazzo's name. It is backed up and synced (`syncMergeScenes`): the later Start again of a picture wins, and anything named since on either device is kept as first named.
+- `scenes.js` is plain data loaded between data.js and app.js. It is stamped, cached offline (service worker cache `bo-bai-v2`) and published. `tools/scenes/build.js` builds it from Il Mazzo's drawings (`lib.js`, `cucina.js`, copied byte for byte) and `names.js`, which names each of the drawing's Italian ids by a Bộ Bài noun. The build fails on an unnamed thing, a noun not in the deck, or two things on one noun. `tools/build-data.js` runs it after building data.js, so the picture's Vietnamese always matches the cards'.
+- **32 new nouns** (1,428 → 1,460): skirting board, vineyard, curtain, geranium, doormat, tile, cooker hood, chilli, pestle and mortar, ladle, whisk, grater, knob, dish rack, chopping board, lid, steam, scales, rolling pin, drawing, magnet, jug, cork, fruit bowl, saucer, crate, clock, vase, basket, cupboard, colander, coat rack.
+  - Each has a Vietnamese note, an origin line, Il Mazzo's topics (`topics` in the content) and a frequency place. The place is `after`, the noun it ranks just after, as Il Mazzo placed its Italian. *colander* and *coat rack* are Il Mazzo's *scolapasta* and *attaccapanni*, ranked where those were.
+  - The 24 single words have wordfreq weights (`IT_WEIGHTS`, as on Dec 12). The phrases weigh nothing.
+  - No existing word changed. Checked against data.js before the change: every old noun, note, origin line and weight is the same, the old order is kept, and topics only gained words. The one sentence that contains a new noun is *o'clock*, in a Small words example, and nothing resolves example words to nouns.
+- **Judgement calls in the mapping** (`tools/scenes/names.js`):
+  - Four things are new nouns because the deck's word for Il Mazzo's Italian means something else here. *orologio* is a wall clock (the deck's is the watch), *vaso* a vase (the deck's is the plant pot), *cestino* a bread basket (the deck's is the wastepaper bin), and *sportello* a cupboard door (the deck's is a counter). They became clock, vase, basket and cupboard.
+  - Two of Il Mazzo's new Italian nouns are plain English words already in the deck: *mensola* is shelf and *ciotola* is bowl.
+  - *mortaio* is the pestle and mortar (with *mortar*), as the deck's mortar is the builder's.
+  - *caraffa* is a jug (with *carafe*), *fornello* the hob (with *burner*, *gas ring*), *caffettiera* a coffee pot (with *moka pot*, *coffee maker*), *scatola* a box (with *tin*) and *fruttiera* the fruit bowl (with *bowl*).
+  - *pepe* is the deck's pepper, shown as *hạt tiêu*.
+- Tests: `tests/scene.test.js` (new) and `csp` (three scripts).

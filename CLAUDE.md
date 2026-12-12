@@ -9,6 +9,7 @@ The engine was written for Italian. In the code, `it` / `italian` is the languag
 ## Content
 
 - The words live in `content/*.json`. **Edit those, then run `node tools/build-data.js`**, which rewrites the matching blocks of `data.js`. Never hand-edit those blocks in `data.js`.
+- Scenes (pictures to name, from Il Mazzo's Le scene) live in `scenes.js`, built by `tools/scenes/build.js` (build-data.js runs it): Il Mazzo's drawings, copied byte for byte, and `tools/scenes/names.js`, which names each thing by a Bộ Bài noun. Never hand-edit `scenes.js`. A noun a picture uses must stay in the deck, or the build fails.
 - `content/italian-source.json` is frozen from Il Mazzo. It holds the topic lists and frequency orders the English words were mapped from.
 - British spelling and usage throughout (colour, flat, queue). Every Vietnamese prompt in a section is unique; the start-up check (`validateSubjects`, `validateEnglish`) warns otherwise, and the tests fail on any warning.
 - A native Vietnamese speaker reviews the prompts. Keep the open questions in `docs/decisions.md`.
