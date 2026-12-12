@@ -111,8 +111,10 @@ const syncWire = {
     const m = guess.match(/^(a|an|the|some)\s+(.+)$/), bare = m ? m[2] : guess;
     if (!answers.includes(bare)) return { correct: false };
     if (m && (m[1] === 'a' || m[1] === 'an')) {
-      if (card.count === 'u') return { correct: false, reason: 'wrong-article' };   // a information: never
-      if (m[1] !== aOrAn(bare)) return { correct: false, reason: 'wrong-article' };
+      if (card.count === 'u' || card.count === 'pl') return { correct: false, reason: 'wrong-article' };   // a information, an aerial parts: never
+      // An initialism said letter by letter (Biochemistry's MIC, TEWL) may take either: an MIC, or a MIC read as a word
+      const spelt = [card.italian, ...(card.alts || [])].some(a => /^[FHLMNRSX](?=[A-Za-z]*[A-Z])[A-Za-z]+$/.test(a) && tidy(a) === bare);
+      if (m[1] !== aOrAn(bare) && !spelt) return { correct: false, reason: 'wrong-article' };
     }
     return { correct: true };
   }
@@ -821,7 +823,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // nouns, verbs and adjectives, and the words added from the story: mostly single words
   // (Nov 2026: phrases and sentences stay in their own sections, which
   // still keep their progress) — most overdue first, then the shakiest
-  const RIPASSO_SECTIONS = ['nouns', 'presente', 'participi', 'adjectives', 'numeri', 'avverbi', 'racconti'];   // Dec 2026: Presente reads verbs' and irregular's schedules
+  const RIPASSO_SECTIONS = ['nouns', 'presente', 'participi', 'adjectives', 'numeri', 'avverbi', 'biochem', 'racconti'];   // Dec 2026: Presente reads verbs' and irregular's schedules
   // Ripasso as a daily dose (Nov 2026). Today's order: words you're getting wrong (the last answer wrong,
   // or back at the start of the schedule), then the most overdue, then the most common. Once a day, a
   // backlog beyond the dose is spread over the coming days, weakest first, never more than a dose a day.
@@ -4348,6 +4350,19 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     name('participi', 'Past simple', 'I spoke, I went', 'The past: <em>tôi đã nói</em> is <em>I spoke</em>. Regular verbs add <em>-ed</em>; the others you learn one by one, with the participle beside them: <em>speak → spoke → spoken</em>.',
          { kind: 'phrase', panel: null, chipOrder: 'frequency', items: EN_PAST_ITEMS, themes: EN_PAST_THEMES, frequency: EN_PAST_ORDER, itemWord: 'verb', itemWords: 'verbs', doneWord: 'verbs' });
     delete SUBJECTS.participi.participi; delete SUBJECTS.participi.themeGroups;
+    // Biochemistry (Dec 2026, Nassim): 200 nouns of plant-active R&D, from sourcing the plant to testing the product, a
+    // section of its own beside Nouns so the everyday deck and My English stay as they were. Noun cards (kind 'noun'),
+    // checked as Nouns are: a, an or the may come first, but it must fit. The words: content/biochem.json
+    SUBJECTS.biochem = {
+      kind: 'noun', panel: null, map: true, doneWord: 'terms', chipOrder: 'frequency',
+      switchLabel: 'Biochemistry', title: 'Biochemistry', subtitle: 'Bộ Bài · from the plant to the product',
+      setupTitle: 'Choose your terms',
+      setupSub: 'The words of plant-active R&D, from sourcing the plant to testing the finished product. Read the Vietnamese, write the English term. <em>A</em>, <em>an</em> or <em>the</em> may come first, but it must be the right one: <em>an emulsifier</em>, never <em>a viscosity</em>. Abbreviations such as <em>MIC</em> and <em>TEWL</em> count too.',
+      itemWord: 'term', itemWords: 'terms',
+      items: BIOCHEM_ITEMS, themes: BIOCHEM_THEMES, frequency: BIOCHEM_ORDER,
+      statsKeys: { 'en-it': 'biochem-stats-v1', 'it-en': 'biochem-stats-iten-v1', listen: 'biochem-stats-listen-v1' }, statsFormat: 'noun',
+      assocKey: 'biochem-assoc-v1'
+    };
     name('avverbi', 'Small words', 'always, still, because', 'The small words in every sentence: when, where, how much, yes and no, and the words that join two ideas. Each card has an example on its back.', { setupTitle: 'Choose your small words' });
     name('numeri', 'Numbers', 'zero to a million', 'Counting, the British way: <em>one hundred and five</em>. <em>In words</em>: see the digits, write the English. <em>In figures</em>: the other way. <em>By ear</em>: hear it, type the digits.');
     name('phrases', 'Phrases', 'everyday English', 'Phrases British people say every day. Capitals, punctuation and short forms (<em>I’m</em> or <em>I am</em>) don’t matter.');
@@ -4375,7 +4390,12 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       if (dupPrompts.length) console.warn(`[${name}] a Vietnamese prompt twice:`, dupPrompts);
       if (order.length !== keys.length || order.some(k => !keys.includes(k))) console.warn(`[${name}] the order is out of step with the cards`);
     };
-    for (const s of ['participi', 'mipiace', 'possessives', 'pronomi', 'prepositions', 'sidice']) check(s, SUBJECTS[s].items, SUBJECTS[s].themes, SUBJECTS[s].frequency);
+    for (const s of ['participi', 'mipiace', 'possessives', 'pronomi', 'prepositions', 'sidice', 'biochem']) check(s, SUBJECTS[s].items, SUBJECTS[s].themes, SUBJECTS[s].frequency);
+    // Biochemistry's terms are words Nouns doesn't have, each with a note
+    const everyday = new Set(NOUN_ITEMS.map(n => n.it.toLowerCase()));
+    const inNouns = BIOCHEM_ITEMS.filter(n => everyday.has(n.it.toLowerCase())).map(n => n.it), noNote = BIOCHEM_ITEMS.filter(n => !n.note).map(n => n.it);
+    if (inNouns.length) console.warn('[biochem] already a card in Nouns:', inNouns);
+    if (noNote.length) console.warn('[biochem] no note:', noNote);
   })();
   // Each conjugation, a word of its own (Dec 2026, Nassim chose A of the canvas "Il Mazzo — scoring each conjugation",
   // GvBibVpGv4YqP65f7cKTqF): in Conjugations every form (parlo, parli…) has its own record — stats, schedule, history —
@@ -4427,7 +4447,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     prepositions: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' },
     sidice: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' },
     phrases: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' },
-    racconti: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' }
+    racconti: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' },
+    biochem: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' }
   };
   let subject = null;
   // The origin data, checked once SUBJECTS exists (the marks themselves are defined with the other data, above)
@@ -4461,20 +4482,20 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // has no English story yet, so it stays out of the menus. Grammatica's sections keep Il Mazzo's keys (their stores
   // and routes hang off them) but are English decks now: mipiace is Articles, sidice is Say it with be.
   const FAMILIES = [
-    { key: 'parole', name: 'Words', en: 'từ vựng', color: 'var(--olive)', sections: ['nouns', 'adjectives', 'presente', 'participi', 'avverbi', 'numeri'],
+    { key: 'parole', name: 'Words', en: 'từ vựng', color: 'var(--olive)', sections: ['nouns', 'biochem', 'adjectives', 'presente', 'participi', 'avverbi', 'numeri'],
       folds: [{ key: 'verbi', name: 'Verbs', sections: ['presente', 'participi'] }],
       pages: { nouns: 'scene' } },   // Dec 2026: Scenes, a page (not a section), listed after Nouns
     { key: 'grammatica', name: 'Grammar', en: 'ngữ pháp', color: 'var(--terracotta)', sections: ['mipiace', 'possessives', 'pronomi', 'prepositions', 'sidice', 'phrases'] },
   ];
   const SECTION_DESC = {
-    nouns: 'Danh từ, với a, an và the', adjectives: 'Tính từ: big, bigger, biggest', numeri: 'Đếm số, từ không đến một triệu', avverbi: 'Từ nhỏ: trạng từ và liên từ',
+    nouns: 'Danh từ, với a, an và the', biochem: 'Hóa sinh: từ dược liệu đến sản phẩm', adjectives: 'Tính từ: big, bigger, biggest', numeri: 'Đếm số, từ không đến một triệu', avverbi: 'Từ nhỏ: trạng từ và liên từ',
     possessives: 'Sở hữu: my, his, Lan’s, mine', pronomi: 'Đại từ: I và me, she và her', prepositions: 'Giới từ: in, on, at, to',
     verbs: 'Động từ có quy tắc', irregular: 'Be, have, do, go và động từ khuyết thiếu',
     presente: 'Thì hiện tại đơn: I speak, she speaks', participi: 'Thì quá khứ đơn: I spoke, I went', mipiace: 'Mạo từ: a, an, the hay không có gì', sidice: 'Khi tiếng Anh cần be: I’m hungry',
     phrases: 'Câu nói hằng ngày', sentences: 'Ghép câu', dialoghi: 'Hội thoại', racconti: 'Truyện ngắn',
   };
   const NAV_LABEL = {};   // the menus' and the section pill's names: the sections' own
-  const SECTION_SHORT = { nouns: 'Nouns', verbs: 'Regular verbs', irregular: 'Irregular verbs', presente: 'Present', participi: 'Past', mipiace: 'Articles', adjectives: 'Adjectives', numeri: 'Numbers',
+  const SECTION_SHORT = { nouns: 'Nouns', biochem: 'Biochemistry', verbs: 'Regular verbs', irregular: 'Irregular verbs', presente: 'Present', participi: 'Past', mipiace: 'Articles', adjectives: 'Adjectives', numeri: 'Numbers',
                           avverbi: 'Small words', possessives: 'Possessives', pronomi: 'Pronouns', prepositions: 'Prepositions', sidice: 'With be', phrases: 'Phrases', sentences: 'Sentences', racconti: 'Stories' };
   // Sections that have left the menus (Dec 2026) open their successor: the two verb lists are Presente now (their
   // data and stores stay: Presente reads them)
@@ -4540,7 +4561,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     'to review': ['cần ôn lại', 'Named after a miss or Skip: those cards are back in tomorrow’s daily review.'],
   };
   {   // the sections, by the names their heading shows (not the menu: Nassim, no slips there)
-    const SECTION_EN = { nouns: 'danh từ', adjectives: 'tính từ', presente: 'thì hiện tại đơn', participi: 'thì quá khứ đơn',
+    const SECTION_EN = { nouns: 'danh từ', biochem: 'hóa sinh', adjectives: 'tính từ', presente: 'thì hiện tại đơn', participi: 'thì quá khứ đơn',
       avverbi: 'từ nhỏ', numeri: 'số đếm', possessives: 'sở hữu', pronomi: 'đại từ', prepositions: 'giới từ',
       mipiace: 'mạo từ', sidice: 'dùng be', phrases: 'câu nói', racconti: 'truyện' };
     for (const [s, en] of Object.entries(SECTION_EN)) GLOSS[glossKey(SUBJECTS[s].title)] = [en, SECTION_DESC[s]];
@@ -4704,7 +4725,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // ===== Ripasso del giorno =====
   const RIPASSO_DIR_KEY = 'mazzo-ripasso-dir';
   const REVIEW_START = 30;   // cards in play at the start; Deck size reaches the rest
-  const REVIEW_LABEL = { nouns: 'noun', verbs: 'regular verb', irregular: 'irregular verb', presente: 'verb', participi: 'past verb', adjectives: 'adjective', numeri: 'number', avverbi: 'small word', possessives: 'possessive', pronomi: 'pronoun', prepositions: 'preposition', sidice: 'expression', phrases: 'phrase', racconti: 'story word' };   // every RIPASSO_SECTIONS entry needs one (tests/ripasso.test.js)
+  const REVIEW_LABEL = { nouns: 'noun', verbs: 'regular verb', irregular: 'irregular verb', presente: 'verb', participi: 'past verb', adjectives: 'adjective', numeri: 'number', avverbi: 'small word', possessives: 'possessive', pronomi: 'pronoun', prepositions: 'preposition', sidice: 'expression', phrases: 'phrase', racconti: 'story word', biochem: 'biochemistry term' };   // every RIPASSO_SECTIONS entry needs one (tests/ripasso.test.js)
   let ripassoDir = 'en-it';
   try { const d = mzStore.getItem(RIPASSO_DIR_KEY); if (DIR_LABELS[d] && d !== 'it-en') ripassoDir = d; } catch (e) { /* default */ }   // both ways (Dec 2026): no Italian → English Ripasso
 
@@ -5026,6 +5047,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // The setup's one line: what to do, and the one rule that matters (the longer story is in Settings & more)
   const SETUP_LINES = {
     nouns: 'Add whole topics from the map to your hand. Answer with the article: <em>la stazione</em>.',
+    biochem: 'Add whole topics from the map to your hand. <em>A</em>, <em>an</em> or <em>the</em> may come first, but it must be the right one.',
     verbs: 'Add the 50 most common from the map to your hand, then the next 50 — every person, or just the infinitive.',
     irregular: 'Add the 25 most common from the map to your hand, then the next 25 — every person, or just the infinitive.',
     mipiace: 'Tap a verb or a pattern below to choose its sentences.',
@@ -7654,7 +7676,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // the address. Closing a page goes back the step that opened it (history.back()), so Back never walks you in circles.
   // A round or A spasso can't be rebuilt from an address: opened from a link, Forward or a reload, you get the page
   // under it. Tests: tests/routing.test.js.
-  const ROUTE_SLUG = { nouns: 'nouns', adjectives: 'adjectives', presente: 'present', participi: 'past', avverbi: 'small-words', numeri: 'numbers',
+  const ROUTE_SLUG = { nouns: 'nouns', biochem: 'biochemistry', adjectives: 'adjectives', presente: 'present', participi: 'past', avverbi: 'small-words', numeri: 'numbers',
     possessives: 'possessives', pronomi: 'pronouns', prepositions: 'prepositions', mipiace: 'articles', sidice: 'be', phrases: 'phrases', racconti: 'stories' };
   const ROUTE_SECTION = Object.fromEntries(Object.entries(ROUTE_SLUG).map(([s, slug]) => [slug, s]));
   const ROUTE_PAGES = ['giro', 'a-spasso', 'regole', 'leggi', 'scrivi'];   // never a topic's key or a story's id (the routing suite checks)
@@ -10697,7 +10719,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // caches; when they differ, a banner offers to reload. Checked a few seconds after opening, whenever the
   // page comes back into view, and every ten minutes while in view (where there's a service worker — a real
   // browser; the tests call checkForUpdate themselves).
-  const BUILD = '2026-12-12T22:43Z';
+  const BUILD = '2026-12-12T23:05Z';
   let updateDismissed = false;
   async function checkForUpdate() {
     if (updateDismissed || !/^https?:$/.test(location.protocol) || typeof fetch !== 'function') return;
@@ -12138,7 +12160,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       } else if (result.reason === 'missing-article') {
         main = `✗ Don't forget the article — <strong>${card.italian}</strong>`;
       } else if (result.reason === 'wrong-article') {   // English course: a/an by the sound, none on an uncountable noun
-        main = card.count === 'u'
+        main = card.count === 'pl' ? `✗ <strong>${card.italian}</strong> is plural: no <em>a</em> or <em>an</em>`
+          : card.count === 'u'
           ? `✗ <strong>${card.italian}</strong> can't be counted: no <em>a</em> or <em>an</em>`
           : `✗ Wrong article — <strong>${aOrAn(card.italian)} ${card.italian}</strong>`;
       } else {

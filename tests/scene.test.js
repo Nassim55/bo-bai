@@ -62,10 +62,10 @@ const P_ = k => `bo-bai:${k}`;   // Bộ Bài's keys, as the device keeps them
   const count = k => ev(`NOUN_ITEMS.find(n => n.noun === ${JSON.stringify(k)}).count`);
   ok(count('steam') === 'u' && NEW.filter(k => k !== 'steam').every(k => count(k) === 'c'), 'steam can’t be counted; the others can');
 
-  // ---- The menu: Scenes in Words, after Nouns ----
+  // ---- The menu: Scenes in Words, after Nouns (then Biochemistry, Dec 2026) ----
   const words = () => [...d.querySelectorAll('#family-list-parole > *')].map(e => e.classList.contains('family-fold') ? 'Verbs>' : e.classList.contains('fold-list') ? '[…]' : e.querySelector('.section-name').textContent);
   d.getElementById('section-pill').click();
-  ok(words().join('|') === 'Nouns|Scenes|Adjectives|Verbs>|[…]|Small words|Numbers' && !d.getElementById('scene-go').dataset.subject, `Words: Scenes after Nouns — a page, not a section (${words().join(' | ')})`);
+  ok(words().join('|') === 'Nouns|Scenes|Biochemistry|Adjectives|Verbs>|[…]|Small words|Numbers' && !d.getElementById('scene-go').dataset.subject, `Words: Scenes after Nouns — a page, not a section (${words().join(' | ')})`);
   d.getElementById('scene-go').click();
   const C = d.getElementById('container');
   ok(C.dataset.view === 'setup' && C.dataset.page === 'scene' && ev('sceneOn') && ev('subject') === 'nouns' && w.location.hash === '#/scenes' && d.title === 'Bộ Bài · Scenes',

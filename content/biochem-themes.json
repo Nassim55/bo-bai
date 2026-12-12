@@ -1,0 +1,10 @@
+[
+ { "key": "nguon", "label": "Sourcing and plant science", "vi": "Nguồn nguyên liệu và khoa học thực vật" },
+ { "key": "chiet", "label": "Extraction and processing", "vi": "Chiết xuất và chế biến" },
+ { "key": "hoachat", "label": "Phytochemistry", "vi": "Hóa học hợp chất thực vật" },
+ { "key": "coche", "label": "Biochemical mechanisms", "vi": "Cơ chế sinh hóa" },
+ { "key": "hoattinh", "label": "Bioactivities", "vi": "Kháng khuẩn, kháng viêm, chống lão hóa" },
+ { "key": "da", "label": "Skin science", "vi": "Khoa học về da" },
+ { "key": "baoche", "label": "Formulation and delivery", "vi": "Bào chế và hệ dẫn truyền" },
+ { "key": "kiemnghiem", "label": "Analysis, testing and regulation", "vi": "Phân tích, thử nghiệm và pháp lý" }
+]

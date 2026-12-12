@@ -7,6 +7,7 @@ A copy of [Il Mazzo](https://github.com/Nassim55/il-mazzo) (Italian flashcards),
 | Section | Cards | What you type |
 |---|---|---|
 | Nouns | 1,460 in 37 topics | the English noun; a, an or the may come first, but it must be the right one |
+| Biochemistry | 200 in 8 topics | the English term, as Nouns (plant-active R&D, from sourcing to testing the product; MIC, TEWL and other abbreviations count) |
 | Adjectives | 296 | the adjective (the card's back shows big → bigger → biggest) |
 | Present simple | 239 verbs | the verb, or the verb with a person (she speaks) |
 | Past simple | 235 verbs | I spoke (the pronoun is optional; I have spoken also counts) |

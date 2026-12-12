@@ -152,6 +152,17 @@ if (smallOut) {
   blocks.AVV_TWINS = [];
 }
 
+// ---- Biochemistry (Dec 2026): 200 nouns of plant-active R&D, from sourcing to the finished product ----
+// Checked as Nouns are (checkAnswer): a, an or the may come first, but it must fit. `count` is c, u, both or pl (a
+// plural-only noun, never with a or an); `also` the other answers (abbreviations, -ize and American spellings)
+const biochem = read('biochem.json'), biochemThemes = read('biochem-themes.json');
+if (biochem && biochemThemes) {
+  blocks.BIOCHEM_ITEMS = biochem.map(b => ({ en: b.vi, it: b.answer, noun: b.answer, g: 'n', count: b.count,
+                                             ...(b.also && b.also.length ? { alts: uniq(b.also).filter(x => x !== b.answer) } : {}), note: b.note }));
+  blocks.BIOCHEM_THEMES = biochemThemes.map(t => ({ key: `bio-${t.key}`, label: t.label, en: t.vi, nouns: biochem.filter(b => b.theme === t.key).map(b => b.answer) }));
+  blocks.BIOCHEM_ORDER = biochem.map(b => b.answer);   // the content's own order: each topic as it runs, sourcing to the finished product
+}
+
 // ---- Phrases ----
 const phrases = read('phrases.json'), phraseThemes = read('phrases-themes.json');
 if (phrases && phraseThemes) {
