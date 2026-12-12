@@ -213,3 +213,19 @@ The translators flagged these as uncertain:
 - The totals' line drops out at ≤116px (≤132px for four figures): it shows at 390px for any total, at 360px for up to three figures, at 320px not at all.
 - The desktop container queries now sit inside `@media (min-width: 601px)`. The path door stays hidden (`#path-door` is `display: none !important`), so it takes no cell.
 - Tests: `italiano` reads the phone's rules.
+
+## 2026-12-12 · Everyday English, weighed in English
+
+**Decision.** Nassim: the Everyday figure said *Everyday Italian*; fix it. The figure was still computed from Il Mazzo's Italian table (`IT_WEIGHTS`). Only 78 of Bộ Bài's 2,202 words matched it, by sharing a spelling (*pizza*, *idea*), so every word in Bộ Bài came to 2% and *Worth learning next* offered *two*, *no* and *fine*. Nassim chose to rebuild it from English word counts, not just reword it.
+- `IT_WEIGHTS` (data.js) now holds English weights. The source is wordfreq 3.1.1, English, per million words. Each word is weighed by its English; the number words' ids are Italian, so their card's English is used. A verb counts its present forms (*am*, *are*, *is*). Forms two words share are split between them. `IT_EVERYDAY` (app.js) is the 10,000 most common English forms: 472,424.8 per million.
+- Left out of both sides, as Il Mazzo leaves out *il*, *di*, *che* and its little adverbs:
+  - articles, determiners, pronouns, prepositions and conjunctions;
+  - *will*, *would*, *shall*, *should*, *could*, *may* and *might*;
+  - contractions (*it's*, *don't*), and *when*, *where*, *why* and *how*;
+  - the English of Il Mazzo's unweighed adverbs (*always*, *very*, *more*, *only*, *also*, *not*…).
+  The full list is in the note beside the table. *can* and *must* stay, as Il Mazzo counts *potere* and *dovere*.
+- Phrases of more than one word weigh nothing, unlike Il Mazzo. wordfreq can only guess a phrase from its words, and for English its guesses were far too high: *that is* came out at 5,470 per million, *look for* at 831. The view says so.
+- Result: 1,937 words weighed. Every word in Bộ Bài would take you to 46% (Il Mazzo's Italian: 57%). For a learner who knows nothing, Worth learning next starts with *be*, *have*, *one*, *do*, *like*.
+- Wording: the tile reads *Everyday English* (*Everyday* on a phone), and so do the tab, the view (*of everyday English*, how often English speakers use a word, *be* against *breadcrumbs*, *the*, *of* and *that*) and the *+n%* titles.
+- Limits: wordfreq counts spellings, not senses, so *fine* (the noun, a penalty) takes the adjective's uses too, as Il Mazzo's words do. *piadina*, *cannolo* and *sfogliatella* have no English count. Regenerate the table if words are added.
+- Tests: `italiano` checks that every weight is a Bộ Bài word, that little words and phrases weigh nothing, that the ceiling is 40–55%, and that the tile and view never say Italian.

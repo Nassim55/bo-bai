@@ -6546,7 +6546,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
 
   // ===== Il mio italiano (Nov 2026): progress across every section, counted in words, not cards =====
   // → data.js: IT_WEIGHTS
-  const IT_EVERYDAY = 446735.1;
+  const IT_EVERYDAY = 472424.8;   // English (Dec 2026): the method sits beside IT_WEIGHTS in data.js
   const IT_NUMBER_WORDS = {"zero":0,"uno":1,"due":2,"tre":3,"quattro":4,"cinque":5,"sei":6,"sette":7,"otto":8,"nove":9,"dieci":10,"undici":11,"dodici":12,"tredici":13,"quattordici":14,"quindici":15,"sedici":16,"diciassette":17,"diciotto":18,"diciannove":19,"venti":20,"trenta":30,"quaranta":40,"cinquanta":50,"sessanta":60,"settanta":70,"ottanta":80,"novanta":90,"cento":100,"mille":1000,"milione":1000000};
   const IT_DIRS = ['en-it', 'it-en', 'listen'];
   const IT_WORD_SECTIONS = { nouns: 'nouns', adjectives: 'adjectives', avverbi: 'adverbs', verbs: 'verbs', irregular: 'verbs' };   // the stories' marked words are read in other decks' terms, not counted again
@@ -6686,7 +6686,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       ? `<span class="it-empty">Your words will gather here as you practise — every section, each word counted once.</span>`
       : tile(`it-words${s.understood >= 1000 ? ' it-long' : ''}`, 'understood', 'Understood', total(s.understood, 'u'))
         + tile(`it-words${s.say >= 1000 ? ' it-long' : ''}`, 'say', 'You can say', total(s.say, 's'))
-        + tile('it-cover', 'cover', 'Everyday<span class="it-cap-more"> Italian</span>', `<span class="it-num">${itPct(s.cover)}</span><span class="it-bar" aria-hidden="true"><span style="width: ${(s.cover * 100).toFixed(1)}%"></span><i style="left: ${(s.ceiling * 100).toFixed(1)}%"></i></span>`,
+        + tile('it-cover', 'cover', 'Everyday<span class="it-cap-more"> English</span>', `<span class="it-num">${itPct(s.cover)}</span><span class="it-bar" aria-hidden="true"><span style="width: ${(s.cover * 100).toFixed(1)}%"></span><i style="left: ${(s.ceiling * 100).toFixed(1)}%"></i></span>`,
           `Every word in Bộ Bài would take you to ${itPct(s.ceiling)}`)
         + tile('it-week', 'week', 'This week', `<span class="it-num it-up">${s.week >= 0 ? '+' : ''}${s.week}</span><svg class="it-spark" width="64" height="24" viewBox="0 0 64 24" aria-hidden="true"><path d="${itSpark(spark, 64, 24)}" fill="none" stroke="var(--olive)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>`)
         + tile('it-gram', 'gram', 'Grammar<span class="it-cap-more"> patterns</span>', `<span class="it-num">${s.solid}<span class="it-of">/${s.patterns.length}</span></span><span class="it-dots" aria-hidden="true">${dots}</span>`,
@@ -6696,7 +6696,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   }
   // Each tile opens its own view (Dec 2026, Nassim: every tile opened the same page): the sheet's tabs carry the
   // tiles' captions, it opens on the tile you tapped, and each view tells that one figure in full.
-  const IT_VIEWS = [['understood', 'Understood'], ['say', 'You can say'], ['cover', 'Everyday Italian'], ['week', 'This week'], ['gram', 'Grammar patterns']];
+  const IT_VIEWS = [['understood', 'Understood'], ['say', 'You can say'], ['cover', 'Everyday English'], ['week', 'This week'], ['gram', 'Grammar patterns']];
   let italianoFrom = null;   // the tile that opened the full view: focus goes back to it
   // A row: its name, a bar (frac of it filled, in color), the count; track < 1 draws the bar that much of the column's width
   const itRow = (label, frac, count, { cls = '', color = '', title = '', track = 1 } = {}) => `<div class="it-row${cls ? ` ${cls}` : ''}"${title ? ` title="${title}"` : ''}><span class="it-row-name">${label}</span><span class="it-bar" aria-hidden="true"${track < 1 ? ` style="width: ${(Math.max(0, track) * 100).toFixed(1)}%"` : ''}><span style="width: ${(Math.max(0, Math.min(1, frac)) * 100).toFixed(1)}%${color ? `; background: ${color}` : ''}"></span></span><span class="it-count">${count}</span></div>`;
@@ -6725,14 +6725,14 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       <p class="it-line">${gap ? `<span class="it-strong">${itFmt(gap)}</span> more you understand but can't say yet — practise them Vietnamese → English.` : 'Every word you understand, you can say.'}</p>`;
     },
     cover: s => `
-      <div class="it-big"><span class="it-num">${itPct(s.cover)}</span><span>of everyday Italian</span></div>
+      <div class="it-big"><span class="it-num">${itPct(s.cover)}</span><span>of everyday English</span></div>
       <span class="it-bar it-cover-bar" aria-hidden="true"><span style="width: ${(s.cover * 100).toFixed(1)}%"></span><i style="left: ${(s.ceiling * 100).toFixed(1)}%"></i></span>
-      <p class="it-line">The words you understand, weighted by how often Italians use them — <em>essere</em> counts for far more than <em>pangrattato</em>. Little words like <em>il</em>, <em>di</em> and <em>che</em> belong to grammar, so they're left out. Every word in Bộ Bài would take you to ${itPct(s.ceiling)} (the tick).</p>
+      <p class="it-line">The words you understand, weighted by how often English speakers use them — <em>be</em> counts for far more than <em>breadcrumbs</em>. Little words like <em>the</em>, <em>of</em> and <em>that</em> belong to grammar, so they're left out, and so are phrases like <em>look for</em>, as word counts can't say how often a phrase is used. Every word in Bộ Bài would take you to ${itPct(s.ceiling)} (the tick).</p>
       <h3>The most common words</h3>
       <div class="it-rows">${s.milestones.map(m => itRow(`The ${itFmt(m.n)} most common`, m.known / m.n, `${itFmt(m.known)} of ${itFmt(m.n)}`)).join('')}</div>
       ${s.next.length ? `<h3>Worth learning next</h3>
-      <ol class="it-next">${s.next.map(w => `<li><span class="it-next-it">${escapeHTML(w.it)}</span><span class="it-next-en">${escapeHTML(w.en)}</span><span class="it-count" title="of everyday Italian">+${itShare(w.share)}</span></li>`).join('')}</ol>
-      <p class="it-line">The commonest words you don't know yet, and how much of everyday Italian each would add.</p>` : ''}`,
+      <ol class="it-next">${s.next.map(w => `<li><span class="it-next-it">${escapeHTML(w.it)}</span><span class="it-next-en">${escapeHTML(w.en)}</span><span class="it-count" title="of everyday English">+${itShare(w.share)}</span></li>`).join('')}</ol>
+      <p class="it-line">The commonest words you don't know yet, and how much of everyday English each would add.</p>` : ''}`,
     week: s => {
       const max = Math.max(10, ...s.trend.map(x => x.u)), X = i => 44 + i * 46, Y = v => 170 - v / max * 150;
       const line = key => s.trend.map((x, i) => `${i ? 'L' : 'M'}${X(i)} ${Y(x[key]).toFixed(1)}`).join(' ');
@@ -10223,7 +10223,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // caches; when they differ, a banner offers to reload. Checked a few seconds after opening, whenever the
   // page comes back into view, and every ten minutes while in view (where there's a service worker — a real
   // browser; the tests call checkForUpdate themselves).
-  const BUILD = '2026-12-12T16:01Z';
+  const BUILD = '2026-12-12T16:18Z';
   let updateDismissed = false;
   async function checkForUpdate() {
     if (updateDismissed || !/^https?:$/.test(location.protocol) || typeof fetch !== 'function') return;

@@ -46,5 +46,22 @@ for (const [tile, key] of [['understood', 'n'], ['say', 'say']]) {
      `${tile} by kind: each bar as long as its kind is big (${bars().map(b => b.track || '100%').join(', ')}), filled by the words known`);
   d.getElementById('it-close').click();
 }
+
+// Everyday English (Dec 2026): English word counts, not Il Mazzo's Italian table (which only 78 of these words matched)
+const en = ev(`(() => {
+  const ids = new Set(italianoWords().map(w => w.id)), keys = Object.keys(IT_WEIGHTS), w = k => IT_WEIGHTS[k] || 0;
+  return { stray: keys.filter(k => !ids.has(k)), n: keys.length, order: w('be') > w('have') && w('have') > w('time') && w('time') > w('year') && w('year') > 0 && w('uno') > 0,
+    grammar: ['and', 'that', 'not', 'very', 'always', 'when'].filter(w), phrases: keys.filter(k => italianoWords().find(x => x.id === k && /\\s/.test(itWordFace(x).it))),
+    ceiling: italianoFigures().ceiling };
+})()`);
+ok(en.stray.length === 0 && en.n > 1800 && en.order,
+   `every weight is one of Bộ Bài's words, weighed in English (${en.n} words: be over have over time over year, the number words by their English)`);
+ok(en.grammar.length === 0 && en.phrases.length === 0, 'little words (and, that, not, very, always, when) and phrases (look for) weigh nothing');
+ok(en.ceiling > 0.4 && en.ceiling < 0.55, `every word in Bộ Bài would take you to ${Math.round(en.ceiling * 100)}% of everyday English (it was 2% on the Italian table)`);
+d.querySelector('#italiano-strip [data-it-tile="cover"]').click();
+ok(/^Everyday English/.test(d.querySelector('#italiano-strip .it-cover .it-cap').textContent) && /of everyday English/.test(view().textContent)
+   && /English speakers/.test(view().textContent) && !/Italian/.test(view().textContent + d.querySelector('#italiano-strip').textContent),
+   'the tile and its view say English, never Italian');
+d.getElementById('it-close').click();
 ok(errors.length === 0, 'no errors');
 done();
