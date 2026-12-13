@@ -293,3 +293,9 @@ The translators flagged these as uncertain:
 ## 2026-12-13 · Deck size in whole verbs, as Il Mazzo
 
 - In a Present simple conjugation round the Deck size slider moves one verb's forms at a time: two with *I* and *you*, six with all six (Nassim, for Il Mazzo, then here). `verbStep(cards)` is the number of forms each verb brings when every card is a conjugation and every verb brings the same number, else 1. `refreshDeckSliders` gives the single slider that `step` and `min` when both the pool and the deck are whole verbs; the two sliders after *Practise the ones I missed*, a pick of single forms, Past simple's one-card verbs and mixed sections stay at 1. The infinitive card isn't one of the deck's cards, so it doesn't count. `handleGameResize` rounds the value to the step itself (a browser snaps it; jsdom doesn't). Tests: `tests/deck-sliders.test.js`.
+
+## 2026-12-13 · The card as a playing card, as Il Mazzo
+
+- Nassim chose C1 of Il Mazzo's canvas *Il Mazzo — the card as real card* (14ZAmZsBw7Vzd9vCpbbsLA) for Il Mazzo, then asked for it here. The same block ends `app.css`: sharp corners, a faint linen finish, a printed double gold frame (`--frame` in from the edge: 10px, 6px on a phone), the corner marks moved in with it, and the back's stamp moved down clear of the № on a desktop. The № stays top right, with no second index at the foot.
+- In a round the next two cards of the deck lie askew beneath it: `#game-area::before` and `::after`, pinned to the round's card (or the one peeked at, never the dealt-away ghost) by anchor positioning, inside `@supports (anchor-name: …)`; without it the card shows alone. The card's own `overflow: hidden` clips its pseudo-elements, so it can't draw them itself. Il Mazzo's `docs/decisions.md` has the rest.
+- **Tests.** `tests/card-face.test.js`.
