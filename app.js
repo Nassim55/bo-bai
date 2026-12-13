@@ -4359,7 +4359,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       setupTitle: 'Choose your terms',
       setupSub: 'The words of plant-active R&D, from sourcing the plant to testing the finished product. Read the Vietnamese, write the English term. <em>A</em>, <em>an</em> or <em>the</em> may come first, but it must be the right one: <em>an emulsifier</em>, never <em>a viscosity</em>. Abbreviations such as <em>MIC</em> and <em>TEWL</em> count too.',
       itemWord: 'term', itemWords: 'terms',
-      items: BIOCHEM_ITEMS, themes: BIOCHEM_THEMES, frequency: BIOCHEM_ORDER,
+      items: BIOCHEM_ITEMS.slice(), themes: BIOCHEM_THEMES.map(t => ({ ...t, nouns: t.nouns.slice() })), frequency: BIOCHEM_ORDER.slice(),
+      ownCards: true,   // your own terms and topics (bioOwnApply)
       statsKeys: { 'en-it': 'biochem-stats-v1', 'it-en': 'biochem-stats-iten-v1', listen: 'biochem-stats-listen-v1' }, statsFormat: 'noun',
       assocKey: 'biochem-assoc-v1'
     };
@@ -4397,6 +4398,56 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (inNouns.length) console.warn('[biochem] already a card in Nouns:', inNouns);
     if (noNote.length) console.warn('[biochem] no note:', noNote);
   })();
+  // ===== Your own terms and topics (Dec 2026, Nassim: Biochemistry only) =====
+  // A topic of your own, and cards of your own in any topic: the Vietnamese, the English term, whether it takes a or an,
+  // other right answers and a note. One store, an entry an id (my-…): { type: 'topic', label, en, made, at } or
+  // { type: 'card', topic, vi, term, count, alts, note, made, at }. Synced as 'latest': each entry on its own, the newer
+  // edit winning; one deleted here and untouched there goes. A card's answers and schedule are kept under its id, so
+  // editing its words keeps them; deleting it deletes them. bioOwnApply puts the entries in the section's lists (built-in
+  // first), in place: nounData, THEMES and FREQUENCY_ORDER are those same arrays while Biochemistry is open.
+  const BIO_OWN_KEY = 'biochem-own-v1';
+  const BIO_COUNTS = { c: 'a or an: an extract', u: 'never a or an: viscosity', pl: 'plural, never a or an: aerial parts' };
+  let bioOwnRev = 0;   // goes up each time they're put in place: the bell's kept count follows
+  const bioIsObj = v => !!v && typeof v === 'object' && !Array.isArray(v);
+  function bioOwnLoad() {
+    try { const o = JSON.parse(mzStore.getItem(BIO_OWN_KEY) || '{}'); return bioIsObj(o) ? o : {}; } catch (e) { return {}; }
+  }
+  function bioOwnEntries(own = bioOwnLoad()) {   // the topics and cards that hold together, oldest first
+    const str = v => typeof v === 'string' && v.trim() !== '', made = ([, a], [, b]) => (+a.made || 0) - (+b.made || 0);
+    const topics = Object.entries(own).filter(([, r]) => bioIsObj(r) && r.type === 'topic' && str(r.label)).sort(made);
+    const homes = new Set([...BIOCHEM_THEMES.map(t => t.key), ...topics.map(([id]) => id)]);
+    const cards = Object.entries(own).filter(([, r]) => bioIsObj(r) && r.type === 'card' && homes.has(r.topic) && str(r.vi) && str(r.term)).sort(made);
+    return { topics, cards };
+  }
+  function bioOwnItem(id, c) {
+    const alts = (Array.isArray(c.alts) ? c.alts : []).filter(a => typeof a === 'string' && a.trim());
+    return { en: c.vi.trim(), it: c.term.trim(), noun: id, g: 'n', count: BIO_COUNTS[c.count] ? c.count : 'c', ...(alts.length ? { alts } : {}),
+             note: typeof c.note === 'string' && c.note.trim() ? escapeHTML(c.note.trim()).replace(/\s*\n\s*/g, '<br>') : null, own: true };
+  }
+  function bioOwnApply() {
+    const cfg = SUBJECTS.biochem, { topics, cards } = bioOwnEntries();
+    const items = [...BIOCHEM_ITEMS, ...cards.map(([id, c]) => bioOwnItem(id, c))];
+    const was = new Map(cfg.themes.map(t => [t.key, t]));   // the same topic objects, kept
+    const themes = [...BIOCHEM_THEMES.map(t => ({ key: t.key, label: t.label, en: t.en, nouns: t.nouns })),
+                    ...topics.map(([id, t]) => ({ key: id, label: t.label.trim(), en: typeof t.en === 'string' ? t.en.trim() : '', own: true, nouns: [] }))]
+      .map(t => Object.assign(was.get(t.key) || {}, t, { nouns: [...t.nouns, ...cards.filter(([, c]) => c.topic === t.key).map(([id]) => id)] }));
+    cfg.items.splice(0, cfg.items.length, ...items);
+    cfg.themes.splice(0, cfg.themes.length, ...themes);
+    cfg.frequency.splice(0, cfg.frequency.length, ...BIOCHEM_ORDER, ...cards.map(([id]) => id));
+    const keys = new Set(items.map(n => n.noun)), st = subjectState.biochem;
+    for (const set of new Set([st.selected, subject === 'biochem' ? selectedNouns : null])) if (set) for (const k of [...set]) if (!keys.has(k)) set.delete(k);
+    if (subject === 'biochem') {
+      frequencyRank = Object.fromEntries(FREQUENCY_ORDER.map((n, i) => [n, i + 1]));
+      totalEl.textContent = nounData.length;
+    }
+    ripassoTwinMap = null;
+    bioOwnRev++;
+  }
+  function bioOwnSave(own) {
+    try { mzStore.setItem(BIO_OWN_KEY, JSON.stringify(own)); } catch (e) { /* storage full */ }
+    syncTouched();
+    bioOwnApply();
+  }
   // Each conjugation, a word of its own (Dec 2026, Nassim chose A of the canvas "Il Mazzo — scoring each conjugation",
   // GvBibVpGv4YqP65f7cKTqF): in Conjugations every form (parlo, parli…) has its own record — stats, schedule, history —
   // under the key `<verb>|<person>`, and the map, I progressi and the hand read those; the verb's own record is its
@@ -4710,6 +4761,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     container.dataset.side = cfg.panel && !cfg.map ? '1' : '0';   // sections with a side panel get the wide setup
     container.dataset.map = cfg.map ? '1' : '0';   // the word sections: the map, with its panel beside it
     mapOpen = null;   // topics are per section
+    bioForm = null; bioDraft = {}; bioMsg = null; bioConfirm = null;   // and so are their forms
     document.getElementById('app-title').textContent = cfg.title;
     glossMark(document.getElementById('app-title'));
     document.getElementById('app-subtitle').textContent = cfg.subtitle;
@@ -5641,7 +5693,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
         out.more = out.anyHistory && nextOnSchedule(d, 1).length > 0;
       }
       return out;
-    }, d => `${d}|${RACCONTI_ITEMS.map(n => n.noun).join(',')}`);   // a story's marked words come and go from Ripasso with their marks
+    }, d => `${d}|${RACCONTI_ITEMS.map(n => n.noun).join(',')}|${bioOwnRev}`);   // a story's marked words come and go from Ripasso with their marks, your own biochemistry terms with theirs
     return ripassoBellKept(dir);
   }
   function renderTableTabs() {   // the bell (Nov 2026): what's waiting — Ripasso del giorno and Il mazzo salvato — in Da fare
@@ -8370,6 +8422,9 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   const mapPrefs = () => { try { return JSON.parse(mzStore.getItem(MAP_KEY) || '{}') || {}; } catch (e) { return {}; } };
   const saveMapPrefs = p => { try { mzStore.setItem(MAP_KEY, JSON.stringify({ ...mapPrefs(), ...p })); } catch (e) { /* private mode */ } };
   let mapOpen = null;   // the topic opened, this visit
+  // Biochemistry's own terms (bioOwnApply): the form open on the map — { kind: 'topic' | 'card', id: the one edited or null,
+  // topic: a card's } — what's typed in it (kept through a redraw), the line under it, and the delete being asked about
+  let bioForm = null, bioDraft = {}, bioMsg = null, bioConfirm = null;
   // Through rose (Dec 9 2026, Nassim chose E of "Olive to terracotta, better middles" on the canvas "Il Mazzo — the
   // fading, redrawn"): olive lightens into a dusty rose by wrong a quarter of the time, then deepens into terracotta.
   // No gold (Nassim: not a fan of the orangey middle), and not a straight blend, which went dark and muddy halfway.
@@ -8582,11 +8637,12 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       <h3 class="endings-title">${x.t.label}</h3>
       <div class="endings-sub">${x.t.en} · <span class="map-sum"><strong>${x.known}</strong> of ${x.cells.length}${unit} known</span></div>
       ${x.t.intro ? `<div class="endings-note map-intro">${x.t.intro}</div>` : ''}
-      ${mapWaysBoxHTML(x)}
+      ${words.length ? `${mapWaysBoxHTML(x)}
       <div class="map-actions">
         <button type="button" class="submit map-addall${allIn ? ' in' : ''}" data-map-pick="${allIn ? 'none' : 'all'}">${allIn ? '✓ In your deck — take out' : `＋ Add all ${words.length}${forms ? ' verbs' : ''}`}</button>
         <div class="map-actions-more">${unknown.length ? `<button type="button" class="submit secondary map-practise" data-map-pick="unknown">▶ Practise the ${unknown.length}${unit} not yet known</button>` : ''}${more.join('')}</div>
-      </div>
+      </div>` : ''}
+      ${SUBJECTS[subject].ownCards ? bioOwnBlockHTML(x) : ''}
       ${group('To work on', work)}${group('Known', good)}${group('Not tried yet', fresh)}`;
   }
   // ===== I progressi (Nov 2026): analytics in the map's panel, in place of I temi =====
@@ -8935,6 +8991,168 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // redraw can put in just the rows that changed (drawNounMap) — a tap on ＋ Add rebuilt and laid out all ~3,000 squares.
   // nounMapInner is the whole of it, as one piece of HTML. Each part is trimmed: put in by outerHTML, its spaces would pile up.
   function nounMapInner() { return nounMapParts().html; }
+  // ===== Biochemistry: your own terms and topics, on the map (Dec 2026, Nassim) =====
+  // ＋ New topic at the foot of the map, ＋ New card in every topic's panel (one of yours or a built-in one); yours are
+  // listed there to edit or delete, and a topic of yours can be renamed or deleted with its cards. The forms sit in the
+  // map, so a redraw draws them again from bioDraft; the panel is drawn twice (in the row on a phone, beside the map on
+  // a computer), so nothing in them has an id: bioFocus finds the copy you can see.
+  const bioLine = v => String(v === undefined || v === null ? '' : v).replace(/\s+/g, ' ').trim();
+  const bioTerm = v => bioLine(v).replace(/^(?:a|an|the)\s+(?=\S)/i, '');   // an emulsifier: the term is emulsifier
+  const bioTidy = s => normalize(s).replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();   // as checkAnswer compares
+  const bioNewId = kind => `my-${kind}${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+  const bioVal = k => escapeHTML(String(bioDraft[k] === undefined ? '' : bioDraft[k]));
+  const bioMsgHTML = () => (bioMsg ? `<p class="bio-msg${bioMsg.ok ? ' ok' : ''}" role="${bioMsg.ok ? 'status' : 'alert'}">${escapeHTML(bioMsg.text)}</p>` : '');
+  function bioTopicFormHTML(editing) {
+    return `<form class="bio-form" data-bio-form="topic" novalidate>
+        <div class="bio-form-head">${editing ? 'Rename your topic' : 'A topic of your own'}</div>
+        <label class="bio-field"><span>English name</span><input type="text" data-bio-field="label" maxlength="40" autocomplete="off" spellcheck="false" placeholder="Fermentation" value="${bioVal('label')}"></label>
+        <label class="bio-field"><span>Vietnamese name</span><input type="text" data-bio-field="en" maxlength="60" autocomplete="off" spellcheck="false" placeholder="Lên men" value="${bioVal('en')}"></label>
+        ${bioMsgHTML()}
+        <div class="bio-form-actions"><button type="submit" class="submit">${editing ? 'Save' : 'Add the topic'}</button><button type="button" class="ghost" data-bio-act="cancel">Cancel</button></div>
+      </form>`;
+  }
+  function bioNewTopicHTML() {
+    const open = bioForm && bioForm.kind === 'topic' && !bioForm.id;
+    return `<div class="bio-new" data-part="bio-new">${open ? bioTopicFormHTML(false)
+      : '<button type="button" class="bio-new-btn" data-bio-act="new-topic"><span aria-hidden="true">＋</span> New topic</button>'}</div>`;
+  }
+  function bioCardFormHTML(t) {
+    const editing = !!bioForm.id, count = BIO_COUNTS[bioDraft.count] ? bioDraft.count : 'c';
+    return `<form class="bio-form" data-bio-form="card" novalidate>
+        <div class="bio-form-head">${editing ? 'Edit your card' : `A new card in ${escapeHTML(t.label)}`}</div>
+        <label class="bio-field"><span>Vietnamese</span><input type="text" data-bio-field="vi" maxlength="80" autocomplete="off" spellcheck="false" placeholder="chất bảo quản tự nhiên" value="${bioVal('vi')}"></label>
+        <label class="bio-field"><span>English</span><input type="text" data-bio-field="term" maxlength="60" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="natural preservative" value="${bioVal('term')}"></label>
+        <label class="bio-field"><span>A or an</span><select data-bio-field="count">${Object.entries(BIO_COUNTS).map(([k, v]) => `<option value="${k}"${k === count ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
+        <label class="bio-field"><span>Also right <small>optional · abbreviations, other spellings, commas between</small></span><input type="text" data-bio-field="alts" maxlength="200" autocomplete="off" spellcheck="false" autocapitalize="none" value="${bioVal('alts')}"></label>
+        <label class="bio-field"><span>Note <small>optional · on the back of the card</small></span><textarea data-bio-field="note" rows="2" maxlength="300" spellcheck="false">${bioVal('note')}</textarea></label>
+        ${bioMsgHTML()}
+        <div class="bio-form-actions"><button type="submit" class="submit">${editing ? 'Save' : 'Add the card'}</button><button type="button" class="ghost" data-bio-act="cancel">${editing ? 'Cancel' : 'Close'}</button></div>
+      </form>`;
+  }
+  function bioOwnBlockHTML(x) {   // a topic's panel: ＋ New card (or its form), your cards here, and a topic of yours' own buttons
+    const t = x.t, mine = bioOwnEntries().cards.filter(([, c]) => c.topic === t.key);
+    const asking = (what, act, id) => `<span class="bio-ask">Delete ${what}?</span><span class="bio-acts"><button type="button" class="ghost bio-danger" data-bio-act="${act}" data-bio-id="${id}">Delete</button><button type="button" class="ghost" data-bio-act="keep" data-bio-id="${id}">Keep it</button></span>`;
+    const row = ([id, c]) => `<li class="bio-row${bioForm && bioForm.id === id ? ' editing' : ''}">${bioConfirm === id
+      ? asking(`<strong>${escapeHTML(c.term)}</strong> and your answers to it`, 'delete-card', id)
+      : `<span class="bio-words"><span class="bio-term">${escapeHTML(c.term)}</span><span class="bio-vi">${escapeHTML(c.vi)}</span></span><span class="bio-acts"><button type="button" class="ghost" data-bio-act="edit-card" data-bio-id="${id}" aria-label="Edit ${escapeHTML(c.term)}">Edit</button><button type="button" class="ghost" data-bio-act="ask-delete" data-bio-id="${id}" aria-label="Delete ${escapeHTML(c.term)}">Delete</button></span>`}</li>`;
+    const n = mine.length, tools = !t.own ? ''
+      : bioForm && bioForm.kind === 'topic' && bioForm.id === t.key ? bioTopicFormHTML(true)
+      : `<div class="bio-tools">${bioConfirm === t.key ? asking(`<strong>${escapeHTML(t.label)}</strong>${n ? ` and its ${n === 1 ? 'card' : `${n} cards`}` : ''}`, 'delete-topic', t.key)
+        : `<span class="bio-mark">Your topic</span><span class="bio-acts"><button type="button" class="ghost" data-bio-act="rename-topic" data-bio-id="${t.key}">Rename</button><button type="button" class="ghost" data-bio-act="ask-delete" data-bio-id="${t.key}">Delete topic</button></span>`}</div>`;
+    return `<div class="endings-note bio-own">
+        ${bioForm && bioForm.kind === 'card' && bioForm.topic === t.key ? bioCardFormHTML(t) : `<button type="button" class="submit secondary bio-add" data-bio-act="new-card" data-bio-id="${t.key}">＋ New card</button>`}
+        ${n ? `<div class="en-label">Your cards here · ${n}</div><ul class="bio-rows">${mine.map(row).join('')}</ul>` : ''}
+        ${tools}
+      </div>`;
+  }
+  function bioFocus(sel) {   // the copy you can see: the panel beside the map, or the one in the row
+    const box = document.getElementById('noun-map');
+    if (!box) return;
+    const all = [...box.querySelectorAll(sel)];
+    const el = all.find(e => e.getClientRects().length > 0) || all[0];   // laid out: the panel is fixed on a computer, so offsetParent can't tell
+    if (el) el.focus();
+  }
+  function bioAct(act, id) {
+    const own = bioOwnLoad(), rec = id && bioIsObj(own[id]) ? own[id] : null;
+    let focus = null;
+    bioMsg = null;
+    if (act === 'new-topic') { bioForm = { kind: 'topic', id: null }; bioDraft = {}; bioConfirm = null; focus = '[data-bio-field="label"]'; }
+    else if (act === 'new-card') { bioForm = { kind: 'card', id: null, topic: id }; bioDraft = { count: 'c' }; bioConfirm = null; focus = '[data-bio-field="vi"]'; }
+    else if (act === 'edit-card' && rec) {
+      bioForm = { kind: 'card', id, topic: rec.topic };
+      bioDraft = { vi: rec.vi, term: rec.term, count: rec.count, alts: (Array.isArray(rec.alts) ? rec.alts : []).join(', '), note: rec.note || '' };
+      bioConfirm = null; focus = '[data-bio-field="term"]';
+    } else if (act === 'rename-topic' && rec) { bioForm = { kind: 'topic', id }; bioDraft = { label: rec.label, en: rec.en || '' }; bioConfirm = null; focus = '[data-bio-field="label"]'; }
+    else if (act === 'ask-delete') { bioConfirm = id; focus = '[data-bio-act="keep"]'; }
+    else if (act === 'keep') { bioConfirm = null; focus = `[data-bio-act="ask-delete"][data-bio-id="${id}"]`; }
+    else if (act === 'delete-card') { const topic = rec ? rec.topic : mapOpen; bioDelete([id]); focus = `[data-bio-act="new-card"][data-bio-id="${topic}"]`; }
+    else if (act === 'delete-topic') {
+      bioDelete([...Object.keys(own).filter(k => bioIsObj(own[k]) && own[k].type === 'card' && own[k].topic === id), id]);
+      if (mapOpen === id) { mapOpen = null; syncRoute(); }
+      focus = '[data-bio-act="new-topic"]';
+    } else if (act === 'cancel') {
+      focus = !bioForm ? null : bioForm.kind === 'topic' ? (bioForm.id ? `[data-bio-act="rename-topic"][data-bio-id="${bioForm.id}"]` : '[data-bio-act="new-topic"]')
+        : bioForm.id ? `[data-bio-act="edit-card"][data-bio-id="${bioForm.id}"]` : `[data-bio-act="new-card"][data-bio-id="${bioForm.topic}"]`;
+      bioForm = null; bioDraft = {};
+    }
+    drawNounMap();
+    if (focus) bioFocus(focus);
+  }
+  function bioDelete(ids) {   // cards or topics of yours, and the cards' records: answers, schedules, the association
+    const own = bioOwnLoad(), cfg = SUBJECTS.biochem;
+    ids.forEach(id => { delete own[id]; });
+    for (const key of [...Object.values(cfg.statsKeys).flatMap(k => [k, `${k}:srs`]), cfg.assocKey]) {
+      try {
+        const o = JSON.parse(mzStore.getItem(key) || 'null');
+        if (bioIsObj(o) && ids.some(id => id in o)) { ids.forEach(id => { delete o[id]; }); mzStore.setItem(key, JSON.stringify(o)); }
+      } catch (e) { /* storage unavailable */ }
+    }
+    bioConfirm = null;
+    if (bioForm && (ids.includes(bioForm.id) || ids.includes(bioForm.topic))) { bioForm = null; bioDraft = {}; }
+    bioOwnSave(own);
+    if (subject === 'biochem') { stats = loadStats(); associations = loadAssociations(); }
+    updateReadout();   // a card in your hand goes from it
+  }
+  function bioSubmit(form) {
+    form.querySelectorAll('[data-bio-field]').forEach(el => { bioDraft[el.dataset.bioField] = el.value; });
+    if (!bioForm) return;
+    const d = bioDraft, own = bioOwnLoad(), now = Date.now(), cfg = SUBJECTS.biochem, editing = bioForm.id;
+    const fail = (text, field) => { bioMsg = { text, ok: false }; drawNounMap(); bioFocus(`[data-bio-field="${field}"]`); };
+    if (editing && !bioIsObj(own[editing])) { bioForm = null; bioDraft = {}; drawNounMap(); return; }   // deleted on another device meanwhile
+    if (form.dataset.bioForm === 'topic') {
+      const label = bioLine(d.label), en = bioLine(d.en);
+      if (!label) return fail('Give the topic an English name.', 'label');
+      if (!en) return fail('Give the topic a Vietnamese name too.', 'en');
+      const twin = cfg.themes.find(t => t.key !== editing && t.label.toLowerCase() === label.toLowerCase());
+      if (twin) return fail(`There’s a topic called ${twin.label} already.`, 'label');
+      bioMsg = null;
+      if (editing) {
+        own[editing] = { ...own[editing], label, en, at: now };
+        bioForm = null; bioDraft = {};
+        bioOwnSave(own);
+        drawNounMap();
+        bioFocus(`[data-bio-act="rename-topic"][data-bio-id="${editing}"]`);
+        return;
+      }
+      const id = bioNewId('t');
+      own[id] = { type: 'topic', label, en, made: now, at: now };
+      bioOwnSave(own);
+      mapOpen = id;   // its panel opens, ready for its first card
+      bioForm = { kind: 'card', id: null, topic: id }; bioDraft = { count: 'c' };
+      bioMsg = { text: `✓ ${label} is on the map. Now its first card.`, ok: true };
+      drawNounMap();
+      syncRoute();
+      bioFocus('[data-bio-field="vi"]');
+      return;
+    }
+    const vi = bioLine(d.vi), term = bioTerm(d.term), count = BIO_COUNTS[d.count] ? d.count : 'c';
+    if (!vi) return fail('Write the Vietnamese.', 'vi');
+    if (!term) return fail('Write the English term.', 'term');
+    if (!bioTidy(term)) return fail('The English term needs letters or numbers.', 'term');
+    const others = cfg.items.filter(n => n.noun !== editing), topicOf = n => (cfg.themes.find(t => t.nouns.includes(n.noun)) || {}).label;
+    const taken = others.find(n => [n.it, ...(n.alts || [])].some(a => bioTidy(a) === bioTidy(term)));
+    if (taken) return fail(`${taken.it} is a card already${topicOf(taken) ? `, in ${topicOf(taken)}` : ''}.`, 'term');
+    const twin = others.find(n => bioLine(n.en).toLowerCase() === vi.toLowerCase());
+    if (twin) return fail(`${twin.it} has that Vietnamese already: add a word in brackets to tell them apart.`, 'vi');
+    const alts = [...new Set(String(d.alts || '').split(/[,;\n]/).map(bioTerm).filter(a => bioTidy(a) && bioTidy(a) !== bioTidy(term)))];
+    const note = String(d.note || '').trim().slice(0, 300);
+    if (editing) {
+      own[editing] = { ...own[editing], vi, term, count, alts, note, at: now };
+      bioForm = null; bioDraft = {}; bioMsg = null;
+      bioOwnSave(own);
+      drawNounMap();
+      bioFocus(`[data-bio-act="edit-card"][data-bio-id="${editing}"]`);
+      return;
+    }
+    const id = bioNewId('c'), topic = bioForm.topic, inHand = subject === 'biochem' && syncDeckTopics().includes(topic);
+    own[id] = { type: 'card', topic, vi, term, count, alts, note, made: now, at: now };
+    bioOwnSave(own);
+    if (inHand) { selectedNouns.add(id); updateReadout(); }   // its topic is in your hand: so is the card
+    bioDraft = { count };   // the next one, likely the same kind
+    bioMsg = { text: `✓ ${term} added. The next one?`, ok: true };
+    drawNounMap();
+    bioFocus('[data-bio-field="vi"]');
+  }
   function nounMapParts() {
     { const mp = mapPrefs(); if (mp.hidden || mp.sortBy !== 'known') saveMapPrefs(Object.assign({}, mp, { hidden: false, sortBy: 'known' })); }   // most known first, always shown (Nov 2026)
     const p = mapPrefs(), dir = DIR_LABELS[mapDir(subject)].long;
@@ -8948,17 +9166,17 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const grouped = sc.forms && activePersons().length > 1;   // each verb's forms side by side (one person: a square a verb, as ever)
     const strip = x => grouped ? formVerbGroups(x).map(g => `<span class="map-verb">${g.cells.map(sq).join('')}</span>`).join('') : x.cells.map(sq).join('');
     const row = x => {
-      const isOpen = open === x, inDeck = x.t.nouns.filter(k => selectedNouns.has(k)).length, added = inDeck === x.t.nouns.length && topicInHand(x.t);
+      const isOpen = open === x, inDeck = x.t.nouns.filter(k => selectedNouns.has(k)).length, added = inDeck === x.t.nouns.length && topicInHand(x.t), none = !x.t.nouns.length;
       const subs = cfg.themes.filter(o => o.sub === x.t.key).length;   // a topic with rows inside it (da + persona): they show the squares, it adds them all
       return `
         <div class="map-row${isOpen ? ' open' : ''}${subs ? ' map-parent' : ''}${x.t.sub ? ' map-sub' : ''}${x.done ? ' done' : ''}" data-topic="${x.t.key}"${x.t.group ? ` data-group="${x.t.group}"` : ''}${x.t.sub ? ` data-sub="${x.t.sub}"` : ''}>
           <div class="map-line">
           <button type="button" class="map-head" aria-expanded="${isOpen}" aria-label="${escapeHTML(`${x.t.label}, ${x.t.en}: ${x.known} of ${x.cells.length}${unit} known (${mapTopicPct(x)})${x.done ? ', completo per ora' : ''}, ${x.tried.length} practised${x.fading.length ? `, ${x.fading.length} fading` : ''}${!subs && x.ways === 'open' ? ', English → Vietnamese open' : ''}${inDeck ? `, ${inDeck} in your deck` : ''}`)}">
             <span class="map-name"><span class="map-it">${x.t.label}</span><span class="map-en">${x.t.en}<span class="map-n"> · ${x.cells.length}${unit}</span></span>${mapNotesHTML(x)}${inDeck ? `<span class="map-indeck">● ${inDeck} in your deck</span>` : ''}</span>
-            ${subs ? `<span class="map-strip map-subs-note" aria-hidden="true">${['', 'one', 'two', 'three', 'four', 'five', 'six'][subs] || subs} patterns ↓</span>` : `<span class="map-strip${grouped ? ' map-forms' : ''}" aria-hidden="true">${strip(x)}</span>`}
+            ${subs ? `<span class="map-strip map-subs-note" aria-hidden="true">${['', 'one', 'two', 'three', 'four', 'five', 'six'][subs] || subs} patterns ↓</span>` : none ? '<span class="map-strip map-subs-note" aria-hidden="true">no cards yet</span>' : `<span class="map-strip${grouped ? ' map-forms' : ''}" aria-hidden="true">${strip(x)}</span>`}
             ${mapScoreHTML(x)}
           </button>
-          ${x.ripassa ? mapRipassaHTML(x, x.t.label) : ''}<button type="button" class="map-add${added ? ' in' : ''}" data-map-toggle="${x.t.key}" aria-pressed="${added}" title="${added ? `Take ${escapeHTML(x.t.label)} out of your deck` : `Put all ${x.t.nouns.length} of ${escapeHTML(x.t.label)} in your deck`}"><span class="map-card" data-n="${x.t.nouns.length}" aria-hidden="true"></span><span class="vh">${added ? '✓ In deck' : subs ? '＋ Add all' : '＋ Add'}</span></button>
+          ${x.ripassa ? mapRipassaHTML(x, x.t.label) : ''}<button type="button" class="map-add${added ? ' in' : ''}" data-map-toggle="${x.t.key}" aria-pressed="${added}"${none ? ' disabled' : ''} title="${added ? `Take ${escapeHTML(x.t.label)} out of your deck` : `Put all ${x.t.nouns.length} of ${escapeHTML(x.t.label)} in your deck`}"><span class="map-card" data-n="${x.t.nouns.length}" aria-hidden="true"></span><span class="vh">${added ? '✓ In deck' : subs ? '＋ Add all' : '＋ Add'}</span></button>
           </div>
           ${isOpen ? `<div class="endings map-inline">${mapDetailHTML(x, false, sc.forms)}</div>` : ''}
         </div>`;
@@ -8970,7 +9188,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
         <div class="map-rows${topics.some(x => x.ripassa) ? ' has-ripassa' : ''}">${cfg.themeGroups   // Possessivi (Nov 2026): Di chi? then Casi speciali, in teaching order — mio before loro
           ? cfg.themeGroups.map(([g, label, en]) => `<div class="map-group" data-group="${g}" data-label="${escapeHTML(label)}"><span class="map-group-name">${label}</span><span class="map-group-en">${en}</span></div>`
               + inOrder.filter(x => x.t.group === g).map(rowPart).join('')).join('')
-          : topics.map(rowPart).join('')}${cfg.pronomi ? `<div class="map-group map-later"><span class="map-group-name">Più avanti</span><span class="map-group-en">later</span></div><p class="map-later-note"><em>Me lo, glielo</em> — the doubled forms come with the past tense: <em>gliel'ho detto</em>, I told him.</p>` : ''}</div>
+          : topics.map(rowPart).join('')}${cfg.ownCards ? part('bio-new', bioNewTopicHTML()) : ''}${cfg.pronomi ? `<div class="map-group map-later"><span class="map-group-name">Più avanti</span><span class="map-group-en">later</span></div><p class="map-later-note"><em>Me lo, glielo</em> — the doubled forms come with the past tense: <em>gliel'ho detto</em>, I told him.</p>` : ''}</div>
         ${part('panel', `<aside class="endings map-panel" id="map-panel" data-panel-of="${open ? escapeHTML(open.t.key) : ''}" aria-label="${open ? escapeHTML(open.t.label) : 'The topic you open'}">${open ? mapDetailHTML(open, true, sc.forms) : mapProgressHTML()}</aside>`)}
       </div>`;
     const byId = new Map(parts);
@@ -9011,17 +9229,23 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (rows) for (const el of rows.children) if (el.dataset && el.dataset.topic) live.set(`row:${el.dataset.topic}`, el);
     const panel = box.querySelector('#map-panel');
     if (panel) live.set('panel', panel);
+    box.querySelectorAll('[data-part]').forEach(el => live.set(el.dataset.part, el));
     if (changed.some(([id]) => !live.has(id))) return false;
     const had = document.activeElement, keep = had && box.contains(had) ? mapFocusKey(had) : null;
     for (const [id, html] of changed) {
       if (id === 'panel') keepPanelScroll(() => { live.get(id).outerHTML = html; });
       else live.get(id).outerHTML = html;
     }
-    if (keep && !box.contains(had)) { const back = box.querySelector(keep); if (back) back.focus({ preventScroll: true }); }
+    if (keep && !box.contains(had)) {
+      const back = box.querySelector(keep);
+      if (back) { back.focus({ preventScroll: true }); if (typeof back.setSelectionRange === 'function' && back.type !== 'select-one') try { back.setSelectionRange(back.value.length, back.value.length); } catch (e) { /* not text */ } }
+    }
     return true;
   }
   function mapFocusKey(el) {   // the button the focus was on, found again in the redrawn row
     const q = (attr, v) => `[${attr}="${String(v).replace(/["\\]/g, m => `\\${m}`)}"]`;
+    const fld = el.closest('[data-bio-field]');   // a box of Biochemistry's forms: the same one, in the same copy of the panel
+    if (fld) return `${fld.closest('#map-panel') ? '#map-panel ' : fld.closest('.map-inline') ? '.map-inline ' : '.bio-new '}${q('data-bio-field', fld.dataset.bioField)}`;
     const b = el.closest('[data-map-toggle], [data-map-ripassa], [data-map-noun], [data-map-pick], [data-prog-play], [data-prog-person], [data-prog-range], [data-map-close]');
     if (b) for (const a of ['data-map-toggle', 'data-map-ripassa', 'data-map-noun', 'data-map-pick', 'data-prog-play', 'data-prog-person', 'data-prog-range']) if (b.hasAttribute(a)) return q(a, b.getAttribute(a));
     if (b) return '[data-map-close]';
@@ -9069,7 +9293,19 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       const chart = e.target.closest && e.target.closest('.prog-chart');
       if (chart && !chart.contains(e.relatedTarget)) progHideTip(chart);
     });
+    box.addEventListener('submit', e => {   // Biochemistry: a term or a topic of your own
+      const form = e.target.closest && e.target.closest('[data-bio-form]');
+      if (!form) return;
+      e.preventDefault();
+      bioSubmit(form);
+    });
+    const bioKeep = e => { const fld = e.target.closest && e.target.closest('[data-bio-field]'); if (fld) bioDraft[fld.dataset.bioField] = fld.value; };
+    box.addEventListener('input', bioKeep);
+    box.addEventListener('change', bioKeep);
+    box.addEventListener('keydown', e => { if (e.key === 'Escape' && e.target.closest && e.target.closest('[data-bio-form]')) { e.preventDefault(); bioAct('cancel'); } });
     box.addEventListener('click', e => {
+      const bio = e.target.closest('[data-bio-act]');
+      if (bio) { bioAct(bio.dataset.bioAct, bio.dataset.bioId || null); return; }
       const rip = e.target.closest('[data-map-ripassa]');
       if (rip) {   // a topic's fading words (Nov 25)
         const th = themeByKey(rip.dataset.mapRipassa);
@@ -9942,7 +10178,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   const BACKUP_APP = 'bo-bai';
 
   function storageKeys() {
-    const keys = new Set([SUBJECT_KEY, AUDIO_KEY, RIPASSO_DIR_KEY, RACCONTI_WORDS_KEY, RACCONTI_READ_KEY, RACCONTI_WRITE_KEY, PATTERNS_KEY, VERB_PERSONS_KEY, LAST_DECK_KEY, HAND_KEY, FREE_LOOK_KEY, SCENE_KEY]);
+    const keys = new Set([SUBJECT_KEY, AUDIO_KEY, RIPASSO_DIR_KEY, RACCONTI_WORDS_KEY, RACCONTI_READ_KEY, RACCONTI_WRITE_KEY, PATTERNS_KEY, VERB_PERSONS_KEY, LAST_DECK_KEY, HAND_KEY, FREE_LOOK_KEY, SCENE_KEY, BIO_OWN_KEY]);
     for (const s of Object.values(SUBJECTS)) {
       if (!s.statsKeys) continue;   // Presente: its parts' stores
       Object.values(s.statsKeys).forEach(k => { keys.add(k); keys.add(`${k}:srs`); if (s.map) keys.add(`${k}:hist`); });
@@ -10022,6 +10258,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     keys.set(LAST_DECK_KEY, 'latest');     // L'ultimo mazzo: the round played last, on any device
     keys.set(FREE_LOOK_KEY, 'latest');     // the new words whose one free skip was taken, on any device
     keys.set(SCENE_KEY, 'scene');          // Scenes: what's named in each picture, since it was last started afresh
+    keys.set(BIO_OWN_KEY, 'latest');       // Biochemistry: your own terms and topics, each the newer edit
     return keys;
   }
   const syncIsObj = v => !!v && typeof v === 'object' && !Array.isArray(v);
@@ -10175,6 +10412,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       meta.epochs[key] = +e || 0;
     }
     syncSaveMeta(meta);
+    bioOwnApply();   // terms and topics added on another device
     raccontiRebuild();   // marks from another device: the stories' deck, rebuilt
     redrawSetup();
     sceneRefresh();   // a picture open: its names from the other device too
@@ -10586,6 +10824,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     syncMarkReset([...syncedKeys().keys()]);
     let saved = null;
     try { saved = mzStore.getItem(SUBJECT_KEY); } catch (e) { /* ignore */ }
+    bioOwnApply();   // the backup's own terms
     raccontiRebuild();
     loadHand();   // the backup's hand, if it has one
     applySubject(SUBJECTS[saved] ? saved : subject);
@@ -10719,7 +10958,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // caches; when they differ, a banner offers to reload. Checked a few seconds after opening, whenever the
   // page comes back into view, and every ten minutes while in view (where there's a service worker — a real
   // browser; the tests call checkForUpdate themselves).
-  const BUILD = '2026-12-12T23:05Z';
+  const BUILD = '2026-12-13T12:55Z';
   let updateDismissed = false;
   async function checkForUpdate() {
     if (updateDismissed || !/^https?:$/.test(location.protocol) || typeof fetch !== 'function') return;
@@ -12911,6 +13150,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (e.target.id === 'focus-modal') closeFocusModal();
   });
 
+  bioOwnApply();   // Biochemistry: your own terms and topics, before the address, your hand and the page need them
   // Initial mount: reopen whichever subject was used last
   let initialSubject = 'nouns';
   try {

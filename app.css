@@ -4212,3 +4212,41 @@
   @media (max-width: 760px) {   /* room to scroll the thing named above the sheet */
     .container[data-view="scena"][data-sc-card] .sc-play { padding-bottom: 70vh; }
   }
+
+  /* ===== Biochemistry: your own terms and topics (Dec 2026, Nassim) =====
+     ＋ New topic at the foot of the map, dashed like a card still to fill in; in a topic's panel ＋ New card, its form,
+     your cards there with Edit and Delete, and a topic of yours' own Rename and Delete. Boxes at 16px: a phone doesn't zoom. */
+  .map-add:disabled { opacity: 0.35; cursor: default; }
+  .bio-new { padding: 12px 0 4px; }
+  .bio-new-btn { display: block; width: 100%; padding: 14px 16px; border: 1px dashed rgba(28, 22, 17, 0.3); border-radius: 4px; background: none; color: var(--ink-soft); font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; text-align: left; cursor: pointer; transition: color 0.15s, border-color 0.15s; }
+  .bio-new-btn:hover, .bio-new-btn:focus-visible { color: var(--ink); border-color: var(--ink); }
+  .bio-new .bio-form { padding: 14px 16px; border: 1px dashed rgba(28, 22, 17, 0.3); border-radius: 4px; background: var(--paper); }
+  .bio-own { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .bio-own .bio-add { width: 100%; padding: 12px 14px; }
+  .bio-form { display: flex; flex-direction: column; gap: 10px; min-width: 0; margin: 0; }
+  .bio-form-head { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; line-height: 1.2; color: var(--ink); overflow-wrap: anywhere; }
+  .bio-field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .bio-field > span { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+  .bio-field small { font-size: 10px; letter-spacing: 0.02em; text-transform: none; color: var(--ink-faded); }
+  .bio-field input, .bio-field select, .bio-field textarea { box-sizing: border-box; width: 100%; min-width: 0; padding: 8px 10px; border: 1px solid rgba(28, 22, 17, 0.22); border-radius: 3px; background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif; font-size: 16px; }
+  .bio-field textarea { min-height: 56px; resize: vertical; line-height: 1.4; }
+  .bio-field input:focus, .bio-field select:focus, .bio-field textarea:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 2px rgba(28, 22, 17, 0.06); }
+  .bio-field input::placeholder, .bio-field textarea::placeholder { color: var(--ink-faded); opacity: 0.7; }
+  .bio-msg { margin: 0; font-size: 13px; line-height: 1.4; color: var(--terracotta); overflow-wrap: anywhere; }
+  .bio-msg.ok { color: var(--olive); }
+  .bio-form-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 18px; }
+  .bio-form-actions .submit { flex: 1 1 auto; padding: 12px 14px; }
+  .bio-form-actions .ghost { font-size: 13px; }
+  .bio-own .en-label { margin: 4px 0 0; }
+  .bio-rows { list-style: none; margin: 0; padding: 0; }
+  .bio-row, .bio-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 14px; padding: 7px 0; border-top: 1px solid rgba(28, 22, 17, 0.08); }
+  .bio-row:first-child { border-top: 0; }
+  .bio-words { display: flex; flex-direction: column; flex: 1 1 150px; min-width: 0; }
+  .bio-term { font-family: 'Cormorant Garamond', serif; font-size: 17px; line-height: 1.2; color: var(--ink); overflow-wrap: anywhere; }
+  .bio-vi { font-size: 12px; color: var(--ink-faded); overflow-wrap: anywhere; }
+  .bio-row.editing .bio-term { font-style: italic; color: var(--gold); }
+  .bio-acts { display: flex; gap: 14px; flex: none; margin-left: auto; }
+  .bio-acts .ghost { font-size: 12px; min-height: 28px; }
+  .bio-ask { flex: 1 1 150px; min-width: 0; font-size: 13px; color: var(--ink); overflow-wrap: anywhere; }
+  .ghost.bio-danger { color: var(--terracotta); text-decoration-color: rgba(162, 62, 44, 0.4); }
+  .bio-mark { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
