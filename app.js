@@ -9491,7 +9491,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (!card.example) return '';
     const [it, en] = card.example, word = String(card.exampleWord || card.italian).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const marked = escapeHTML(it).replace(new RegExp(`(^|[^\\p{L}])(${word})(?![\\p{L}])`, 'giu'), '$1<strong>$2</strong>');
-    return `<div class="feedback-example"><span class="ex-it" lang="en-GB">${marked}</span>${en ? `<span class="ex-en">${escapeHTML(en)}</span>` : ''}</div>`;
+    return `<div class="feedback-example"><span class="ex-it" lang="en-GB">${marked}</span>${en ? ` <span class="ex-en">${escapeHTML(en)}</span>` : ''}</div>`;
   }
   // What a card says aloud: the Italian answer, with the pronoun for a conjugation
   function sayText(card) {
@@ -10076,10 +10076,10 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     } else if (p.rep >= passivePrefs.reps) p.rep = passivePrefs.reps - 1;
     passiveShow();
   }
-  // Under the head: the word's journey, then its note with the example under it, as on a typed card's back (not folded: nothing to type)
+  // Under the head: the word's journey, then its note with the example run on, as on a typed card's back (not folded: nothing to type)
   function passiveNotesHTML(card) {
     const line = (label, html) => html ? `<div class="fb-line ruled"><span class="fb-lbl" data-gloss="${label}">${label}</span>${html}</div>` : '';
-    const lines = line('note', (card.note ? `<div class="feedback-note">${card.note}</div>` : '') + exampleHTML(card));
+    const lines = line('note', card.note ? `<div class="feedback-note">${card.note} ${exampleHTML(card)}</div>` : exampleHTML(card));   // the example runs on (exampleRunOn)
     return originHTML(card) + (lines ? `<div class="fb-lines">${lines}</div>` : '');
   }
   // What's playing: the card, the repeat, where in the deck, and the play button
@@ -10873,13 +10873,18 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     ans.setAttribute('aria-readonly', on ? 'true' : 'false');
     if (on) ans.dataset.locked = '1'; else delete ans.dataset.locked;
   }
-  // A long note scrolls inside the card: its last lines fade (.scrolls). The card had a footer line repeating the retype
-  // hint until Dec 2026 (Nassim: unnecessary — after a miss the box turns terracotta and the button says Riscrivi); the
-  // hint stays, visually hidden, for screen readers
+  // A long back scrolls inside the card: its foot fades (.scrolls) while there's more below — none when it all fits, none
+  // once you've scrolled to the end (Dec 16 2026, Nassim: the fade says it scrolls). Checked as the card changes, as it
+  // scrolls, as the window resizes and once the fonts are in. The card had a footer line repeating the retype hint until
+  // Dec 2026 (Nassim: unnecessary — after a miss the box turns terracotta and the button says Riscrivi); the hint stays,
+  // visually hidden, for screen readers
   const syncCardScroll = () => {
     const fb = document.getElementById('feedback');
-    if (fb) { const more = !fb.classList.contains('hidden') && fb.scrollHeight > fb.clientHeight + 1; if (fb.classList.contains('scrolls') !== more) fb.classList.toggle('scrolls', more); }
+    if (fb) { const more = !fb.classList.contains('hidden') && fb.scrollHeight - fb.scrollTop - fb.clientHeight > 2; if (fb.classList.contains('scrolls') !== more) fb.classList.toggle('scrolls', more); }
   };
+  document.addEventListener('scroll', e => { if (e.target && e.target.id === 'feedback') syncCardScroll(); }, { capture: true, passive: true });
+  window.addEventListener('resize', syncCardScroll);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncCardScroll, () => {});
   // Watching the whole game area also caught every redraw of the setup page, holding each old page until
   // the records were delivered — so it watches the round's card alone, and nothing on the setup page
   const scrollObserver = typeof MutationObserver === 'function' ? new MutationObserver(syncCardScroll) : null;
@@ -12674,6 +12679,12 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     ['.feedback-note:not(.pp-why) | .feedback-example', 'note', 'ruled fold'], ['#assoc-foot', 'association', 'fb-line-add']];
   const FB_SUB = '.fb-meaning, .fb-wrote, .override-btn, .gate-note, .sent-diff';
   const PENCIL_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h4L19 9l-4-4L4 16z"></path><path d="M14 6l4 4"></path></svg>';
+  // The example runs on in the note's paragraph (Dec 16 2026, Nassim: the gap under the note wasted precious height):
+  // moved to the note's end, it reads as one more sentence — its Italian as the note's Italian is, the word bold.
+  function exampleRunOn(line) {
+    const note = line.querySelector(':scope > .feedback-note:not(.pp-why)'), ex = line.querySelector(':scope > .feedback-example');
+    if (note && ex) note.append(' ', ex);
+  }
   function shapeBack(fb) {
     const body = fb && fb.querySelector('.feedback-body');
     if (!body || body.querySelector(':scope > .fb-head')) return;
@@ -12721,6 +12732,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       lbl.textContent = label;
       lbl.dataset.gloss = label;
       line.append(lbl, ...items);
+      exampleRunOn(line);
       lines.append(line);
     }
     const origin = body.querySelector(':scope > .origin');
