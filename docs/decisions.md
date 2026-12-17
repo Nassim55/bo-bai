@@ -299,3 +299,33 @@ The translators flagged these as uncertain:
 - Nassim chose C1 of Il Mazzo's canvas *Il Mazzo — the card as real card* (14ZAmZsBw7Vzd9vCpbbsLA) for Il Mazzo, then asked for it here. The same block ends `app.css`: sharp corners and a plain face. The same day Nassim dropped C1's linen (its lines read as little squares) and both lines of its printed frame (`.card::after` is `content: none`), so the corner marks and the back's stamp keep their old places. The № stays top right, with no second index at the foot.
 - In a round the next two cards of the deck lie askew beneath it: `#game-area::before` and `::after`, pinned to the round's card (or the one peeked at, never the dealt-away ghost) by anchor positioning, inside `@supports (anchor-name: …)`; without it the card shows alone. The card's own `overflow: hidden` clips its pseudo-elements, so it can't draw them itself. The deck first touched the Check button, so the card keeps more room under it (34px, 22px on a phone) and the lower card drops less; on a phone, upright or on its side, the deck sits closer. Il Mazzo's `docs/decisions.md` has the rest.
 - **Tests.** `tests/card-face.test.js`.
+
+## 2026-12-17 · Il Mazzo's changes of 13–17 Dec, brought over
+
+Nassim asked for Il Mazzo's recent changes here, all but the iPhone app's. Il Mazzo's `docs/decisions.md` has the why of each; what differs here:
+
+| Change | Here |
+|---|---|
+| The gap above the floating band is the page itself | As Il Mazzo |
+| The card's back fills a phone's screen; the check key reads *Next* (Il Mazzo's *Avanti*, aria-label *Next card*); the retyped word opens the back; the swipe | Tests: `back-full` |
+| The keys under your thumbs: type on the lift, the nearest key, ⌫ held repeats, the answer box's mirror and cursor | The top row is punctuation, not accents. Tests: `kb-touch` |
+| The round's top: no doubled gap under a home-screen phone's status bar | As Il Mazzo |
+| A resumed deck rebuilds each card from today's data | Tests: `saved-deck` |
+| Notes run on: no `<br>` before the tip | All 2,074 in `content/*.json`, Biochemistry's too, and the 13–19 numbers' note. The adjectives' forms line (*big → bigger → biggest*), which the build adds, keeps its line. `bobai` refuses a `<br>` |
+| The example runs on after the note; cards 58px taller; the foot fades only while there's more below, 120px (80px on a phone) | Tests: `card-back` |
+| Pages deploy waits and tries once more | As Il Mazzo |
+| Quicker tests: one stylesheet parse and one data check per process | As Il Mazzo; the suite order is Bộ Bài's own |
+| The end card, cleaner, with the round's topics (no message, no headings, × to leave, faint rings on the squares) | *⇄ EN → VI now open*; a band shows no words. Tests: `round-topics` (on a noun topic, not Mio) |
+| Known, eased: out at 3 wrong in a row, a 4th miss in the last 10, more than 1 in 3 over the last 20; How it's scored as two tables | *↻ Review*, *⇄ EN → VI*. Tests: `knowing` (Il Mazzo's, on Bộ Bài's words) |
+
+**Left out.**
+
+| Change | Why |
+|---|---|
+| The iPhone app (`native/`) | Nassim's choice |
+| The fonts, the site's own | Done for the iPhone app, and Il Mazzo's files hold only Latin: Bộ Bài's Vietnamese needs Google's Vietnamese sets too |
+| The icon, 4C | Il Mazzo's App Store icon |
+| Il percorso (eight changes) | Hidden here since the copy |
+| Synonyms on the card's back | Il Mazzo's Italian data; never brought here |
+| Italian content: everyday nouns and *Materiali*, the adverbs' prompts (*più*, *affatto*, *davvero*, *molto*…) | Italian words; English equivalents would be new content |
+| Suites sharing processes (`tests/worker.js`) | 16 suites run in 15 s here |
