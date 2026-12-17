@@ -42,9 +42,10 @@ const P_ = k => `bo-bai:${k}`;   // Bộ Bài's keys, as the device keeps them
   const NEW = ['skirting board', 'vineyard', 'curtain', 'geranium', 'doormat', 'tile', 'cooker hood', 'chilli', 'pestle and mortar', 'ladle', 'whisk', 'grater', 'knob',
     'dish rack', 'chopping board', 'lid', 'steam', 'scales', 'rolling pin', 'drawing', 'magnet', 'jug', 'cork', 'fruit bowl', 'saucer', 'crate', 'clock', 'vase', 'basket',
     'cupboard', 'colander', 'coat rack'];
-  const added = NOUNS_B.filter(n => n.topics || n.after || ['colander', 'coat rack'].includes(n.answer)).map(n => n.answer);
-  ok(ev('NOUN_ITEMS.length') === 1460 && NEW.length === 32 && added.length === 32 && added.every(k => NEW.includes(k)) && NEW.every(k => things.some(t => t.noun === k)),
-     `1,460 nouns: 32 new, every one of them in the picture (${ev('NOUN_ITEMS.length')})`);
+  // (the nouns after them, from January on, are Dec 17's everyday nouns: tests/everyday-nouns.test.js)
+  const added = NOUNS_B.slice(0, NOUNS_B.findIndex(n => n.answer === 'January')).filter(n => n.after || ['colander', 'coat rack'].includes(n.answer)).map(n => n.answer);
+  ok(NEW.length === 32 && added.length === 32 && added.every(k => NEW.includes(k)) && NEW.every(k => things.some(t => t.noun === k)),
+     `32 new nouns, every one of them in the picture (${added.length})`);
   const lacks = NEW.filter(k => !ev(`(() => { const n = NOUN_ITEMS.find(x => x.noun === ${JSON.stringify(k)}); return !!(n && n.it === n.noun && n.note && ORIGINS.n.has(n.noun)
     && NOUN_FREQUENCY_ORDER.includes(n.noun) && NOUN_THEMES.some(t => t.nouns.includes(n.noun))); })()`));
   ok(lacks.length === 0, `each with a note, an origin line, a place in the frequency order and a topic${lacks.length ? ` — not: ${lacks.join(', ')}` : ''}`);
@@ -56,7 +57,7 @@ const P_ = k => `bo-bai:${k}`;   // Bộ Bài's keys, as the device keeps them
   ok(new Set(prompts).size === prompts.length, 'Vietnamese prompts still all different');
   const order = ev('NOUN_FREQUENCY_ORDER');
   const misplaced = NOUNS_B.filter(n => n.after && !(order.indexOf(n.answer) > order.indexOf(n.after) && order.indexOf(n.after) >= 0)).map(n => n.answer);
-  ok(misplaced.length === 0 && order.length === 1460 && new Set(order).size === 1460, `each ranked just after the noun it was placed by${misplaced.length ? ` — not: ${misplaced.join(', ')}` : ''}`);
+  ok(misplaced.length === 0 && order.length === 1545 && new Set(order).size === 1545, `each ranked just after the noun it was placed by${misplaced.length ? ` — not: ${misplaced.join(', ')}` : ''}`);
   const themed = NOUNS_B.filter(n => n.topics).flatMap(n => n.topics.map(t => [n.answer, t])).filter(([k, t]) => !ev(`NOUN_THEMES.find(x => x.key === ${JSON.stringify(t)}).nouns.includes(${JSON.stringify(k)})`));
   ok(themed.length === 0, `and in each of its topics${themed.length ? ` — not: ${themed.map(x => x.join(' in ')).join(', ')}` : ''}`);
   const count = k => ev(`NOUN_ITEMS.find(n => n.noun === ${JSON.stringify(k)}).count`);

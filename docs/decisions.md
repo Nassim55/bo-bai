@@ -327,5 +327,22 @@ Nassim asked for Il Mazzo's recent changes here, all but the iPhone app's. Il Ma
 | The icon, 4C | Il Mazzo's App Store icon |
 | Il percorso (eight changes) | Hidden here since the copy |
 | Synonyms on the card's back | Il Mazzo's Italian data; never brought here |
-| Italian content: everyday nouns and *Materiali*, the adverbs' prompts (*più*, *affatto*, *davvero*, *molto*…) | Italian words; English equivalents would be new content |
+| Italian content: the adverbs' prompts (*più*, *affatto*, *davvero*, *molto*…) | Italian words. The everyday nouns and *Materiali* came after, as English cards (next entry) |
 | Suites sharing processes (`tests/worker.js`) | 16 suites run in 15 s here |
+
+## 2026-12-17 · Everyday nouns and Materials, as English cards
+
+**Decision.** Nassim asked for Il Mazzo's 8c03ab6 here too (its 53 everyday nouns and the *Materiali* topic). Nouns 1,460 → 1,545, topics 37 → 38. Tests: `everyday-nouns` (new); `scene` and `biochem` count 1,545.
+
+| What | How |
+|---|---|
+| 85 new cards | 84 of Il Mazzo's 92, and *cotton* (Il Mazzo's *cotone*, in its lists since the copy but never a card here). Each has a Vietnamese note, an origin line, Il Mazzo's topic (`topics`) and a place where Il Mazzo ranked its Italian (`after`: the nearest noun before it that's a card here) |
+| Months | Capitalised, as the days: *January* … *December*, prompts *tháng Một* … *tháng Mười Hai* |
+| *mum*, *dad* | Cards of their own (*mẹ / bố (cách gọi thân mật)*), as Il Mazzo's *mamma*, *papà*. *mother* and *father* still take them |
+| Materials (*Vật liệu*), 45 | 36 new, and 9 older cards tagged in: material, wood, paper, stone, brick, cement, wool, silk, plaster. Not iron, skin, rubber, cork or glass: here those cards are the clothes iron, a person's skin, the eraser, the stopper and the drinking glass. The topic is `materiali` in `italian-source.json`, its nouns given by `topics` |
+| *soft toy* | In Objects, not Materials: the English is the toy, not Il Mazzo's *peluche* the plush |
+| Weights | wordfreq 3.1.1, as on Dec 12: 75 new single words. *May* has none (its spelling is the modal, which the measure leaves out); phrases none. *drink*, *cost*, *lead* and *relative* already weighed as verbs or an adjective, and a word is one word across sections, so they're unchanged. *felt* takes the past of *feel*'s count too (spellings, not senses) |
+
+**Not brought**, as their English is a card already: *vetro* (glass), *sughero* (cork), *ferie* (holiday), *soggiorno* (living room), *televisore* (television), *minestra* (soup, after *zuppa*), *stoffa* (cloth: *rag*'s and *fabric*'s other answer). *torto* (the wrong) neither: in English it's mostly an adjective.
+
+Checked against data.js before: every old noun, note, origin line and weight is the same, the old order is kept, and topics only gained words.

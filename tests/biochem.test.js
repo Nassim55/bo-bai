@@ -23,7 +23,7 @@ const P_ = k => `bo-bai:${k}`;
   ok(ev("BIOCHEM_ORDER.length === 200 && BIOCHEM_ORDER.every((k, i) => k === BIOCHEM_ITEMS[i].noun)"), 'the order is the content’s');
   ok(ev("new Set(BIOCHEM_ITEMS.map(n => n.en)).size") === 200 && ev("new Set(BIOCHEM_ITEMS.map(n => n.it.toLowerCase())).size") === 200, 'no prompt or answer twice');
   ok(ev("(() => { const nouns = new Set(NOUN_ITEMS.map(n => n.it.toLowerCase())); return BIOCHEM_ITEMS.every(n => !nouns.has(n.it.toLowerCase())); })()"), 'none is a Nouns card');
-  ok(ev('NOUN_ITEMS.length') === 1460, 'Nouns keeps its 1,460');
+  ok(ev('NOUN_ITEMS.length') === 1545, 'Nouns keeps its 1,545 (1,460 until Dec 17’s everyday nouns)');
   ok(ev("BIOCHEM_ITEMS.every(n => ['c', 'u', 'both', 'pl'].includes(n.count))") && ev("BIOCHEM_ITEMS.filter(n => n.count === 'pl').map(n => n.it).sort().join()") === 'aerial parts,intercellular lipids',
      'every term says whether it can be counted; two are plural only');
   const plain = s => s.replace(/<[^>]+>/g, '');

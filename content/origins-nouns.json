@@ -16344,5 +16344,930 @@
   "label": "Made in English",
   "word": "coat + rack",
   "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "January",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin, borrowed into Old English",
+  "word": "Ianuarius",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "February",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin, borrowed into Old English",
+  "word": "Februarius",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "March",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Anglo-Norman",
+  "word": "Martius",
+  "vi": [],
+  "route": "marche"
+ },
+ {
+  "kind": "n",
+  "key": "April",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin, borrowed into Old English",
+  "word": "Aprilis",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "May",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "Maius",
+  "vi": [],
+  "route": "mai"
+ },
+ {
+  "kind": "n",
+  "key": "June",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "Iunius",
+  "vi": [],
+  "route": "juin"
+ },
+ {
+  "kind": "n",
+  "key": "July",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Anglo-Norman",
+  "word": "Iulius",
+  "vi": [],
+  "route": "julie"
+ },
+ {
+  "kind": "n",
+  "key": "August",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin, borrowed into Old English",
+  "word": "Augustus",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "September",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin, borrowed into Old English",
+  "word": "September",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "October",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin, borrowed into Old English",
+  "word": "October",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "November",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "November",
+  "vi": [],
+  "route": "novembre"
+ },
+ {
+  "kind": "n",
+  "key": "December",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "December",
+  "vi": [],
+  "route": "decembre"
+ },
+ {
+  "kind": "n",
+  "key": "mum",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "mummy",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "dad",
+  "marks": [
+   "sound"
+  ],
+  "label": "Probably from children's speech",
+  "word": "",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "relative",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "relativus",
+  "vi": [],
+  "route": "relatif"
+ },
+ {
+  "kind": "n",
+  "key": "young lady",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "young + lady",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "newborn",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "new + born",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "surname",
+  "marks": [
+   "french"
+  ],
+  "label": "Made in English from French",
+  "word": "sur + name",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "meal",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "mǣl",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "flavour",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Probably Latin · via Old French",
+  "word": "flatus",
+  "vi": [],
+  "route": "flaor"
+ },
+ {
+  "kind": "n",
+  "key": "sauce",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "salsa",
+  "vi": [
+   [
+    "sốt",
+    "French"
+   ]
+  ],
+  "route": "sauce"
+ },
+ {
+  "kind": "n",
+  "key": "soup",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Late Latin · via Old French",
+  "word": "suppa",
+  "vi": [
+   [
+    "súp",
+    "French"
+   ]
+  ],
+  "route": "soupe"
+ },
+ {
+  "kind": "n",
+  "key": "starter",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "start + -er",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "side dish",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "side + dish",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "menu",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via French",
+  "word": "minutus",
+  "vi": [],
+  "route": "menu"
+ },
+ {
+  "kind": "n",
+  "key": "drink",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "drinc",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "teaspoon",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "tea + spoon",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "terrace",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via French",
+  "word": "terra",
+  "vi": [],
+  "route": "terrasse"
+ },
+ {
+  "kind": "n",
+  "key": "heating",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "heat + -ing",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "scissors",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "cisoria",
+  "vi": [],
+  "route": "cisoires"
+ },
+ {
+  "kind": "n",
+  "key": "comb",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "camb",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "hammer",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "hamor",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "nail",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "nægl",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "object",
+  "marks": [
+   "latin"
+  ],
+  "label": "Medieval Latin",
+  "word": "objectum",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "soft toy",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "soft + toy",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "mosquito",
+  "marks": [
+   "latin",
+   "spanish"
+  ],
+  "label": "Latin · via Spanish",
+  "word": "musca",
+  "vi": [],
+  "route": "mosquito"
+ },
+ {
+  "kind": "n",
+  "key": "ant",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "ǣmette",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "pigeon",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "pipio",
+  "vi": [],
+  "route": "pijon"
+ },
+ {
+  "kind": "n",
+  "key": "cockerel",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "cock + -erel",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "goat",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "gāt",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "frog",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "frogga",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "strike",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "strīcan",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "cost",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "constare",
+  "vi": [],
+  "route": "coust"
+ },
+ {
+  "kind": "n",
+  "key": "effort",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "ex + fortis",
+  "vi": [],
+  "route": "esforz"
+ },
+ {
+  "kind": "n",
+  "key": "God",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "god",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "internet",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "inter + network",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "thumb",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "þūma",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "nerve",
+  "marks": [
+   "latin"
+  ],
+  "label": "",
+  "word": "nervus",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "eyelash",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "eye + lash",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "metal",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Greek · via Latin and French",
+  "word": "metallon",
+  "vi": [],
+  "route": "metal"
+ },
+ {
+  "kind": "n",
+  "key": "gold",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "gold",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "silver",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "seolfor",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "steel",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "stēle",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "bronze",
+  "marks": [
+   "italian",
+   "french"
+  ],
+  "label": "Italian · via French · origin disputed",
+  "word": "bronzo",
+  "vi": [],
+  "route": "bronze"
+ },
+ {
+  "kind": "n",
+  "key": "copper",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin, borrowed into Old English",
+  "word": "cuprum",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "aluminium",
+  "marks": [
+   "latin"
+  ],
+  "label": "Made in English from Latin",
+  "word": "alumen",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "brass",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English · origin unknown",
+  "word": "bræs",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "lead",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "lēad",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "crystal",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Greek · via Latin and French",
+  "word": "krystallos",
+  "vi": [],
+  "route": "cristal"
+ },
+ {
+  "kind": "n",
+  "key": "marble",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Greek · via Latin and French",
+  "word": "marmaros",
+  "vi": [],
+  "route": "marbre"
+ },
+ {
+  "kind": "n",
+  "key": "pottery",
+  "marks": [
+   "french"
+  ],
+  "label": "Old French",
+  "word": "poterie",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "porcelain",
+  "marks": [
+   "italian",
+   "french"
+  ],
+  "label": "Italian · via French",
+  "word": "porcellana",
+  "vi": [],
+  "route": "porcelaine"
+ },
+ {
+  "kind": "n",
+  "key": "terracotta",
+  "marks": [
+   "italian"
+  ],
+  "label": "",
+  "word": "terra + cotta",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "clay",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "clǣg",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "chalk",
+  "marks": [
+   "latin"
+  ],
+  "label": "Latin, borrowed into Old English",
+  "word": "calx",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "cardboard",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "card + board",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "straw",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "strēaw",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "bamboo",
+  "marks": [
+   "far",
+   "dutch"
+  ],
+  "label": "Probably Malay · via Portuguese and Dutch",
+  "word": "bambu",
+  "vi": [],
+  "route": "bamboe"
+ },
+ {
+  "kind": "n",
+  "key": "wicker",
+  "marks": [
+   "germanic"
+  ],
+  "label": "Probably Scandinavian",
+  "word": "viker",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "fabric",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via French",
+  "word": "fabrica",
+  "vi": [],
+  "route": "fabrique"
+ },
+ {
+  "kind": "n",
+  "key": "canvas",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Greek · via Latin and French",
+  "word": "kannabis",
+  "vi": [],
+  "route": "canevas"
+ },
+ {
+  "kind": "n",
+  "key": "linen",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "līnen",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "velvet",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "villus",
+  "vi": [],
+  "route": "veluotte"
+ },
+ {
+  "kind": "n",
+  "key": "leather",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "leþer",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "fur",
+  "marks": [
+   "germanic",
+   "french"
+  ],
+  "label": "Frankish · via Old French",
+  "word": "fōdr",
+  "vi": [],
+  "route": "forrer"
+ },
+ {
+  "kind": "n",
+  "key": "lace",
+  "marks": [
+   "latin",
+   "french"
+  ],
+  "label": "Latin · via Old French",
+  "word": "laqueus",
+  "vi": [],
+  "route": "laz"
+ },
+ {
+  "kind": "n",
+  "key": "felt",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "felt",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "plastic",
+  "marks": [
+   "greek",
+   "french"
+  ],
+  "label": "Greek · via Latin and French",
+  "word": "plastikos",
+  "vi": [],
+  "route": "plastique"
+ },
+ {
+  "kind": "n",
+  "key": "nylon",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English · a trade name",
+  "word": "nylon",
+  "vi": [
+   [
+    "ni lông",
+    "French"
+   ]
+  ]
+ },
+ {
+  "kind": "n",
+  "key": "silicone",
+  "marks": [
+   "latin"
+  ],
+  "label": "Made in English from Latin",
+  "word": "silex",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "polystyrene",
+  "marks": [
+   "greek"
+  ],
+  "label": "Made in English from Greek",
+  "word": "polys + styrax",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "foam rubber",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "foam + rubber",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "modelling clay",
+  "marks": [
+   "english"
+  ],
+  "label": "Made in English",
+  "word": "modelling + clay",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "wax",
+  "marks": [
+   "english"
+  ],
+  "label": "Old English",
+  "word": "weax",
+  "vi": []
+ },
+ {
+  "kind": "n",
+  "key": "cotton",
+  "marks": [
+   "arabic",
+   "french"
+  ],
+  "label": "Arabic · via Italian and French",
+  "word": "quṭn",
+  "vi": [],
+  "route": "coton"
  }
 ]

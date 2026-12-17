@@ -1309,7 +1309,10 @@
   "also": [],
   "vi": "giấy",
   "count": "u",
-  "note": "Không đếm được, nên nói <b>a piece of paper</b> hoặc <b>a sheet of paper</b>. <b>a paper</b> lại là một tờ báo hoặc một bài nghiên cứu."
+  "note": "Không đếm được, nên nói <b>a piece of paper</b> hoặc <b>a sheet of paper</b>. <b>a paper</b> lại là một tờ báo hoặc một bài nghiên cứu.",
+  "topics": [
+   "materiali"
+  ]
  },
  {
   "key": "newspaper",
@@ -2782,7 +2785,10 @@
   "also": [],
   "vi": "hòn đá",
   "count": "both",
-  "note": "Ở Anh, cân nặng người hay tính bằng <b>stone</b>, khoảng 6,35 kg, như <b>ten stone</b>. Một mũi tên trúng hai đích là <b>kill two birds with one stone</b>."
+  "note": "Ở Anh, cân nặng người hay tính bằng <b>stone</b>, khoảng 6,35 kg, như <b>ten stone</b>. Một mũi tên trúng hai đích là <b>kill two birds with one stone</b>.",
+  "topics": [
+   "materiali"
+  ]
  },
  {
   "key": "sand",
@@ -4893,7 +4899,10 @@
   "also": [],
   "vi": "len",
   "count": "u",
-  "note": "Chữ <b>oo</b> đọc ngắn như trong <b>good</b>. Áo len ở Anh là <b>jumper</b>, ở Mỹ là <b>sweater</b>."
+  "note": "Chữ <b>oo</b> đọc ngắn như trong <b>good</b>. Áo len ở Anh là <b>jumper</b>, ở Mỹ là <b>sweater</b>.",
+  "topics": [
+   "materiali"
+  ]
  },
  {
   "key": "silk",
@@ -4901,7 +4910,10 @@
   "also": [],
   "vi": "lụa",
   "count": "u",
-  "note": "Con tằm là <b>silkworm</b>. Con đường tơ lụa là <b>the Silk Road</b>."
+  "note": "Con tằm là <b>silkworm</b>. Con đường tơ lụa là <b>the Silk Road</b>.",
+  "topics": [
+   "materiali"
+  ]
  },
  {
   "key": "knife",
@@ -5238,7 +5250,10 @@
   "also": [],
   "vi": "băng dán cá nhân",
   "count": "c",
-  "note": "Người Mỹ gọi băng dán cá nhân là <b>Band-Aid</b>. <b>plaster</b> còn là vữa trát tường."
+  "note": "Người Mỹ gọi băng dán cá nhân là <b>Band-Aid</b>. <b>plaster</b> còn là vữa trát tường.",
+  "topics": [
+   "materiali"
+  ]
  },
  {
   "key": "magazine",

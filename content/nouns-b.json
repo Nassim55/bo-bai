@@ -1275,7 +1275,10 @@
   "also": [],
   "vi": "gạch",
   "count": "both",
-  "note": "Nói vật liệu thì không đếm được, như <b>made of brick</b>, còn từng viên thì đếm được. Thợ xây gạch là <b>bricklayer</b>."
+  "note": "Nói vật liệu thì không đếm được, như <b>made of brick</b>, còn từng viên thì đếm được. Thợ xây gạch là <b>bricklayer</b>.",
+  "topics": [
+   "materiali"
+  ]
  },
  {
   "key": "cement",
@@ -1283,7 +1286,10 @@
   "also": [],
   "vi": "xi măng",
   "count": "u",
-  "note": "Trọng âm ở âm sau, <b>si-MENT</b>. Bê tông là <b>concrete</b>, đừng gọi là <b>cement</b>."
+  "note": "Trọng âm ở âm sau, <b>si-MENT</b>. Bê tông là <b>concrete</b>, đừng gọi là <b>cement</b>.",
+  "topics": [
+   "materiali"
+  ]
  },
  {
   "key": "gravel",
@@ -1299,7 +1305,10 @@
   "also": [],
   "vi": "gỗ",
   "count": "u",
-  "note": "Nghĩa gỗ thì không đếm được. <b>a wood</b> hay <b>the woods</b> lại là khu rừng nhỏ."
+  "note": "Nghĩa gỗ thì không đếm được. <b>a wood</b> hay <b>the woods</b> lại là khu rừng nhỏ.",
+  "topics": [
+   "materiali"
+  ]
  },
  {
   "key": "firewood",
@@ -4043,7 +4052,10 @@
   "also": [],
   "vi": "vật liệu",
   "count": "both",
-  "note": "Còn có nghĩa là vải, hay tài liệu dùng để học và dạy. Nhấn vào âm thứ hai, <b>muh-TEER-ee-ul</b>."
+  "note": "Còn có nghĩa là vải, hay tài liệu dùng để học và dạy. Nhấn vào âm thứ hai, <b>muh-TEER-ee-ul</b>.",
+  "topics": [
+   "materiali"
+  ]
  },
  {
   "key": "walk",
@@ -6462,6 +6474,1074 @@
   "note": "Giá có móc ở hành lang là <b>coat rack</b>, loại đứng trên sàn là <b>coat stand</b>. Cái mắc áo trong tủ là <b>hanger</b>.",
   "topics": [
    "casa"
+  ]
+ },
+ {
+  "key": "january",
+  "answer": "January",
+  "also": [],
+  "vi": "tháng Một",
+  "count": "c",
+  "note": "Tên tháng luôn viết hoa chữ đầu. Vào tháng Một là <b>in January</b>, vào một ngày cụ thể là <b>on 5 January</b>.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "company"
+ },
+ {
+  "key": "february",
+  "answer": "February",
+  "also": [],
+  "vi": "tháng Hai",
+  "count": "c",
+  "note": "Nhiều người nuốt chữ <b>r</b> đầu khi nói, nghe như <b>FEB-yoo-ree</b>, nhưng khi viết đừng quên nó.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "secret"
+ },
+ {
+  "key": "march",
+  "answer": "March",
+  "also": [],
+  "vi": "tháng Ba",
+  "count": "c",
+  "note": "Viết thường thì <b>march</b> là diễu hành. Tên tháng luôn viết hoa, như <b>in March</b>.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "quantity"
+ },
+ {
+  "key": "april",
+  "answer": "April",
+  "also": [],
+  "vi": "tháng Tư",
+  "count": "c",
+  "note": "Ngày Cá tháng Tư là <b>April Fools' Day</b>. Viết tắt là <b>Apr</b>.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "depth"
+ },
+ {
+  "key": "may",
+  "answer": "May",
+  "also": [],
+  "vi": "tháng Năm",
+  "count": "c",
+  "note": "Viết thường thì <b>may</b> là động từ khuyết thiếu, nghĩa là có thể. Tên tháng luôn viết hoa, như <b>in May</b>.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "wound"
+ },
+ {
+  "key": "june",
+  "answer": "June",
+  "also": [],
+  "vi": "tháng Sáu",
+  "count": "c",
+  "note": "<b>June</b> và <b>July</b> dễ nhầm khi nghe. <b>June</b> chỉ có một âm, còn <b>July</b> có hai âm và nhấn vào âm sau.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "April"
+ },
+ {
+  "key": "july",
+  "answer": "July",
+  "also": [],
+  "vi": "tháng Bảy",
+  "count": "c",
+  "note": "Nhấn vào âm thứ hai, <b>ju-LY</b>. Viết tắt là <b>Jul</b>.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "place"
+ },
+ {
+  "key": "august",
+  "answer": "August",
+  "also": [],
+  "vi": "tháng Tám",
+  "count": "c",
+  "note": "Tên tháng nhấn vào âm đầu, <b>AU-gust</b>. Viết thường thì <b>august</b> là tính từ, nghĩa là uy nghiêm, và nhấn vào âm sau.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "error"
+ },
+ {
+  "key": "september",
+  "answer": "September",
+  "also": [],
+  "vi": "tháng Chín",
+  "count": "c",
+  "note": "Ở Anh, năm học mới bắt đầu vào tháng Chín. Viết tắt là <b>Sept</b> hoặc <b>Sep</b>.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "weight"
+ },
+ {
+  "key": "october",
+  "answer": "October",
+  "also": [],
+  "vi": "tháng Mười",
+  "count": "c",
+  "note": "Lễ <b>Halloween</b> là ngày 31 tháng Mười. Viết tắt là <b>Oct</b>.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "fever"
+ },
+ {
+  "key": "november",
+  "answer": "November",
+  "also": [],
+  "vi": "tháng Mười Một",
+  "count": "c",
+  "note": "Ở Anh, tối 5 tháng Mười Một là <b>Bonfire Night</b>, có pháo hoa và lửa trại.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "scene"
+ },
+ {
+  "key": "december",
+  "answer": "December",
+  "also": [],
+  "vi": "tháng Mười Hai",
+  "count": "c",
+  "note": "Lễ Giáng sinh là ngày 25 tháng Mười Hai, còn ngày 26 ở Anh gọi là <b>Boxing Day</b>.",
+  "topics": [
+   "tempo"
+  ],
+  "after": "November"
+ },
+ {
+  "key": "mum",
+  "answer": "mum",
+  "also": [
+   "mummy",
+   "mom"
+  ],
+  "vi": "mẹ (cách gọi thân mật)",
+  "count": "c",
+  "note": "Người Mỹ viết <b>mom</b>, trẻ nhỏ hay gọi <b>mummy</b>. Khi gọi thẳng thì viết hoa, như <b>Thanks, Mum</b>.",
+  "topics": [
+   "persone"
+  ],
+  "after": "interest"
+ },
+ {
+  "key": "dad",
+  "answer": "dad",
+  "also": [
+   "daddy"
+  ],
+  "vi": "bố (cách gọi thân mật)",
+  "count": "c",
+  "note": "Trang trọng hơn là <b>father</b>, trẻ nhỏ hay gọi <b>daddy</b>. Khi gọi thẳng thì viết hoa, như <b>Hi, Dad</b>.",
+  "topics": [
+   "persone"
+  ],
+  "after": "roundabout"
+ },
+ {
+  "key": "relative",
+  "answer": "relative",
+  "also": [
+   "relation"
+  ],
+  "vi": "họ hàng",
+  "count": "c",
+  "note": "Họ hàng gần là <b>a close relative</b>, họ xa là <b>a distant relative</b>. Bố mẹ là <b>parents</b>, không phải họ hàng.",
+  "topics": [
+   "persone"
+  ],
+  "after": "width"
+ },
+ {
+  "key": "young lady",
+  "answer": "young lady",
+  "also": [],
+  "vi": "cô gái trẻ",
+  "count": "c",
+  "note": "Cách nói lịch sự về một cô gái. Trước họ của phụ nữ chưa chồng thì dùng <b>Miss</b>, như <b>Miss Smith</b>.",
+  "topics": [
+   "persone"
+  ],
+  "after": "passer-by"
+ },
+ {
+  "key": "newborn",
+  "answer": "newborn",
+  "also": [
+   "newborn baby"
+  ],
+  "vi": "trẻ sơ sinh",
+  "count": "c",
+  "note": "Cũng dùng như tính từ, như <b>a newborn baby</b>. Nói chung thì gọi là <b>baby</b>.",
+  "topics": [
+   "persone"
+  ],
+  "after": "brown"
+ },
+ {
+  "key": "surname",
+  "answer": "surname",
+  "also": [
+   "last name",
+   "family name"
+  ],
+  "vi": "họ (trong họ tên)",
+  "count": "c",
+  "note": "Trong tiếng Anh họ đứng sau tên, như <b>John Smith</b>. Trên giấy tờ hay ghi <b>surname</b> hoặc <b>last name</b>, còn tên là <b>first name</b>.",
+  "topics": [
+   "burocrazia"
+  ],
+  "after": "breakfast"
+ },
+ {
+  "key": "meal",
+  "answer": "meal",
+  "also": [],
+  "vi": "bữa ăn",
+  "count": "c",
+  "note": "Ba bữa chính là <b>breakfast</b>, <b>lunch</b> và <b>dinner</b>. Chúc ai ăn ngon miệng là <b>Enjoy your meal</b>.",
+  "topics": [
+   "cibo"
+  ],
+  "after": "happiness"
+ },
+ {
+  "key": "flavour",
+  "answer": "flavour",
+  "also": [
+   "flavor"
+  ],
+  "vi": "hương vị",
+  "count": "both",
+  "note": "Người Mỹ viết <b>flavor</b>. Hỏi kem vị gì là <b>What flavour is it?</b>",
+  "topics": [
+   "cibo"
+  ],
+  "after": "swimsuit"
+ },
+ {
+  "key": "sauce",
+  "answer": "sauce",
+  "also": [],
+  "vi": "nước sốt",
+  "count": "both",
+  "note": "Sốt cà chua ăn với mì là <b>tomato sauce</b>, còn tương cà đóng chai là <b>ketchup</b>. Ở Anh đọc giống <b>source</b>.",
+  "topics": [
+   "cibo"
+  ],
+  "after": "pharmacist"
+ },
+ {
+  "key": "soup",
+  "answer": "soup",
+  "also": [],
+  "vi": "món súp",
+  "count": "both",
+  "note": "Ăn súp nói là <b>have soup</b> hoặc <b>eat soup</b>. Một bát súp là <b>a bowl of soup</b>.",
+  "topics": [
+   "cibo"
+  ],
+  "after": "oak"
+ },
+ {
+  "key": "starter",
+  "answer": "starter",
+  "also": [
+   "appetiser",
+   "appetizer"
+  ],
+  "vi": "món khai vị",
+  "count": "c",
+  "note": "Người Mỹ nói <b>appetizer</b>. Món chính là <b>main course</b>, món tráng miệng là <b>dessert</b>.",
+  "topics": [
+   "cibo"
+  ],
+  "after": "prawn"
+ },
+ {
+  "key": "side dish",
+  "answer": "side dish",
+  "also": [
+   "side"
+  ],
+  "vi": "món ăn kèm",
+  "count": "c",
+  "note": "Gọi thêm món ăn kèm thường chỉ nói <b>side</b>, như <b>a side of chips</b> hay <b>a side salad</b>.",
+  "topics": [
+   "cibo"
+  ],
+  "after": "town hall"
+ },
+ {
+  "key": "menu",
+  "answer": "menu",
+  "also": [],
+  "vi": "thực đơn",
+  "count": "c",
+  "note": "Xin xem thực đơn là <b>Could we see the menu, please?</b> Thực đơn đồ uống là <b>drinks menu</b>.",
+  "topics": [
+   "cibo"
+  ],
+  "after": "tournament"
+ },
+ {
+  "key": "drink",
+  "answer": "drink",
+  "also": [
+   "beverage"
+  ],
+  "vi": "đồ uống",
+  "count": "c",
+  "note": "<b>beverage</b> trang trọng hơn, hay gặp trên thực đơn. Rủ ai <b>go for a drink</b> thường là đi uống bia rượu.",
+  "topics": [
+   "cibo"
+  ],
+  "after": "pine"
+ },
+ {
+  "key": "teaspoon",
+  "answer": "teaspoon",
+  "also": [],
+  "vi": "thìa cà phê",
+  "count": "c",
+  "note": "Thìa nhỏ để khuấy trà và cà phê. Trong công thức nấu ăn viết tắt là <b>tsp</b>.",
+  "topics": [
+   "cucina-tavola"
+  ],
+  "after": "lavender"
+ },
+ {
+  "key": "terrace",
+  "answer": "terrace",
+  "also": [],
+  "vi": "sân hiên",
+  "count": "c",
+  "note": "Khoảng sân lát gạch sát nhà hoặc trên mái. Ở Anh, <b>a terrace</b> còn là dãy nhà liền vách, mỗi căn là <b>a terraced house</b>.",
+  "topics": [
+   "casa"
+  ],
+  "after": "bed sheet"
+ },
+ {
+  "key": "heating",
+  "answer": "heating",
+  "also": [
+   "central heating"
+  ],
+  "vi": "hệ thống sưởi",
+  "count": "u",
+  "note": "Không đếm được. Bật sưởi là <b>turn the heating on</b>, sưởi cho cả nhà là <b>central heating</b>.",
+  "topics": [
+   "casa"
+  ],
+  "after": "tip"
+ },
+ {
+  "key": "scissors",
+  "answer": "scissors",
+  "also": [],
+  "vi": "cái kéo",
+  "count": "c",
+  "note": "Luôn ở số nhiều, nói <b>a pair of scissors</b>. Chữ <b>c</b> không đọc, nghe như <b>SIZ-ərz</b>.",
+  "topics": [
+   "oggetti"
+  ],
+  "after": "inhabitant"
+ },
+ {
+  "key": "comb",
+  "answer": "comb",
+  "also": [],
+  "vi": "cái lược",
+  "count": "c",
+  "note": "Chữ <b>b</b> cuối không đọc. Chải tóc bằng lược là <b>comb your hair</b>.",
+  "topics": [
+   "oggetti"
+  ],
+  "after": "surveyor"
+ },
+ {
+  "key": "hammer",
+  "answer": "hammer",
+  "also": [],
+  "vi": "cái búa",
+  "count": "c",
+  "note": "Cũng là động từ, như <b>hammer a nail into the wall</b>. Búa tạ là <b>sledgehammer</b>.",
+  "topics": [
+   "oggetti"
+  ],
+  "after": "lorry"
+ },
+ {
+  "key": "nail",
+  "answer": "nail",
+  "also": [],
+  "vi": "cái đinh",
+  "count": "c",
+  "note": "<b>nail</b> cũng là móng tay. Ốc vít là <b>screw</b>.",
+  "topics": [
+   "oggetti"
+  ],
+  "after": "shovel"
+ },
+ {
+  "key": "object",
+  "answer": "object",
+  "also": [],
+  "vi": "đồ vật",
+  "count": "c",
+  "note": "Danh từ nhấn âm đầu, <b>OB-ject</b>. Nhấn âm sau thì là động từ <b>object</b>, nghĩa là phản đối.",
+  "topics": [
+   "oggetti"
+  ],
+  "after": "gold"
+ },
+ {
+  "key": "soft toy",
+  "answer": "soft toy",
+  "also": [
+   "cuddly toy",
+   "stuffed toy",
+   "stuffed animal",
+   "plush toy"
+  ],
+  "vi": "thú nhồi bông",
+  "count": "c",
+  "note": "Người Mỹ nói <b>stuffed animal</b>. Gấu bông là <b>teddy bear</b>.",
+  "topics": [
+   "oggetti"
+  ],
+  "after": "bamboo"
+ },
+ {
+  "key": "mosquito",
+  "answer": "mosquito",
+  "also": [],
+  "vi": "con muỗi",
+  "count": "c",
+  "note": "Số nhiều là <b>mosquitoes</b>. Vết muỗi đốt là <b>a mosquito bite</b>.",
+  "topics": [
+   "animali"
+  ],
+  "after": "nail"
+ },
+ {
+  "key": "ant",
+  "answer": "ant",
+  "also": [],
+  "vi": "con kiến",
+  "count": "c",
+  "note": "Người Mỹ đọc <b>ant</b> và <b>aunt</b> giống nhau. Ở Anh, <b>aunt</b> có âm a dài hơn.",
+  "topics": [
+   "animali"
+  ],
+  "after": "tourist"
+ },
+ {
+  "key": "pigeon",
+  "answer": "pigeon",
+  "also": [],
+  "vi": "chim bồ câu",
+  "count": "c",
+  "note": "<b>pigeon</b> là bồ câu thường thấy ngoài phố, còn <b>dove</b> là bồ câu trắng, biểu tượng hòa bình.",
+  "topics": [
+   "animali"
+  ],
+  "after": "ham"
+ },
+ {
+  "key": "cockerel",
+  "answer": "cockerel",
+  "also": [
+   "rooster"
+  ],
+  "vi": "gà trống",
+  "count": "c",
+  "note": "Người Mỹ nói <b>rooster</b>. Gà mái là <b>hen</b>, gà con là <b>chick</b>.",
+  "topics": [
+   "animali"
+  ],
+  "after": "sheet of paper"
+ },
+ {
+  "key": "goat",
+  "answer": "goat",
+  "also": [],
+  "vi": "con dê",
+  "count": "c",
+  "note": "Dê con là <b>kid</b>, cũng là từ thân mật chỉ trẻ con. Sữa dê là <b>goat's milk</b>.",
+  "topics": [
+   "animali"
+  ],
+  "after": "vegetable"
+ },
+ {
+  "key": "frog",
+  "answer": "frog",
+  "also": [],
+  "vi": "con ếch",
+  "count": "c",
+  "note": "Con cóc là <b>toad</b>. Khản giọng là <b>have a frog in your throat</b>.",
+  "topics": [
+   "animali"
+  ],
+  "after": "blacksmith"
+ },
+ {
+  "key": "strike",
+  "answer": "strike",
+  "also": [],
+  "vi": "cuộc đình công",
+  "count": "c",
+  "note": "Đình công là <b>go on strike</b>, đang đình công là <b>be on strike</b>.",
+  "topics": [
+   "lavoro"
+  ],
+  "after": "birthday"
+ },
+ {
+  "key": "cost",
+  "answer": "cost",
+  "also": [],
+  "vi": "chi phí",
+  "count": "c",
+  "note": "Hay dùng ở số nhiều, như <b>living costs</b>, chi phí sinh hoạt. Động từ cũng là <b>cost</b>, như <b>How much does it cost?</b>",
+  "topics": [
+   "soldi"
+  ],
+  "after": "homework"
+ },
+ {
+  "key": "effort",
+  "answer": "effort",
+  "also": [],
+  "vi": "công sức",
+  "count": "both",
+  "note": "Cố gắng là <b>make an effort</b>. Đáng công là <b>worth the effort</b>.",
+  "topics": [
+   "sentimenti"
+  ],
+  "after": "opportunity"
+ },
+ {
+  "key": "god",
+  "answer": "God",
+  "also": [],
+  "vi": "Chúa Trời",
+  "count": "c",
+  "note": "Viết hoa khi chỉ Chúa Trời. Viết thường thì <b>a god</b> là một vị thần, số nhiều là <b>gods</b>.",
+  "topics": [
+   "societa"
+  ],
+  "after": "data"
+ },
+ {
+  "key": "internet",
+  "answer": "internet",
+  "also": [],
+  "vi": "mạng Internet",
+  "count": "u",
+  "note": "Luôn có <b>the</b>, như <b>on the internet</b>. Trước đây hay viết hoa, nay viết thường cũng đúng.",
+  "topics": [
+   "tecnologia"
+  ],
+  "after": "space"
+ },
+ {
+  "key": "thumb",
+  "answer": "thumb",
+  "also": [],
+  "vi": "ngón tay cái",
+  "count": "c",
+  "note": "Chữ <b>b</b> cuối không đọc. Giơ ngón cái lên là <b>thumbs up</b>, nghĩa là đồng ý hoặc tốt.",
+  "topics": [
+   "corpo"
+  ],
+  "after": "spring"
+ },
+ {
+  "key": "nerve",
+  "answer": "nerve",
+  "also": [],
+  "vi": "dây thần kinh",
+  "count": "c",
+  "note": "Số nhiều <b>nerves</b> còn là sự hồi hộp, như <b>calm your nerves</b>. Làm ai bực mình là <b>get on someone's nerves</b>.",
+  "topics": [
+   "corpo"
+  ],
+  "after": "menu"
+ },
+ {
+  "key": "eyelash",
+  "answer": "eyelash",
+  "also": [
+   "lash"
+  ],
+  "vi": "lông mi",
+  "count": "c",
+  "note": "Thường dùng số nhiều, <b>eyelashes</b>. Lông mày là <b>eyebrow</b>.",
+  "topics": [
+   "corpo"
+  ],
+  "after": "glove"
+ },
+ {
+  "key": "metal",
+  "answer": "metal",
+  "also": [],
+  "vi": "kim loại",
+  "count": "both",
+  "note": "Đứng trước danh từ để nói làm bằng kim loại, như <b>a metal box</b>. Đừng nhầm với <b>medal</b>, huy chương, đọc gần giống.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "envelope"
+ },
+ {
+  "key": "gold",
+  "answer": "gold",
+  "also": [],
+  "vi": "vàng (kim loại)",
+  "count": "u",
+  "note": "Đồ bằng vàng là <b>gold</b> đứng trước danh từ, như <b>a gold ring</b>. Màu vàng thường là <b>yellow</b>, màu vàng kim là <b>golden</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "development"
+ },
+ {
+  "key": "silver",
+  "answer": "silver",
+  "also": [],
+  "vi": "bạc (kim loại)",
+  "count": "u",
+  "note": "Huy chương bạc là <b>silver medal</b>. <b>silver</b> cũng là màu bạc, như <b>a silver car</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "decade"
+ },
+ {
+  "key": "steel",
+  "answer": "steel",
+  "also": [],
+  "vi": "thép",
+  "count": "u",
+  "note": "Thép không gỉ là <b>stainless steel</b>. Đọc giống <b>steal</b>, lấy trộm.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "hill"
+ },
+ {
+  "key": "bronze",
+  "answer": "bronze",
+  "also": [],
+  "vi": "đồng thiếc",
+  "count": "u",
+  "note": "Hợp kim của đồng và thiếc. Huy chương đồng là <b>bronze medal</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "knife"
+ },
+ {
+  "key": "copper",
+  "answer": "copper",
+  "also": [],
+  "vi": "đồng (kim loại)",
+  "count": "u",
+  "note": "Kim loại màu đỏ cam, dùng làm dây điện. Đồng thau là <b>brass</b>, đồng thiếc là <b>bronze</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "lemon"
+ },
+ {
+  "key": "aluminium",
+  "answer": "aluminium",
+  "also": [
+   "aluminum"
+  ],
+  "vi": "nhôm",
+  "count": "u",
+  "note": "Người Mỹ viết và đọc <b>aluminum</b>, ít hơn một âm. Giấy bạc bọc thức ăn là <b>tin foil</b> hoặc <b>aluminium foil</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "eyelash"
+ },
+ {
+  "key": "brass",
+  "answer": "brass",
+  "also": [],
+  "vi": "đồng thau",
+  "count": "u",
+  "note": "Hợp kim của đồng và kẽm, màu vàng. Bộ kèn đồng trong dàn nhạc cũng gọi là <b>brass</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "pond"
+ },
+ {
+  "key": "lead",
+  "answer": "lead",
+  "also": [],
+  "vi": "chì",
+  "count": "u",
+  "note": "Kim loại này đọc là <b>led</b>, khác động từ <b>lead</b>, dẫn dắt. Xăng không chì là <b>unleaded petrol</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "lamb"
+ },
+ {
+  "key": "crystal",
+  "answer": "crystal",
+  "also": [],
+  "vi": "pha lê",
+  "count": "both",
+  "note": "Ly pha lê là <b>a crystal glass</b>. <b>crystal clear</b> là trong vắt, hoặc rất rõ ràng.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "path"
+ },
+ {
+  "key": "marble",
+  "answer": "marble",
+  "also": [],
+  "vi": "đá cẩm thạch",
+  "count": "both",
+  "note": "Sàn đá cẩm thạch là <b>a marble floor</b>. Số nhiều <b>marbles</b> còn là trò chơi bắn bi.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "goat"
+ },
+ {
+  "key": "pottery",
+  "answer": "pottery",
+  "also": [
+   "ceramics"
+  ],
+  "vi": "đồ gốm",
+  "count": "u",
+  "note": "Nghề làm gốm cũng gọi là <b>pottery</b>, người thợ gốm là <b>potter</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "hen"
+ },
+ {
+  "key": "porcelain",
+  "answer": "porcelain",
+  "also": [
+   "china"
+  ],
+  "vi": "đồ sứ",
+  "count": "u",
+  "note": "Bát đĩa sứ thường gọi là <b>china</b>, viết thường. Viết hoa, <b>China</b> là nước Trung Quốc.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "vacuum cleaner"
+ },
+ {
+  "key": "terracotta",
+  "answer": "terracotta",
+  "also": [],
+  "vi": "đất nung",
+  "count": "u",
+  "note": "Đất sét nung màu đỏ nâu, dùng làm chậu cây và ngói. Cũng là tên màu đó, như <b>terracotta walls</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "parsley"
+ },
+ {
+  "key": "clay",
+  "answer": "clay",
+  "also": [],
+  "vi": "đất sét",
+  "count": "u",
+  "note": "Nồi đất là <b>a clay pot</b>. Sân quần vợt đất nện là <b>a clay court</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "meter"
+ },
+ {
+  "key": "chalk",
+  "answer": "chalk",
+  "also": [],
+  "vi": "phấn",
+  "count": "both",
+  "note": "Chữ <b>l</b> không đọc. Một viên phấn là <b>a piece of chalk</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "tap"
+ },
+ {
+  "key": "cardboard",
+  "answer": "cardboard",
+  "also": [],
+  "vi": "bìa các-tông",
+  "count": "u",
+  "note": "Hộp các-tông là <b>a cardboard box</b>. Hộp sữa giấy thì gọi là <b>carton</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "sugar"
+ },
+ {
+  "key": "straw",
+  "answer": "straw",
+  "also": [],
+  "vi": "rơm",
+  "count": "both",
+  "note": "Ống hút cũng là <b>straw</b>. Giọt nước tràn ly là <b>the last straw</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "tie"
+ },
+ {
+  "key": "bamboo",
+  "answer": "bamboo",
+  "also": [],
+  "vi": "cây tre",
+  "count": "both",
+  "note": "Nhấn vào âm sau, <b>bam-BOO</b>. Măng tre là <b>bamboo shoots</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "chestnut tree"
+ },
+ {
+  "key": "wicker",
+  "answer": "wicker",
+  "also": [],
+  "vi": "mây đan",
+  "count": "u",
+  "note": "Thường đứng trước danh từ, như <b>a wicker basket</b>, <b>a wicker chair</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "decorator"
+ },
+ {
+  "key": "fabric",
+  "answer": "fabric",
+  "also": [
+   "cloth"
+  ],
+  "vi": "vải",
+  "count": "both",
+  "note": "<b>cloth</b> cũng là vải, nhưng hay chỉ mảnh vải lau. Nước xả vải là <b>fabric softener</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "entrepreneur"
+ },
+ {
+  "key": "canvas",
+  "answer": "canvas",
+  "also": [],
+  "vi": "vải bạt",
+  "count": "u",
+  "note": "Vải dày dùng làm lều, giày và tranh sơn dầu. Giày vải là <b>canvas shoes</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "autumn"
+ },
+ {
+  "key": "linen",
+  "answer": "linen",
+  "also": [],
+  "vi": "vải lanh",
+  "count": "u",
+  "note": "Vải dệt từ cây lanh. <b>linen</b> còn chỉ khăn trải giường và khăn bàn, như <b>bed linen</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "volcano"
+ },
+ {
+  "key": "velvet",
+  "answer": "velvet",
+  "also": [],
+  "vi": "nhung",
+  "count": "u",
+  "note": "Nhung kẻ sọc là <b>corduroy</b>. Mềm như nhung là <b>velvety</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "seafront"
+ },
+ {
+  "key": "leather",
+  "answer": "leather",
+  "also": [],
+  "vi": "da thuộc",
+  "count": "u",
+  "note": "Da người là <b>skin</b>, da đã thuộc để làm giày và túi là <b>leather</b>. Áo khoác da là <b>a leather jacket</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "crossing"
+ },
+ {
+  "key": "fur",
+  "answer": "fur",
+  "also": [],
+  "vi": "lông thú",
+  "count": "both",
+  "note": "Áo lông thú là <b>a fur coat</b>. Lông chim là <b>feather</b>, không phải <b>fur</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "boot"
+ },
+ {
+  "key": "lace",
+  "answer": "lace",
+  "also": [],
+  "vi": "vải ren",
+  "count": "u",
+  "note": "<b>lace</b> cũng là dây giày, như <b>shoelace</b>. Rèm ren là <b>lace curtains</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "ankle"
+ },
+ {
+  "key": "felt",
+  "answer": "felt",
+  "also": [],
+  "vi": "nỉ",
+  "count": "u",
+  "note": "Trùng với <b>felt</b>, quá khứ của <b>feel</b>. Bút dạ là <b>felt-tip pen</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "jeweller"
+ },
+ {
+  "key": "plastic",
+  "answer": "plastic",
+  "also": [],
+  "vi": "nhựa",
+  "count": "both",
+  "note": "Túi ni lông là <b>plastic bag</b>, không phải <b>nylon bag</b>. Phẫu thuật thẩm mỹ là <b>plastic surgery</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "lion"
+ },
+ {
+  "key": "nylon",
+  "answer": "nylon",
+  "also": [],
+  "vi": "sợi ni lông",
+  "count": "u",
+  "note": "Sợi tổng hợp dùng làm tất, dây và lưới. Túi ni lông thì tiếng Anh là <b>plastic bag</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "greengrocer"
+ },
+ {
+  "key": "silicone",
+  "answer": "silicone",
+  "also": [],
+  "vi": "nhựa silicone",
+  "count": "u",
+  "note": "Khác với <b>silicon</b>, nguyên tố dùng làm chip máy tính. Khuôn bánh silicone là <b>a silicone mould</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "artichoke"
+ },
+ {
+  "key": "polystyrene",
+  "answer": "polystyrene",
+  "also": [
+   "Styrofoam"
+  ],
+  "vi": "xốp trắng",
+  "count": "u",
+  "note": "Người Mỹ hay gọi là <b>Styrofoam</b>, vốn là tên một nhãn hàng. Hộp xốp là <b>a polystyrene box</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "scaffolding"
+ },
+ {
+  "key": "foam rubber",
+  "answer": "foam rubber",
+  "also": [
+   "foam"
+  ],
+  "vi": "mút xốp",
+  "count": "u",
+  "note": "Thường chỉ nói <b>foam</b>. Đệm mút là <b>a foam mattress</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "coat rack"
+ },
+ {
+  "key": "modelling clay",
+  "answer": "modelling clay",
+  "also": [
+   "modeling clay",
+   "Plasticine",
+   "Play-Doh",
+   "play dough"
+  ],
+  "vi": "đất nặn",
+  "count": "u",
+  "note": "Ở Anh hay gọi theo tên nhãn hàng, <b>Plasticine</b> hoặc <b>Play-Doh</b>. Người Mỹ viết <b>modeling clay</b>, một chữ <b>l</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "hairpin bend"
+ },
+ {
+  "key": "wax",
+  "answer": "wax",
+  "also": [],
+  "vi": "sáp",
+  "count": "u",
+  "note": "Sáp nến là <b>candle wax</b>. Tẩy lông bằng sáp cũng là <b>wax</b>, như <b>get your legs waxed</b>.",
+  "topics": [
+   "materiali"
+  ],
+  "after": "father-in-law"
+ },
+ {
+  "key": "cotton",
+  "answer": "cotton",
+  "also": [],
+  "vi": "vải bông",
+  "count": "u",
+  "note": "Bông gòn là <b>cotton wool</b>, tăm bông là <b>cotton bud</b>.",
+  "topics": [
+   "materiali"
   ]
  }
 ]
