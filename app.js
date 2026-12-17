@@ -543,6 +543,10 @@ const syncWire = {
   // { key, miss, free (a new word's free look), back (the card as it was left, ids stripped) }.
   let roundLog = [];
   let peekAt = -1;   // the position whose back is showing over the round, or -1
+  // The round's topics on its end card (Dec 2026): whether each word was known, noted just before its first answer of the
+  // round ('section|key' → true or false), so the end card can ring the words that became known and give the % before.
+  // In memory only; a quick round of the missed keeps its round's notes.
+  let roundBefore = new Map();
   // Ripasso del giorno: a mixed review of everything due today, across sections
   let reviewMode = false;
   let reviewReturn = null;      // the section to go back to afterwards
@@ -767,24 +771,16 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     saveSrs(subj, dir, srs);
     lastSrsChange = { subj, dir, key, prev };
   }
-  // Knowing a word (Nov 2026) — not the schedule's question (when to see it again) but your
-  // track record: known once you've got it right at least 5 times and at least 8 of your last
-  // 10 answers were right. Every answer counts, any day, any deck. A slip or two, scattered,
-  // doesn't undo it; two mistakes in a row do, until you've got it right 3 times in a row
-  // again — and mistakes from while you were learning a word drop out once 10 newer answers
-  // push them out. The last 10 are logged as you answer (r.h); answers from before the log
-  // come from your totals and fill the rest of the 10, so old history counts straight away.
-  // And a word you get wrong often isn't known, however good its last 10: wrong more than 1 time
-  // in 4 overall (the square's colour past gold, towards terracotta) keeps it out — so the dots
-  // and the colours never disagree, and a word that was hard has to bring its record back.
-  // Knowing a word (Nov 2026: the last 20 answers, and 3 different days). Known when it's right at least 5 times
-  // and on 8 of the last 10 answers; with no two mistakes in a row (unless 3 right since); wrong no more than
-  // 1 time in 4 over the last 20 answers (applied once more than 10 are logged — below that the 8-of-10 rule
-  // already caps it); and right on at least 3 different days, so one long sitting doesn't make a word known.
+  // Knowing a word — not the schedule's question (when to see it again) but your track record. Every answer
+  // counts, any day, any deck; answers from before the log (r.h) come from your totals and fill the rest of the 10.
+  // Knowing a word (Nov 2026: the last 20 answers, and 3 different days; eased Dec 17 2026). Known when it's right at
+  // least 5 times; wrong no more than 3 of the last 10 answers; with no three mistakes in a row (unless 3 right since);
+  // wrong no more than 1 time in 3 over the last 20 answers (applied once more than 10 are logged — below that the
+  // last-10 rule already caps it); and right on at least 3 different days, so one long sitting doesn't make a word known.
   // Mistakes older than the last 20 answers are forgotten. Days are counted in r.rd (r.rl: the last day
   // counted). Records from before that are estimated: the Ripasso box (up one a day with a right answer,
   // back to 1 after a mistake), less one if the word was ever missed — at least 3 if known by the old rule.
-  const KNOW_WINDOW = 10, KNOW_LOG = 20, KNOW_MIN_RIGHT = 5, KNOW_AT = 0.8, KNOW_BACK = 3, KNOW_MAX_WRONG = 0.25, KNOW_DAYS = 3;
+  const KNOW_WINDOW = 10, KNOW_LOG = 20, KNOW_MIN_RIGHT = 5, KNOW_AT = 0.7, KNOW_RUN = 3, KNOW_BACK = 3, KNOW_MAX_WRONG = 1 / 3, KNOW_DAYS = 3;
   const NEVER_TRIED = Object.freeze({ n: 0, right: 0, pct: 0, blocked: false, often: false, days: 0, known: false, why: '' });
   function knowState(r, s) {
     if (!r && !(s && s.seen > 0)) return { ...NEVER_TRIED };   // never answered: what the rest works out to, without the work (most of the deck, most of the time)
@@ -794,11 +790,11 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const fromOld = Math.min(KNOW_WINDOW - log.length, olderN);
     const n = log.length + fromOld;
     const right = (log.split('1').length - 1) + (olderN ? fromOld * (olderN - olderWrong) / olderN : 0);
-    const run = log.lastIndexOf('00'), blocked = run >= 0 && !log.slice(run + 2).startsWith('1'.repeat(KNOW_BACK));
+    const run = log.lastIndexOf('0'.repeat(KNOW_RUN)), blocked = run >= 0 && !log.slice(run + KNOW_RUN).startsWith('1'.repeat(KNOW_BACK));
     const wrongIn = h => h.length - (h.split('1').length - 1);
-    const often = full.length > KNOW_WINDOW && wrongIn(full) / full.length > KNOW_MAX_WRONG;   // wrong more than 1 time in 4, over the last 20
+    const often = full.length > KNOW_WINDOW && wrongIn(full) / full.length > KNOW_MAX_WRONG;   // wrong more than 1 time in 3, over the last 20
     const pct = n ? right / n : 0, recentOk = right >= KNOW_MIN_RIGHT && pct >= KNOW_AT && !blocked;
-    const oldKnown = recentOk && !(seen > 0 && wrong / seen > KNOW_MAX_WRONG);   // the rule before Nov 2026 (all-time 1 in 4): for the estimate only
+    const oldKnown = recentOk && !(seen > 0 && wrong / seen > 0.25);   // the rule before Nov 2026 (all-time 1 in 4): for the estimate only
     const box = (r && r.b) || 0, guess = s && s.wrong > 0 ? Math.max(0, box - 1) : box;
     const days = r && typeof r.rd === 'number' ? r.rd : oldKnown ? Math.max(KNOW_DAYS, guess) : guess;
     const known = recentOk && !often && days >= KNOW_DAYS;
@@ -806,10 +802,10 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const short = Math.ceil(KNOW_MIN_RIGHT - right - 1e-9);
     let more = 0;
     for (let h = full; often && more < KNOW_LOG && wrongIn(h) / h.length > KNOW_MAX_WRONG; more++) h = `${h}1`.slice(-KNOW_LOG);
-    const why = known || !n ? '' : blocked ? 'two mistakes in a row — 3 right in a row win it back'
+    const why = known || !n ? '' : blocked ? 'three mistakes in a row — 3 right in a row win it back'
       : short > 0 ? `${short} more right answer${short > 1 ? 's' : ''} to count`
       : pct < KNOW_AT ? `right ${Math.round(right)} of your last ${n} — needs ${Math.ceil(KNOW_AT * n - 1e-9)}`
-      : often ? `wrong ${wrongIn(full)} of your last ${full.length} — ${more} more right answer${more === 1 ? ' brings' : 's bring'} it to 1 in 4`
+      : often ? `wrong ${wrongIn(full)} of your last ${full.length} — ${more} more right answer${more === 1 ? ' brings' : 's bring'} it to 1 in 3`
       : `right on ${days} day${days === 1 ? '' : 's'} — needs ${KNOW_DAYS} different days`;
     return { n, right, pct, blocked, often, days, known, why };
   }
@@ -4131,7 +4127,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const all = [...ranked, ...items.map(n => n.noun).filter(k => !seen.has(k))], bands = [];
     for (let i = 0; i < all.length; i += size) {
       const nouns = all.slice(i, i + size), last = i + size >= all.length;
-      bands.push({ key: `freq${bands.length + 1}`, label: `${i + 1}–${i + nouns.length}`, nouns,
+      bands.push({ key: `freq${bands.length + 1}`, label: `${i + 1}–${i + nouns.length}`, nouns, band: true,
                    en: i === 0 ? `${nouns.length} từ thông dụng nhất` : last && nouns.length < size ? `${nouns.length} từ cuối` : `${nouns.length} từ tiếp theo` });
     }
     return bands;
@@ -7010,7 +7006,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
         </li>`;
     }).join('');
     return `${pcHeadHTML(`${passed} of ${states.length} stages passed`)}
-      <p class="pc-lede">A stage is passed when you know every card in it, Vietnamese → English: right on 8 of your last 10 answers, on 3 different days, as the map counts it. Practice anywhere in the app counts, and every stage stays open.</p>
+      <p class="pc-lede">A stage is passed when you know every card in it, Vietnamese → English: no more than 3 wrong in your last 10 answers, on 3 different days, as the map counts it. Practice anywhere in the app counts, and every stage stays open.</p>
       <ol class="pc-line">${rows}
         <li class="pc-stage pc-end"><span class="pc-seg pc-seg-t" style="background: ${states.every(s => s.passed) ? PC_OLIVE : PC_TRACK}"></span><span class="pc-node pc-node-later">⚑</span>
           <div class="pc-stage-body"><div class="pc-stage-name">More stages to come</div><div class="pc-stage-en">The line goes on from here</div></div></li>
@@ -8615,13 +8611,31 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     return x.tried.length ? `<div class="map-ways-box"><div class="mwb-head">⇄ EN → VI opens with ${x.toGo} more known</div></div>` : '';
   }
   const mapKeyMoreHTML = s => `${bothWays(s) ? '<span class="mk mk-ways">⇄ EN → VI opens at 80%</span>' : ''}<span class="mk"><span class="mk-stamp">${stampSVG(null)}</span>complete, for now</span>`;
-  const mapHowHTML = s => `
-          <p>A square's colour is your record with that word — olive if rarely wrong, terracotta if often. Once a word is known its square is plain olive.</p>
-          ${SUBJECTS[s] && SUBJECTS[s].kind === 'verb' ? `<p>Verbs: Infinitives only scores the verb, a square each. Conjugations scores every form on its own (<em>parlo</em>, <em>parli</em>…), a square for each person you practise, each verb's side by side — they don't count for the verb.</p>` : ''}
-          <p>dotted: known — right 5 times or more, on 8 of your last 10 answers, wrong no more than 1 time in 4 over your last 20, and right on 3 different days; a slip won't undo it, two mistakes in a row will (3 right in a row win it back), and mistakes older than your last 20 answers are forgotten · if it stops being known, its colour shows your whole history again · the % is how much of the topic you know${bothWays(s) ? ', Vietnamese → English' : ''} · hover a square for why</p>
-          ${bothWays(s) ? `<p>⇄ English → Vietnamese: a topic opens once 80% of it is known Vietnamese → English. EN → VI on your hand's switch unlocks once every topic in your hand is open — till then it's locked, its bar filling as the topic furthest from 80% nears it. Those answers keep a word fresh; they don't count for the %.</p>` : ''}
-          <p>fading: a known word's square fades once you haven't got it right${bothWays(s) ? ' either way round' : ''} for a week, and is faint after three — answer it anywhere and it's fresh again. When a quarter of a topic's known words are fading, its row offers ↻ Ripassa: a round of just those.</p>
-          <p>the postmark: complete, for now — every word known${bothWays(s) ? ' both ways, Vietnamese → English and English → Vietnamese,' : ''} and none fading. It's dated till the first word would start to fade.</p>`;   // the topic's words not yet known — tried or not (Nov 2026: in place of the 10 weakest)
+  // How it's scored as two tables (Dec 17 2026, Nassim: the paragraphs were wordy and unclear): what known needs, then the map's marks
+  const howTable = rows => `<table class="how-table"><tbody>${rows.filter(Boolean).map(([k, v]) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</tbody></table>`;
+  const mapHowHTML = s => {
+    const both = bothWays(s), verbs = SUBJECTS[s] && SUBJECTS[s].kind === 'verb';
+    return `
+          <p class="how-lead">Known (the dotted square) needs all five</p>
+          ${howTable([
+            ['Right answers', '5 or more'],
+            ['Days', 'right on 3 different days'],
+            ['Last 10 answers', 'no more than 3 wrong'],
+            ['Last 20 answers', 'no more than 1 in 3 wrong (6 of 20)'],
+            ['In a row', 'never 3 wrong, unless 3 right since'],
+          ])}
+          <p>Right answers and days never go down, so once a word is known only the last three can undo it. Hover a square for why.</p>
+          <p class="how-lead">On the map</p>
+          ${howTable([
+            ['Colour', 'your record, olive if rarely wrong, terracotta if often · plain olive while known'],
+            ['%', `how much of the topic is known${both ? ', Vietnamese → English' : ''}`],
+            ['Fading', `known, but not right for a week${both ? ' either way round' : ''} · faint after three · any right answer makes it fresh`],
+            ['↻ Review', 'shows when a quarter of a topic’s known words are fading · a round of just those'],
+            both && ['⇄ EN → VI', 'opens for a topic at 80% known Vietnamese → English · your hand’s switch unlocks when every topic in it is open · those answers keep words fresh, not the %'],
+            ['Postmark', `every word known${both ? ' both ways' : ''}, none fading · dated till the first would fade`],
+            verbs && ['Verbs', 'Infinitives only scores the verb, a square each · Conjugations scores every form on its own (<em>I speak</em>, <em>she speaks</em>…), not counted for the verb'],
+          ])}`;
+  };
   // A topic's nouns, in the site's own pieces: the side panel's title and labels, the grid's
   // tiles (shaded by your record; dashed and faded when not in the deck, the gold mark when
   // they are), and the setup's text links for whole-topic picks
@@ -12074,6 +12088,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       sessionIsReview = false;
       deck = [...sessionMaxDeck];
     }
+    if (!detour) roundBefore = new Map();   // a new round; a quick round of the missed adds to its round's notes
     roundMissed = new Map();
     roundLog = [];
     closePeek(false);
@@ -12584,6 +12599,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     // A typed answer or a skip (Salta) — both count; an empty Enter never gets here. A new word's free look counts for nothing.
     if (freeLook) { takeFreeLook(card); cardFresh = false; }
     else {
+      noteRoundBefore(card);   // for the end card: was it known before this round?
       recordAnswer(card.noun, result.correct, card);
       if (result.correct) roundMissed.delete(card.key); else roundMissed.set(card.key, card);
     }
@@ -13021,52 +13037,85 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     startGame();
   }
 
+  // ===== The round's topics, on its end card (Dec 2026, Nassim chose A of the canvas "Il Mazzo — the end of a round,
+  // richer", JUZDNkNyUCwupYbWb9PqGd, without its La mappa link) =====
+  // I temi del giro: each topic the round's words come from, drawn as La mappa draws its row — a square a word in the
+  // map's colours and order — with the round's own words outlined, those that became known in it ringed in gold, and the
+  // % before → now. Most played first; at most ROUND_TOPICS_MAX rows, the rest counted. A round across sections (the
+  // hand, Ripasso) names each section over its rows. Nothing is saved: roundBefore holds the before, in memory.
+  const ROUND_TOPICS_MAX = 6;
+  function roundCell(card) {   // a card's square on its section's map: the section, and its key there (a form, in Conjugations)
+    const s = (card && card.subject) || subject, cfg = SUBJECTS[s];
+    if (!cfg || !cfg.map || !cfg.themes || !cfg.themes.length) return null;
+    if (formsOn(s)) return isFormCard(card) ? { s, key: formKey(card.noun, card.person), store: 'forme' } : null;
+    return { s, key: card.noun, store: s };
+  }
+  function noteRoundBefore(card) {
+    const c = roundCell(card), id = c && `${c.s}|${c.key}`;
+    if (!c || roundBefore.has(id)) return;
+    const dir = mapDir(c.s);
+    roundBefore.set(id, knowState(loadSrs(c.store, dir)[c.key], readStats(c.store, dir)[c.key]).known);
+  }
+  function roundTopicsHTML() {
+    const played = new Map();   // section → the keys of its squares this round played
+    for (const card of deck) {
+      const c = roundCell(card);
+      if (!c) continue;
+      if (!played.has(c.s)) played.set(c.s, new Set());
+      played.get(c.s).add(c.key);
+    }
+    const rows = [];
+    for (const [s, keys] of played) {
+      const themes = SUBJECTS[s].themes, sc = mapScope(s);
+      themes.forEach((t, i) => {
+        if (themes.some(o => o.sub === t.key)) return;   // a topic with rows inside: its rows show the squares
+        const n = sc.keys(t).filter(k => keys.has(k)).length;
+        if (n) rows.push({ s, sc, t, n, i });
+      });
+    }
+    if (!rows.length) return '';
+    const order = [...played.keys()];
+    rows.sort((a, b) => b.n - a.n || order.indexOf(a.s) - order.indexOf(b.s) || a.i - b.i);
+    const shown = rows.slice(0, ROUND_TOPICS_MAX), more = rows.length - shown.length, sections = order.filter(s => shown.some(r => r.s === s));
+    // Cleaner (Dec 17 2026, Nassim, "A, cleaner" of the canvas "Il Mazzo — the end card, restructured"): no heading, no
+    // key, no gold ring; every word the round played outlined; the % now on the right with what the round changed under it
+    const row = r => {
+      const x = scopeTopic(r.sc, r.t), keys = played.get(r.s), unit = r.sc.forms ? ' forms' : '';
+      let up = 0, down = 0;
+      const sq = c => {
+        const id = `${r.s}|${c.key}`, was = roundBefore.has(id) ? roundBefore.get(id) : c.known;
+        if (c.known && !was) up++; else if (was && !c.known) down++;
+        return `<i class="map-cell${c.seen ? '' : ' new'}${c.known ? ' known' : ''}${c.fade ? ' fading' : ''}${keys.has(c.key) ? ' in' : ''}"${c.seen ? ` style="${mapCellStyle(c)}"` : ''} title="${escapeHTML(mapCellTitle(c))}"></i>`;
+      };
+      const grouped = r.sc.forms && activePersons(r.s).length > 1;   // each verb's forms side by side, as the map has them
+      const strip = grouped ? formVerbGroups(x).map(g => `<span class="map-verb">${g.cells.map(sq).join('')}</span>`).join('') : x.cells.map(sq).join('');
+      const opens = x.ways === 'open' && x.known - up + down < x.need;
+      // a frequency band's English (the next 50) says nothing its numbers don't; Presente's say which list
+      const en = !x.t.band ? x.t.en : x.t.group ? (x.t.handEn || '').split(' · ')[0] : '';
+      const pct = x.done ? mapScoreHTML(x) : `<span class="rt-pct" title="${x.known} of ${x.cells.length} known">${x.pct}%</span>`;
+      return `<div class="rt-row" data-topic="${escapeHTML(x.t.key)}">
+            <span class="map-name rt-name"><span class="map-it">${x.t.label}</span>${en ? `<span class="map-en">${en}</span>` : ''}`
+        + `${r.n < x.cells.length ? `<span class="rt-line">${r.n}${unit} this round</span>` : ''}`
+        + `${opens ? '<span class="rt-opens">⇄ EN → VI now open</span>' : ''}</span>
+            <span class="rt-strip${grouped ? ' map-forms' : ''}" aria-hidden="true">${strip}</span>
+            <span class="rt-score">${pct}${up ? `<span class="rt-up">+${up} known</span>` : ''}${down ? `<span class="rt-down">−${down} known</span>` : ''}</span>
+          </div>`;
+    };
+    const body = sections.map(s => `${sections.length > 1 ? `<div class="rt-sec">${escapeHTML(navLabel(s))}</div>` : ''}<div class="rt-rows">${shown.filter(r => r.s === s).map(row).join('')}</div>`).join('');
+    return `
+        <div class="round-topics">
+          ${body}
+          ${more ? `<div class="rt-more">+ ${more} more topic${more === 1 ? '' : 's'}</div>` : ''}
+        </div>`;
+  }
+
   function showComplete() {
     unflip();
     if (detour) endDetour();   // a quick round's end: back to the round it left
     drawDots();
     const pct = Math.round((score / deck.length) * 100);
-    let msg;
-    if (direction === 'listen') {
-      if (pct >= 95)      msg = 'Magnifico! Your ear for Italian is sharp.';
-      else if (pct >= 80) msg = 'Bravissimo! You\'re hearing it clearly.';
-      else if (pct >= 65) msg = 'Good! Listen again and the rest will click.';
-      else if (pct >= 50) msg = 'Halfway there. Listening gets easier with every round.';
-      else                msg = 'Every round counts. Play it again — orecchio allenato!';
-    }
-    else if (direction === 'it-en') {
-      if (pct >= 95) msg = 'Magnifico! You recognise nearly every one of these.';
-      else if (pct >= 80) msg = 'Bravissimo! These meanings are clearly sticking.';
-      else if (pct >= 65) msg = 'Good! Solid recognition — another pass will lock it in.';
-      else if (pct >= 50) msg = 'Halfway there. Recognition comes with repetition — keep going.';
-      else msg = 'Every round counts. Reshuffle and go again — fluency is built one card at a time.';
-    }
-    else if (isPhraseSubject()) {
-      if (pct >= 95)      msg = 'Perfect! You could hold your own in any café in London.';
-      else if (pct >= 80) msg = 'Bravissimo! These are becoming second nature.';
-      else if (pct >= 65) msg = 'Good! Say them out loud as you go — another round will fix them.';
-      else if (pct >= 50) msg = 'Halfway there. Phrases stick fastest when you use them for real.';
-      else                msg = 'Every round counts. Reshuffle and go again — dai!';
-    }
-    else if (isAdjSubject()) {
-      if (pct >= 95)      msg = 'Magnifico! Near-perfect mastery of these adjectives.';
-      else if (pct >= 80) msg = 'Bravissimo! These words are clearly sticking.';
-      else if (pct >= 65) msg = 'Good! Solid foundation — another pass will lock it in.';
-      else if (pct >= 50) msg = 'Halfway there. The patterns reveal themselves with repetition.';
-      else                msg = 'Every round counts. Reshuffle and go again — fluency is built one card at a time.';
-    }
-    else if (isVerbSubject()) {
-      if (pct >= 95) msg = `Magnifico! Near-perfect mastery of these ${SUBJECTS[subject].doneWord}.`;
-      else if (pct >= 80) msg = 'Bravissimo! These verbs are clearly sticking.';
-      else if (pct >= 65) msg = 'Good! Solid foundation — another pass will lock it in.';
-      else if (pct >= 50) msg = 'Halfway there. The patterns reveal themselves with repetition.';
-      else msg = 'Every round counts. Reshuffle and go again — fluency is built one card at a time.';
-    }
-    else if (pct >= 95) msg = 'Magnifico! Near-perfect mastery of these articles.';
-    else if (pct >= 80) msg = 'Bravissimo! The genders are clearly sticking.';
-    else if (pct >= 65) msg = 'Good! Solid foundation — another pass will lock it in.';
-    else if (pct >= 50) msg = 'Halfway there. Italian gender comes with repetition — keep going.';
-    else msg = 'Every round counts. Reshuffle and go again — fluency is built one card at a time.';
+    // The message (Dec 17 2026, Nassim: the encouraging line isn't needed): only a review's, which says what became of the cards
+    let msg = '';
 
     // The cards missed this round, in the order they came up
     const missed = deck.filter(c => roundMissed.has(c.key));
@@ -13076,32 +13125,37 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
         : 'Done! The ones you missed will be back tomorrow; the rest are scheduled further out.';
     }
     const missedLabel = c => c.person ? `${c.pronounLabel.split(' / ')[0]} ${c.italian}` : c.italian;
-    const MAX_SHOWN = 12;
+    const MAX_SHOWN = 20;
     const left = missed.filter(c => !missedFixed.has(c.key)), nowRight = missed.length - left.length;   // after quick rounds
+    // no heading over the missed (the buttons say what they are); each button says what it does, its title the rest
+    const which = nowRight ? (left.length === 1 ? 'the one left' : `the ${left.length} left`) : left.length === 1 ? 'the one I missed' : `the ${left.length}`;
     const missedHTML = missed.length ? `
-        <div class="missed">
-          <div class="missed-head">Missed this round${nowRight ? ` · ${left.length ? `${nowRight} now right` : 'all now right'}` : ''}</div>
+        <div class="missed" role="group" aria-label="Missed this round${nowRight ? ` · ${left.length ? `${nowRight} now right` : 'all now right'}` : ''}">
           <div class="missed-list">${missed.slice(0, MAX_SHOWN).map(c => `<span class="missed-item${missedFixed.has(c.key) ? ' fixed' : ''}">${escapeHTML(missedLabel(c))}</span>`).join('')}${missed.length > MAX_SHOWN ? `<span class="missed-more">+ ${missed.length - MAX_SHOWN} more</span>` : ''}</div>
-          ${left.length ? `<button type="button" class="missed-quick" id="missed-quick">↻ A quick round of ${nowRight ? `the ${left.length} left` : left.length === 1 ? 'the one I missed' : `the ${left.length} I missed`} · then back here</button>` : ''}
+          ${left.length ? `<div class="missed-actions">
+            <button type="button" class="missed-quick" id="missed-quick" title="Then back to this summary">↻ Quick round of ${which}</button>
+            <button type="button" class="missed-deck" id="practise-missed" title="Replaces your ${deck.length}">⇄ Make ${which} my deck</button>
+          </div>` : ''}
         </div>` : '';
-    const practiseLabel = left.length === 1 ? 'the one I missed' : `the ${left.length} I missed`;
+    const middle = [roundTopicsHTML(), missedHTML].filter(h => h.trim()).join('<hr class="complete-rule">');   // a rule under the topics too (Dec 17 2026)
+    const back = percorsoReturn ? 'Back to The path' : reviewMode ? 'Back to setup' : `Change ${SUBJECTS[subject].itemWords}`;
 
     container.dataset.view = 'complete'; syncPinnedChart(); syncRoute();
+    // The end card (Dec 17 2026, Nassim chose "A, cleaner" of the canvas "Il Mazzo — the end card, restructured"): the
+    // result; the round (its topics, the missed and their two buttons); the next round. Thin rules part them, no headings;
+    // the way out is a × in the corner.
     gameArea.innerHTML = `
       <div class="card complete">
+        <button type="button" class="complete-close" id="back-to-setup" aria-label="${escapeHTML(back)}" title="${escapeHTML(back)}">×</button>
         <div class="badge">${sessionIsReview || reviewMode ? 'END OF REVIEW' : 'END OF ROUND'}</div>
         <h2>${score}<span style="color: var(--ink-faded); font-weight: 400;">/${deck.length}</span></h2>
         <div class="pct">${pct}% &nbsp;·&nbsp; best streak ${bestStreak}</div>
-        <p class="msg">${msg}</p>
-        ${missedHTML}
-        <div class="next-round">
-          <div class="next-round-head">Next round</div>
-          <div class="game-trim" id="game-trim"></div>
-        </div>
+        ${msg ? `<p class="msg">${msg}</p>` : ''}
+        ${middle.trim() ? `<hr class="complete-rule">${middle}` : ''}
+        <hr class="complete-rule">
         <div class="complete-actions">
-          <button type="button" class="submit" id="play-again">↻ Play ${missed.length ? `all ${deck.length} ` : ''}again</button>
-          ${left.length ? `<button type="button" class="submit secondary missed-deck" id="practise-missed"><span class="btn-main">⇄ Make ${practiseLabel} my deck</span><span class="btn-sub">replaces your ${deck.length}</span></button>` : ''}
-          <button type="button" class="ghost" id="back-to-setup">${percorsoReturn ? '← Back to The path' : reviewMode ? '← Back to setup' : `← Change ${SUBJECTS[subject].itemWords}`}</button>
+          <div class="game-trim" id="game-trim"></div>
+          <button type="button" class="submit" id="play-again">↻ Play again · ${deck.length} card${deck.length === 1 ? '' : 's'}</button>
         </div>
       </div>
     `;

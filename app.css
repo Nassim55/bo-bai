@@ -1119,14 +1119,14 @@
   .complete .msg {
     font-size: 14px;
     color: var(--ink-soft);
-    margin: 0 auto 28px;
+    margin: 10px auto 0;
     max-width: 360px;
     line-height: 1.5;
   }
 
   .complete-actions {
     display: flex;
-    gap: 16px;
+    gap: 14px 28px;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
@@ -1136,28 +1136,23 @@
      style takes its height from the answer row, which isn't here) */
   .complete-actions button.submit { padding: 15px 28px; line-height: 1.2; }
 
-  .complete-actions .ghost {
-    color: var(--ink-soft);
-    font-size: 13px;
-  }
+  /* The end card, cleaner (Dec 17 2026, "A, cleaner" of the canvas "Il Mazzo — the end card, restructured"): thin
+     rules part the result, the round and the next round; the way out is a × in the corner, as the sheets close */
+  .complete-rule { width: 100%; height: 1px; margin: 28px 0; border: 0; background: rgba(28, 22, 17, 0.12); }
+  .complete-close { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: none;
+    font-size: 26px; line-height: 1; color: var(--ink-faded); cursor: pointer; touch-action: manipulation; }
+  .complete-close:hover { color: var(--ink); }
+  .complete-close:focus-visible { outline: 2px solid var(--gold); outline-offset: -4px; }
 
-  /* The cards missed this round, above "Practise the ones I missed" */
-  .missed { margin: 0 auto 24px; max-width: 560px; }
-  .missed-head {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--ink-faded);
-    margin-bottom: 10px;
-  }
+  /* The cards missed this round, their two buttons under them */
+  .missed { margin: 0 auto; width: 100%; max-width: 600px; }
   .missed-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
   .missed-item {
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
-    font-size: 18px;
+    font-size: 16px;
     line-height: 1.2;
-    padding: 3px 10px 4px;
+    padding: 2px 9px 3px;
     background: var(--cream);
     border: 1px solid rgba(28, 22, 17, 0.1);
     border-bottom: 2px solid rgba(162, 62, 44, 0.45);   /* --terracotta at 45% */
@@ -1172,17 +1167,49 @@
   /* A quick round of the missed (Dec 2026): put right ones are ticked, and the round beside them leaves the deck alone */
   .missed-item.fixed { border-bottom-color: var(--olive); color: var(--ink-soft); }
   .missed-item.fixed::before { content: '✓ '; font-style: normal; font-size: 15px; color: var(--olive); }
-  .missed-quick {
-    margin-top: 14px; padding: 8px 14px; max-width: 100%;
-    font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.04em; line-height: 1.4;
-    color: var(--terracotta); background: transparent; border: 1px solid rgba(162, 62, 44, 0.45); border-radius: 3px; cursor: pointer;
-    touch-action: manipulation; transition: background 0.15s;
+  /* the two missed buttons, a pair: a quick round of them (terracotta) and making them the deck (ink) */
+  .missed-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 14px; }
+  .missed-quick, .missed-deck {
+    min-height: 44px; padding: 8px 14px; max-width: 100%;
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.03em; line-height: 1.4;
+    background: transparent; border-radius: 3px; cursor: pointer; touch-action: manipulation; transition: background 0.15s;
   }
+  .missed-quick { color: var(--terracotta); border: 1px solid rgba(162, 62, 44, 0.55); }
+  .missed-deck { color: var(--ink); border: 1px solid rgba(28, 22, 17, 0.5); }
   .missed-quick:hover { background: rgba(162, 62, 44, 0.07); }
-  .missed-quick:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-  /* The old button, saying what it does: two lines, and allowed to wrap on a small phone */
-  .complete-actions button.missed-deck { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 26px; max-width: 100%; white-space: normal; }
-  .missed-deck .btn-sub { font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 400; letter-spacing: 0.06em; text-transform: none; color: var(--ink-soft); }
+  .missed-deck:hover { background: rgba(28, 22, 17, 0.05); }
+  .missed-quick:focus-visible, .missed-deck:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  @media (max-width: 600px) { .missed-quick, .missed-deck { flex: 1 1 100%; } }   /* on a phone, stacked full width */
+
+  /* I temi del giro (Dec 2026, A of the canvas "Il Mazzo — the end of a round, richer"): La mappa's rows for the round's
+     topics, under the score. The map's own squares (.map-cell), a little further apart so the outlines don't touch, the
+     round's words outlined, as the map marks your deck. Cleaner (Dec 17 2026): no heading or key, no gold ring; the
+     topic's % on the right, large, with what the round changed under it. */
+  .round-topics { width: 100%; max-width: 600px; margin: 0 auto; text-align: left; }
+  .rt-sec, .rt-more { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--ink-faded); }
+  .rt-sec { letter-spacing: 0.04em; color: var(--ink-soft); margin: 14px 0 4px; padding: 0 6px; }
+  .rt-sec:first-child { margin-top: 0; }
+  .rt-row { display: grid; grid-template-columns: 140px minmax(0, 1fr) 96px; align-items: center; gap: 12px; padding: 9px 6px; }
+  .rt-row + .rt-row { border-top: 1px solid rgba(28, 22, 17, 0.1); }
+  .rt-name .rt-line, .rt-name .rt-opens { margin-top: 2px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.04em; color: var(--ink-faded); }
+  .rt-name .rt-opens { color: #7a5a20; }   /* the postmark's gold-brown */
+  .rt-strip { display: flex; flex-wrap: wrap; gap: 7px; padding: 4px; min-width: 0; }   /* room for the rings to stand apart */
+  .rt-strip.map-forms { gap: 7px 12px; }
+  .rt-strip .map-verb { gap: 7px; }
+  .rt-strip .map-cell.in { outline-width: 2.5px; outline-offset: 0.5px; }   /* plainer than the map's hairline: which words the round played (Dec 17 2026, Nassim) */
+  .rt-score { justify-self: end; display: flex; flex-direction: column; align-items: flex-end; gap: 3px; white-space: nowrap; }
+  .rt-pct { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 26px; line-height: 1; color: var(--ink); }
+  .rt-up, .rt-down { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.04em; }
+  .rt-up { font-weight: 500; color: var(--olive); }
+  .rt-down { color: var(--terracotta); }
+  .rt-score .map-score { justify-self: auto; }
+  .rt-more { text-align: center; margin-top: 8px; }
+  @media (max-width: 600px) {   /* as the map's rows: the name and the % on one line, the squares under them */
+    .rt-row { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 10px; padding: 9px 2px; }
+    .rt-strip { grid-column: 1 / -1; grid-row: 2; }
+    .rt-score { flex-direction: row-reverse; align-items: baseline; gap: 8px; }
+    .rt-pct { font-size: 24px; }
+  }
 
   .streak-flag {
     font-family: 'JetBrains Mono', monospace;
@@ -1904,7 +1931,7 @@
   .map-strip { display: flex; flex-wrap: wrap; gap: 2px; padding: 1px 0; }
   .map-cell { display: inline-block; flex: none; width: 10px; height: 10px; border-radius: 2px; background: var(--c); }
   .map-cell.new { background: transparent; box-shadow: inset 0 0 0 1px rgba(28, 22, 17, 0.2); }
-  .map-cell.in { outline: 1.5px solid var(--ink); outline-offset: 1px; }
+  .map-cell.in { outline: 1px solid rgba(28, 22, 17, 0.3); outline-offset: 1px; }   /* a faint hairline (Dec 2026, A of the canvas "Il Mazzo — softer marks on I temi del giro"): the 1.5px ink ring read as harsh */
 
   /* I progressi: the analytics in the map's panel */
   .prog-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 16px 0 6px; }
@@ -2016,7 +2043,7 @@
   .map-key .mk { display: inline-flex; align-items: center; gap: 5px; margin-left: 12px; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--ink-soft); }
   .mk-cell { display: inline-block; position: relative; width: 9px; height: 9px; border-radius: 2px; background: var(--c); }   /* the key's samples: their own classes, never counted as words */
   .mk-cell.mk-new { background: transparent; box-shadow: inset 0 0 0 1px rgba(28, 22, 17, 0.2); }
-  .mk-cell.mk-in { outline: 1.5px solid var(--ink); outline-offset: 1px; }
+  .mk-cell.mk-in { outline: 1px solid rgba(28, 22, 17, 0.3); outline-offset: 1px; }   /* as .map-cell.in */
   .mk-cell.mk-known::after { content: ''; position: absolute; left: 50%; top: 50%; width: 3px; height: 3px; margin: -1.5px 0 0 -1.5px; border-radius: 50%; background: rgba(250, 246, 236, 0.9); }
   .mk-fade { display: inline-flex; gap: 2px; }
   .map-key .mk-ways { color: #4f6233; }
@@ -2026,6 +2053,11 @@
   .map-how > summary { cursor: pointer; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--ink-faded); text-decoration: underline; text-decoration-color: rgba(28, 22, 17, 0.25); text-underline-offset: 3px; }
   .map-how[open] { display: block; margin: 8px 0 0; }
   .map-how p { margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; line-height: 1.55; color: var(--ink-soft); max-width: 760px; }
+  .map-how .how-lead { margin: 12px 0 4px; color: var(--ink); }
+  .map-how .how-table { width: 100%; max-width: 760px; border-collapse: collapse; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; line-height: 1.45; color: var(--ink-soft); }
+  .map-how .how-table th, .map-how .how-table td { padding: 4px 0; border-bottom: 1px solid rgba(28, 22, 17, 0.1); vertical-align: top; text-align: left; }
+  .map-how .how-table tr:first-child > * { border-top: 1px solid rgba(28, 22, 17, 0.1); }
+  .map-how .how-table th { padding-right: 12px; font-weight: 500; color: var(--ink); white-space: nowrap; }
   .map-line { display: grid; grid-template-columns: minmax(0, 1fr) 44px; align-items: center; gap: 8px; padding-right: 6px; }   /* the button's column is one width on every row */
   /* A fading topic keeps its ＋ Add (Dec 2026, Nassim chose A: both cards side by side): ↻ Ripassa sits just left of it.
      While any topic fades every row has the extra column, so the % and ＋ stay lined up down the map. */
@@ -2442,11 +2474,9 @@
   .update-banner[hidden] { display: none; }
   .update-banner button { border: 0; border-radius: 999px; min-height: 36px; padding: 0 14px; background: var(--paper); color: var(--ink); font: 600 13px 'DM Sans', sans-serif; cursor: pointer; }
   .update-banner .update-close { min-width: 36px; padding: 0; background: transparent; color: var(--paper); font-size: 15px; }
-  /* the end of a round: the next round's size, above Play again (Nov 2026) */
-  .card.complete .next-round { width: min(460px, 100%); margin: 22px auto 16px; }
-  .card.complete .next-round-head { margin-bottom: 8px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-faded); }
+  /* the end of a round: the next round's size, beside Play again (Nov 2026; one row since Dec 17 2026) */
   .card.complete .game-trim { justify-content: center; flex-wrap: wrap; gap: 10px 24px; }
-  .card.complete .next-round:has(.game-trim:empty) { display: none; }
+  .card.complete .game-trim:empty { display: none; }
   /* Il Mazzo's masthead; the sections in three families; the table (Nov 2026) */
   .masthead { padding: 4px 0 16px; text-align: left; }
   .mast-title { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 60px; line-height: 0.95; color: var(--ink); }
