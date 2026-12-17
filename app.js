@@ -1585,7 +1585,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   function numeriNote(n) {   // the rule a spelling uses (Vietnamese, the learner's language)
     const w = numeriWords(n), em = s => `<em>${s}</em>`;
     if (n < 13) return null;
-    if (n < 20) return `Từ 13 đến 19 có đuôi ${em('-teen')}: ${em(w)}.<br>Đừng nhầm với ${em(numeriBelow100((n % 10) * 10))}.`;
+    if (n < 20) return `Từ 13 đến 19 có đuôi ${em('-teen')}: ${em(w)}. Đừng nhầm với ${em(numeriBelow100((n % 10) * 10))}.`;
     if (n < 100) return n % 10 ? `Hàng chục và hàng đơn vị nối bằng dấu gạch ngang: ${em(w)}.` : `Hàng chục có đuôi ${em('-ty')}: ${em(w)}.`;
     if (n < 1000) return n % 100 ? `Người Anh nói ${em('and')} sau ${em('hundred')}: ${em(w)}.` : `${em('Hundred')} không thêm ${em('s')} sau một con số: ${em(w)}.`;
     if (n < 1e6) return `${em('Thousand')} không thêm ${em('s')} sau một con số: ${em(w)}.`;

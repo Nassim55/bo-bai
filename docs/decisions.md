@@ -69,7 +69,7 @@
 
 **Notes.** Every noun, verb, adjective and small word has a note, in Vietnamese, in Il Mazzo's plain style:
 - One to three short sentences, with English cited in `<b>`.
-- No quote marks, no colons, at most one `<br>` before a tip.
+- No quote marks, no colons, no `<br>`: the sentences run on, the tip too (Dec 2026, as Il Mazzo). Only the adjectives' forms line (*big → bigger → biggest*), which the build adds, keeps a line of its own.
 - They give the trap that matters: countability, an irregular plural, a confusable pair, the preposition, a silent letter, British versus American, or an everyday phrase.
 - They never repeat the origin line, the example or the adjective's forms.
 - An irregular plural is now written in the note itself, rather than added by the build as *Số nhiều: …*.

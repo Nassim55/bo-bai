@@ -8,7 +8,7 @@
   "vi": "lớn",
   "comparative": "bigger",
   "superlative": "biggest",
-  "note": "<b>large</b> trang trọng hơn, hay gặp trên cỡ áo và cỡ đồ uống.<br><b>my big brother</b> là anh trai tôi."
+  "note": "<b>large</b> trang trọng hơn, hay gặp trên cỡ áo và cỡ đồ uống. <b>my big brother</b> là anh trai tôi."
  },
  {
   "key": "piccolo",
@@ -19,7 +19,7 @@
   "vi": "nhỏ",
   "comparative": "smaller",
   "superlative": "smallest",
-  "note": "<b>small</b> chỉ nói kích thước, còn <b>little</b> thường kèm chút tình cảm, như <b>a little girl</b>.<br><b>a little</b> còn có nghĩa là một chút."
+  "note": "<b>small</b> chỉ nói kích thước, còn <b>little</b> thường kèm chút tình cảm, như <b>a little girl</b>. <b>a little</b> còn có nghĩa là một chút."
  },
  {
   "key": "alto",
@@ -50,7 +50,7 @@
   "vi": "dài",
   "comparative": "longer",
   "superlative": "longest",
-  "note": "<b>long</b> dùng cả cho thời gian, như <b>a long time</b>.<br>Hỏi mất bao lâu là <b>How long does it take?</b>"
+  "note": "<b>long</b> dùng cả cho thời gian, như <b>a long time</b>. Hỏi mất bao lâu là <b>How long does it take?</b>"
  },
  {
   "key": "corto",
@@ -59,7 +59,7 @@
   "vi": "ngắn",
   "comparative": "shorter",
   "superlative": "shortest",
-  "note": "<b>short</b> vừa là ngắn vừa là thấp, trái nghĩa với cả <b>long</b> lẫn <b>tall</b>.<br><b>short of money</b> là thiếu tiền."
+  "note": "<b>short</b> vừa là ngắn vừa là thấp, trái nghĩa với cả <b>long</b> lẫn <b>tall</b>. <b>short of money</b> là thiếu tiền."
  },
  {
   "key": "grosso",
@@ -68,7 +68,7 @@
   "vi": "dày",
   "comparative": "thicker",
   "superlative": "thickest",
-  "note": "Trái nghĩa là <b>thin</b>. <b>thick</b> còn dùng cho thứ đặc, như <b>thick soup</b>, <b>thick fog</b>.<br>Ở Anh, nói ai <b>thick</b> là chê người đó ngốc."
+  "note": "Trái nghĩa là <b>thin</b>. <b>thick</b> còn dùng cho thứ đặc, như <b>thick soup</b>, <b>thick fog</b>. Ở Anh, nói ai <b>thick</b> là chê người đó ngốc."
  },
  {
   "key": "largo",
@@ -79,7 +79,7 @@
   "vi": "rộng",
   "comparative": "wider",
   "superlative": "widest",
-  "note": "Khi đo, từ này đứng sau số đo, như <b>two metres wide</b>.<br><b>wide open</b> là mở toang."
+  "note": "Khi đo, từ này đứng sau số đo, như <b>two metres wide</b>. <b>wide open</b> là mở toang."
  },
  {
   "key": "stretto",
@@ -88,7 +88,7 @@
   "vi": "hẹp",
   "comparative": "narrower",
   "superlative": "narrowest",
-  "note": "Trái nghĩa là <b>wide</b>.<br><b>a narrow escape</b> là thoát nạn trong gang tấc."
+  "note": "Trái nghĩa là <b>wide</b>. <b>a narrow escape</b> là thoát nạn trong gang tấc."
  },
  {
   "key": "profondo",
@@ -97,7 +97,7 @@
   "vi": "sâu",
   "comparative": "deeper",
   "superlative": "deepest",
-  "note": "<b>deep</b> còn dùng cho giọng trầm và giấc ngủ say, như <b>a deep voice</b>, <b>deep sleep</b>.<br>Danh từ là <b>depth</b>."
+  "note": "<b>deep</b> còn dùng cho giọng trầm và giấc ngủ say, như <b>a deep voice</b>, <b>deep sleep</b>. Danh từ là <b>depth</b>."
  },
  {
   "key": "leggero",
@@ -115,7 +115,7 @@
   "vi": "nặng",
   "comparative": "heavier",
   "superlative": "heaviest",
-  "note": "<b>heavy rain</b> là mưa to, <b>heavy traffic</b> là đường đông xe.<br>Chữ <b>ea</b> đọc như <b>e</b> ngắn, <b>HEV-ee</b>."
+  "note": "<b>heavy rain</b> là mưa to, <b>heavy traffic</b> là đường đông xe. Chữ <b>ea</b> đọc như <b>e</b> ngắn, <b>HEV-ee</b>."
  },
  {
   "key": "buono",
@@ -124,7 +124,7 @@
   "vi": "tốt",
   "comparative": "better",
   "superlative": "best",
-  "note": "Giỏi việc gì là <b>good at</b>, như <b>good at maths</b>.<br>Trạng từ là <b>well</b>, nên nói <b>She sings well</b>, không nói <b>sings good</b>."
+  "note": "Giỏi việc gì là <b>good at</b>, như <b>good at maths</b>. Trạng từ là <b>well</b>, nên nói <b>She sings well</b>, không nói <b>sings good</b>."
  },
  {
   "key": "cattivo",
@@ -133,7 +133,7 @@
   "vi": "tệ",
   "comparative": "worse",
   "superlative": "worst",
-  "note": "Kém việc gì là <b>bad at</b>, như <b>bad at maths</b>. Trạng từ là <b>badly</b>.<br><b>Not bad</b> là lời khen nhẹ, nghĩa là khá ổn."
+  "note": "Kém việc gì là <b>bad at</b>, như <b>bad at maths</b>. Trạng từ là <b>badly</b>. <b>Not bad</b> là lời khen nhẹ, nghĩa là khá ổn."
  },
  {
   "key": "bello",
@@ -166,7 +166,7 @@
   "vi": "thật",
   "comparative": null,
   "superlative": null,
-  "note": "<b>That's true</b> là đúng vậy.<br><b>come true</b> là thành sự thật, như <b>My dream came true</b>."
+  "note": "<b>That's true</b> là đúng vậy. <b>come true</b> là thành sự thật, như <b>My dream came true</b>."
  },
  {
   "key": "giusto",
@@ -177,7 +177,7 @@
   "vi": "công bằng",
   "comparative": "fairer",
   "superlative": "fairest",
-  "note": "Hay nghe câu <b>That's not fair!</b>, nghĩa là thật bất công.<br><b>fair</b> còn tả tóc vàng hoe hoặc da sáng, như <b>fair hair</b>."
+  "note": "Hay nghe câu <b>That's not fair!</b>, nghĩa là thật bất công. <b>fair</b> còn tả tóc vàng hoe hoặc da sáng, như <b>fair hair</b>."
  },
  {
   "key": "sbagliato",
@@ -186,7 +186,7 @@
   "vi": "sai",
   "comparative": null,
   "superlative": null,
-  "note": "<b>What's wrong?</b> là có chuyện gì vậy.<br><b>go wrong</b> là trục trặc, như <b>Something went wrong</b>."
+  "note": "<b>What's wrong?</b> là có chuyện gì vậy. <b>go wrong</b> là trục trặc, như <b>Something went wrong</b>."
  },
  {
   "key": "sicuro",
@@ -195,7 +195,7 @@
   "vi": "an toàn",
   "comparative": "safer",
   "superlative": "safest",
-  "note": "<b>safe</b> còn là danh từ két sắt.<br>Chúc đi đường bình an là <b>Have a safe journey</b>."
+  "note": "<b>safe</b> còn là danh từ két sắt. Chúc đi đường bình an là <b>Have a safe journey</b>."
  },
  {
   "key": "certo",
@@ -206,7 +206,7 @@
   "vi": "chắc chắn",
   "comparative": null,
   "superlative": null,
-  "note": "Đứng sau <b>be</b> là chắc chắn, như <b>I'm certain</b>.<br><b>a certain</b> đứng trước danh từ nghĩa là nào đó, như <b>a certain person</b>, một người nào đó."
+  "note": "Đứng sau <b>be</b> là chắc chắn, như <b>I'm certain</b>. <b>a certain</b> đứng trước danh từ nghĩa là nào đó, như <b>a certain person</b>, một người nào đó."
  },
  {
   "key": "nuovo",
@@ -215,7 +215,7 @@
   "vi": "mới",
   "comparative": "newer",
   "superlative": "newest",
-  "note": "<b>brand new</b> là mới tinh.<br><b>Happy New Year</b> là chúc mừng năm mới."
+  "note": "<b>brand new</b> là mới tinh. <b>Happy New Year</b> là chúc mừng năm mới."
  },
  {
   "key": "vecchio",
@@ -224,7 +224,7 @@
   "vi": "cũ",
   "comparative": "older",
   "superlative": "oldest",
-  "note": "Người già cũng là <b>old</b>, như <b>an old man</b>.<br>Hỏi tuổi là <b>How old are you?</b>"
+  "note": "Người già cũng là <b>old</b>, như <b>an old man</b>. Hỏi tuổi là <b>How old are you?</b>"
  },
  {
   "key": "primo",
@@ -233,7 +233,7 @@
   "vi": "đầu tiên",
   "comparative": null,
   "superlative": null,
-  "note": "Viết tắt là <b>1st</b>.<br><b>at first</b> là lúc đầu, còn <b>first of all</b> là trước hết."
+  "note": "Viết tắt là <b>1st</b>. <b>at first</b> là lúc đầu, còn <b>first of all</b> là trước hết."
  },
  {
   "key": "ultimo",
@@ -244,7 +244,7 @@
   "vi": "cuối cùng",
   "comparative": null,
   "superlative": null,
-  "note": "<b>last week</b>, <b>last night</b> là tuần trước, tối qua, không có <b>the</b>.<br><b>at last</b> là rốt cuộc, sau khi chờ lâu."
+  "note": "<b>last week</b>, <b>last night</b> là tuần trước, tối qua, không có <b>the</b>. <b>at last</b> là rốt cuộc, sau khi chờ lâu."
  },
  {
   "key": "giovane",
@@ -253,7 +253,7 @@
   "vi": "trẻ",
   "comparative": "younger",
   "superlative": "youngest",
-  "note": "<b>young people</b> là giới trẻ.<br>Danh từ tuổi trẻ là <b>youth</b>."
+  "note": "<b>young people</b> là giới trẻ. Danh từ tuổi trẻ là <b>youth</b>."
  },
  {
   "key": "prossimo",
@@ -262,7 +262,7 @@
   "vi": "tiếp theo",
   "comparative": null,
   "superlative": null,
-  "note": "<b>next week</b> là tuần sau, không có <b>the</b>.<br><b>next to</b> là bên cạnh, như <b>next to the bank</b>."
+  "note": "<b>next week</b> là tuần sau, không có <b>the</b>. <b>next to</b> là bên cạnh, như <b>next to the bank</b>."
  },
  {
   "key": "moderno",
@@ -271,7 +271,7 @@
   "vi": "hiện đại",
   "comparative": "more modern",
   "superlative": "most modern",
-  "note": "Trọng âm ở âm đầu, <b>MOD-ern</b>.<br>Ở trường Anh, <b>modern languages</b> là môn ngoại ngữ."
+  "note": "Trọng âm ở âm đầu, <b>MOD-ern</b>. Ở trường Anh, <b>modern languages</b> là môn ngoại ngữ."
  },
  {
   "key": "antico",
@@ -280,7 +280,7 @@
   "vi": "cổ xưa",
   "comparative": "more ancient",
   "superlative": "most ancient",
-  "note": "Đọc là <b>AYN-shunt</b>, chữ <b>c</b> đọc như <b>sh</b>.<br>Dùng cho thứ rất xa xưa, như <b>ancient Rome</b>, còn đồ cũ thì là <b>old</b>."
+  "note": "Đọc là <b>AYN-shunt</b>, chữ <b>c</b> đọc như <b>sh</b>. Dùng cho thứ rất xa xưa, như <b>ancient Rome</b>, còn đồ cũ thì là <b>old</b>."
  },
  {
   "key": "caldo",
@@ -289,7 +289,7 @@
   "vi": "nóng",
   "comparative": "hotter",
   "superlative": "hottest",
-  "note": "<b>hot</b> còn nghĩa là cay, như <b>a hot curry</b>.<br>Ấm áp dễ chịu thì là <b>warm</b>."
+  "note": "<b>hot</b> còn nghĩa là cay, như <b>a hot curry</b>. Ấm áp dễ chịu thì là <b>warm</b>."
  },
  {
   "key": "freddo",
@@ -298,7 +298,7 @@
   "vi": "lạnh",
   "comparative": "colder",
   "superlative": "coldest",
-  "note": "Tôi thấy lạnh là <b>I'm cold</b>, không nói <b>I have cold</b>.<br><b>I've got a cold</b> lại là tôi bị cảm."
+  "note": "Tôi thấy lạnh là <b>I'm cold</b>, không nói <b>I have cold</b>. <b>I've got a cold</b> lại là tôi bị cảm."
  },
  {
   "key": "veloce",
@@ -309,7 +309,7 @@
   "vi": "nhanh",
   "comparative": "faster",
   "superlative": "fastest",
-  "note": "<b>fast</b> vừa là tính từ vừa là trạng từ, nên nói <b>run fast</b>, không có <b>fastly</b>.<br><b>fast food</b> là đồ ăn nhanh."
+  "note": "<b>fast</b> vừa là tính từ vừa là trạng từ, nên nói <b>run fast</b>, không có <b>fastly</b>. <b>fast food</b> là đồ ăn nhanh."
  },
  {
   "key": "lento",
@@ -318,7 +318,7 @@
   "vi": "chậm",
   "comparative": "slower",
   "superlative": "slowest",
-  "note": "Trạng từ là <b>slowly</b>, như <b>Please speak slowly</b>.<br>Đồng hồ chạy chậm là <b>My watch is slow</b>."
+  "note": "Trạng từ là <b>slowly</b>, như <b>Please speak slowly</b>. Đồng hồ chạy chậm là <b>My watch is slow</b>."
  },
  {
   "key": "dolce",
@@ -327,7 +327,7 @@
   "vi": "ngọt",
   "comparative": "sweeter",
   "superlative": "sweetest",
-  "note": "<b>sweet</b> còn nghĩa là dễ thương, như <b>How sweet!</b><br>Ở Anh, <b>sweets</b> là kẹo."
+  "note": "<b>sweet</b> còn nghĩa là dễ thương, như <b>How sweet!</b> Ở Anh, <b>sweets</b> là kẹo."
  },
  {
   "key": "amaro",
@@ -336,7 +336,7 @@
   "vi": "đắng",
   "comparative": "more bitter",
   "superlative": "most bitter",
-  "note": "Ở Anh, <b>bitter</b> còn là tên một loại bia đắng truyền thống.<br>Nói về người, <b>bitter</b> là cay cú, oán hận."
+  "note": "Ở Anh, <b>bitter</b> còn là tên một loại bia đắng truyền thống. Nói về người, <b>bitter</b> là cay cú, oán hận."
  },
  {
   "key": "salato",
@@ -354,7 +354,7 @@
   "vi": "cứng",
   "comparative": "harder",
   "superlative": "hardest",
-  "note": "<b>hard</b> còn nghĩa là khó, như <b>a hard question</b>.<br><b>work hard</b> là làm chăm chỉ, còn <b>hardly</b> lại nghĩa là hầu như không."
+  "note": "<b>hard</b> còn nghĩa là khó, như <b>a hard question</b>. <b>work hard</b> là làm chăm chỉ, còn <b>hardly</b> lại nghĩa là hầu như không."
  },
  {
   "key": "morbido",
@@ -363,7 +363,7 @@
   "vi": "mềm",
   "comparative": "softer",
   "superlative": "softest",
-  "note": "<b>soft drink</b> là nước ngọt không cồn.<br><b>a soft voice</b> là giọng nói nhẹ nhàng."
+  "note": "<b>soft drink</b> là nước ngọt không cồn. <b>a soft voice</b> là giọng nói nhẹ nhàng."
  },
  {
   "key": "fresco",
@@ -372,7 +372,7 @@
   "vi": "tươi",
   "comparative": "fresher",
   "superlative": "freshest",
-  "note": "<b>fresh air</b> là không khí trong lành.<br><b>fresh</b> còn nghĩa là mới làm, như <b>fresh bread</b>."
+  "note": "<b>fresh air</b> là không khí trong lành. <b>fresh</b> còn nghĩa là mới làm, như <b>fresh bread</b>."
  },
  {
   "key": "forte",
@@ -381,7 +381,7 @@
   "vi": "mạnh",
   "comparative": "stronger",
   "superlative": "strongest",
-  "note": "<b>strong coffee</b> là cà phê đậm, <b>strong wind</b> là gió mạnh.<br>Danh từ là <b>strength</b>."
+  "note": "<b>strong coffee</b> là cà phê đậm, <b>strong wind</b> là gió mạnh. Danh từ là <b>strength</b>."
  },
  {
   "key": "debole",
@@ -390,7 +390,7 @@
   "vi": "yếu",
   "comparative": "weaker",
   "superlative": "weakest",
-  "note": "<b>weak tea</b> là trà loãng.<br>Đừng nhầm với <b>week</b>, đọc giống hệt nhưng là tuần."
+  "note": "<b>weak tea</b> là trà loãng. Đừng nhầm với <b>week</b>, đọc giống hệt nhưng là tuần."
  },
  {
   "key": "facile",
@@ -399,7 +399,7 @@
   "vi": "dễ",
   "comparative": "easier",
   "superlative": "easiest",
-  "note": "Trạng từ là <b>easily</b>, đổi <b>y</b> thành <b>i</b>.<br><b>Take it easy</b> là cứ thong thả."
+  "note": "Trạng từ là <b>easily</b>, đổi <b>y</b> thành <b>i</b>. <b>Take it easy</b> là cứ thong thả."
  },
  {
   "key": "difficile",
@@ -410,7 +410,7 @@
   "vi": "khó",
   "comparative": "more difficult",
   "superlative": "most difficult",
-  "note": "<b>difficult</b> trang trọng hơn <b>hard</b> một chút.<br>Thấy khó làm gì là <b>find it difficult to</b>, như <b>I find it difficult to sleep</b>."
+  "note": "<b>difficult</b> trang trọng hơn <b>hard</b> một chút. Thấy khó làm gì là <b>find it difficult to</b>, như <b>I find it difficult to sleep</b>."
  },
  {
   "key": "felice",
@@ -419,7 +419,7 @@
   "vi": "hạnh phúc",
   "comparative": "happier",
   "superlative": "happiest",
-  "note": "Hài lòng với gì là <b>happy with</b>, như <b>I'm happy with my room</b>.<br><b>I'm happy to help</b> nghĩa là tôi sẵn lòng giúp."
+  "note": "Hài lòng với gì là <b>happy with</b>, như <b>I'm happy with my room</b>. <b>I'm happy to help</b> nghĩa là tôi sẵn lòng giúp."
  },
  {
   "key": "triste",
@@ -428,7 +428,7 @@
   "vi": "buồn",
   "comparative": "sadder",
   "superlative": "saddest",
-  "note": "Ban đầu từ này nghĩa là no nê, chán ngấy, rồi mới thành buồn.<br>Danh từ là <b>sadness</b>."
+  "note": "Ban đầu từ này nghĩa là no nê, chán ngấy, rồi mới thành buồn. Danh từ là <b>sadness</b>."
  },
  {
   "key": "stanco",
@@ -437,7 +437,7 @@
   "vi": "mệt",
   "comparative": "more tired",
   "superlative": "most tired",
-  "note": "Phải có <b>be</b>, nói <b>I'm tired</b>, không nói <b>I tired</b>.<br>Chán việc gì là <b>tired of</b>, như <b>tired of waiting</b>."
+  "note": "Phải có <b>be</b>, nói <b>I'm tired</b>, không nói <b>I tired</b>. Chán việc gì là <b>tired of</b>, như <b>tired of waiting</b>."
  },
  {
   "key": "contento",
@@ -450,7 +450,7 @@
   "vi": "hài lòng",
   "comparative": "more pleased",
   "superlative": "most pleased",
-  "note": "Hài lòng với gì là <b>pleased with</b>, như <b>pleased with the result</b>.<br><b>Pleased to meet you</b> là rất vui được gặp bạn."
+  "note": "Hài lòng với gì là <b>pleased with</b>, như <b>pleased with the result</b>. <b>Pleased to meet you</b> là rất vui được gặp bạn."
  },
  {
   "key": "arrabbiato",
@@ -459,7 +459,7 @@
   "vi": "tức giận",
   "comparative": "angrier",
   "superlative": "angriest",
-  "note": "Giận ai thì thêm <b>with</b>, người Mỹ hay dùng <b>at</b>. Giận vì chuyện gì thì thêm <b>about</b>.<br>Danh từ là <b>anger</b>."
+  "note": "Giận ai thì thêm <b>with</b>, người Mỹ hay dùng <b>at</b>. Giận vì chuyện gì thì thêm <b>about</b>. Danh từ là <b>anger</b>."
  },
  {
   "key": "calmo",
@@ -468,7 +468,7 @@
   "vi": "bình tĩnh",
   "comparative": "calmer",
   "superlative": "calmest",
-  "note": "Chữ <b>l</b> không đọc, nên <b>calm</b> đọc như <b>kahm</b>.<br><b>Calm down!</b> là bình tĩnh nào."
+  "note": "Chữ <b>l</b> không đọc, nên <b>calm</b> đọc như <b>kahm</b>. <b>Calm down!</b> là bình tĩnh nào."
  },
  {
   "key": "nervoso",
@@ -477,7 +477,7 @@
   "vi": "hồi hộp",
   "comparative": "more nervous",
   "superlative": "most nervous",
-  "note": "<b>nervous</b> là hồi hộp, lo lắng, không phải nóng tính.<br>Hồi hộp vì gì là <b>nervous about</b>, như <b>nervous about the exam</b>."
+  "note": "<b>nervous</b> là hồi hộp, lo lắng, không phải nóng tính. Hồi hộp vì gì là <b>nervous about</b>, như <b>nervous about the exam</b>."
  },
  {
   "key": "preoccupato",
@@ -486,7 +486,7 @@
   "vi": "lo lắng",
   "comparative": "more worried",
   "superlative": "most worried",
-  "note": "Lo về gì là <b>worried about</b>, như <b>worried about you</b>.<br>Đừng nhầm với <b>worrying</b>, nghĩa là đáng lo."
+  "note": "Lo về gì là <b>worried about</b>, như <b>worried about you</b>. Đừng nhầm với <b>worrying</b>, nghĩa là đáng lo."
  },
  {
   "key": "innamorato",
@@ -495,7 +495,7 @@
   "vi": "đang yêu",
   "comparative": null,
   "superlative": null,
-  "note": "Yêu ai là <b>in love with</b>, như <b>He's in love with her</b>.<br>Bắt đầu yêu là <b>fall in love</b>."
+  "note": "Yêu ai là <b>in love with</b>, như <b>He's in love with her</b>. Bắt đầu yêu là <b>fall in love</b>."
  },
  {
   "key": "ricco",
@@ -506,7 +506,7 @@
   "vi": "giàu",
   "comparative": "richer",
   "superlative": "richest",
-  "note": "Đồ ăn <b>rich</b> là béo, ngậy, như <b>rich food</b>.<br>Người giàu nói chung là <b>the rich</b>."
+  "note": "Đồ ăn <b>rich</b> là béo, ngậy, như <b>rich food</b>. Người giàu nói chung là <b>the rich</b>."
  },
  {
   "key": "povero",
@@ -524,7 +524,7 @@
   "vi": "đắt",
   "comparative": "more expensive",
   "superlative": "most expensive",
-  "note": "Đồ vật thì <b>expensive</b>, còn giá cả thì <b>high</b>, nên không nói <b>expensive price</b>.<br>Trái nghĩa là <b>cheap</b>."
+  "note": "Đồ vật thì <b>expensive</b>, còn giá cả thì <b>high</b>, nên không nói <b>expensive price</b>. Trái nghĩa là <b>cheap</b>."
  },
  {
   "key": "pieno",
@@ -533,7 +533,7 @@
   "vi": "đầy",
   "comparative": "fuller",
   "superlative": "fullest",
-  "note": "<b>I'm full</b> là tôi no rồi.<br>Đầy cái gì là <b>full of</b>, như <b>full of water</b>."
+  "note": "<b>I'm full</b> là tôi no rồi. Đầy cái gì là <b>full of</b>, như <b>full of water</b>."
  },
  {
   "key": "vuoto",
@@ -542,7 +542,7 @@
   "vi": "trống",
   "comparative": "emptier",
   "superlative": "emptiest",
-  "note": "Trái nghĩa là <b>full</b>.<br><b>empty</b> cũng là động từ, như <b>empty the bin</b>, đổ thùng rác."
+  "note": "Trái nghĩa là <b>full</b>. <b>empty</b> cũng là động từ, như <b>empty the bin</b>, đổ thùng rác."
  },
  {
   "key": "aperto",
@@ -562,7 +562,7 @@
   "vi": "đóng",
   "comparative": null,
   "superlative": null,
-  "note": "<b>closed</b> đọc với âm <b>z</b>, khác <b>close</b> nghĩa là gần, đọc với âm <b>s</b>.<br>Biển ở cửa hàng hay ghi <b>Closed</b>."
+  "note": "<b>closed</b> đọc với âm <b>z</b>, khác <b>close</b> nghĩa là gần, đọc với âm <b>s</b>. Biển ở cửa hàng hay ghi <b>Closed</b>."
  },
  {
   "key": "pulito",
@@ -589,7 +589,7 @@
   "vi": "tự do",
   "comparative": "freer",
   "superlative": "freest",
-  "note": "<b>free</b> còn nghĩa là miễn phí và rảnh.<br><b>Are you free tonight?</b> là tối nay bạn rảnh không."
+  "note": "<b>free</b> còn nghĩa là miễn phí và rảnh. <b>Are you free tonight?</b> là tối nay bạn rảnh không."
  },
  {
   "key": "occupato",
@@ -598,7 +598,7 @@
   "vi": "bận",
   "comparative": "busier",
   "superlative": "busiest",
-  "note": "Đọc là <b>BIZ-ee</b>, chữ <b>u</b> đọc như <b>i</b>.<br>Bận làm gì là <b>busy</b> cộng <b>-ing</b>, như <b>busy cooking</b>."
+  "note": "Đọc là <b>BIZ-ee</b>, chữ <b>u</b> đọc như <b>i</b>. Bận làm gì là <b>busy</b> cộng <b>-ing</b>, như <b>busy cooking</b>."
  },
  {
   "key": "comodo",
@@ -607,7 +607,7 @@
   "vi": "thoải mái",
   "comparative": "more comfortable",
   "superlative": "most comfortable",
-  "note": "Người Anh đọc ba âm, <b>KUMF-tuh-bul</b>, âm <b>or</b> gần như mất.<br><b>Make yourself comfortable</b> là cứ tự nhiên nhé."
+  "note": "Người Anh đọc ba âm, <b>KUMF-tuh-bul</b>, âm <b>or</b> gần như mất. <b>Make yourself comfortable</b> là cứ tự nhiên nhé."
  },
  {
   "key": "rotto",
@@ -616,7 +616,7 @@
   "vi": "hỏng",
   "comparative": null,
   "superlative": null,
-  "note": "Đồ hỏng là <b>broken</b>, như <b>My phone is broken</b>.<br>Máy công cộng hỏng thì biển ghi <b>Out of order</b>."
+  "note": "Đồ hỏng là <b>broken</b>, như <b>My phone is broken</b>. Máy công cộng hỏng thì biển ghi <b>Out of order</b>."
  },
  {
   "key": "sano",
@@ -625,7 +625,7 @@
   "vi": "khỏe mạnh",
   "comparative": "healthier",
   "superlative": "healthiest",
-  "note": "<b>healthy</b> còn nghĩa là tốt cho sức khoẻ, như <b>healthy food</b>.<br>Danh từ là <b>health</b>."
+  "note": "<b>healthy</b> còn nghĩa là tốt cho sức khoẻ, như <b>healthy food</b>. Danh từ là <b>health</b>."
  },
  {
   "key": "malato",
@@ -636,7 +636,7 @@
   "vi": "ốm",
   "comparative": "more ill",
   "superlative": "most ill",
-  "note": "Người Anh nói <b>ill</b> là ốm, còn <b>I feel sick</b> thường là buồn nôn.<br><b>ill</b> thường đứng sau động từ, như <b>She's ill</b>."
+  "note": "Người Anh nói <b>ill</b> là ốm, còn <b>I feel sick</b> thường là buồn nôn. <b>ill</b> thường đứng sau động từ, như <b>She's ill</b>."
  },
  {
   "key": "vivo",
@@ -645,7 +645,7 @@
   "vi": "còn sống",
   "comparative": null,
   "superlative": null,
-  "note": "<b>alive</b> chỉ đứng sau động từ, như <b>He's still alive</b>.<br>Trước danh từ thì dùng <b>living</b>, như <b>living things</b>."
+  "note": "<b>alive</b> chỉ đứng sau động từ, như <b>He's still alive</b>. Trước danh từ thì dùng <b>living</b>, như <b>living things</b>."
  },
  {
   "key": "morto",
@@ -654,7 +654,7 @@
   "vi": "chết",
   "comparative": null,
   "superlative": null,
-  "note": "Chết là động từ <b>die</b>, còn <b>dead</b> là tính từ, như <b>He's dead</b>.<br>Ở Anh, <b>dead</b> còn nghĩa là rất, như <b>dead easy</b>."
+  "note": "Chết là động từ <b>die</b>, còn <b>dead</b> là tính từ, như <b>He's dead</b>. Ở Anh, <b>dead</b> còn nghĩa là rất, như <b>dead easy</b>."
  },
  {
   "key": "bianco",
@@ -663,7 +663,7 @@
   "vi": "trắng",
   "comparative": "whiter",
   "superlative": "whitest",
-  "note": "Ở Anh, <b>white coffee</b> là cà phê có sữa.<br><b>a white lie</b> là lời nói dối vô hại."
+  "note": "Ở Anh, <b>white coffee</b> là cà phê có sữa. <b>a white lie</b> là lời nói dối vô hại."
  },
  {
   "key": "nero",
@@ -672,7 +672,7 @@
   "vi": "đen",
   "comparative": "blacker",
   "superlative": "blackest",
-  "note": "<b>black coffee</b> là cà phê không sữa.<br>Luôn nói <b>black and white</b>, không đảo thứ tự."
+  "note": "<b>black coffee</b> là cà phê không sữa. Luôn nói <b>black and white</b>, không đảo thứ tự."
  },
  {
   "key": "rosso",
@@ -681,7 +681,7 @@
   "vi": "đỏ",
   "comparative": "redder",
   "superlative": "reddest",
-  "note": "<b>red wine</b> là rượu vang đỏ.<br><b>go red</b> là đỏ mặt."
+  "note": "<b>red wine</b> là rượu vang đỏ. <b>go red</b> là đỏ mặt."
  },
  {
   "key": "verde",
@@ -690,7 +690,7 @@
   "vi": "xanh lá cây",
   "comparative": "greener",
   "superlative": "greenest",
-  "note": "<b>green</b> còn nghĩa là thân thiện với môi trường, như <b>green energy</b>.<br><b>green tea</b> là trà xanh."
+  "note": "<b>green</b> còn nghĩa là thân thiện với môi trường, như <b>green energy</b>. <b>green tea</b> là trà xanh."
  },
  {
   "key": "giallo",
@@ -708,7 +708,7 @@
   "vi": "xanh dương",
   "comparative": "bluer",
   "superlative": "bluest",
-  "note": "Xanh lá cây là <b>green</b>, còn xanh dương là <b>blue</b>.<br><b>feel blue</b> là thấy buồn."
+  "note": "Xanh lá cây là <b>green</b>, còn xanh dương là <b>blue</b>. <b>feel blue</b> là thấy buồn."
  },
  {
   "key": "grigio",
@@ -717,7 +717,7 @@
   "vi": "xám",
   "comparative": "greyer",
   "superlative": "greyest",
-  "note": "Người Anh viết <b>grey</b>, người Mỹ viết <b>gray</b>.<br><b>grey hair</b> là tóc bạc."
+  "note": "Người Anh viết <b>grey</b>, người Mỹ viết <b>gray</b>. <b>grey hair</b> là tóc bạc."
  },
  {
   "key": "rosa",
@@ -744,7 +744,7 @@
   "vi": "nâu",
   "comparative": "browner",
   "superlative": "brownest",
-  "note": "Mắt đen của người Việt thì tiếng Anh gọi là <b>brown eyes</b> hoặc <b>dark eyes</b>.<br><b>a black eye</b> lại là mắt bị đánh thâm."
+  "note": "Mắt đen của người Việt thì tiếng Anh gọi là <b>brown eyes</b> hoặc <b>dark eyes</b>. <b>a black eye</b> lại là mắt bị đánh thâm."
  },
  {
   "key": "gentile",
@@ -753,7 +753,7 @@
   "vi": "tốt bụng",
   "comparative": "kinder",
   "superlative": "kindest",
-  "note": "Tốt với ai là <b>kind to</b>, như <b>kind to animals</b>.<br><b>That's very kind of you</b> là bạn thật tốt quá."
+  "note": "Tốt với ai là <b>kind to</b>, như <b>kind to animals</b>. <b>That's very kind of you</b> là bạn thật tốt quá."
  },
  {
   "key": "simpatico",
@@ -765,7 +765,7 @@
   "vi": "dễ mến",
   "comparative": "nicer",
   "superlative": "nicest",
-  "note": "Xưa kia <b>nice</b> nghĩa là ngốc nghếch, mãi sau mới thành dễ mến.<br><b>Nice to meet you</b> là rất vui được gặp bạn."
+  "note": "Xưa kia <b>nice</b> nghĩa là ngốc nghếch, mãi sau mới thành dễ mến. <b>Nice to meet you</b> là rất vui được gặp bạn."
  },
  {
   "key": "intelligente",
@@ -778,7 +778,7 @@
   "vi": "thông minh",
   "comparative": "more intelligent",
   "superlative": "most intelligent",
-  "note": "Khi nói chuyện, người Anh hay dùng <b>clever</b> hoặc <b>bright</b>.<br>Ở Anh, <b>smart</b> còn nghĩa là ăn mặc chỉnh tề."
+  "note": "Khi nói chuyện, người Anh hay dùng <b>clever</b> hoặc <b>bright</b>. Ở Anh, <b>smart</b> còn nghĩa là ăn mặc chỉnh tề."
  },
  {
   "key": "importante",
@@ -787,7 +787,7 @@
   "vi": "quan trọng",
   "comparative": "more important",
   "superlative": "most important",
-  "note": "Hay dùng mẫu <b>It's important to</b>, như <b>It's important to sleep well</b>.<br>Danh từ là <b>importance</b>."
+  "note": "Hay dùng mẫu <b>It's important to</b>, như <b>It's important to sleep well</b>. Danh từ là <b>importance</b>."
  },
  {
   "key": "interessante",
@@ -808,7 +808,7 @@
   "vi": "vui",
   "comparative": "more fun",
   "superlative": "most fun",
-  "note": "Vui là <b>fun</b>, còn buồn cười là <b>funny</b>.<br><b>Have fun!</b> là chúc vui vẻ nhé."
+  "note": "Vui là <b>fun</b>, còn buồn cười là <b>funny</b>. <b>Have fun!</b> là chúc vui vẻ nhé."
  },
  {
   "key": "noioso",
@@ -826,7 +826,7 @@
   "vi": "nghiêm túc",
   "comparative": "more serious",
   "superlative": "most serious",
-  "note": "<b>Are you serious?</b> là bạn nói thật à.<br><b>serious</b> còn nghĩa là nghiêm trọng, như <b>a serious accident</b>."
+  "note": "<b>Are you serious?</b> là bạn nói thật à. <b>serious</b> còn nghĩa là nghiêm trọng, như <b>a serious accident</b>."
  },
  {
   "key": "allegro",
@@ -835,7 +835,7 @@
   "vi": "vui vẻ",
   "comparative": "more cheerful",
   "superlative": "most cheerful",
-  "note": "Lúc đầu <b>cheer</b> nghĩa là gương mặt, rồi mới thành vẻ mặt vui.<br><b>cheerful</b> tả người lúc nào cũng tươi tỉnh."
+  "note": "Lúc đầu <b>cheer</b> nghĩa là gương mặt, rồi mới thành vẻ mặt vui. <b>cheerful</b> tả người lúc nào cũng tươi tỉnh."
  },
  {
   "key": "timido",
@@ -853,7 +853,7 @@
   "vi": "trung thực",
   "comparative": "more honest",
   "superlative": "most honest",
-  "note": "Chữ <b>h</b> không đọc, nên nói <b>an honest man</b>.<br><b>To be honest</b> là nói thật thì."
+  "note": "Chữ <b>h</b> không đọc, nên nói <b>an honest man</b>. <b>To be honest</b> là nói thật thì."
  },
  {
   "key": "generoso",
@@ -862,7 +862,7 @@
   "vi": "hào phóng",
   "comparative": "more generous",
   "superlative": "most generous",
-  "note": "Hào phóng với ai là <b>generous to</b>, rộng rãi về tiền bạc là <b>generous with money</b>.<br><b>a generous portion</b> là phần ăn nhiều."
+  "note": "Hào phóng với ai là <b>generous to</b>, rộng rãi về tiền bạc là <b>generous with money</b>. <b>a generous portion</b> là phần ăn nhiều."
  },
  {
   "key": "coraggioso",
@@ -873,7 +873,7 @@
   "vi": "dũng cảm",
   "comparative": "braver",
   "superlative": "bravest",
-  "note": "<b>Be brave!</b> là can đảm lên.<br>Danh từ là <b>bravery</b>."
+  "note": "<b>Be brave!</b> là can đảm lên. Danh từ là <b>bravery</b>."
  },
  {
   "key": "italiano",
@@ -882,7 +882,7 @@
   "vi": "người Ý",
   "comparative": null,
   "superlative": null,
-  "note": "Luôn viết hoa, và cũng là tên ngôn ngữ. Tên nước là <b>Italy</b>.<br>Trọng âm ở âm thứ hai, <b>i-TAL-yun</b>."
+  "note": "Luôn viết hoa, và cũng là tên ngôn ngữ. Tên nước là <b>Italy</b>. Trọng âm ở âm thứ hai, <b>i-TAL-yun</b>."
  },
  {
   "key": "francese",
@@ -891,7 +891,7 @@
   "vi": "người Pháp",
   "comparative": null,
   "superlative": null,
-  "note": "Không nói <b>a French</b>, mà nói <b>He's French</b> hoặc <b>a Frenchman</b>.<br>Cả dân tộc thì nói <b>the French</b>."
+  "note": "Không nói <b>a French</b>, mà nói <b>He's French</b> hoặc <b>a Frenchman</b>. Cả dân tộc thì nói <b>the French</b>."
  },
  {
   "key": "inglese",
@@ -911,7 +911,7 @@
   "vi": "người Mỹ",
   "comparative": null,
   "superlative": null,
-  "note": "<b>American</b> thường chỉ người Mỹ, không phải người cả châu Mỹ.<br>Tiếng Anh Mỹ là <b>American English</b>."
+  "note": "<b>American</b> thường chỉ người Mỹ, không phải người cả châu Mỹ. Tiếng Anh Mỹ là <b>American English</b>."
  },
  {
   "key": "tedesco",
@@ -920,7 +920,7 @@
   "vi": "người Đức",
   "comparative": null,
   "superlative": null,
-  "note": "Tên nước là <b>Germany</b>, người là <b>a German</b>.<br>Cũng là tên ngôn ngữ, tiếng Đức."
+  "note": "Tên nước là <b>Germany</b>, người là <b>a German</b>. Cũng là tên ngôn ngữ, tiếng Đức."
  },
  {
   "key": "spagnolo",
@@ -938,7 +938,7 @@
   "vi": "người Trung Quốc",
   "comparative": null,
   "superlative": null,
-  "note": "Không nói <b>a Chinese</b>, mà nói <b>a Chinese person</b> hoặc <b>She's Chinese</b>.<br>Tiếng Trung cũng là <b>Chinese</b>."
+  "note": "Không nói <b>a Chinese</b>, mà nói <b>a Chinese person</b> hoặc <b>She's Chinese</b>. Tiếng Trung cũng là <b>Chinese</b>."
  },
  {
   "key": "russo",
@@ -947,7 +947,7 @@
   "vi": "người Nga",
   "comparative": null,
   "superlative": null,
-  "note": "Chữ <b>ss</b> đọc như <b>sh</b>, nên đọc là <b>RUSH-un</b>.<br>Tên nước là <b>Russia</b>."
+  "note": "Chữ <b>ss</b> đọc như <b>sh</b>, nên đọc là <b>RUSH-un</b>. Tên nước là <b>Russia</b>."
  },
  {
   "key": "altro",
@@ -958,7 +958,7 @@
   "vi": "khác",
   "comparative": null,
   "superlative": null,
-  "note": "<b>another</b> đi với danh từ số ít, như <b>another day</b>, còn <b>other</b> đi với số nhiều, như <b>other people</b>.<br>Có <b>the</b> thì dùng được với số ít, như <b>the other side</b>."
+  "note": "<b>another</b> đi với danh từ số ít, như <b>another day</b>, còn <b>other</b> đi với số nhiều, như <b>other people</b>. Có <b>the</b> thì dùng được với số ít, như <b>the other side</b>."
  },
  {
   "key": "stesso",
@@ -967,7 +967,7 @@
   "vi": "giống nhau",
   "comparative": null,
   "superlative": null,
-  "note": "Thường đi với <b>the</b>, như <b>the same</b>.<br>Giống cái gì là <b>the same as</b>, không nói <b>the same with</b>."
+  "note": "Thường đi với <b>the</b>, như <b>the same</b>. Giống cái gì là <b>the same as</b>, không nói <b>the same with</b>."
  },
  {
   "key": "solo",
@@ -976,7 +976,7 @@
   "vi": "một mình",
   "comparative": null,
   "superlative": null,
-  "note": "Một mình là <b>alone</b>, còn cô đơn là <b>lonely</b>.<br><b>Leave me alone!</b> là để tôi yên."
+  "note": "Một mình là <b>alone</b>, còn cô đơn là <b>lonely</b>. <b>Leave me alone!</b> là để tôi yên."
  },
  {
   "key": "migliore",
@@ -985,7 +985,7 @@
   "vi": "tốt hơn",
   "comparative": null,
   "superlative": null,
-  "note": "Là dạng so sánh của <b>good</b> và <b>well</b>.<br><b>had better</b> là nên, như <b>You'd better go</b>."
+  "note": "Là dạng so sánh của <b>good</b> và <b>well</b>. <b>had better</b> là nên, như <b>You'd better go</b>."
  },
  {
   "key": "unico",
@@ -997,7 +997,7 @@
   "vi": "duy nhất",
   "comparative": null,
   "superlative": null,
-  "note": "<b>an only child</b> là con một.<br><b>only</b> còn là trạng từ nghĩa là chỉ, như <b>only two days</b>."
+  "note": "<b>an only child</b> là con một. <b>only</b> còn là trạng từ nghĩa là chỉ, như <b>only two days</b>."
  },
  {
   "key": "secondo",
@@ -1006,7 +1006,7 @@
   "vi": "thứ hai",
   "comparative": null,
   "superlative": null,
-  "note": "Viết tắt là <b>2nd</b>.<br><b>second</b> còn là danh từ giây, như <b>Wait a second</b>."
+  "note": "Viết tắt là <b>2nd</b>. <b>second</b> còn là danh từ giây, như <b>Wait a second</b>."
  },
  {
   "key": "pronto",
@@ -1015,7 +1015,7 @@
   "vi": "sẵn sàng",
   "comparative": null,
   "superlative": null,
-  "note": "Sẵn sàng cho gì là <b>ready for</b>, như <b>ready for school</b>, sẵn sàng làm gì là <b>ready to</b>.<br><b>get ready</b> là chuẩn bị."
+  "note": "Sẵn sàng cho gì là <b>ready for</b>, như <b>ready for school</b>, sẵn sàng làm gì là <b>ready to</b>. <b>get ready</b> là chuẩn bị."
  },
  {
   "key": "possibile",
@@ -1024,7 +1024,7 @@
   "vi": "có thể",
   "comparative": null,
   "superlative": null,
-  "note": "<b>as soon as possible</b> là càng sớm càng tốt, viết tắt <b>ASAP</b>.<br><b>if possible</b> là nếu được."
+  "note": "<b>as soon as possible</b> là càng sớm càng tốt, viết tắt <b>ASAP</b>. <b>if possible</b> là nếu được."
  },
  {
   "key": "terzo",
@@ -1033,7 +1033,7 @@
   "vi": "thứ ba",
   "comparative": null,
   "superlative": null,
-  "note": "Viết tắt là <b>3rd</b>.<br><b>a third</b> là một phần ba."
+  "note": "Viết tắt là <b>3rd</b>. <b>a third</b> là một phần ba."
  },
  {
   "key": "diverso",
@@ -1042,7 +1042,7 @@
   "vi": "khác nhau",
   "comparative": "more different",
   "superlative": "most different",
-  "note": "Khác với gì là <b>different from</b>, người Anh cũng hay nói <b>different to</b>.<br>Người Mỹ thì nói <b>different than</b>."
+  "note": "Khác với gì là <b>different from</b>, người Anh cũng hay nói <b>different to</b>. Người Mỹ thì nói <b>different than</b>."
  },
  {
   "key": "maggiore",
@@ -1055,7 +1055,7 @@
   "vi": "lớn hơn",
   "comparative": null,
   "superlative": null,
-  "note": "Là dạng so sánh của <b>great</b>, hay dùng cho mức độ, như <b>a greater risk</b>.<br>Ở Anh, <b>Greater London</b> là cả vùng đô thị Luân Đôn."
+  "note": "Là dạng so sánh của <b>great</b>, hay dùng cho mức độ, như <b>a greater risk</b>. Ở Anh, <b>Greater London</b> là cả vùng đô thị Luân Đôn."
  },
  {
   "key": "bravo",
@@ -1067,7 +1067,7 @@
   "vi": "giỏi",
   "comparative": "more skilled",
   "superlative": "most skilled",
-  "note": "Giỏi việc gì thì đi với <b>at</b> hoặc <b>in</b>.<br>Nói chuyện hằng ngày người ta hay dùng <b>good at</b>, như <b>good at English</b>."
+  "note": "Giỏi việc gì thì đi với <b>at</b> hoặc <b>in</b>. Nói chuyện hằng ngày người ta hay dùng <b>good at</b>, như <b>good at English</b>."
  },
  {
   "key": "umano",
@@ -1076,7 +1076,7 @@
   "vi": "thuộc về con người",
   "comparative": null,
   "superlative": null,
-  "note": "<b>human</b> là thuộc con người, còn <b>humane</b> là nhân đạo.<br><b>a human being</b> là một con người."
+  "note": "<b>human</b> là thuộc con người, còn <b>humane</b> là nhân đạo. <b>a human being</b> là một con người."
  },
  {
   "key": "perfetto",
@@ -1085,7 +1085,7 @@
   "vi": "hoàn hảo",
   "comparative": null,
   "superlative": null,
-  "note": "Tính từ nhấn âm đầu, <b>PER-fect</b>, còn động từ nhấn âm sau, <b>per-FECT</b>.<br><b>Nobody's perfect</b> là chẳng ai hoàn hảo cả."
+  "note": "Tính từ nhấn âm đầu, <b>PER-fect</b>, còn động từ nhấn âm sau, <b>per-FECT</b>. <b>Nobody's perfect</b> là chẳng ai hoàn hảo cả."
  },
  {
   "key": "ottimo",
@@ -1094,7 +1094,7 @@
   "vi": "xuất sắc",
   "comparative": null,
   "superlative": null,
-  "note": "Đã là mức rất cao nên không nói <b>very excellent</b>.<br>Đáp gọn <b>Excellent!</b> nghĩa là tuyệt quá."
+  "note": "Đã là mức rất cao nên không nói <b>very excellent</b>. Đáp gọn <b>Excellent!</b> nghĩa là tuyệt quá."
  },
  {
   "key": "pubblico",
@@ -1103,7 +1103,7 @@
   "vi": "công cộng",
   "comparative": null,
   "superlative": null,
-  "note": "<b>public transport</b> là giao thông công cộng.<br>Ở Anh, <b>public school</b> lại là trường tư đắt tiền."
+  "note": "<b>public transport</b> là giao thông công cộng. Ở Anh, <b>public school</b> lại là trường tư đắt tiền."
  },
  {
   "key": "strano",
@@ -1115,7 +1115,7 @@
   "vi": "lạ",
   "comparative": "stranger",
   "superlative": "strangest",
-  "note": "<b>a stranger</b> là người lạ, viết giống dạng so sánh hơn.<br>Người nước ngoài là <b>foreigner</b>, không phải <b>stranger</b>."
+  "note": "<b>a stranger</b> là người lạ, viết giống dạng so sánh hơn. Người nước ngoài là <b>foreigner</b>, không phải <b>stranger</b>."
  },
  {
   "key": "semplice",
@@ -1124,7 +1124,7 @@
   "vi": "đơn giản",
   "comparative": "simpler",
   "superlative": "simplest",
-  "note": "Trạng từ là <b>simply</b>, bỏ chữ <b>e</b> đi.<br>Trái nghĩa là <b>complicated</b>."
+  "note": "Trạng từ là <b>simply</b>, bỏ chữ <b>e</b> đi. Trái nghĩa là <b>complicated</b>."
  },
  {
   "key": "chiaro",
@@ -1133,7 +1133,7 @@
   "vi": "rõ ràng",
   "comparative": "clearer",
   "superlative": "clearest",
-  "note": "<b>clear</b> còn nghĩa là trong, như <b>clear water</b>, và quang đãng, như <b>a clear sky</b>.<br><b>Is that clear?</b> là rõ chưa."
+  "note": "<b>clear</b> còn nghĩa là trong, như <b>clear water</b>, và quang đãng, như <b>a clear sky</b>. <b>Is that clear?</b> là rõ chưa."
  },
  {
   "key": "speciale",
@@ -1142,7 +1142,7 @@
   "vi": "đặc biệt",
   "comparative": "more special",
   "superlative": "most special",
-  "note": "Muốn nói nhất là thì dùng trạng từ <b>especially</b>, như <b>especially in winter</b>.<br><b>special offer</b> là khuyến mãi."
+  "note": "Muốn nói nhất là thì dùng trạng từ <b>especially</b>, như <b>especially in winter</b>. <b>special offer</b> là khuyến mãi."
  },
  {
   "key": "fantastico",
@@ -1165,7 +1165,7 @@
   "vi": "có mặt",
   "comparative": null,
   "superlative": null,
-  "note": "Có mặt ở đâu là <b>present at</b>, như <b>present at the meeting</b>.<br>Tính từ nhấn âm đầu, <b>PREZ-ent</b>, còn động từ nhấn âm sau, <b>pri-ZENT</b>."
+  "note": "Có mặt ở đâu là <b>present at</b>, như <b>present at the meeting</b>. Tính từ nhấn âm đầu, <b>PREZ-ent</b>, còn động từ nhấn âm sau, <b>pri-ZENT</b>."
  },
  {
   "key": "necessario",
@@ -1174,7 +1174,7 @@
   "vi": "cần thiết",
   "comparative": null,
   "superlative": null,
-  "note": "Viết với một <b>c</b> và hai <b>s</b>.<br><b>if necessary</b> là nếu cần."
+  "note": "Viết với một <b>c</b> và hai <b>s</b>. <b>if necessary</b> là nếu cần."
  },
  {
   "key": "generale",
@@ -1183,7 +1183,7 @@
   "vi": "chung",
   "comparative": null,
   "superlative": null,
-  "note": "<b>in general</b> là nói chung.<br><b>general</b> còn là danh từ vị tướng."
+  "note": "<b>in general</b> là nói chung. <b>general</b> còn là danh từ vị tướng."
  },
  {
   "key": "simile",
@@ -1219,7 +1219,7 @@
   "vi": "ngu ngốc",
   "comparative": "more stupid",
   "superlative": "most stupid",
-  "note": "Nói người khác <b>stupid</b> là khá nặng lời, nhẹ hơn là <b>silly</b>.<br><b>a stupid mistake</b> là lỗi ngớ ngẩn."
+  "note": "Nói người khác <b>stupid</b> là khá nặng lời, nhẹ hơn là <b>silly</b>. <b>a stupid mistake</b> là lỗi ngớ ngẩn."
  },
  {
   "key": "intero",
@@ -1230,7 +1230,7 @@
   "vi": "toàn bộ",
   "comparative": null,
   "superlative": null,
-  "note": "Chữ <b>w</b> không đọc, nên <b>whole</b> đọc giống <b>hole</b>, cái lỗ.<br><b>the whole day</b> là cả ngày."
+  "note": "Chữ <b>w</b> không đọc, nên <b>whole</b> đọc giống <b>hole</b>, cái lỗ. <b>the whole day</b> là cả ngày."
  },
  {
   "key": "sociale",
@@ -1239,7 +1239,7 @@
   "vi": "xã hội",
   "comparative": null,
   "superlative": null,
-  "note": "<b>social media</b> là mạng xã hội.<br>Người thích giao du thường gọi là <b>sociable</b>."
+  "note": "<b>social media</b> là mạng xã hội. Người thích giao du thường gọi là <b>sociable</b>."
  },
  {
   "key": "vicino",
@@ -1251,7 +1251,7 @@
   "vi": "gần",
   "comparative": "closer",
   "superlative": "closest",
-  "note": "Đọc với âm <b>s</b>, khác động từ <b>close</b> là đóng, đọc với âm <b>z</b>.<br>Gần cái gì là <b>close to</b>, như <b>close to the station</b>."
+  "note": "Đọc với âm <b>s</b>, khác động từ <b>close</b> là đóng, đọc với âm <b>z</b>. Gần cái gì là <b>close to</b>, như <b>close to the station</b>."
  },
  {
   "key": "reale",
@@ -1260,7 +1260,7 @@
   "vi": "hoàng gia",
   "comparative": null,
   "superlative": null,
-  "note": "<b>the royal family</b> là hoàng gia.<br>Ở Anh nhiều thứ mang chữ này, như <b>Royal Mail</b>, bưu chính Anh."
+  "note": "<b>the royal family</b> là hoàng gia. Ở Anh nhiều thứ mang chữ này, như <b>Royal Mail</b>, bưu chính Anh."
  },
  {
   "key": "precedente",
@@ -1269,7 +1269,7 @@
   "vi": "trước đó",
   "comparative": null,
   "superlative": null,
-  "note": "Đọc là <b>PREE-vee-us</b>.<br><b>the previous day</b> là hôm trước đó, khi kể chuyện đã qua."
+  "note": "Đọc là <b>PREE-vee-us</b>. <b>the previous day</b> là hôm trước đó, khi kể chuyện đã qua."
  },
  {
   "key": "superiore",
@@ -1280,7 +1280,7 @@
   "vi": "phía trên",
   "comparative": null,
   "superlative": null,
-  "note": "Chỉ đứng trước danh từ, như <b>the upper floor</b>, <b>upper lip</b>.<br><b>the upper class</b> là tầng lớp thượng lưu."
+  "note": "Chỉ đứng trước danh từ, như <b>the upper floor</b>, <b>upper lip</b>. <b>the upper class</b> là tầng lớp thượng lưu."
  },
  {
   "key": "normale",
@@ -1289,7 +1289,7 @@
   "vi": "bình thường",
   "comparative": "more normal",
   "superlative": "most normal",
-  "note": "<b>back to normal</b> là trở lại bình thường.<br>Trạng từ <b>normally</b> nghĩa là thường thì."
+  "note": "<b>back to normal</b> là trở lại bình thường. Trạng từ <b>normally</b> nghĩa là thường thì."
  },
  {
   "key": "tranquillo",
@@ -1300,7 +1300,7 @@
   "vi": "yên tĩnh",
   "comparative": "quieter",
   "superlative": "quietest",
-  "note": "Đừng nhầm <b>quiet</b>, hai âm, với <b>quite</b> là khá.<br><b>Be quiet!</b> là im lặng nào."
+  "note": "Đừng nhầm <b>quiet</b>, hai âm, với <b>quite</b> là khá. <b>Be quiet!</b> là im lặng nào."
  },
  {
   "key": "principale",
@@ -1312,7 +1312,7 @@
   "vi": "chính",
   "comparative": null,
   "superlative": null,
-  "note": "Chỉ đứng trước danh từ, như <b>the main road</b>, đường chính.<br><b>main course</b> là món chính."
+  "note": "Chỉ đứng trước danh từ, như <b>the main road</b>, đường chính. <b>main course</b> là món chính."
  },
  {
   "key": "nazionale",
@@ -1330,7 +1330,7 @@
   "vi": "địa phương",
   "comparative": null,
   "superlative": null,
-  "note": "<b>the locals</b> là người dân địa phương.<br>Ở Anh, <b>my local</b> còn là quán rượu gần nhà."
+  "note": "<b>the locals</b> là người dân địa phương. Ở Anh, <b>my local</b> còn là quán rượu gần nhà."
  },
  {
   "key": "esatto",
@@ -1343,7 +1343,7 @@
   "vi": "chính xác",
   "comparative": null,
   "superlative": null,
-  "note": "Đọc là <b>ig-ZAKT</b>, chữ <b>x</b> đọc như <b>gz</b>.<br><b>Exactly!</b> là chính xác."
+  "note": "Đọc là <b>ig-ZAKT</b>, chữ <b>x</b> đọc như <b>gz</b>. <b>Exactly!</b> là chính xác."
  },
  {
   "key": "salvo",
@@ -1365,7 +1365,7 @@
   "vi": "xa",
   "comparative": "further",
   "superlative": "furthest",
-  "note": "Hay dùng trong câu hỏi và câu phủ định, như <b>Is it far?</b> và <b>not far</b>.<br>Câu khẳng định thường nói <b>a long way</b>, như <b>It's a long way</b>."
+  "note": "Hay dùng trong câu hỏi và câu phủ định, như <b>Is it far?</b> và <b>not far</b>. Câu khẳng định thường nói <b>a long way</b>, như <b>It's a long way</b>."
  },
  {
   "key": "segreto",
@@ -1374,7 +1374,7 @@
   "vi": "bí mật",
   "comparative": null,
   "superlative": null,
-  "note": "<b>keep a secret</b> là giữ bí mật.<br><b>secret</b> cũng là danh từ, như <b>It's a secret</b>."
+  "note": "<b>keep a secret</b> là giữ bí mật. <b>secret</b> cũng là danh từ, như <b>It's a secret</b>."
  },
  {
   "key": "pazzo",
@@ -1385,7 +1385,7 @@
   "vi": "điên",
   "comparative": "crazier",
   "superlative": "craziest",
-  "note": "Lúc đầu <b>crazy</b> nghĩa là đầy vết rạn, như đồ gốm nứt.<br>Mê gì là <b>crazy about</b>, như <b>crazy about football</b>."
+  "note": "Lúc đầu <b>crazy</b> nghĩa là đầy vết rạn, như đồ gốm nứt. Mê gì là <b>crazy about</b>, như <b>crazy about football</b>."
  },
  {
   "key": "politico",
@@ -1394,7 +1394,7 @@
   "vi": "chính trị",
   "comparative": null,
   "superlative": null,
-  "note": "Danh từ là <b>politics</b>, chính trị gia là <b>politician</b>.<br>Trọng âm dời chỗ, <b>POL-i-tics</b> nhưng <b>po-LIT-i-cal</b>."
+  "note": "Danh từ là <b>politics</b>, chính trị gia là <b>politician</b>. Trọng âm dời chỗ, <b>POL-i-tics</b> nhưng <b>po-LIT-i-cal</b>."
  },
  {
   "key": "fermo",
@@ -1405,7 +1405,7 @@
   "vi": "đứng yên",
   "comparative": null,
   "superlative": null,
-  "note": "<b>still</b> còn là trạng từ nghĩa là vẫn, như <b>I'm still here</b>.<br>Ở nhà hàng, <b>still water</b> là nước không có ga."
+  "note": "<b>still</b> còn là trạng từ nghĩa là vẫn, như <b>I'm still here</b>. Ở nhà hàng, <b>still water</b> là nước không có ga."
  },
  {
   "key": "attento",
@@ -1416,7 +1416,7 @@
   "vi": "cẩn thận",
   "comparative": "more careful",
   "superlative": "most careful",
-  "note": "<b>Be careful!</b> là cẩn thận đấy.<br>Cẩn thận với gì là <b>careful with</b>, như <b>careful with that knife</b>."
+  "note": "<b>Be careful!</b> là cẩn thận đấy. Cẩn thận với gì là <b>careful with</b>, như <b>careful with that knife</b>."
  },
  {
   "key": "privato",
@@ -1425,7 +1425,7 @@
   "vi": "riêng tư",
   "comparative": null,
   "superlative": null,
-  "note": "Đọc là <b>PRY-vit</b>.<br><b>in private</b> là riêng tư, không có ai khác."
+  "note": "Đọc là <b>PRY-vit</b>. <b>in private</b> là riêng tư, không có ai khác."
  },
  {
   "key": "personale",
@@ -1434,7 +1434,7 @@
   "vi": "cá nhân",
   "comparative": null,
   "superlative": null,
-  "note": "Đừng nhầm với <b>personnel</b>, nhân sự, nhấn âm cuối.<br><b>Don't take it personally</b> là đừng để bụng."
+  "note": "Đừng nhầm với <b>personnel</b>, nhân sự, nhấn âm cuối. <b>Don't take it personally</b> là đừng để bụng."
  },
  {
   "key": "breve",
@@ -1445,7 +1445,7 @@
   "vi": "ngắn gọn",
   "comparative": "briefer",
   "superlative": "briefest",
-  "note": "<b>brief</b> hay dùng cho thời gian và lời nói, như <b>a brief meeting</b>, còn đồ vật ngắn thì là <b>short</b>.<br><b>in brief</b> là tóm lại."
+  "note": "<b>brief</b> hay dùng cho thời gian và lời nói, như <b>a brief meeting</b>, còn đồ vật ngắn thì là <b>short</b>. <b>in brief</b> là tóm lại."
  },
  {
   "key": "comune",
@@ -1454,7 +1454,7 @@
   "vi": "phổ biến",
   "comparative": "more common",
   "superlative": "most common",
-  "note": "<b>have something in common</b> là có điểm chung.<br><b>common sense</b> là lẽ thường."
+  "note": "<b>have something in common</b> là có điểm chung. <b>common sense</b> là lẽ thường."
  },
  {
   "key": "grave",
@@ -1506,7 +1506,7 @@
   "vi": "nguy hiểm",
   "comparative": "more dangerous",
   "superlative": "most dangerous",
-  "note": "Chữ <b>a</b> đọc như <b>ay</b>, <b>DAYN-jer-us</b>.<br>Danh từ là <b>danger</b>, như <b>in danger</b>, đang gặp nguy."
+  "note": "Chữ <b>a</b> đọc như <b>ay</b>, <b>DAYN-jer-us</b>. Danh từ là <b>danger</b>, như <b>in danger</b>, đang gặp nguy."
  },
  {
   "key": "solito",
@@ -1515,7 +1515,7 @@
   "vi": "thông thường",
   "comparative": null,
   "superlative": null,
-  "note": "<b>as usual</b> là như thường lệ.<br>Đọc là <b>YOO-zhoo-ul</b>."
+  "note": "<b>as usual</b> là như thường lệ. Đọc là <b>YOO-zhoo-ul</b>."
  },
  {
   "key": "incredibile",
@@ -1527,7 +1527,7 @@
   "vi": "không thể tin được",
   "comparative": null,
   "superlative": null,
-  "note": "Thường dùng như lời khen, như <b>The view was incredible</b>.<br>Trạng từ <b>incredibly</b> nghĩa là cực kỳ, như <b>incredibly fast</b>."
+  "note": "Thường dùng như lời khen, như <b>The view was incredible</b>. Trạng từ <b>incredibly</b> nghĩa là cực kỳ, như <b>incredibly fast</b>."
  },
  {
   "key": "naturale",
@@ -1536,7 +1536,7 @@
   "vi": "tự nhiên",
   "comparative": "more natural",
   "superlative": "most natural",
-  "note": "<b>natural</b> còn nghĩa là đương nhiên, như <b>It's natural to feel nervous</b>.<br>Trạng từ <b>naturally</b> cũng là tất nhiên."
+  "note": "<b>natural</b> còn nghĩa là đương nhiên, như <b>It's natural to feel nervous</b>. Trạng từ <b>naturally</b> cũng là tất nhiên."
  },
  {
   "key": "mezzo",
@@ -1545,7 +1545,7 @@
   "vi": "nửa",
   "comparative": null,
   "superlative": null,
-  "note": "Chữ <b>l</b> không đọc, <b>half</b> đọc là <b>hahf</b>.<br>Người Anh nói <b>half an hour</b>, còn <b>half past two</b> là hai giờ rưỡi."
+  "note": "Chữ <b>l</b> không đọc, <b>half</b> đọc là <b>hahf</b>. Người Anh nói <b>half an hour</b>, còn <b>half past two</b> là hai giờ rưỡi."
  },
  {
   "key": "militare",
@@ -1554,7 +1554,7 @@
   "vi": "quân sự",
   "comparative": null,
   "superlative": null,
-  "note": "Người Anh thường đọc gọn, <b>MIL-i-tree</b>.<br><b>the military</b> là quân đội."
+  "note": "Người Anh thường đọc gọn, <b>MIL-i-tree</b>. <b>the military</b> là quân đội."
  },
  {
   "key": "vario",
@@ -1566,7 +1566,7 @@
   "vi": "đa dạng",
   "comparative": null,
   "superlative": null,
-  "note": "Luôn đi với danh từ số nhiều, như <b>various reasons</b>.<br>Động từ là <b>vary</b>."
+  "note": "Luôn đi với danh từ số nhiều, như <b>various reasons</b>. Động từ là <b>vary</b>."
  },
  {
   "key": "civile",
@@ -1577,7 +1577,7 @@
   "vi": "dân sự",
   "comparative": null,
   "superlative": null,
-  "note": "<b>civil war</b> là nội chiến, <b>civil servant</b> là công chức.<br><b>civil</b> còn nghĩa là lịch sự."
+  "note": "<b>civil war</b> là nội chiến, <b>civil servant</b> là công chức. <b>civil</b> còn nghĩa là lịch sự."
  },
  {
   "key": "economico",
@@ -1588,7 +1588,7 @@
   "vi": "rẻ",
   "comparative": "cheaper",
   "superlative": "cheapest",
-  "note": "<b>cheap</b> có khi mang ý chê, nghĩa là rẻ tiền, kém chất lượng.<br>Giá rẻ thường nói <b>a low price</b>, không nói <b>a cheap price</b>."
+  "note": "<b>cheap</b> có khi mang ý chê, nghĩa là rẻ tiền, kém chất lượng. Giá rẻ thường nói <b>a low price</b>, không nói <b>a cheap price</b>."
  },
  {
   "key": "interno",
@@ -1601,7 +1601,7 @@
   "vi": "bên trong",
   "comparative": null,
   "superlative": null,
-  "note": "Trái nghĩa là <b>external</b>.<br>Ở Anh, chuyến bay nội địa là <b>an internal flight</b>."
+  "note": "Trái nghĩa là <b>external</b>. Ở Anh, chuyến bay nội địa là <b>an internal flight</b>."
  },
  {
   "key": "enorme",
@@ -1614,7 +1614,7 @@
   "vi": "khổng lồ",
   "comparative": null,
   "superlative": null,
-  "note": "Đọc là <b>hyooj</b>, có âm <b>y</b> nhẹ sau <b>h</b>.<br><b>a huge fan</b> là người hâm mộ cuồng nhiệt."
+  "note": "Đọc là <b>hyooj</b>, có âm <b>y</b> nhẹ sau <b>h</b>. <b>a huge fan</b> là người hâm mộ cuồng nhiệt."
  },
  {
   "key": "peggiore",
@@ -1623,7 +1623,7 @@
   "vi": "tệ hơn",
   "comparative": null,
   "superlative": null,
-  "note": "Là dạng so sánh của <b>bad</b>, không có <b>badder</b>.<br>Đừng nhầm với <b>worst</b>, nghĩa là tệ nhất."
+  "note": "Là dạng so sánh của <b>bad</b>, không có <b>badder</b>. Đừng nhầm với <b>worst</b>, nghĩa là tệ nhất."
  },
  {
   "key": "diretto",
@@ -1632,7 +1632,7 @@
   "vi": "trực tiếp",
   "comparative": "more direct",
   "superlative": "most direct",
-  "note": "<b>direct</b> nói về người là thẳng thắn.<br><b>a direct flight</b> là chuyến bay thẳng."
+  "note": "<b>direct</b> nói về người là thẳng thắn. <b>a direct flight</b> là chuyến bay thẳng."
  },
  {
   "key": "completo",
@@ -1643,7 +1643,7 @@
   "vi": "đầy đủ",
   "comparative": null,
   "superlative": null,
-  "note": "<b>complete</b> còn nghĩa là hoàn toàn, như <b>a complete stranger</b>.<br>Cũng là động từ hoàn thành, như <b>complete the form</b>."
+  "note": "<b>complete</b> còn nghĩa là hoàn toàn, như <b>a complete stranger</b>. Cũng là động từ hoàn thành, như <b>complete the form</b>."
  },
  {
   "key": "inutile",
@@ -1654,7 +1654,7 @@
   "vi": "vô ích",
   "comparative": "more useless",
   "superlative": "most useless",
-  "note": "Trái nghĩa là <b>useful</b>.<br>Ở Anh, <b>useless at</b> là rất dở, như <b>useless at cooking</b>."
+  "note": "Trái nghĩa là <b>useful</b>. Ở Anh, <b>useless at</b> là rất dở, như <b>useless at cooking</b>."
  },
  {
   "key": "noto",
@@ -1666,7 +1666,7 @@
   "vi": "có tiếng",
   "comparative": "better-known",
   "superlative": "best-known",
-  "note": "Đứng trước danh từ thì có gạch nối, như <b>a well-known writer</b>.<br>Sau động từ thì thường viết rời, như <b>He is well known</b>."
+  "note": "Đứng trước danh từ thì có gạch nối, như <b>a well-known writer</b>. Sau động từ thì thường viết rời, như <b>He is well known</b>."
  },
  {
   "key": "positivo",
@@ -1675,7 +1675,7 @@
   "vi": "tích cực",
   "comparative": "more positive",
   "superlative": "most positive",
-  "note": "<b>positive</b> còn nghĩa là chắc chắn, như <b>I'm positive</b>.<br>Xét nghiệm dương tính cũng là <b>positive</b>."
+  "note": "<b>positive</b> còn nghĩa là chắc chắn, như <b>I'm positive</b>. Xét nghiệm dương tính cũng là <b>positive</b>."
  },
  {
   "key": "meraviglioso",
@@ -1688,7 +1688,7 @@
   "vi": "tuyệt diệu",
   "comparative": null,
   "superlative": null,
-  "note": "Đuôi <b>-ful</b> chỉ có một chữ <b>l</b>.<br>Chữ <b>o</b> đọc như <b>u</b>, <b>WUN-der-ful</b>."
+  "note": "Đuôi <b>-ful</b> chỉ có một chữ <b>l</b>. Chữ <b>o</b> đọc như <b>u</b>, <b>WUN-der-ful</b>."
  },
  {
   "key": "legale",
@@ -1697,7 +1697,7 @@
   "vi": "hợp pháp",
   "comparative": null,
   "superlative": null,
-  "note": "<b>legal</b> vừa là hợp pháp vừa là thuộc pháp luật, như <b>legal advice</b>, tư vấn pháp lý.<br>Trái nghĩa là <b>illegal</b>."
+  "note": "<b>legal</b> vừa là hợp pháp vừa là thuộc pháp luật, như <b>legal advice</b>, tư vấn pháp lý. Trái nghĩa là <b>illegal</b>."
  },
  {
   "key": "medio",
@@ -1708,7 +1708,7 @@
   "vi": "trung bình",
   "comparative": null,
   "superlative": null,
-  "note": "Thoạt đầu <b>average</b> là khoản thiệt hại hàng hoá trên tàu, chia đều cho các chủ hàng.<br><b>on average</b> là tính trung bình."
+  "note": "Thoạt đầu <b>average</b> là khoản thiệt hại hàng hoá trên tàu, chia đều cho các chủ hàng. <b>on average</b> là tính trung bình."
  },
  {
   "key": "europeo",
@@ -1717,7 +1717,7 @@
   "vi": "người châu Âu",
   "comparative": null,
   "superlative": null,
-  "note": "Nói <b>a European</b>, không phải <b>an European</b>, vì âm đầu đọc như <b>y</b>.<br>Trọng âm ở âm thứ ba, <b>yoor-uh-PEE-un</b>."
+  "note": "Nói <b>a European</b>, không phải <b>an European</b>, vì âm đầu đọc như <b>y</b>. Trọng âm ở âm thứ ba, <b>yoor-uh-PEE-un</b>."
  },
  {
   "key": "terribile",
@@ -1729,7 +1729,7 @@
   "vi": "khủng khiếp",
   "comparative": null,
   "superlative": null,
-  "note": "<b>terrible</b> là rất tệ, như <b>a terrible film</b>.<br>Trạng từ <b>terribly</b> còn nghĩa là rất, như <b>terribly sorry</b>."
+  "note": "<b>terrible</b> là rất tệ, như <b>a terrible film</b>. Trạng từ <b>terribly</b> còn nghĩa là rất, như <b>terribly sorry</b>."
  },
  {
   "key": "quarto",
@@ -1738,7 +1738,7 @@
   "vi": "thứ tư",
   "comparative": null,
   "superlative": null,
-  "note": "<b>fourth</b> có chữ <b>u</b>, nhưng bốn mươi là <b>forty</b>, không có <b>u</b>.<br>Một phần tư thường nói là <b>a quarter</b>."
+  "note": "<b>fourth</b> có chữ <b>u</b>, nhưng bốn mươi là <b>forty</b>, không có <b>u</b>. Một phần tư thường nói là <b>a quarter</b>."
  },
  {
   "key": "falso",
@@ -1749,7 +1749,7 @@
   "vi": "sai sự thật",
   "comparative": null,
   "superlative": null,
-  "note": "Bài kiểm tra đúng sai là <b>true or false</b>.<br><b>false teeth</b> là răng giả."
+  "note": "Bài kiểm tra đúng sai là <b>true or false</b>. <b>false teeth</b> là răng giả."
  },
  {
   "key": "ministeriale",
@@ -1758,7 +1758,7 @@
   "vi": "cấp bộ",
   "comparative": null,
   "superlative": null,
-  "note": "Bộ trưởng là <b>minister</b>, nhấn âm đầu.<br>Còn <b>ministerial</b> nhấn âm thứ ba, <b>min-i-STEER-ee-ul</b>."
+  "note": "Bộ trưởng là <b>minister</b>, nhấn âm đầu. Còn <b>ministerial</b> nhấn âm thứ ba, <b>min-i-STEER-ee-ul</b>."
  },
  {
   "key": "regionale",
@@ -1767,7 +1767,7 @@
   "vi": "khu vực",
   "comparative": null,
   "superlative": null,
-  "note": "Chữ <b>g</b> đọc như <b>j</b>, <b>REE-jun-ul</b>.<br>Cấp này nằm giữa <b>local</b>, địa phương, và <b>national</b>, toàn quốc."
+  "note": "Chữ <b>g</b> đọc như <b>j</b>, <b>REE-jun-ul</b>. Cấp này nằm giữa <b>local</b>, địa phương, và <b>national</b>, toàn quốc."
  },
  {
   "key": "capace",
@@ -1787,7 +1787,7 @@
   "vi": "đơn lẻ",
   "comparative": null,
   "superlative": null,
-  "note": "Chưa kết hôn cũng là <b>single</b>.<br>Ở Anh, <b>a single</b> còn là vé một chiều, vé khứ hồi là <b>a return</b>."
+  "note": "Chưa kết hôn cũng là <b>single</b>. Ở Anh, <b>a single</b> còn là vé một chiều, vé khứ hồi là <b>a return</b>."
  },
  {
   "key": "zitto",
@@ -1798,7 +1798,7 @@
   "vi": "im lặng",
   "comparative": null,
   "superlative": null,
-  "note": "<b>silent</b> và <b>listen</b> gồm đúng các chữ cái giống nhau.<br>Chữ câm như <b>k</b> trong <b>knife</b> gọi là <b>a silent letter</b>."
+  "note": "<b>silent</b> và <b>listen</b> gồm đúng các chữ cái giống nhau. Chữ câm như <b>k</b> trong <b>knife</b> gọi là <b>a silent letter</b>."
  },
  {
   "key": "internazionale",
@@ -1807,7 +1807,7 @@
   "vi": "quốc tế",
   "comparative": null,
   "superlative": null,
-  "note": "Trọng âm ở âm thứ ba, <b>in-ter-NASH-un-ul</b>.<br><b>an international call</b> là cuộc gọi quốc tế."
+  "note": "Trọng âm ở âm thứ ba, <b>in-ter-NASH-un-ul</b>. <b>an international call</b> là cuộc gọi quốc tế."
  },
  {
   "key": "massimo",
@@ -1816,7 +1816,7 @@
   "vi": "tối đa",
   "comparative": null,
   "superlative": null,
-  "note": "<b>a maximum of ten people</b> là tối đa mười người.<br>Trái nghĩa là <b>minimum</b>."
+  "note": "<b>a maximum of ten people</b> là tối đa mười người. Trái nghĩa là <b>minimum</b>."
  },
  {
   "key": "centrale",
@@ -1825,7 +1825,7 @@
   "vi": "trung tâm",
   "comparative": null,
   "superlative": null,
-  "note": "Danh từ là <b>centre</b>, người Mỹ viết <b>center</b>.<br><b>central heating</b> là hệ thống sưởi khắp nhà."
+  "note": "Danh từ là <b>centre</b>, người Mỹ viết <b>center</b>. <b>central heating</b> là hệ thống sưởi khắp nhà."
  },
  {
   "key": "tecnico",
@@ -1834,7 +1834,7 @@
   "vi": "kỹ thuật",
   "comparative": null,
   "superlative": null,
-  "note": "Chữ <b>ch</b> đọc như <b>k</b>, <b>TEK-ni-kul</b>.<br><b>technical support</b> là hỗ trợ kỹ thuật."
+  "note": "Chữ <b>ch</b> đọc như <b>k</b>, <b>TEK-ni-kul</b>. <b>technical support</b> là hỗ trợ kỹ thuật."
  },
  {
   "key": "recente",
@@ -1843,7 +1843,7 @@
   "vi": "gần đây",
   "comparative": "more recent",
   "superlative": "most recent",
-  "note": "<b>in recent years</b> là những năm gần đây.<br>Trạng từ là <b>recently</b>, như <b>I saw her recently</b>."
+  "note": "<b>in recent years</b> là những năm gần đây. Trạng từ là <b>recently</b>, như <b>I saw her recently</b>."
  },
  {
   "key": "piatto",
@@ -1852,7 +1852,7 @@
   "vi": "phẳng",
   "comparative": "flatter",
   "superlative": "flattest",
-  "note": "Ở Anh, <b>flat</b> còn là danh từ căn hộ.<br><b>a flat tyre</b> là lốp xe bị xẹp."
+  "note": "Ở Anh, <b>flat</b> còn là danh từ căn hộ. <b>a flat tyre</b> là lốp xe bị xẹp."
  },
  {
   "key": "finale",
@@ -1861,7 +1861,7 @@
   "vi": "chung cuộc",
   "comparative": null,
   "superlative": null,
-  "note": "<b>the final</b> là trận chung kết.<br>Trạng từ <b>finally</b> là cuối cùng, sau một thời gian dài."
+  "note": "<b>the final</b> là trận chung kết. Trạng từ <b>finally</b> là cuối cùng, sau một thời gian dài."
  },
  {
   "key": "sessuale",
@@ -1870,7 +1870,7 @@
   "vi": "tình dục",
   "comparative": null,
   "superlative": null,
-  "note": "Giới tính nam nữ là <b>sex</b> hoặc <b>gender</b>.<br><b>sexual harassment</b> là quấy rối tình dục."
+  "note": "Giới tính nam nữ là <b>sex</b> hoặc <b>gender</b>. <b>sexual harassment</b> là quấy rối tình dục."
  },
  {
   "key": "ferito",
@@ -1882,7 +1882,7 @@
   "vi": "bị thương",
   "comparative": null,
   "superlative": null,
-  "note": "<b>injured</b> là bị thương do tai nạn hay thể thao, còn bị thương vì vũ khí là <b>wounded</b>.<br>Hằng ngày người ta hay nói <b>hurt</b>."
+  "note": "<b>injured</b> là bị thương do tai nạn hay thể thao, còn bị thương vì vũ khí là <b>wounded</b>. Hằng ngày người ta hay nói <b>hurt</b>."
  },
  {
   "key": "doppio",
@@ -1891,7 +1891,7 @@
   "vi": "gấp đôi",
   "comparative": null,
   "superlative": null,
-  "note": "Đọc số điện thoại, <b>33</b> là <b>double three</b>.<br><b>a double room</b> là phòng đôi."
+  "note": "Đọc số điện thoại, <b>33</b> là <b>double three</b>. <b>a double room</b> là phòng đôi."
  },
  {
   "key": "nascosto",
@@ -1900,7 +1900,7 @@
   "vi": "ẩn giấu",
   "comparative": null,
   "superlative": null,
-  "note": "Là phân từ của <b>hide</b>, giấu.<br><b>hidden costs</b> là chi phí ẩn."
+  "note": "Là phân từ của <b>hide</b>, giấu. <b>hidden costs</b> là chi phí ẩn."
  },
  {
   "key": "criminale",
@@ -1909,7 +1909,7 @@
   "vi": "phạm tội",
   "comparative": null,
   "superlative": null,
-  "note": "<b>criminal</b> còn là danh từ tội phạm.<br><b>a criminal record</b> là tiền án."
+  "note": "<b>criminal</b> còn là danh từ tội phạm. <b>a criminal record</b> là tiền án."
  },
  {
   "key": "potente",
@@ -1927,7 +1927,7 @@
   "vi": "thứ năm",
   "comparative": null,
   "superlative": null,
-  "note": "<b>five</b> thành <b>fifth</b>, chữ <b>v</b> đổi thành <b>f</b>.<br>Một phần năm là <b>a fifth</b>."
+  "note": "<b>five</b> thành <b>fifth</b>, chữ <b>v</b> đổi thành <b>f</b>. Một phần năm là <b>a fifth</b>."
  },
  {
   "key": "preferito",
@@ -1936,7 +1936,7 @@
   "vi": "yêu thích",
   "comparative": null,
   "superlative": null,
-  "note": "Người Mỹ viết <b>favorite</b>.<br>Bản thân đã mang nghĩa nhất, nên không nói <b>most favourite</b>."
+  "note": "Người Mỹ viết <b>favorite</b>. Bản thân đã mang nghĩa nhất, nên không nói <b>most favourite</b>."
  },
  {
   "key": "scientifico",
@@ -1969,7 +1969,7 @@
   "vi": "may mắn",
   "comparative": "luckier",
   "superlative": "luckiest",
-  "note": "Vận may là danh từ <b>luck</b>, như <b>Good luck!</b><br>May mắn được làm gì là <b>lucky to</b>, như <b>lucky to be alive</b>."
+  "note": "Vận may là danh từ <b>luck</b>, như <b>Good luck!</b> May mắn được làm gì là <b>lucky to</b>, như <b>lucky to be alive</b>."
  },
  {
   "key": "uguale",
@@ -1978,7 +1978,7 @@
   "vi": "bằng nhau",
   "comparative": null,
   "superlative": null,
-  "note": "Bằng với gì là <b>equal to</b>, như <b>equal to ten</b>.<br>Đọc là <b>EE-kwul</b>."
+  "note": "Bằng với gì là <b>equal to</b>, như <b>equal to ten</b>. Đọc là <b>EE-kwul</b>."
  },
  {
   "key": "disponibile",
@@ -1999,7 +1999,7 @@
   "vi": "khác thường",
   "comparative": "more unusual",
   "superlative": "most unusual",
-  "note": "Hay dùng mẫu <b>It's unusual for him to be late</b>, anh ấy ít khi đến muộn.<br>Trái nghĩa là <b>usual</b>."
+  "note": "Hay dùng mẫu <b>It's unusual for him to be late</b>, anh ấy ít khi đến muộn. Trái nghĩa là <b>usual</b>."
  },
  {
   "key": "storico",
@@ -2019,7 +2019,7 @@
   "vi": "tiêu cực",
   "comparative": "more negative",
   "superlative": "most negative",
-  "note": "Trái nghĩa là <b>positive</b>.<br>Xét nghiệm âm tính cũng là <b>negative</b>."
+  "note": "Trái nghĩa là <b>positive</b>. Xét nghiệm âm tính cũng là <b>negative</b>."
  },
  {
   "key": "mondiale",
@@ -2039,7 +2039,7 @@
   "vi": "vô lý",
   "comparative": "more absurd",
   "superlative": "most absurd",
-  "note": "Trọng âm ở âm sau, <b>ub-SURD</b>.<br>Nghĩa là vô lý đến mức nực cười."
+  "note": "Trọng âm ở âm sau, <b>ub-SURD</b>. Nghĩa là vô lý đến mức nực cười."
  },
  {
   "key": "pari",
@@ -2048,7 +2048,7 @@
   "vi": "chẵn",
   "comparative": null,
   "superlative": null,
-  "note": "Số chẵn là <b>an even number</b>, số lẻ là <b>an odd number</b>.<br><b>even</b> còn là trạng từ nghĩa là thậm chí."
+  "note": "Số chẵn là <b>an even number</b>, số lẻ là <b>an odd number</b>. <b>even</b> còn là trạng từ nghĩa là thậm chí."
  },
  {
   "key": "minore",
@@ -2061,7 +2061,7 @@
   "vi": "nhỏ hơn",
   "comparative": null,
   "superlative": null,
-  "note": "Thường gặp trong cụm cố định, như <b>to a lesser extent</b>, ở mức thấp hơn.<br><b>the lesser of two evils</b> là cái ít tệ hơn trong hai cái tệ."
+  "note": "Thường gặp trong cụm cố định, như <b>to a lesser extent</b>, ở mức thấp hơn. <b>the lesser of two evils</b> là cái ít tệ hơn trong hai cái tệ."
  },
  {
   "key": "successivo",
@@ -2073,7 +2073,7 @@
   "vi": "sau đó",
   "comparative": null,
   "superlative": null,
-  "note": "Dùng trong văn trang trọng, nói chuyện thường ngày hay dùng <b>later</b>.<br>Trạng từ <b>subsequently</b> là sau đó."
+  "note": "Dùng trong văn trang trọng, nói chuyện thường ngày hay dùng <b>later</b>. Trạng từ <b>subsequently</b> là sau đó."
  },
  {
   "key": "originale",
@@ -2082,7 +2082,7 @@
   "vi": "nguyên bản",
   "comparative": null,
   "superlative": null,
-  "note": "<b>original</b> còn nghĩa là độc đáo, sáng tạo.<br>Trọng âm dời chỗ, <b>OR-i-jin</b> nhưng <b>uh-RIJ-i-nul</b>."
+  "note": "<b>original</b> còn nghĩa là độc đáo, sáng tạo. Trọng âm dời chỗ, <b>OR-i-jin</b> nhưng <b>uh-RIJ-i-nul</b>."
  },
  {
   "key": "minimo",
@@ -2093,7 +2093,7 @@
   "vi": "tối thiểu",
   "comparative": null,
   "superlative": null,
-  "note": "Trái nghĩa là <b>maximum</b>.<br><b>the minimum wage</b> là lương tối thiểu."
+  "note": "Trái nghĩa là <b>maximum</b>. <b>the minimum wage</b> là lương tối thiểu."
  },
  {
   "key": "sesto",
@@ -2102,7 +2102,7 @@
   "vi": "thứ sáu",
   "comparative": null,
   "superlative": null,
-  "note": "Cuối từ có hai âm khó liền nhau, <b>ks</b> rồi <b>th</b>.<br>Ở Anh, <b>sixth form</b> là hai năm cuối bậc trung học."
+  "note": "Cuối từ có hai âm khó liền nhau, <b>ks</b> rồi <b>th</b>. Ở Anh, <b>sixth form</b> là hai năm cuối bậc trung học."
  },
  {
   "key": "commerciale",
@@ -2122,7 +2122,7 @@
   "vi": "vui tươi",
   "comparative": "sunnier",
   "superlative": "sunniest",
-  "note": "Nghĩa thường gặp nhất là nắng, như <b>a sunny day</b>.<br><b>a sunny smile</b> là nụ cười rạng rỡ."
+  "note": "Nghĩa thường gặp nhất là nắng, như <b>a sunny day</b>. <b>a sunny smile</b> là nụ cười rạng rỡ."
  },
  {
   "key": "preciso",
@@ -2131,7 +2131,7 @@
   "vi": "đúng giờ",
   "comparative": "more punctual",
   "superlative": "most punctual",
-  "note": "Nói chuyện hằng ngày người ta hay dùng <b>on time</b>.<br>Danh từ là <b>punctuality</b>."
+  "note": "Nói chuyện hằng ngày người ta hay dùng <b>on time</b>. Danh từ là <b>punctuality</b>."
  },
  {
   "key": "straordinario",
@@ -2143,7 +2143,7 @@
   "vi": "phi thường",
   "comparative": null,
   "superlative": null,
-  "note": "Người Anh thường đọc nuốt âm, <b>ik-STROR-dn-ree</b>.<br>Nghĩa đen là nằm ngoài mức bình thường."
+  "note": "Người Anh thường đọc nuốt âm, <b>ik-STROR-dn-ree</b>. Nghĩa đen là nằm ngoài mức bình thường."
  },
  {
   "key": "attuale",
@@ -2154,7 +2154,7 @@
   "vi": "hiện tại",
   "comparative": null,
   "superlative": null,
-  "note": "<b>current</b> còn là danh từ dòng nước, dòng điện.<br>Đừng nhầm với <b>actual</b>, nghĩa là thực sự, không phải hiện tại."
+  "note": "<b>current</b> còn là danh từ dòng nước, dòng điện. Đừng nhầm với <b>actual</b>, nghĩa là thực sự, không phải hiện tại."
  },
  {
   "key": "splendido",
@@ -2175,7 +2175,7 @@
   "vi": "hữu ích",
   "comparative": "more useful",
   "superlative": "most useful",
-  "note": "Nói <b>a useful</b>, không phải <b>an useful</b>, vì âm đầu đọc như <b>y</b>.<br>Trái nghĩa là <b>useless</b>."
+  "note": "Nói <b>a useful</b>, không phải <b>an useful</b>, vì âm đầu đọc như <b>y</b>. Trái nghĩa là <b>useless</b>."
  },
  {
   "key": "puro",
@@ -2193,7 +2193,7 @@
   "vi": "tương lai",
   "comparative": null,
   "superlative": null,
-  "note": "<b>in the future</b> là trong tương lai.<br>Người Anh còn nói <b>in future</b>, nghĩa là từ nay về sau."
+  "note": "<b>in the future</b> là trong tương lai. Người Anh còn nói <b>in future</b>, nghĩa là từ nay về sau."
  },
  {
   "key": "ovvio",
@@ -2202,7 +2202,7 @@
   "vi": "hiển nhiên",
   "comparative": "more obvious",
   "superlative": "most obvious",
-  "note": "Nghĩa đen là nằm ngay trên đường đi, nên ai cũng thấy.<br>Trạng từ <b>obviously</b> nghĩa là rõ ràng là."
+  "note": "Nghĩa đen là nằm ngay trên đường đi, nên ai cũng thấy. Trạng từ <b>obviously</b> nghĩa là rõ ràng là."
  },
  {
   "key": "elettrico",
@@ -2222,7 +2222,7 @@
   "vi": "nữ",
   "comparative": null,
   "superlative": null,
-  "note": "<b>female</b> và <b>male</b> hay dùng cho giới tính trên giấy tờ và cho con vật.<br>Nói về người thường dùng <b>woman</b>."
+  "note": "<b>female</b> và <b>male</b> hay dùng cho giới tính trên giấy tờ và cho con vật. Nói về người thường dùng <b>woman</b>."
  },
  {
   "key": "classico",
@@ -2233,7 +2233,7 @@
   "vi": "kinh điển",
   "comparative": null,
   "superlative": null,
-  "note": "<b>classic</b> là kinh điển, như <b>a classic film</b>.<br>Nhạc cổ điển lại là <b>classical music</b>."
+  "note": "<b>classic</b> là kinh điển, như <b>a classic film</b>. Nhạc cổ điển lại là <b>classical music</b>."
  },
  {
   "key": "seguente",
@@ -2242,7 +2242,7 @@
   "vi": "sau đây",
   "comparative": null,
   "superlative": null,
-  "note": "<b>the following day</b> là ngày hôm sau.<br>Đứng trước danh sách, như <b>the following items</b>, những mục sau đây."
+  "note": "<b>the following day</b> là ngày hôm sau. Đứng trước danh sách, như <b>the following items</b>, những mục sau đây."
  },
  {
   "key": "sufficiente",
@@ -2253,7 +2253,7 @@
   "vi": "đủ",
   "comparative": null,
   "superlative": null,
-  "note": "<b>enough</b> đứng sau tính từ, như <b>old enough</b>, nhưng trước danh từ, như <b>enough money</b>.<br>Chữ <b>gh</b> đọc như <b>f</b>."
+  "note": "<b>enough</b> đứng sau tính từ, như <b>old enough</b>, nhưng trước danh từ, như <b>enough money</b>. Chữ <b>gh</b> đọc như <b>f</b>."
  },
  {
   "key": "ridicolo",
@@ -2262,7 +2262,7 @@
   "vi": "lố bịch",
   "comparative": "more ridiculous",
   "superlative": "most ridiculous",
-  "note": "Viết <b>ri-</b>, không phải <b>re-</b>.<br>Hay gặp trong câu <b>That's ridiculous!</b>, thật nực cười."
+  "note": "Viết <b>ri-</b>, không phải <b>re-</b>. Hay gặp trong câu <b>That's ridiculous!</b>, thật nực cười."
  },
  {
   "key": "giapponese",
@@ -2271,7 +2271,7 @@
   "vi": "người Nhật",
   "comparative": null,
   "superlative": null,
-  "note": "Tên nước là <b>Japan</b>.<br>Cũng là tên ngôn ngữ, trọng âm ở âm cuối, <b>jap-uh-NEEZ</b>."
+  "note": "Tên nước là <b>Japan</b>. Cũng là tên ngôn ngữ, trọng âm ở âm cuối, <b>jap-uh-NEEZ</b>."
  },
  {
   "key": "contrario",
@@ -2282,7 +2282,7 @@
   "vi": "trái ngược",
   "comparative": null,
   "superlative": null,
-  "note": "Ở Anh, <b>opposite</b> còn là giới từ đối diện, như <b>opposite the bank</b>.<br>Trái nghĩa của gì là <b>the opposite of</b>."
+  "note": "Ở Anh, <b>opposite</b> còn là giới từ đối diện, như <b>opposite the bank</b>. Trái nghĩa của gì là <b>the opposite of</b>."
  },
  {
   "key": "armato",
@@ -2291,7 +2291,7 @@
   "vi": "có vũ trang",
   "comparative": null,
   "superlative": null,
-  "note": "<b>the armed forces</b> là lực lượng vũ trang.<br><b>armed robbery</b> là cướp có vũ khí."
+  "note": "<b>the armed forces</b> là lực lượng vũ trang. <b>armed robbery</b> là cướp có vũ khí."
  },
  {
   "key": "complicato",
@@ -2302,7 +2302,7 @@
   "vi": "rắc rối",
   "comparative": "more complicated",
   "superlative": "most complicated",
-  "note": "Nghĩa đen là gấp nhiều lớp vào nhau.<br><b>It's complicated</b> là chuyện phức tạp lắm."
+  "note": "Nghĩa đen là gấp nhiều lớp vào nhau. <b>It's complicated</b> là chuyện phức tạp lắm."
  },
  {
   "key": "corrente",
@@ -2323,7 +2323,7 @@
   "vi": "kinh khủng",
   "comparative": null,
   "superlative": null,
-  "note": "Dùng rất nhiều hằng ngày, như <b>horrible weather</b>, thời tiết tệ hại.<br>Phim kinh dị là <b>horror film</b>."
+  "note": "Dùng rất nhiều hằng ngày, như <b>horrible weather</b>, thời tiết tệ hại. Phim kinh dị là <b>horror film</b>."
  },
  {
   "key": "specifico",
@@ -2332,7 +2332,7 @@
   "vi": "cụ thể",
   "comparative": "more specific",
   "superlative": "most specific",
-  "note": "Trọng âm ở âm thứ hai, <b>spuh-SIF-ik</b>.<br><b>Can you be more specific?</b> là bạn nói cụ thể hơn được không."
+  "note": "Trọng âm ở âm thứ hai, <b>spuh-SIF-ik</b>. <b>Can you be more specific?</b> là bạn nói cụ thể hơn được không."
  },
  {
   "key": "sincero",
@@ -2355,7 +2355,7 @@
   "vi": "cơ bản",
   "comparative": null,
   "superlative": null,
-  "note": "Mạnh hơn <b>basic</b>, nghĩa là nền tảng, cốt lõi.<br>Trọng âm ở âm thứ ba, <b>fun-duh-MEN-tul</b>."
+  "note": "Mạnh hơn <b>basic</b>, nghĩa là nền tảng, cốt lõi. Trọng âm ở âm thứ ba, <b>fun-duh-MEN-tul</b>."
  },
  {
   "key": "nucleare",
@@ -2364,7 +2364,7 @@
   "vi": "hạt nhân",
   "comparative": null,
   "superlative": null,
-  "note": "Đọc là <b>NYOO-klee-ur</b>, đừng đọc thành <b>nu-cu-lar</b>.<br><b>nuclear power</b> là điện hạt nhân."
+  "note": "Đọc là <b>NYOO-klee-ur</b>, đừng đọc thành <b>nu-cu-lar</b>. <b>nuclear power</b> là điện hạt nhân."
  },
  {
   "key": "violento",
@@ -2373,7 +2373,7 @@
   "vi": "bạo lực",
   "comparative": "more violent",
   "superlative": "most violent",
-  "note": "Danh từ là <b>violence</b>.<br>Đừng nhầm với <b>violet</b>, màu tím."
+  "note": "Danh từ là <b>violence</b>. Đừng nhầm với <b>violet</b>, màu tím."
  },
  {
   "key": "straniero",
@@ -2382,7 +2382,7 @@
   "vi": "nước ngoài",
   "comparative": null,
   "superlative": null,
-  "note": "Chữ <b>g</b> không đọc, <b>foreign</b> đọc là <b>FOR-in</b>.<br>Người nước ngoài là <b>foreigner</b>."
+  "note": "Chữ <b>g</b> không đọc, <b>foreign</b> đọc là <b>FOR-in</b>. Người nước ngoài là <b>foreigner</b>."
  },
  {
   "key": "nudo",
@@ -2394,7 +2394,7 @@
   "vi": "khỏa thân",
   "comparative": null,
   "superlative": null,
-  "note": "Đọc hai âm, <b>NAY-kid</b>.<br><b>with the naked eye</b> là bằng mắt thường."
+  "note": "Đọc hai âm, <b>NAY-kid</b>. <b>with the naked eye</b> là bằng mắt thường."
  },
  {
   "key": "tipico",
@@ -2403,7 +2403,7 @@
   "vi": "điển hình",
   "comparative": "more typical",
   "superlative": "most typical",
-  "note": "Điển hình của ai là <b>typical of</b>, như <b>That's typical of him</b>.<br>Chữ <b>y</b> đọc như <b>i</b>, <b>TIP-i-kul</b>."
+  "note": "Điển hình của ai là <b>typical of</b>, như <b>That's typical of him</b>. Chữ <b>y</b> đọc như <b>i</b>, <b>TIP-i-kul</b>."
  },
  {
   "key": "pessimo",
@@ -2415,7 +2415,7 @@
   "vi": "tồi tệ",
   "comparative": null,
   "superlative": null,
-  "note": "Lúc đầu <b>awful</b> nghĩa là đáng kính sợ, nay là rất tệ.<br>Ở Anh, <b>awfully</b> còn nghĩa là rất, như <b>awfully kind</b>."
+  "note": "Lúc đầu <b>awful</b> nghĩa là đáng kính sợ, nay là rất tệ. Ở Anh, <b>awfully</b> còn nghĩa là rất, như <b>awfully kind</b>."
  },
  {
   "key": "federale",
@@ -2433,7 +2433,7 @@
   "vi": "có trách nhiệm",
   "comparative": "more responsible",
   "superlative": "most responsible",
-  "note": "Chịu trách nhiệm về việc gì là <b>responsible for</b>, như <b>responsible for the children</b>.<br>Danh từ là <b>responsibility</b>."
+  "note": "Chịu trách nhiệm về việc gì là <b>responsible for</b>, như <b>responsible for the children</b>. Danh từ là <b>responsibility</b>."
  },
  {
   "key": "esterno",
@@ -2446,7 +2446,7 @@
   "vi": "bên ngoài",
   "comparative": null,
   "superlative": null,
-  "note": "Trái nghĩa là <b>internal</b>.<br>Trên thuốc bôi, <b>for external use only</b> là chỉ dùng ngoài da."
+  "note": "Trái nghĩa là <b>internal</b>. Trên thuốc bôi, <b>for external use only</b> là chỉ dùng ngoài da."
  },
  {
   "key": "religioso",
@@ -2457,7 +2457,7 @@
   "vi": "sùng đạo",
   "comparative": "more religious",
   "superlative": "most religious",
-  "note": "Nói về người là sùng đạo, chăm đi lễ.<br>Nói về sự vật là thuộc tôn giáo, như <b>a religious holiday</b>."
+  "note": "Nói về người là sùng đạo, chăm đi lễ. Nói về sự vật là thuộc tôn giáo, như <b>a religious holiday</b>."
  },
  {
   "key": "prezioso",
@@ -2468,7 +2468,7 @@
   "vi": "quý giá",
   "comparative": "more precious",
   "superlative": "most precious",
-  "note": "<b>precious stones</b> là đá quý.<br>Cũng dùng cho thứ quý về tình cảm, như <b>precious memories</b>."
+  "note": "<b>precious stones</b> là đá quý. Cũng dùng cho thứ quý về tình cảm, như <b>precious memories</b>."
  },
  {
   "key": "adatto",
@@ -2490,7 +2490,7 @@
   "vi": "thiêng liêng",
   "comparative": null,
   "superlative": null,
-  "note": "Đọc là <b>SAY-krid</b>, hai âm.<br><b>a sacred place</b> là chốn linh thiêng."
+  "note": "Đọc là <b>SAY-krid</b>, hai âm. <b>a sacred place</b> là chốn linh thiêng."
  },
  {
   "key": "magnifico",
@@ -2502,7 +2502,7 @@
   "vi": "tráng lệ",
   "comparative": null,
   "superlative": null,
-  "note": "Trọng âm ở âm thứ hai, <b>mag-NIF-i-sunt</b>.<br>Hay dùng cho cảnh và công trình lớn, như <b>a magnificent view</b>."
+  "note": "Trọng âm ở âm thứ hai, <b>mag-NIF-i-sunt</b>. Hay dùng cho cảnh và công trình lớn, như <b>a magnificent view</b>."
  },
  {
   "key": "finanziario",
@@ -2511,7 +2511,7 @@
   "vi": "tài chính",
   "comparative": null,
   "superlative": null,
-  "note": "Trọng âm ở âm thứ hai, <b>fy-NAN-shul</b>.<br>Ở Anh, <b>the financial year</b> bắt đầu từ tháng Tư."
+  "note": "Trọng âm ở âm thứ hai, <b>fy-NAN-shul</b>. Ở Anh, <b>the financial year</b> bắt đầu từ tháng Tư."
  },
  {
   "key": "ubriaco",
@@ -2520,7 +2520,7 @@
   "vi": "say rượu",
   "comparative": null,
   "superlative": null,
-  "note": "Say rượu là <b>get drunk</b> hoặc <b>be drunk</b>.<br>Cũng là quá khứ phân từ của <b>drink</b>, như <b>I've drunk it all</b>."
+  "note": "Say rượu là <b>get drunk</b> hoặc <b>be drunk</b>. Cũng là quá khứ phân từ của <b>drink</b>, như <b>I've drunk it all</b>."
  },
  {
   "key": "magico",
@@ -2531,7 +2531,7 @@
   "vi": "thần kỳ",
   "comparative": null,
   "superlative": null,
-  "note": "<b>magic</b> còn là danh từ phép thuật, ảo thuật.<br>Ảo thuật gia là <b>magician</b>."
+  "note": "<b>magic</b> còn là danh từ phép thuật, ảo thuật. Ảo thuật gia là <b>magician</b>."
  },
  {
   "key": "convinto",
@@ -2549,7 +2549,7 @@
   "vi": "vô tội",
   "comparative": null,
   "superlative": null,
-  "note": "Vô tội về việc gì là <b>innocent of</b>.<br><b>innocent</b> còn nghĩa là ngây thơ, trong sáng."
+  "note": "Vô tội về việc gì là <b>innocent of</b>. <b>innocent</b> còn nghĩa là ngây thơ, trong sáng."
  },
  {
   "key": "raro",
@@ -2558,7 +2558,7 @@
   "vi": "hiếm",
   "comparative": "rarer",
   "superlative": "rarest",
-  "note": "Trạng từ <b>rarely</b> nghĩa là hiếm khi.<br>Bít tết tái cũng gọi là <b>rare</b>, nhưng đó là một từ khác."
+  "note": "Trạng từ <b>rarely</b> nghĩa là hiếm khi. Bít tết tái cũng gọi là <b>rare</b>, nhưng đó là một từ khác."
  },
  {
   "key": "totale",
@@ -2567,7 +2567,7 @@
   "vi": "tổng cộng",
   "comparative": null,
   "superlative": null,
-  "note": "<b>in total</b> là tổng cộng.<br><b>a total disaster</b> là một thảm hoạ hoàn toàn."
+  "note": "<b>in total</b> là tổng cộng. <b>a total disaster</b> là một thảm hoạ hoàn toàn."
  },
  {
   "key": "valido",
@@ -2578,7 +2578,7 @@
   "vi": "hợp lệ",
   "comparative": null,
   "superlative": null,
-  "note": "Vé, hộ chiếu còn hạn là <b>valid</b>, như <b>valid for a year</b>.<br>Trái nghĩa là <b>invalid</b>."
+  "note": "Vé, hộ chiếu còn hạn là <b>valid</b>, như <b>valid for a year</b>. Trái nghĩa là <b>invalid</b>."
  },
  {
   "key": "professionale",
@@ -2587,7 +2587,7 @@
   "vi": "chuyên nghiệp",
   "comparative": "more professional",
   "superlative": "most professional",
-  "note": "Cũng là danh từ chỉ người làm chuyên nghiệp, gọi tắt là <b>pro</b>.<br>Trái nghĩa là <b>amateur</b>, nghiệp dư."
+  "note": "Cũng là danh từ chỉ người làm chuyên nghiệp, gọi tắt là <b>pro</b>. Trái nghĩa là <b>amateur</b>, nghiệp dư."
  },
  {
   "key": "orgoglioso",
@@ -2596,7 +2596,7 @@
   "vi": "tự hào",
   "comparative": "prouder",
   "superlative": "proudest",
-  "note": "Tự hào về ai, về gì là <b>proud of</b>, như <b>proud of you</b>.<br>Danh từ là <b>pride</b>."
+  "note": "Tự hào về ai, về gì là <b>proud of</b>, như <b>proud of you</b>. Danh từ là <b>pride</b>."
  },
  {
   "key": "ulteriore",
@@ -2608,7 +2608,7 @@
   "vi": "thêm",
   "comparative": null,
   "superlative": null,
-  "note": "<b>further information</b> là thêm thông tin.<br>Ở Anh, <b>further education</b> là các khoá học sau tuổi 16, không phải đại học."
+  "note": "<b>further information</b> là thêm thông tin. Ở Anh, <b>further education</b> là các khoá học sau tuổi 16, không phải đại học."
  },
  {
   "key": "popolare",
@@ -2635,7 +2635,7 @@
   "vi": "bất hợp pháp",
   "comparative": null,
   "superlative": null,
-  "note": "Trái nghĩa là <b>legal</b>, viết hai chữ <b>l</b> ở đầu.<br><b>illegal parking</b> là đỗ xe trái phép."
+  "note": "Trái nghĩa là <b>legal</b>, viết hai chữ <b>l</b> ở đầu. <b>illegal parking</b> là đỗ xe trái phép."
  },
  {
   "key": "evidente",
@@ -2648,7 +2648,7 @@
   "vi": "rõ rệt",
   "comparative": "more evident",
   "superlative": "most evident",
-  "note": "Trang trọng hơn <b>obvious</b>.<br>Danh từ <b>evidence</b> là bằng chứng, không đếm được."
+  "note": "Trang trọng hơn <b>obvious</b>. Danh từ <b>evidence</b> là bằng chứng, không đếm được."
  },
  {
   "key": "probabile",
@@ -2659,7 +2659,7 @@
   "vi": "có khả năng xảy ra",
   "comparative": "more likely",
   "superlative": "most likely",
-  "note": "Mẫu hay dùng là <b>be likely to</b>, như <b>It's likely to rain</b>.<br>Dù có đuôi <b>-ly</b>, đây là tính từ."
+  "note": "Mẫu hay dùng là <b>be likely to</b>, như <b>It's likely to rain</b>. Dù có đuôi <b>-ly</b>, đây là tính từ."
  },
  {
   "key": "attivo",
@@ -2668,7 +2668,7 @@
   "vi": "năng động",
   "comparative": "more active",
   "superlative": "most active",
-  "note": "Người hay vận động, sống năng nổ là <b>active</b>, như <b>an active lifestyle</b>.<br>Trái nghĩa là <b>passive</b>."
+  "note": "Người hay vận động, sống năng nổ là <b>active</b>, như <b>an active lifestyle</b>. Trái nghĩa là <b>passive</b>."
  },
  {
   "key": "relativo",
@@ -2679,7 +2679,7 @@
   "vi": "tương đối",
   "comparative": null,
   "superlative": null,
-  "note": "<b>relative</b> còn là danh từ họ hàng.<br>Trạng từ <b>relatively</b> là tương đối, như <b>relatively cheap</b>."
+  "note": "<b>relative</b> còn là danh từ họ hàng. Trạng từ <b>relatively</b> là tương đối, như <b>relatively cheap</b>."
  },
  {
   "key": "colpevole",
@@ -2688,7 +2688,7 @@
   "vi": "có tội",
   "comparative": null,
   "superlative": null,
-  "note": "Phạm tội gì là <b>guilty of</b>.<br><b>feel guilty</b> là thấy có lỗi, áy náy."
+  "note": "Phạm tội gì là <b>guilty of</b>. <b>feel guilty</b> là thấy có lỗi, áy náy."
  },
  {
   "key": "corretto",
@@ -2700,7 +2700,7 @@
   "vi": "đúng",
   "comparative": null,
   "superlative": null,
-  "note": "Trang trọng hơn <b>right</b>, hay dùng trong bài thi.<br>Cũng là động từ sửa, như <b>Please correct my English</b>."
+  "note": "Trang trọng hơn <b>right</b>, hay dùng trong bài thi. Cũng là động từ sửa, như <b>Please correct my English</b>."
  },
  {
   "key": "fisico",
@@ -2709,7 +2709,7 @@
   "vi": "thể chất",
   "comparative": null,
   "superlative": null,
-  "note": "Chữ <b>ph</b> đọc như <b>f</b>, <b>FIZ-i-kul</b>.<br><b>physical exercise</b> là vận động thể chất."
+  "note": "Chữ <b>ph</b> đọc như <b>f</b>, <b>FIZ-i-kul</b>. <b>physical exercise</b> là vận động thể chất."
  },
  {
   "key": "mentale",
@@ -2718,7 +2718,7 @@
   "vi": "tinh thần",
   "comparative": null,
   "superlative": null,
-  "note": "<b>mental health</b> là sức khoẻ tinh thần.<br>Trong khẩu ngữ Anh, <b>mental</b> còn nghĩa là điên rồ."
+  "note": "<b>mental health</b> là sức khoẻ tinh thần. Trong khẩu ngữ Anh, <b>mental</b> còn nghĩa là điên rồ."
  },
  {
   "key": "adulto",
@@ -2729,7 +2729,7 @@
   "vi": "trưởng thành",
   "comparative": null,
   "superlative": null,
-  "note": "<b>adult</b> còn là danh từ người lớn.<br>Người Anh đọc cả <b>AD-ult</b> lẫn <b>uh-DULT</b>."
+  "note": "<b>adult</b> còn là danh từ người lớn. Người Anh đọc cả <b>AD-ult</b> lẫn <b>uh-DULT</b>."
  },
  {
   "key": "improvviso",
@@ -2738,7 +2738,7 @@
   "vi": "đột ngột",
   "comparative": null,
   "superlative": null,
-  "note": "<b>all of a sudden</b> là bỗng nhiên.<br>Trạng từ <b>suddenly</b> là đột nhiên."
+  "note": "<b>all of a sudden</b> là bỗng nhiên. Trạng từ <b>suddenly</b> là đột nhiên."
  },
  {
   "key": "stupendo",
@@ -2751,7 +2751,7 @@
   "vi": "tuyệt đẹp",
   "comparative": null,
   "superlative": null,
-  "note": "Động từ <b>stun</b> là làm choáng váng, nên <b>stunning</b> là đẹp đến sững sờ.<br>Hay dùng cho cảnh đẹp, như <b>a stunning view</b>."
+  "note": "Động từ <b>stun</b> là làm choáng váng, nên <b>stunning</b> là đẹp đến sững sờ. Hay dùng cho cảnh đẹp, như <b>a stunning view</b>."
  },
  {
   "key": "pratico",
@@ -2762,7 +2762,7 @@
   "vi": "thiết thực",
   "comparative": "more practical",
   "superlative": "most practical",
-  "note": "Nói về người, <b>practical</b> là thực tế, khéo tay.<br>Trạng từ <b>practically</b> còn nghĩa là gần như, như <b>practically empty</b>."
+  "note": "Nói về người, <b>practical</b> là thực tế, khéo tay. Trạng từ <b>practically</b> còn nghĩa là gần như, như <b>practically empty</b>."
  },
  {
   "key": "cristiano",
@@ -2771,7 +2771,7 @@
   "vi": "theo đạo Kitô",
   "comparative": null,
   "superlative": null,
-  "note": "Chữ <b>h</b> không đọc, <b>KRIS-chun</b>.<br>Ở Anh, <b>Christian name</b> là tên gọi, tên riêng."
+  "note": "Chữ <b>h</b> không đọc, <b>KRIS-chun</b>. Ở Anh, <b>Christian name</b> là tên gọi, tên riêng."
  },
  {
   "key": "sportivo",
@@ -2789,7 +2789,7 @@
   "vi": "quan tâm",
   "comparative": "more interested",
   "superlative": "most interested",
-  "note": "Đi với <b>in</b>, như <b>interested in music</b>.<br>Đừng nhầm với <b>interesting</b>, nghĩa là thú vị."
+  "note": "Đi với <b>in</b>, như <b>interested in music</b>. Đừng nhầm với <b>interesting</b>, nghĩa là thú vị."
  },
  {
   "key": "complesso",
@@ -2800,7 +2800,7 @@
   "vi": "phức tạp",
   "comparative": "more complex",
   "superlative": "most complex",
-  "note": "<b>complex</b> còn là danh từ khu phức hợp, như <b>a sports complex</b>.<br>Đọc là <b>KOM-pleks</b>."
+  "note": "<b>complex</b> còn là danh từ khu phức hợp, như <b>a sports complex</b>. Đọc là <b>KOM-pleks</b>."
  },
  {
   "key": "curioso",
@@ -2811,7 +2811,7 @@
   "vi": "tò mò",
   "comparative": "more curious",
   "superlative": "most curious",
-  "note": "Tò mò về gì là <b>curious about</b>.<br><b>curious</b> còn nghĩa là kỳ lạ, như <b>a curious thing</b>."
+  "note": "Tò mò về gì là <b>curious about</b>. <b>curious</b> còn nghĩa là kỳ lạ, như <b>a curious thing</b>."
  },
  {
   "key": "rapido",
@@ -2824,7 +2824,7 @@
   "vi": "nhanh chóng",
   "comparative": "quicker",
   "superlative": "quickest",
-  "note": "<b>fast</b> nói về tốc độ, còn <b>quick</b> nói về thời gian ngắn, như <b>a quick shower</b>.<br>Xưa kia từ này nghĩa là còn sống."
+  "note": "<b>fast</b> nói về tốc độ, còn <b>quick</b> nói về thời gian ngắn, như <b>a quick shower</b>. Xưa kia từ này nghĩa là còn sống."
  },
  {
   "key": "digitale",
@@ -2844,7 +2844,7 @@
   "vi": "phía dưới",
   "comparative": null,
   "superlative": null,
-  "note": "Chỉ đứng trước danh từ, như <b>the lower floor</b>, <b>lower lip</b>.<br>Cũng là động từ hạ xuống, như <b>lower the price</b>."
+  "note": "Chỉ đứng trước danh từ, như <b>the lower floor</b>, <b>lower lip</b>. Cũng là động từ hạ xuống, như <b>lower the price</b>."
  },
  {
   "key": "notevole",
@@ -2866,7 +2866,7 @@
   "vi": "đạo đức",
   "comparative": null,
   "superlative": null,
-  "note": "<b>the moral of the story</b> là bài học rút ra từ câu chuyện.<br>Đừng nhầm với <b>morale</b>, tinh thần, nhấn âm sau."
+  "note": "<b>the moral of the story</b> là bài học rút ra từ câu chuyện. Đừng nhầm với <b>morale</b>, tinh thần, nhấn âm sau."
  },
  {
   "key": "finto",
@@ -2878,7 +2878,7 @@
   "vi": "giả",
   "comparative": null,
   "superlative": null,
-  "note": "<b>fake news</b> là tin giả.<br><b>fake</b> cũng là danh từ đồ giả, như <b>It's a fake</b>."
+  "note": "<b>fake news</b> là tin giả. <b>fake</b> cũng là danh từ đồ giả, như <b>It's a fake</b>."
  },
  {
   "key": "nobile",
@@ -2887,7 +2887,7 @@
   "vi": "cao quý",
   "comparative": "nobler",
   "superlative": "noblest",
-  "note": "<b>noble</b> còn là danh từ quý tộc.<br><b>a noble cause</b> là mục đích cao cả."
+  "note": "<b>noble</b> còn là danh từ quý tộc. <b>a noble cause</b> là mục đích cao cả."
  },
  {
   "key": "romantico",
@@ -2896,7 +2896,7 @@
   "vi": "lãng mạn",
   "comparative": "more romantic",
   "superlative": "most romantic",
-  "note": "Trọng âm ở âm thứ hai, <b>roh-MAN-tik</b>.<br><b>romantic</b> còn tả người mơ mộng, thiếu thực tế."
+  "note": "Trọng âm ở âm thứ hai, <b>roh-MAN-tik</b>. <b>romantic</b> còn tả người mơ mộng, thiếu thực tế."
  },
  {
   "key": "domestico",
@@ -2907,7 +2907,7 @@
   "vi": "trong nhà",
   "comparative": null,
   "superlative": null,
-  "note": "<b>a domestic flight</b> là chuyến bay nội địa.<br><b>domestic violence</b> là bạo lực gia đình."
+  "note": "<b>a domestic flight</b> là chuyến bay nội địa. <b>domestic violence</b> là bạo lực gia đình."
  },
  {
   "key": "oscuro",
@@ -2916,7 +2916,7 @@
   "vi": "tối",
   "comparative": "darker",
   "superlative": "darkest",
-  "note": "Trời tối dần là <b>It's getting dark</b>.<br>Màu đậm cũng là <b>dark</b>, như <b>dark blue</b>."
+  "note": "Trời tối dần là <b>It's getting dark</b>. Màu đậm cũng là <b>dark</b>, như <b>dark blue</b>."
  },
  {
   "key": "sconosciuto",
@@ -2925,7 +2925,7 @@
   "vi": "vô danh",
   "comparative": null,
   "superlative": null,
-  "note": "Chữ <b>k</b> không đọc, như trong <b>know</b>.<br><b>the unknown</b> là những điều chưa biết."
+  "note": "Chữ <b>k</b> không đọc, như trong <b>know</b>. <b>the unknown</b> là những điều chưa biết."
  },
  {
   "key": "scolastico",
@@ -2934,7 +2934,7 @@
   "vi": "học đường",
   "comparative": null,
   "superlative": null,
-  "note": "Hay đứng trước danh từ, như <b>school uniform</b>, <b>school holidays</b>.<br>Đi học là <b>go to school</b>, không có <b>the</b>."
+  "note": "Hay đứng trước danh từ, như <b>school uniform</b>, <b>school holidays</b>. Đi học là <b>go to school</b>, không có <b>the</b>."
  },
  {
   "key": "destro",
@@ -2943,7 +2943,7 @@
   "vi": "bên phải",
   "comparative": null,
   "superlative": null,
-  "note": "Bên phải là <b>on the right</b>, rẽ phải là <b>turn right</b>.<br><b>right</b> còn nghĩa là đúng, như <b>That's right</b>."
+  "note": "Bên phải là <b>on the right</b>, rẽ phải là <b>turn right</b>. <b>right</b> còn nghĩa là đúng, như <b>That's right</b>."
  },
  {
   "key": "chimico",
@@ -2952,7 +2952,7 @@
   "vi": "hóa học",
   "comparative": null,
   "superlative": null,
-  "note": "Chữ <b>ch</b> đọc như <b>k</b>, <b>KEM-i-kul</b>.<br>Ở Anh, <b>the chemist's</b> là hiệu thuốc."
+  "note": "Chữ <b>ch</b> đọc như <b>k</b>, <b>KEM-i-kul</b>. Ở Anh, <b>the chemist's</b> là hiệu thuốc."
  },
  {
   "key": "familiare",
@@ -2961,6 +2961,6 @@
   "vi": "quen thuộc",
   "comparative": "more familiar",
   "superlative": "most familiar",
-  "note": "Quen với gì là <b>familiar with</b>, như <b>familiar with the area</b>.<br>Thấy quen với ai là <b>familiar to</b>, như <b>Her face is familiar to me</b>."
+  "note": "Quen với gì là <b>familiar with</b>, như <b>familiar with the area</b>. Thấy quen với ai là <b>familiar to</b>, như <b>Her face is familiar to me</b>."
  }
 ]

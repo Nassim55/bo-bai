@@ -36,7 +36,7 @@
   "vi": "vẫn, vẫn còn",
   "example_en": "Are you still asleep?",
   "example_vi": "Bạn vẫn còn ngủ à?",
-  "note": "<b>still</b> là vẫn còn tiếp diễn, <b>already</b> là đã xảy ra rồi, còn <b>not yet</b> là chưa xảy ra.<br>Đứng trước động từ thường nhưng sau <b>be</b>.",
+  "note": "<b>still</b> là vẫn còn tiếp diễn, <b>already</b> là đã xảy ra rồi, còn <b>not yet</b> là chưa xảy ra. Đứng trước động từ thường nhưng sau <b>be</b>.",
   "theme": "tempo"
  },
  {
@@ -49,7 +49,7 @@
   "example_en": "We often go to the cinema on Saturdays.",
   "example_vi": "Chúng tôi hay đi xem phim vào thứ Bảy.",
   "theme": "tempo",
-  "note": "Chữ <b>t</b> thường không đọc, nên từ này nghe như <b>off-en</b>, dù đọc cả <b>t</b> cũng không sai.<br>Đứng trước động từ thường nhưng sau <b>be</b>."
+  "note": "Chữ <b>t</b> thường không đọc, nên từ này nghe như <b>off-en</b>, dù đọc cả <b>t</b> cũng không sai. Đứng trước động từ thường nhưng sau <b>be</b>."
  },
  {
   "key": "presto",
@@ -85,7 +85,7 @@
   "example_en": "I'll call you back straight away.",
   "example_vi": "Tôi sẽ gọi lại cho bạn ngay.",
   "theme": "tempo",
-  "note": "Người Anh hay nói <b>straight away</b>, người Mỹ thường nói <b>right away</b>.<br>Cũng có thể viết liền thành <b>straightaway</b>."
+  "note": "Người Anh hay nói <b>straight away</b>, người Mỹ thường nói <b>right away</b>. Cũng có thể viết liền thành <b>straightaway</b>."
  },
  {
   "key": "adesso",
@@ -97,7 +97,7 @@
   "example_en": "I can't talk now.",
   "example_vi": "Bây giờ tôi không nói chuyện được.",
   "theme": "tempo",
-  "note": "<b>now</b> đọc vần với <b>how</b>, đừng nhầm với <b>know</b>.<br><b>from now on</b> là từ giờ trở đi."
+  "note": "<b>now</b> đọc vần với <b>how</b>, đừng nhầm với <b>know</b>. <b>from now on</b> là từ giờ trở đi."
  },
  {
   "key": "poi",
@@ -109,7 +109,7 @@
   "example_en": "First we'll eat, then we'll go to the park.",
   "example_vi": "Mình ăn trước, rồi sau đó đi công viên.",
   "theme": "tempo",
-  "note": "Đừng nhầm <b>then</b> với <b>than</b>, từ dùng để so sánh như <b>taller than me</b>.<br><b>now and then</b> là thỉnh thoảng."
+  "note": "Đừng nhầm <b>then</b> với <b>than</b>, từ dùng để so sánh như <b>taller than me</b>. <b>now and then</b> là thỉnh thoảng."
  },
  {
   "key": "dopo",
@@ -119,7 +119,7 @@
   "example_en": "See you later!",
   "example_vi": "Lát nữa gặp lại nhé!",
   "theme": "tempo",
-  "note": "<b>later</b> đứng một mình được, còn <b>after</b> thường cần từ theo sau, như <b>after dinner</b>.<br>Ba ngày sau là <b>three days later</b>."
+  "note": "<b>later</b> đứng một mình được, còn <b>after</b> thường cần từ theo sau, như <b>after dinner</b>. Ba ngày sau là <b>three days later</b>."
  },
  {
   "key": "prima",
@@ -131,7 +131,7 @@
   "example_en": "I've never seen this film before.",
   "example_vi": "Trước đây tôi chưa bao giờ xem bộ phim này.",
   "theme": "tempo",
-  "note": "Đứng cuối câu, <b>before</b> nghĩa là trước đây, hay đi với thì hiện tại hoàn thành.<br>Tính lùi từ bây giờ thì dùng <b>ago</b>, như <b>two days ago</b>."
+  "note": "Đứng cuối câu, <b>before</b> nghĩa là trước đây, hay đi với thì hiện tại hoàn thành. Tính lùi từ bây giờ thì dùng <b>ago</b>, như <b>two days ago</b>."
  },
  {
   "key": "ieri",
@@ -141,7 +141,7 @@
   "example_en": "Yesterday was Sunday.",
   "example_vi": "Hôm qua là Chủ nhật.",
   "theme": "tempo",
-  "note": "Sáng hôm qua là <b>yesterday morning</b>, không nói <b>last morning</b>, nhưng đêm qua lại là <b>last night</b>.<br>Hôm kia là <b>the day before yesterday</b>."
+  "note": "Sáng hôm qua là <b>yesterday morning</b>, không nói <b>last morning</b>, nhưng đêm qua lại là <b>last night</b>. Hôm kia là <b>the day before yesterday</b>."
  },
  {
   "key": "oggi",
@@ -151,7 +151,7 @@
   "example_en": "Today is my birthday.",
   "example_vi": "Hôm nay là sinh nhật tôi.",
   "theme": "tempo",
-  "note": "Không đặt giới từ trước <b>today</b>, nên không nói <b>on today</b>.<br><b>today</b> còn nghĩa là ngày nay, như <b>young people today</b>."
+  "note": "Không đặt giới từ trước <b>today</b>, nên không nói <b>on today</b>. <b>today</b> còn nghĩa là ngày nay, như <b>young people today</b>."
  },
  {
   "key": "domani",
@@ -161,7 +161,7 @@
   "example_en": "I'm going to the seaside tomorrow.",
   "example_vi": "Ngày mai tôi đi biển.",
   "theme": "tempo",
-  "note": "Viết một chữ <b>m</b> và hai chữ <b>r</b>.<br>Ngày kia là <b>the day after tomorrow</b>."
+  "note": "Viết một chữ <b>m</b> và hai chữ <b>r</b>. Ngày kia là <b>the day after tomorrow</b>."
  },
  {
   "key": "stasera",
@@ -173,7 +173,7 @@
   "example_en": "We're having pizza tonight.",
   "example_vi": "Tối nay chúng tôi ăn pizza.",
   "theme": "tempo",
-  "note": "<b>tonight</b> dùng cho cả tối nay lẫn đêm nay, nên không nói <b>this night</b>.<br>Không đặt giới từ phía trước, như <b>see you tonight</b>."
+  "note": "<b>tonight</b> dùng cho cả tối nay lẫn đêm nay, nên không nói <b>this night</b>. Không đặt giới từ phía trước, như <b>see you tonight</b>."
  },
  {
   "key": "ormai",
@@ -183,7 +183,7 @@
   "example_en": "He should be home by now.",
   "example_vi": "Giờ này chắc anh ấy đã về đến nhà rồi.",
   "theme": "tempo",
-  "note": "<b>by</b> ở đây nghĩa là không muộn hơn, như <b>by Friday</b> là chậm nhất thứ Sáu.<br>Hay đi với thì hoàn thành, như <b>she must have left by now</b>."
+  "note": "<b>by</b> ở đây nghĩa là không muộn hơn, như <b>by Friday</b> là chậm nhất thứ Sáu. Hay đi với thì hoàn thành, như <b>she must have left by now</b>."
  },
  {
   "key": "intanto",
@@ -195,7 +195,7 @@
   "example_en": "You cook; meanwhile, I'll lay the table.",
   "example_vi": "Bạn nấu ăn đi, trong lúc đó tôi sẽ dọn bàn.",
   "theme": "tempo",
-  "note": "Thường đứng đầu câu hoặc đầu mệnh đề, có dấu phẩy theo sau.<br>Cũng có thể nói <b>in the meantime</b>."
+  "note": "Thường đứng đầu câu hoặc đầu mệnh đề, có dấu phẩy theo sau. Cũng có thể nói <b>in the meantime</b>."
  },
  {
   "key": "finalmente",
@@ -207,7 +207,7 @@
   "example_en": "It's Friday at last!",
   "example_vi": "Cuối cùng cũng đến thứ Sáu!",
   "theme": "tempo",
-  "note": "<b>at last</b> mang cảm giác nhẹ nhõm sau khi chờ đợi lâu.<br>Không dùng nó để nêu ý cuối cùng, lúc đó dùng <b>finally</b> hoặc <b>lastly</b>."
+  "note": "<b>at last</b> mang cảm giác nhẹ nhõm sau khi chờ đợi lâu. Không dùng nó để nêu ý cuối cùng, lúc đó dùng <b>finally</b> hoặc <b>lastly</b>."
  },
  {
   "key": "infine",
@@ -231,7 +231,7 @@
   "example_en": "I usually have lunch at noon.",
   "example_vi": "Tôi thường ăn trưa lúc mười hai giờ.",
   "theme": "tempo",
-  "note": "Đứng trước động từ thường nhưng sau <b>be</b>, như <b>I'm usually late</b>.<br>Thói quen trong quá khứ thì dùng <b>used to</b>."
+  "note": "Đứng trước động từ thường nhưng sau <b>be</b>, như <b>I'm usually late</b>. Thói quen trong quá khứ thì dùng <b>used to</b>."
  },
  {
   "key": "qualche-volta",
@@ -241,7 +241,7 @@
   "example_en": "Sometimes I take the bus.",
   "example_vi": "Thỉnh thoảng tôi đi xe buýt.",
   "theme": "tempo",
-  "note": "Viết liền <b>sometimes</b> là thỉnh thoảng, còn <b>some time</b> tách rời là một khoảng thời gian.<br>Đứng đầu, giữa hay cuối câu đều được."
+  "note": "Viết liền <b>sometimes</b> là thỉnh thoảng, còn <b>some time</b> tách rời là một khoảng thời gian. Đứng đầu, giữa hay cuối câu đều được."
  },
  {
   "key": "raramente",
@@ -253,7 +253,7 @@
   "example_en": "I rarely watch television.",
   "example_vi": "Tôi hiếm khi xem tivi.",
   "theme": "tempo",
-  "note": "<b>rarely</b> đã mang nghĩa phủ định, nên không dùng thêm <b>not</b>.<br>Cùng nghĩa với <b>seldom</b>, nhưng <b>seldom</b> nghe trang trọng hơn."
+  "note": "<b>rarely</b> đã mang nghĩa phủ định, nên không dùng thêm <b>not</b>. Cùng nghĩa với <b>seldom</b>, nhưng <b>seldom</b> nghe trang trọng hơn."
  },
  {
   "key": "ultimamente",
@@ -265,7 +265,7 @@
   "example_en": "I haven't been sleeping much lately.",
   "example_vi": "Dạo này tôi ngủ không được nhiều.",
   "theme": "tempo",
-  "note": "Hay đi với thì hiện tại hoàn thành và thường đứng cuối câu.<br>Đừng nhầm với <b>late</b>, nghĩa là muộn."
+  "note": "Hay đi với thì hiện tại hoàn thành và thường đứng cuối câu. Đừng nhầm với <b>late</b>, nghĩa là muộn."
  },
  {
   "key": "appena",
@@ -285,7 +285,7 @@
   "example_en": "Come here!",
   "example_vi": "Lại đây!",
   "theme": "luogo",
-  "note": "Không đặt <b>to</b> hay <b>at</b> trước <b>here</b>, nên nói <b>live here</b>, không nói <b>live at here</b>.<br><b>here's</b> dùng khi đưa hay chỉ cho ai, như <b>here's your key</b>."
+  "note": "Không đặt <b>to</b> hay <b>at</b> trước <b>here</b>, nên nói <b>live here</b>, không nói <b>live at here</b>. <b>here's</b> dùng khi đưa hay chỉ cho ai, như <b>here's your key</b>."
  },
  {
   "key": "lì",
@@ -295,7 +295,7 @@
   "example_en": "The cat is sleeping there, on the chair.",
   "example_vi": "Con mèo đang ngủ ở đó, trên ghế.",
   "theme": "luogo",
-  "note": "Không nói <b>go to there</b>, chỉ nói <b>go there</b>.<br>Đằng kia là <b>over there</b>."
+  "note": "Không nói <b>go to there</b>, chỉ nói <b>go there</b>. Đằng kia là <b>over there</b>."
  },
  {
   "key": "sopra",
@@ -305,7 +305,7 @@
   "example_en": "The bathroom is upstairs.",
   "example_vi": "Phòng tắm ở tầng trên.",
   "theme": "luogo",
-  "note": "Không cần <b>to</b> phía trước, nên lên tầng trên là <b>go upstairs</b>.<br>Vừa là trạng từ vừa là tính từ, như <b>the upstairs flat</b>."
+  "note": "Không cần <b>to</b> phía trước, nên lên tầng trên là <b>go upstairs</b>. Vừa là trạng từ vừa là tính từ, như <b>the upstairs flat</b>."
  },
  {
   "key": "sotto",
@@ -315,7 +315,7 @@
   "example_en": "My sister lives downstairs.",
   "example_vi": "Chị gái tôi sống ở tầng dưới.",
   "theme": "luogo",
-  "note": "Như <b>upstairs</b>, không cần <b>to</b>, nên nói <b>come downstairs</b>.<br>Người Anh gọi tầng sát mặt đất là <b>ground floor</b>, tầng ngay trên là <b>first floor</b>."
+  "note": "Như <b>upstairs</b>, không cần <b>to</b>, nên nói <b>come downstairs</b>. Người Anh gọi tầng sát mặt đất là <b>ground floor</b>, tầng ngay trên là <b>first floor</b>."
  },
  {
   "key": "dentro",
@@ -327,7 +327,7 @@
   "example_en": "Wait for me inside.",
   "example_vi": "Đợi tôi ở bên trong nhé.",
   "theme": "luogo",
-  "note": "Không cần <b>to</b>, nên đi vào trong là <b>go inside</b>.<br><b>inside out</b> là lộn trái, như áo mặc trái."
+  "note": "Không cần <b>to</b>, nên đi vào trong là <b>go inside</b>. <b>inside out</b> là lộn trái, như áo mặc trái."
  },
  {
   "key": "fuori",
@@ -339,7 +339,7 @@
   "example_en": "The children are playing outside.",
   "example_vi": "Bọn trẻ đang chơi ở ngoài.",
   "theme": "luogo",
-  "note": "Như <b>inside</b>, không cần <b>to</b>, nên nói <b>go outside</b>.<br>Người Anh nói <b>outside the station</b>, ít khi thêm <b>of</b>."
+  "note": "Như <b>inside</b>, không cần <b>to</b>, nên nói <b>go outside</b>. Người Anh nói <b>outside the station</b>, ít khi thêm <b>of</b>."
  },
  {
   "key": "vicino-avv",
@@ -352,7 +352,7 @@
   "example_en": "I live nearby.",
   "example_vi": "Tôi sống ở gần đây.",
   "theme": "luogo",
-  "note": "<b>nearby</b> đứng trước hay sau danh từ đều được, như <b>a nearby café</b> hay <b>a café nearby</b>.<br>Có địa điểm cụ thể thì dùng <b>near</b>, như <b>near the station</b>."
+  "note": "<b>nearby</b> đứng trước hay sau danh từ đều được, như <b>a nearby café</b> hay <b>a café nearby</b>. Có địa điểm cụ thể thì dùng <b>near</b>, như <b>near the station</b>."
  },
  {
   "key": "lontano-avv",
@@ -375,7 +375,7 @@
   "example_en": "I'll wait for you in front of the cinema.",
   "example_vi": "Tôi sẽ đợi bạn trước cửa rạp chiếu phim.",
   "theme": "luogo",
-  "note": "Có vật làm mốc thì thêm <b>of</b>, như <b>in front of me</b>.<br>Đừng nhầm với <b>opposite</b>, nghĩa là đối diện, ở bên kia."
+  "note": "Có vật làm mốc thì thêm <b>of</b>, như <b>in front of me</b>. Đừng nhầm với <b>opposite</b>, nghĩa là đối diện, ở bên kia."
  },
  {
   "key": "dietro",
@@ -385,7 +385,7 @@
   "example_en": "The car park is behind the hotel.",
   "example_vi": "Bãi đỗ xe ở phía sau khách sạn.",
   "theme": "luogo",
-  "note": "<b>behind</b> không có <b>of</b>, khác với <b>in front of</b>.<br><b>fall behind</b> là tụt lại phía sau."
+  "note": "<b>behind</b> không có <b>of</b>, khác với <b>in front of</b>. <b>fall behind</b> là tụt lại phía sau."
  },
  {
   "key": "accanto",
@@ -407,7 +407,7 @@
   "example_en": "Come down, dinner's ready!",
   "example_vi": "Xuống đây đi, cơm xong rồi!",
   "theme": "luogo",
-  "note": "Ban đầu nghĩa là từ trên đồi đi xuống.<br>Hay đi sau động từ, như <b>sit down</b> là ngồi xuống, <b>slow down</b> là chậm lại."
+  "note": "Ban đầu nghĩa là từ trên đồi đi xuống. Hay đi sau động từ, như <b>sit down</b> là ngồi xuống, <b>slow down</b> là chậm lại."
  },
  {
   "key": "su-avv",
@@ -417,7 +417,7 @@
   "example_en": "I'm going up to get the book.",
   "example_vi": "Tôi lên lấy quyển sách đây.",
   "theme": "luogo",
-  "note": "Hay đi sau động từ, như <b>get up</b> là thức dậy, <b>give up</b> là bỏ cuộc.<br><b>What's up?</b> là có chuyện gì thế, cũng là lời chào thân mật."
+  "note": "Hay đi sau động từ, như <b>get up</b> là thức dậy, <b>give up</b> là bỏ cuộc. <b>What's up?</b> là có chuyện gì thế, cũng là lời chào thân mật."
  },
  {
   "key": "ovunque",
@@ -427,7 +427,7 @@
   "example_en": "There are mosquitoes everywhere.",
   "example_vi": "Ở đâu cũng có muỗi.",
   "theme": "luogo",
-  "note": "Không đặt <b>in</b> hay <b>at</b> phía trước.<br>Cùng nhóm có <b>somewhere</b> là đâu đó, <b>anywhere</b> là bất cứ đâu, <b>nowhere</b> là không ở đâu cả."
+  "note": "Không đặt <b>in</b> hay <b>at</b> phía trước. Cùng nhóm có <b>somewhere</b> là đâu đó, <b>anywhere</b> là bất cứ đâu, <b>nowhere</b> là không ở đâu cả."
  },
  {
   "key": "altrove",
@@ -451,7 +451,7 @@
   "example_en": "Look around you!",
   "example_vi": "Hãy nhìn xung quanh bạn!",
   "theme": "luogo",
-  "note": "Người Anh hay nói gọn là <b>round</b>, như <b>come round for dinner</b>.<br><b>around</b> còn nghĩa là khoảng, như <b>around ten o'clock</b>."
+  "note": "Người Anh hay nói gọn là <b>round</b>, như <b>come round for dinner</b>. <b>around</b> còn nghĩa là khoảng, như <b>around ten o'clock</b>."
  },
  {
   "key": "molto-avv",
@@ -498,7 +498,7 @@
   "vi": "khá",
   "example_en": "This book is quite interesting.",
   "example_vi": "Cuốn sách này khá hay.",
-  "note": "Trong tiếng Anh Anh, <b>quite</b> thường chỉ có nghĩa là khá, không phải rất.<br>Nhưng với <b>quite right</b> hay <b>quite sure</b>, nó lại nghĩa là hoàn toàn.",
+  "note": "Trong tiếng Anh Anh, <b>quite</b> thường chỉ có nghĩa là khá, không phải rất. Nhưng với <b>quite right</b> hay <b>quite sure</b>, nó lại nghĩa là hoàn toàn.",
   "theme": "quantita"
  },
  {
@@ -509,7 +509,7 @@
   "example_en": "Can you speak more slowly, please?",
   "example_vi": "Bạn nói chậm hơn được không?",
   "theme": "quantita",
-  "note": "Tính từ dài thì thêm <b>more</b>, như <b>more expensive</b>, còn tính từ ngắn thì thêm <b>-er</b>.<br>Không nói <b>more better</b>."
+  "note": "Tính từ dài thì thêm <b>more</b>, như <b>more expensive</b>, còn tính từ ngắn thì thêm <b>-er</b>. Không nói <b>more better</b>."
  },
  {
   "key": "meno",
@@ -543,7 +543,7 @@
   "example_en": "It's almost nine o'clock.",
   "example_vi": "Gần chín giờ rồi.",
   "theme": "quantita",
-  "note": "Gần như cùng nghĩa với <b>nearly</b>.<br>Không nói <b>almost people</b>, phải nói <b>almost everyone</b> hoặc <b>most people</b>."
+  "note": "Gần như cùng nghĩa với <b>nearly</b>. Không nói <b>almost people</b>, phải nói <b>almost everyone</b> hoặc <b>most people</b>."
  },
  {
   "key": "almeno",
@@ -553,7 +553,7 @@
   "example_en": "Drink at least a glass of water.",
   "example_vi": "Ít nhất cũng uống một cốc nước đi.",
   "theme": "quantita",
-  "note": "Trái nghĩa là <b>at most</b>, nghĩa là nhiều nhất.<br>Còn dùng để an ủi, như <b>at least nobody was hurt</b>."
+  "note": "Trái nghĩa là <b>at most</b>, nghĩa là nhiều nhất. Còn dùng để an ủi, như <b>at least nobody was hurt</b>."
  },
  {
   "key": "circa",
@@ -567,7 +567,7 @@
   "example_en": "It costs about twenty pounds.",
   "example_vi": "Cái này giá khoảng hai mươi bảng.",
   "theme": "quantita",
-  "note": "Đứng trước con số thì nghĩa là khoảng.<br>Nghĩa thường gặp khác là về, như <b>a book about London</b>."
+  "note": "Đứng trước con số thì nghĩa là khoảng. Nghĩa thường gặp khác là về, như <b>a book about London</b>."
  },
  {
   "key": "solo-avv",
@@ -579,7 +579,7 @@
   "example_en": "I only have five minutes.",
   "example_vi": "Tôi chỉ có năm phút.",
   "theme": "quantita",
-  "note": "<b>only</b> còn là tính từ, như <b>an only child</b> là con một.<br><b>not only ... but also</b> là không những mà còn."
+  "note": "<b>only</b> còn là tính từ, như <b>an only child</b> là con một. <b>not only ... but also</b> là không những mà còn."
  },
  {
   "key": "parecchio",
@@ -592,7 +592,7 @@
   "example_en": "This bag costs quite a lot.",
   "example_vi": "Cái túi này giá khá cao.",
   "theme": "quantita",
-  "note": "Có danh từ theo sau thì thêm <b>of</b>, như <b>quite a lot of money</b>.<br>Nghĩa nhẹ hơn <b>a lot</b> một chút."
+  "note": "Có danh từ theo sau thì thêm <b>of</b>, như <b>quite a lot of money</b>. Nghĩa nhẹ hơn <b>a lot</b> một chút."
  },
  {
   "key": "piuttosto",
@@ -605,7 +605,7 @@
   "example_en": "The film is rather long.",
   "example_vi": "Bộ phim hơi dài.",
   "theme": "quantita",
-  "note": "Mạnh hơn <b>quite</b>, hay dùng cho điều không hay hoặc bất ngờ.<br><b>I'd rather stay</b> nghĩa là tôi thà ở lại thì hơn."
+  "note": "Mạnh hơn <b>quite</b>, hay dùng cho điều không hay hoặc bất ngờ. <b>I'd rather stay</b> nghĩa là tôi thà ở lại thì hơn."
  },
  {
   "key": "affatto",
@@ -615,7 +615,7 @@
   "example_en": "I'm not tired at all.",
   "example_vi": "Tôi không mệt chút nào.",
   "theme": "quantita",
-  "note": "Dùng trong câu phủ định và câu hỏi để nhấn mạnh, thường đứng cuối câu.<br><b>Not at all</b> còn là câu đáp lịch sự khi được cảm ơn."
+  "note": "Dùng trong câu phủ định và câu hỏi để nhấn mạnh, thường đứng cuối câu. <b>Not at all</b> còn là câu đáp lịch sự khi được cảm ơn."
  },
  {
   "key": "bene",
@@ -624,7 +624,7 @@
   "vi": "giỏi, tốt (làm việc gì)",
   "example_en": "She sings well.",
   "example_vi": "Cô ấy hát hay.",
-  "note": "Đây là dạng trạng từ của <b>good</b>, dùng sau động từ chỉ hành động, như <b>play well</b>, còn sau <b>look</b>, <b>sound</b> vẫn dùng <b>good</b>.<br>Khi nói về sức khỏe, nó còn là tính từ nghĩa là khỏe.",
+  "note": "Đây là dạng trạng từ của <b>good</b>, dùng sau động từ chỉ hành động, như <b>play well</b>, còn sau <b>look</b>, <b>sound</b> vẫn dùng <b>good</b>. Khi nói về sức khỏe, nó còn là tính từ nghĩa là khỏe.",
   "theme": "modo"
  },
  {
@@ -637,7 +637,7 @@
   "example_en": "I sleep badly when it's hot.",
   "example_vi": "Trời nóng là tôi ngủ không ngon.",
   "theme": "modo",
-  "note": "Sau động từ chỉ hành động dùng <b>badly</b>, nhưng sau <b>feel</b>, <b>look</b> thì dùng <b>bad</b>, như <b>I feel bad</b>.<br>Rất cần thứ gì cũng nói là <b>need something badly</b>."
+  "note": "Sau động từ chỉ hành động dùng <b>badly</b>, nhưng sau <b>feel</b>, <b>look</b> thì dùng <b>bad</b>, như <b>I feel bad</b>. Rất cần thứ gì cũng nói là <b>need something badly</b>."
  },
  {
   "key": "così",
@@ -650,7 +650,7 @@
   "example_en": "Do it like this.",
   "example_vi": "Làm như thế này này.",
   "theme": "modo",
-  "note": "<b>like</b> ở đây nghĩa là giống như, không phải là thích.<br>Chỉ cái ở xa hơn thì dùng <b>like that</b>."
+  "note": "<b>like</b> ở đây nghĩa là giống như, không phải là thích. Chỉ cái ở xa hơn thì dùng <b>like that</b>."
  },
  {
   "key": "meglio",
@@ -660,7 +660,7 @@
   "example_en": "I'm feeling better today, thanks.",
   "example_vi": "Hôm nay tôi thấy đỡ hơn rồi, cảm ơn.",
   "theme": "modo",
-  "note": "<b>better</b> là dạng so sánh của cả <b>good</b> lẫn <b>well</b>, nên không nói <b>gooder</b>.<br><b>You'd better go</b> nghĩa là bạn nên đi đi."
+  "note": "<b>better</b> là dạng so sánh của cả <b>good</b> lẫn <b>well</b>, nên không nói <b>gooder</b>. <b>You'd better go</b> nghĩa là bạn nên đi đi."
  },
  {
   "key": "peggio",
@@ -670,7 +670,7 @@
   "example_en": "I sing worse than my brother.",
   "example_vi": "Tôi hát dở hơn anh trai tôi.",
   "theme": "modo",
-  "note": "<b>worse</b> là dạng so sánh của <b>bad</b> và <b>badly</b>, còn dạng cao nhất là <b>worst</b>.<br>Không nói <b>more bad</b> hay <b>badder</b>."
+  "note": "<b>worse</b> là dạng so sánh của <b>bad</b> và <b>badly</b>, còn dạng cao nhất là <b>worst</b>. Không nói <b>more bad</b> hay <b>badder</b>."
  },
  {
   "key": "insieme",
@@ -680,7 +680,7 @@
   "example_en": "Shall we have dinner together tonight?",
   "example_vi": "Tối nay mình ăn tối cùng nhau nhé?",
   "theme": "modo",
-  "note": "Trọng âm rơi vào âm giữa, <b>to-GE-ther</b>.<br><b>get together</b> là tụ tập gặp nhau."
+  "note": "Trọng âm rơi vào âm giữa, <b>to-GE-ther</b>. <b>get together</b> là tụ tập gặp nhau."
  },
  {
   "key": "piano-avv",
@@ -704,7 +704,7 @@
   "example_en": "Don't talk so loudly!",
   "example_vi": "Đừng nói to thế!",
   "theme": "modo",
-  "note": "Trong văn nói, <b>loud</b> cũng dùng làm trạng từ, như <b>speak louder</b>.<br>Đọc to lên là <b>read out loud</b>."
+  "note": "Trong văn nói, <b>loud</b> cũng dùng làm trạng từ, như <b>speak louder</b>. Đọc to lên là <b>read out loud</b>."
  },
  {
   "key": "volentieri",
@@ -718,7 +718,7 @@
   "example_en": "I'll gladly help you.",
   "example_vi": "Tôi rất sẵn lòng giúp bạn.",
   "theme": "modo",
-  "note": "Nghe hơi trang trọng, hay dùng khi nhận lời giúp ai.<br>Hằng ngày người ta thường nói <b>I'd be happy to</b>."
+  "note": "Nghe hơi trang trọng, hay dùng khi nhận lời giúp ai. Hằng ngày người ta thường nói <b>I'd be happy to</b>."
  },
  {
   "key": "apposta",
@@ -730,7 +730,7 @@
   "example_en": "He's doing it on purpose!",
   "example_vi": "Anh ta cố tình làm thế đấy!",
   "theme": "modo",
-  "note": "Giới từ là <b>on</b>, không phải <b>by</b> hay <b>with</b>.<br>Trái nghĩa là <b>by accident</b>, nghĩa là vô tình."
+  "note": "Giới từ là <b>on</b>, không phải <b>by</b> hay <b>with</b>. Trái nghĩa là <b>by accident</b>, nghĩa là vô tình."
  },
  {
   "key": "velocemente",
@@ -752,7 +752,7 @@
   "example_en": "Grandad walks slowly.",
   "example_vi": "Ông tôi đi lại chậm rãi.",
   "theme": "modo",
-  "note": "Chậm lại là <b>slow down</b>.<br>Trong văn nói người ta cũng nói <b>go slow</b>, nhưng khi viết thì dùng <b>slowly</b>."
+  "note": "Chậm lại là <b>slow down</b>. Trong văn nói người ta cũng nói <b>go slow</b>, nhưng khi viết thì dùng <b>slowly</b>."
  },
  {
   "key": "facilmente",
@@ -762,7 +762,7 @@
   "example_en": "You can easily get there by train.",
   "example_vi": "Bạn có thể dễ dàng đến đó bằng tàu hỏa.",
   "theme": "modo",
-  "note": "Chữ <b>y</b> của <b>easy</b> đổi thành <b>i</b> khi thêm <b>-ly</b>.<br><b>easily the best</b> nghĩa là tốt nhất, hơn hẳn."
+  "note": "Chữ <b>y</b> của <b>easy</b> đổi thành <b>i</b> khi thêm <b>-ly</b>. <b>easily the best</b> nghĩa là tốt nhất, hơn hẳn."
  },
  {
   "key": "sì",
@@ -772,7 +772,7 @@
   "example_en": "Yes, I'm hungry.",
   "example_vi": "Có, tôi đói rồi.",
   "theme": "certezza",
-  "note": "Với câu hỏi phủ định, trả lời theo sự thật chứ không theo câu hỏi.<br><b>Aren't you hungry? Yes</b> nghĩa là có, tôi đói."
+  "note": "Với câu hỏi phủ định, trả lời theo sự thật chứ không theo câu hỏi. <b>Aren't you hungry? Yes</b> nghĩa là có, tôi đói."
  },
  {
   "key": "no",
@@ -782,7 +782,7 @@
   "example_en": "No, thanks. I'm fine.",
   "example_vi": "Không, cảm ơn. Tôi ổn.",
   "theme": "certezza",
-  "note": "Trước danh từ, <b>no</b> nghĩa là không có, như <b>no time</b>.<br><b>Aren't you cold? No</b> nghĩa là không, tôi không lạnh."
+  "note": "Trước danh từ, <b>no</b> nghĩa là không có, như <b>no time</b>. <b>Aren't you cold? No</b> nghĩa là không, tôi không lạnh."
  },
  {
   "key": "non",
@@ -814,7 +814,7 @@
   "example_en": "Really? I don't believe it!",
   "example_vi": "Thật sao? Tôi không tin nổi!",
   "theme": "certezza",
-  "note": "Dùng một mình để tỏ ý ngạc nhiên.<br><b>Not really</b> là không hẳn, cách phủ định nhẹ nhàng."
+  "note": "Dùng một mình để tỏ ý ngạc nhiên. <b>Not really</b> là không hẳn, cách phủ định nhẹ nhàng."
  },
  {
   "key": "proprio",
@@ -839,7 +839,7 @@
   "example_en": "Of course you can come!",
   "example_vi": "Tất nhiên là bạn đến được chứ!",
   "theme": "certezza",
-  "note": "Đáp lời xin phép bằng <b>of course</b> rất tự nhiên.<br>Nhưng dùng nó để đáp một câu hỏi thông tin có thể nghe như điều đó ai cũng biết."
+  "note": "Đáp lời xin phép bằng <b>of course</b> rất tự nhiên. Nhưng dùng nó để đáp một câu hỏi thông tin có thể nghe như điều đó ai cũng biết."
  },
  {
   "key": "anche",
@@ -876,7 +876,7 @@
   "example_en": "Unfortunately, the shop is closed.",
   "example_vi": "Tiếc là cửa hàng đóng cửa rồi.",
   "theme": "certezza",
-  "note": "Viết giữ chữ <b>e</b> của <b>fortunate</b>, không viết <b>unfortunatly</b>.<br>Hay dùng để báo tin không vui một cách lịch sự."
+  "note": "Viết giữ chữ <b>e</b> của <b>fortunate</b>, không viết <b>unfortunatly</b>. Hay dùng để báo tin không vui một cách lịch sự."
  },
  {
   "key": "magari",
@@ -902,7 +902,7 @@
   "example_en": "He'll definitely be late.",
   "example_vi": "Anh ấy chắc chắn sẽ đến muộn.",
   "theme": "certezza",
-  "note": "Hay bị viết sai thành <b>definately</b>, nhớ trong từ có <b>finite</b>.<br>Đứng sau <b>will</b> nhưng trước <b>won't</b>."
+  "note": "Hay bị viết sai thành <b>definately</b>, nhớ trong từ có <b>finite</b>. Đứng sau <b>will</b> nhưng trước <b>won't</b>."
  },
  {
   "key": "probabilmente",
@@ -924,7 +924,7 @@
   "example_en": "Above all, don't forget your passport.",
   "example_vi": "Quan trọng nhất là đừng quên hộ chiếu.",
   "theme": "certezza",
-  "note": "Dùng để nêu điều quan trọng nhất.<br>Đừng nhầm với <b>after all</b>, nghĩa là xét cho cùng."
+  "note": "Dùng để nêu điều quan trọng nhất. Đừng nhầm với <b>after all</b>, nghĩa là xét cho cùng."
  },
  {
   "key": "perfino",
@@ -934,7 +934,7 @@
   "example_en": "He even works on Sundays.",
   "example_vi": "Anh ấy thậm chí làm việc cả Chủ nhật.",
   "theme": "certezza",
-  "note": "Đứng trước động từ thường nhưng sau <b>be</b>.<br>Với so sánh, <b>even better</b> là còn tốt hơn nữa."
+  "note": "Đứng trước động từ thường nhưng sau <b>be</b>. Với so sánh, <b>even better</b> là còn tốt hơn nữa."
  },
  {
   "key": "infatti",
@@ -947,7 +947,7 @@
   "example_en": "He looks tired. In fact, he hardly sleeps.",
   "example_vi": "Trông anh ấy mệt mỏi. Thực tế là anh ấy gần như không ngủ.",
   "theme": "discorso",
-  "note": "Dùng để thêm thông tin cụ thể hơn, hoặc nói điều trái với điều người ta tưởng.<br>Gần nghĩa với <b>actually</b>."
+  "note": "Dùng để thêm thông tin cụ thể hơn, hoặc nói điều trái với điều người ta tưởng. Gần nghĩa với <b>actually</b>."
  },
  {
   "key": "invece",
@@ -957,7 +957,7 @@
   "example_en": "I'm not taking the train; I'm driving instead.",
   "example_vi": "Tôi không đi tàu, thay vào đó tôi sẽ lái xe.",
   "theme": "discorso",
-  "note": "Nghĩa đen là ở vào chỗ của cái kia.<br>Đứng một mình thì thường ở cuối câu, còn có danh từ theo sau thì dùng <b>instead of</b>."
+  "note": "Nghĩa đen là ở vào chỗ của cái kia. Đứng một mình thì thường ở cuối câu, còn có danh từ theo sau thì dùng <b>instead of</b>."
  },
  {
   "key": "comunque",
@@ -981,7 +981,7 @@
   "example_en": "In short, I don't like it.",
   "example_vi": "Tóm lại là tôi không thích.",
   "theme": "discorso",
-  "note": "Đứng đầu câu để gói lại những gì vừa nói.<br>Khi viết có thể dùng <b>to sum up</b>."
+  "note": "Đứng đầu câu để gói lại những gì vừa nói. Khi viết có thể dùng <b>to sum up</b>."
  },
  {
   "key": "cioè",
@@ -993,7 +993,7 @@
   "example_en": "I'll be there soon. I mean, in ten minutes.",
   "example_vi": "Tôi sắp đến rồi. Ý tôi là mười phút nữa.",
   "theme": "discorso",
-  "note": "Dùng để sửa lại hoặc nói rõ hơn điều vừa nói.<br>Hỏi ý người khác là <b>what do you mean?</b>"
+  "note": "Dùng để sửa lại hoặc nói rõ hơn điều vừa nói. Hỏi ý người khác là <b>what do you mean?</b>"
  },
  {
   "key": "anzi",
@@ -1003,7 +1003,7 @@
   "example_en": "It's not ugly. On the contrary, it's beautiful!",
   "example_vi": "Nó không xấu đâu. Ngược lại, nó rất đẹp!",
   "theme": "discorso",
-  "note": "Dùng để bác lại điều vừa nói, sau một câu phủ định.<br>Đừng nhầm với <b>on the other hand</b>, dùng để nêu một mặt khác."
+  "note": "Dùng để bác lại điều vừa nói, sau một câu phủ định. Đừng nhầm với <b>on the other hand</b>, dùng để nêu một mặt khác."
  },
  {
   "key": "allora",
@@ -1016,7 +1016,7 @@
   "example_en": "Well then, what are we doing tonight?",
   "example_vi": "Vậy thì tối nay mình làm gì?",
   "theme": "discorso",
-  "note": "Đứng đầu câu để chuyển sang việc tiếp theo hoặc kết luận.<br>Người Anh cũng hay nói <b>right then</b>."
+  "note": "Đứng đầu câu để chuyển sang việc tiếp theo hoặc kết luận. Người Anh cũng hay nói <b>right then</b>."
  },
  {
   "key": "eppure",
@@ -1029,7 +1029,7 @@
   "example_en": "He's rich, and yet he isn't happy.",
   "example_vi": "Anh ấy giàu, thế mà anh ấy không hạnh phúc.",
   "theme": "discorso",
-  "note": "<b>yet</b> ở đây nghĩa là nhưng, nhấn mạnh điều bất ngờ.<br>Khi viết có thể dùng <b>yet</b> một mình."
+  "note": "<b>yet</b> ở đây nghĩa là nhưng, nhấn mạnh điều bất ngờ. Khi viết có thể dùng <b>yet</b> một mình."
  },
  {
   "key": "inoltre",
@@ -1043,7 +1043,7 @@
   "example_en": "The house is big; moreover, it has a lovely garden.",
   "example_vi": "Ngôi nhà rộng, hơn nữa lại có một khu vườn rất đẹp.",
   "theme": "discorso",
-  "note": "Trang trọng, chủ yếu dùng khi viết.<br>Trong lúc nói chuyện, người ta hay dùng <b>what's more</b> hoặc <b>also</b>."
+  "note": "Trang trọng, chủ yếu dùng khi viết. Trong lúc nói chuyện, người ta hay dùng <b>what's more</b> hoặc <b>also</b>."
  },
  {
   "key": "dove",
@@ -1053,7 +1053,7 @@
   "example_en": "Where do you live?",
   "example_vi": "Bạn sống ở đâu?",
   "theme": "domande",
-  "note": "<b>where</b> đọc giống <b>wear</b>, đừng nhầm với <b>were</b>.<br>Hỏi quê ở đâu là <b>where are you from?</b>"
+  "note": "<b>where</b> đọc giống <b>wear</b>, đừng nhầm với <b>were</b>. Hỏi quê ở đâu là <b>where are you from?</b>"
  },
  {
   "key": "quando",
@@ -1063,7 +1063,7 @@
   "example_en": "When are you leaving?",
   "example_vi": "Khi nào bạn đi?",
   "theme": "domande,collegare",
-  "note": "Nói về tương lai thì sau <b>when</b> dùng thì hiện tại, như <b>when I arrive</b>.<br>Hỏi giờ cụ thể thì hay dùng <b>what time</b>."
+  "note": "Nói về tương lai thì sau <b>when</b> dùng thì hiện tại, như <b>when I arrive</b>. Hỏi giờ cụ thể thì hay dùng <b>what time</b>."
  },
  {
   "key": "come",
@@ -1073,7 +1073,7 @@
   "example_en": "How do you say this in English?",
   "example_vi": "Cái này tiếng Anh nói thế nào?",
   "theme": "domande",
-  "note": "Bạn nghĩ sao là <b>what do you think?</b>, không phải <b>how do you think?</b><br>Ghép với tính từ để hỏi mức độ, như <b>how old</b>, <b>how far</b>."
+  "note": "Bạn nghĩ sao là <b>what do you think?</b>, không phải <b>how do you think?</b> Ghép với tính từ để hỏi mức độ, như <b>how old</b>, <b>how far</b>."
  },
  {
   "key": "perché",
@@ -1082,7 +1082,7 @@
   "vi": "tại sao, vì sao",
   "example_en": "Why are you laughing?",
   "example_vi": "Sao bạn lại cười?",
-  "note": "Hỏi bằng <b>why</b> thì trả lời bằng <b>because</b>.<br><b>why don't we</b> là lời rủ, như <b>why don't we go out?</b>",
+  "note": "Hỏi bằng <b>why</b> thì trả lời bằng <b>because</b>. <b>why don't we</b> là lời rủ, như <b>why don't we go out?</b>",
   "theme": "domande,collegare"
  },
  {
@@ -1105,7 +1105,7 @@
   "example_en": "I'll have a coffee and a croissant.",
   "example_vi": "Cho tôi một cốc cà phê và một chiếc bánh sừng bò.",
   "theme": "unire",
-  "note": "Liệt kê thì <b>and</b> đứng trước thứ cuối cùng.<br>Khi nói nhanh, <b>and</b> thường chỉ còn âm <b>n</b>, như <b>fish and chips</b>."
+  "note": "Liệt kê thì <b>and</b> đứng trước thứ cuối cùng. Khi nói nhanh, <b>and</b> thường chỉ còn âm <b>n</b>, như <b>fish and chips</b>."
  },
  {
   "key": "ma",
@@ -1125,7 +1125,7 @@
   "example_en": "Would you like tea or coffee?",
   "example_vi": "Bạn muốn uống trà hay cà phê?",
   "theme": "unire",
-  "note": "Trong câu phủ định, dùng <b>or</b> thay cho <b>and</b>, như <b>I don't eat meat or fish</b>.<br>Hoặc cái này hoặc cái kia là <b>either ... or</b>."
+  "note": "Trong câu phủ định, dùng <b>or</b> thay cho <b>and</b>, như <b>I don't eat meat or fish</b>. Hoặc cái này hoặc cái kia là <b>either ... or</b>."
  },
  {
   "key": "però",
@@ -1137,7 +1137,7 @@
   "example_en": "I like it. However, it's expensive.",
   "example_vi": "Tôi thích nó. Tuy nhiên, nó đắt quá.",
   "theme": "unire",
-  "note": "Không nối hai mệnh đề bằng dấu phẩy như <b>but</b>, mà đứng đầu câu mới hoặc sau dấu chấm phẩy.<br><b>however hard I try</b> là dù tôi cố đến đâu."
+  "note": "Không nối hai mệnh đề bằng dấu phẩy như <b>but</b>, mà đứng đầu câu mới hoặc sau dấu chấm phẩy. <b>however hard I try</b> là dù tôi cố đến đâu."
  },
  {
   "key": "né",
@@ -1162,7 +1162,7 @@
   "example_en": "It's late; nevertheless, the bar is still open.",
   "example_vi": "Đã muộn rồi, tuy vậy quán bar vẫn còn mở cửa.",
   "theme": "unire",
-  "note": "Trang trọng, chủ yếu dùng khi viết.<br>Nói chuyện thì hay dùng <b>but</b>, <b>still</b> hoặc <b>even so</b>."
+  "note": "Trang trọng, chủ yếu dùng khi viết. Nói chuyện thì hay dùng <b>but</b>, <b>still</b> hoặc <b>even so</b>."
  },
  {
   "key": "quindi",
@@ -1174,7 +1174,7 @@
   "example_en": "It's raining, so I'm staying at home.",
   "example_vi": "Trời đang mưa nên tôi ở nhà.",
   "theme": "unire",
-  "note": "<b>so</b> chỉ kết quả, còn <b>because</b> chỉ nguyên nhân.<br>Không dùng cả <b>because</b> và <b>so</b> trong cùng một câu."
+  "note": "<b>so</b> chỉ kết quả, còn <b>because</b> chỉ nguyên nhân. Không dùng cả <b>because</b> và <b>so</b> trong cùng một câu."
  },
  {
   "key": "perciò",
@@ -1187,7 +1187,7 @@
   "example_en": "I'm tired. That's why I'm going to bed.",
   "example_vi": "Tôi mệt. Chính vì thế tôi đi ngủ đây.",
   "theme": "unire",
-  "note": "Dùng để nêu kết quả, sau khi đã nói nguyên nhân.<br>Nêu nguyên nhân sau kết quả thì dùng <b>that's because</b>."
+  "note": "Dùng để nêu kết quả, sau khi đã nói nguyên nhân. Nêu nguyên nhân sau kết quả thì dùng <b>that's because</b>."
  },
  {
   "key": "se",
@@ -1209,7 +1209,7 @@
   "example_en": "I listen to music while I cook.",
   "example_vi": "Tôi nghe nhạc trong khi nấu ăn.",
   "theme": "collegare",
-  "note": "Hay đi với thì tiếp diễn, như <b>while I was cooking</b>.<br>Người Anh cũng viết <b>whilst</b>, nghe trang trọng hơn."
+  "note": "Hay đi với thì tiếp diễn, như <b>while I was cooking</b>. Người Anh cũng viết <b>whilst</b>, nghe trang trọng hơn."
  },
  {
   "key": "anche-se",
@@ -1223,7 +1223,7 @@
   "example_en": "I'm going to work even though I'm tired.",
   "example_vi": "Tôi vẫn đi làm dù cho đang mệt.",
   "theme": "collegare",
-  "note": "<b>even though</b> nói về điều có thật, còn <b>even if</b> nói về điều có thể xảy ra.<br>Không dùng thêm <b>but</b> trong cùng câu."
+  "note": "<b>even though</b> nói về điều có thật, còn <b>even if</b> nói về điều có thể xảy ra. Không dùng thêm <b>but</b> trong cùng câu."
  },
  {
   "key": "siccome",
@@ -1245,7 +1245,7 @@
   "example_en": "You can stay as long as you like.",
   "example_vi": "Bạn muốn ở lại đến chừng nào cũng được.",
   "theme": "collegare",
-  "note": "Còn nghĩa là miễn là, như <b>as long as you're careful</b>.<br>Sau nó dùng thì hiện tại để nói về tương lai."
+  "note": "Còn nghĩa là miễn là, như <b>as long as you're careful</b>. Sau nó dùng thì hiện tại để nói về tương lai."
  },
  {
   "key": "che-cong",
@@ -1266,7 +1266,7 @@
   "vi": "bất chấp, mặc dù (+ danh từ)",
   "example_en": "He's going out despite the rain.",
   "example_vi": "Anh ấy vẫn ra ngoài bất chấp trời mưa.",
-  "note": "<b>despite</b> đi với danh từ, không đi trực tiếp với một mệnh đề.<br>Không có <b>of</b>, nên không nói <b>despite of</b>.",
+  "note": "<b>despite</b> đi với danh từ, không đi trực tiếp với một mệnh đề. Không có <b>of</b>, nên không nói <b>despite of</b>.",
   "theme": "collegare"
  },
  {
@@ -1279,7 +1279,7 @@
   "example_en": "I work until six.",
   "example_vi": "Tôi làm việc đến sáu giờ.",
   "theme": "tempo,luogo",
-  "note": "<b>until</b> là kéo dài đến lúc đó, còn <b>by</b> là không muộn hơn lúc đó, như <b>finish by six</b>.<br>Viết <b>until</b> một chữ <b>l</b>, nhưng <b>till</b> hai chữ <b>l</b>."
+  "note": "<b>until</b> là kéo dài đến lúc đó, còn <b>by</b> là không muộn hơn lúc đó, như <b>finish by six</b>. Viết <b>until</b> một chữ <b>l</b>, nhưng <b>till</b> hai chữ <b>l</b>."
  },
  {
   "key": "sia",
@@ -1289,7 +1289,7 @@
   "example_en": "I speak both English and Vietnamese.",
   "example_vi": "Tôi nói được cả tiếng Anh lẫn tiếng Việt.",
   "theme": "unire",
-  "note": "Đứng trước động từ thường nhưng sau <b>be</b>, như <b>we're both tired</b>.<br>Phủ định thì dùng <b>neither</b>, như <b>neither of us</b>."
+  "note": "Đứng trước động từ thường nhưng sau <b>be</b>, như <b>we're both tired</b>. Phủ định thì dùng <b>neither</b>, như <b>neither of us</b>."
  },
  {
   "key": "ecco",
@@ -1303,7 +1303,7 @@
   "example_en": "Here you are. Enjoy your meal!",
   "example_vi": "Của bạn đây. Chúc ngon miệng!",
   "theme": "discorso",
-  "note": "Thân mật hơn là <b>here you go</b>.<br>Khi nhận đồ, người Anh hay đáp <b>thanks</b> hoặc <b>cheers</b>."
+  "note": "Thân mật hơn là <b>here you go</b>. Khi nhận đồ, người Anh hay đáp <b>thanks</b> hoặc <b>cheers</b>."
  },
  {
   "key": "fa",
@@ -1323,7 +1323,7 @@
   "example_en": "Go ahead, sit down.",
   "example_vi": "Cứ tự nhiên ngồi đi.",
   "theme": "certezza",
-  "note": "Dùng để cho phép một cách thân thiện, như khi ai hỏi <b>can I sit here?</b><br><b>get the go-ahead</b> là được bật đèn xanh."
+  "note": "Dùng để cho phép một cách thân thiện, như khi ai hỏi <b>can I sit here?</b> <b>get the go-ahead</b> là được bật đèn xanh."
  },
  {
   "key": "oltre",
@@ -1335,7 +1335,7 @@
   "example_en": "There are more than a hundred people in the square.",
   "example_vi": "Có hơn một trăm người ở quảng trường.",
   "theme": "luogo,quantita",
-  "note": "Đứng trước con số, cũng có thể thay bằng <b>over</b>, như <b>over a hundred</b>.<br>Trái nghĩa là <b>fewer than</b> hoặc <b>less than</b>."
+  "note": "Đứng trước con số, cũng có thể thay bằng <b>over</b>, như <b>over a hundred</b>. Trái nghĩa là <b>fewer than</b> hoặc <b>less than</b>."
  },
  {
   "key": "avanti",
@@ -1348,7 +1348,7 @@
   "example_en": "Take a step forward.",
   "example_vi": "Bước lên phía trước một bước.",
   "theme": "luogo",
-  "note": "Người Anh cũng hay nói <b>forwards</b>.<br><b>look forward to</b> là mong chờ, sau nó là <b>-ing</b>, như <b>look forward to seeing you</b>."
+  "note": "Người Anh cũng hay nói <b>forwards</b>. <b>look forward to</b> là mong chờ, sau nó là <b>-ing</b>, như <b>look forward to seeing you</b>."
  },
  {
   "key": "veramente",
@@ -1360,7 +1360,7 @@
   "example_en": "It's truly beautiful here.",
   "example_vi": "Ở đây thật sự rất đẹp.",
   "theme": "certezza",
-  "note": "Viết <b>truly</b>, bỏ chữ <b>e</b> của <b>true</b>, không viết <b>truely</b>.<br>Nghe mạnh và trang trọng hơn <b>really</b>."
+  "note": "Viết <b>truly</b>, bỏ chữ <b>e</b> của <b>true</b>, không viết <b>truely</b>. Nghe mạnh và trang trọng hơn <b>really</b>."
  },
  {
   "key": "ovviamente",
@@ -1372,7 +1372,7 @@
   "example_en": "Obviously, it isn't true.",
   "example_vi": "Hiển nhiên là chuyện đó không đúng.",
   "theme": "certezza",
-  "note": "Trọng âm ở âm đầu, <b>OB-vi-ous-ly</b>.<br>Dùng nhiều có thể nghe như chê người nghe không thấy điều hiển nhiên."
+  "note": "Trọng âm ở âm đầu, <b>OB-vi-ous-ly</b>. Dùng nhiều có thể nghe như chê người nghe không thấy điều hiển nhiên."
  },
  {
   "key": "completamente",
@@ -1398,7 +1398,7 @@
   "example_en": "It's simply perfect.",
   "example_vi": "Nó đơn giản là hoàn hảo.",
   "theme": "modo",
-  "note": "Còn nghĩa là một cách giản dị, như <b>dress simply</b>.<br>Trong câu phủ định nó nhấn mạnh, như <b>I simply can't</b> là tôi thật sự không thể."
+  "note": "Còn nghĩa là một cách giản dị, như <b>dress simply</b>. Trong câu phủ định nó nhấn mạnh, như <b>I simply can't</b> là tôi thật sự không thể."
  },
  {
   "key": "direttamente",
@@ -1410,7 +1410,7 @@
   "example_en": "After work, I go straight home.",
   "example_vi": "Tan làm là tôi về thẳng nhà.",
   "theme": "modo",
-  "note": "Đã là trạng từ, không thêm <b>-ly</b>.<br>Chỉ đường đi thẳng, người Anh nói <b>go straight on</b>."
+  "note": "Đã là trạng từ, không thêm <b>-ly</b>. Chỉ đường đi thẳng, người Anh nói <b>go straight on</b>."
  },
  {
   "key": "beh",
@@ -1432,7 +1432,7 @@
   "example_en": "You absolutely must see this film.",
   "example_vi": "Bạn nhất định phải xem bộ phim này.",
   "theme": "certezza",
-  "note": "Đáp một mình <b>Absolutely!</b> nghĩa là chắc chắn rồi.<br>Hay đi với tính từ mạnh như <b>absolutely delicious</b>, còn tính từ thường thì dùng <b>very</b>."
+  "note": "Đáp một mình <b>Absolutely!</b> nghĩa là chắc chắn rồi. Hay đi với tính từ mạnh như <b>absolutely delicious</b>, còn tính từ thường thì dùng <b>very</b>."
  },
  {
   "key": "esattamente",
@@ -1442,7 +1442,7 @@
   "example_en": "It's exactly three o'clock.",
   "example_vi": "Bây giờ đúng ba giờ.",
   "theme": "modo",
-  "note": "Đáp một mình <b>Exactly!</b> nghĩa là đúng thế.<br><b>Not exactly</b> là không hẳn."
+  "note": "Đáp một mình <b>Exactly!</b> nghĩa là đúng thế. <b>Not exactly</b> là không hẳn."
  },
  {
   "key": "ovvero",
@@ -1468,7 +1468,7 @@
   "example_en": "I'm staying at home because I'm tired.",
   "example_vi": "Tôi ở nhà vì tôi mệt.",
   "theme": "collegare",
-  "note": "Có danh từ theo sau thì dùng <b>because of</b>, như <b>because of the rain</b>.<br>Không dùng cùng với <b>so</b> trong một câu."
+  "note": "Có danh từ theo sau thì dùng <b>because of</b>, như <b>because of the rain</b>. Không dùng cùng với <b>so</b> trong một câu."
  },
  {
   "key": "altrimenti",
@@ -1480,7 +1480,7 @@
   "example_en": "Eat something, otherwise you'll be hungry later.",
   "example_vi": "Ăn chút gì đi, nếu không lát nữa sẽ đói đấy.",
   "theme": "collegare",
-  "note": "Còn nghĩa là khác đi, như <b>think otherwise</b> là nghĩ khác.<br>Trong văn nói thường dùng <b>or</b>, như <b>hurry up or we'll be late</b>."
+  "note": "Còn nghĩa là khác đi, như <b>think otherwise</b> là nghĩ khác. Trong văn nói thường dùng <b>or</b>, như <b>hurry up or we'll be late</b>."
  },
  {
   "key": "particolarmente",
@@ -1492,7 +1492,7 @@
   "example_en": "I'm not particularly tired today.",
   "example_vi": "Hôm nay tôi không mệt lắm.",
   "theme": "quantita",
-  "note": "Trọng âm ở âm thứ hai, <b>par-TIC-u-lar-ly</b>.<br>Trả lời <b>not particularly</b> là cách phủ định nhẹ nhàng, nghĩa là không hẳn."
+  "note": "Trọng âm ở âm thứ hai, <b>par-TIC-u-lar-ly</b>. Trả lời <b>not particularly</b> là cách phủ định nhẹ nhàng, nghĩa là không hẳn."
  },
  {
   "key": "benissimo",
@@ -1502,7 +1502,7 @@
   "example_en": "You speak English very well!",
   "example_vi": "Bạn nói tiếng Anh rất giỏi!",
   "theme": "modo",
-  "note": "Đứng sau tân ngữ, nên không nói <b>speak very well English</b>.<br>Đứng một mình, <b>very well</b> còn là đồng ý, nghe trang trọng."
+  "note": "Đứng sau tân ngữ, nên không nói <b>speak very well English</b>. Đứng một mình, <b>very well</b> còn là đồng ý, nghe trang trọng."
  },
  {
   "key": "indietro",
@@ -1587,7 +1587,7 @@
   "example_en": "Call a doctor immediately!",
   "example_vi": "Gọi bác sĩ ngay lập tức!",
   "theme": "tempo",
-  "note": "Viết hai chữ <b>m</b>.<br>Trong lúc nói chuyện, người ta hay nói <b>right away</b> hoặc <b>straight away</b>."
+  "note": "Viết hai chữ <b>m</b>. Trong lúc nói chuyện, người ta hay nói <b>right away</b> hoặc <b>straight away</b>."
  },
  {
   "key": "praticamente",
@@ -1600,7 +1600,7 @@
   "example_en": "Dinner is practically ready.",
   "example_vi": "Bữa tối coi như đã xong.",
   "theme": "discorso",
-  "note": "Trong lúc nói chuyện, <b>practically</b> nghĩa là gần như, giống <b>almost</b>.<br>Nó còn nghĩa là về mặt thực tế."
+  "note": "Trong lúc nói chuyện, <b>practically</b> nghĩa là gần như, giống <b>almost</b>. Nó còn nghĩa là về mặt thực tế."
  },
  {
   "key": "principalmente",
@@ -1613,7 +1613,7 @@
   "example_en": "I mainly eat vegetables.",
   "example_vi": "Tôi chủ yếu ăn rau.",
   "theme": "quantita",
-  "note": "Gần nghĩa với <b>mostly</b>, đứng trước động từ thường hoặc trước từ được nhấn.<br><b>main</b> là chính, như <b>main road</b> là đường chính."
+  "note": "Gần nghĩa với <b>mostly</b>, đứng trước động từ thường hoặc trước từ được nhấn. <b>main</b> là chính, như <b>main road</b> là đường chính."
  },
  {
   "key": "chiaramente",
@@ -1646,7 +1646,7 @@
   "example_en": "The museum is free on Sundays.",
   "example_vi": "Bảo tàng miễn phí vào Chủ nhật.",
   "theme": "modo",
-  "note": "Cũng nói <b>for free</b>, hoặc trang trọng hơn là <b>free of charge</b>.<br><b>Are you free?</b> là bạn có rảnh không."
+  "note": "Cũng nói <b>for free</b>, hoặc trang trọng hơn là <b>free of charge</b>. <b>Are you free?</b> là bạn có rảnh không."
  },
  {
   "key": "pertanto",
@@ -1659,7 +1659,7 @@
   "example_en": "The train is delayed; therefore, I'll be late.",
   "example_vi": "Tàu bị chậm, do đó tôi sẽ đến muộn.",
   "theme": "unire",
-  "note": "Trang trọng, chủ yếu dùng khi viết.<br>Trong lúc nói chuyện, người ta dùng <b>so</b>."
+  "note": "Trang trọng, chủ yếu dùng khi viết. Trong lúc nói chuyện, người ta dùng <b>so</b>."
  },
  {
   "key": "naturalmente",
@@ -1696,7 +1696,7 @@
   "example_en": "Oh my God, it's really late!",
   "example_vi": "Trời ơi, muộn quá rồi!",
   "theme": "discorso",
-  "note": "Viết tắt trong tin nhắn là <b>OMG</b>.<br>Có người thấy dùng chữ <b>God</b> như vậy là bất kính, nên thay bằng <b>oh my goodness</b>."
+  "note": "Viết tắt trong tin nhắn là <b>OMG</b>. Có người thấy dùng chữ <b>God</b> như vậy là bất kính, nên thay bằng <b>oh my goodness</b>."
  },
  {
   "key": "perfettamente",
@@ -1716,7 +1716,7 @@
   "example_en": "This exam is extremely difficult.",
   "example_vi": "Bài thi này cực kỳ khó.",
   "theme": "quantita",
-  "note": "Mạnh hơn <b>very</b>, đi với tính từ thường như <b>extremely cold</b>.<br>Với tính từ đã mạnh sẵn như <b>freezing</b>, dùng <b>absolutely</b>."
+  "note": "Mạnh hơn <b>very</b>, đi với tính từ thường như <b>extremely cold</b>. Với tính từ đã mạnh sẵn như <b>freezing</b>, dùng <b>absolutely</b>."
  },
  {
   "key": "esclusivamente",
@@ -1740,7 +1740,7 @@
   "example_en": "I don't have any money on me.",
   "example_vi": "Tôi không mang tiền trong người.",
   "theme": "luogo",
-  "note": "Chỉ những thứ mang theo người, như tiền hay điện thoại.<br><b>It's on me</b> lại nghĩa là để tôi trả."
+  "note": "Chỉ những thứ mang theo người, như tiền hay điện thoại. <b>It's on me</b> lại nghĩa là để tôi trả."
  },
  {
   "key": "successivamente",
@@ -1753,7 +1753,7 @@
   "example_en": "She moved to London and subsequently found a job there.",
   "example_vi": "Cô ấy chuyển đến London và sau đó tìm được việc làm ở đó.",
   "theme": "tempo",
-  "note": "Trang trọng, chủ yếu dùng khi viết.<br>Nói chuyện thì dùng <b>later</b> hoặc <b>after that</b>."
+  "note": "Trang trọng, chủ yếu dùng khi viết. Nói chuyện thì dùng <b>later</b> hoặc <b>after that</b>."
  },
  {
   "key": "generalmente",
@@ -1766,7 +1766,7 @@
   "example_en": "I generally have lunch at one.",
   "example_vi": "Thông thường tôi ăn trưa lúc một giờ.",
   "theme": "tempo",
-  "note": "<b>generally speaking</b> là nói chung.<br>Đứng trước động từ thường nhưng sau <b>be</b>."
+  "note": "<b>generally speaking</b> là nói chung. Đứng trước động từ thường nhưng sau <b>be</b>."
  },
  {
   "key": "chissà",
@@ -1786,7 +1786,7 @@
   "example_en": "The holidays officially start tomorrow.",
   "example_vi": "Kỳ nghỉ chính thức bắt đầu từ ngày mai.",
   "theme": "modo",
-  "note": "Trọng âm ở âm thứ hai, <b>of-FI-cial-ly</b>.<br>Đôi khi ngụ ý thực tế lại khác, như <b>officially, he's ill</b>."
+  "note": "Trọng âm ở âm thứ hai, <b>of-FI-cial-ly</b>. Đôi khi ngụ ý thực tế lại khác, như <b>officially, he's ill</b>."
  },
  {
   "key": "finora",
@@ -1799,7 +1799,7 @@
   "vi": "cho đến nay, đến giờ",
   "example_en": "I've read three books so far this month.",
   "example_vi": "Tháng này đến giờ tôi đã đọc được ba cuốn sách.",
-  "note": "<b>so far</b> thường đi với thì hiện tại hoàn thành.<br><b>So far, so good</b> nghĩa là đến giờ vẫn ổn.",
+  "note": "<b>so far</b> thường đi với thì hiện tại hoàn thành. <b>So far, so good</b> nghĩa là đến giờ vẫn ổn.",
   "theme": "tempo"
  },
  {
@@ -1834,7 +1834,7 @@
   "example_en": "The shop is open again.",
   "example_vi": "Cửa hàng lại mở cửa rồi.",
   "theme": "tempo",
-  "note": "Ở Anh, <b>again</b> đọc là <b>a-GEN</b> hoặc <b>a-GAIN</b>, cả hai đều đúng.<br>Thêm lần nữa là <b>once again</b>."
+  "note": "Ở Anh, <b>again</b> đọc là <b>a-GEN</b> hoặc <b>a-GAIN</b>, cả hai đều đúng. Thêm lần nữa là <b>once again</b>."
  },
  {
   "key": "totalmente",
@@ -1847,7 +1847,7 @@
   "example_en": "I totally agree with you.",
   "example_vi": "Tôi hoàn toàn đồng ý với bạn.",
   "theme": "quantita",
-  "note": "Hay đi với <b>agree</b>, <b>different</b> hoặc <b>forget</b>.<br>Trong lúc nói chuyện, <b>Totally!</b> đứng một mình là hoàn toàn đồng ý."
+  "note": "Hay đi với <b>agree</b>, <b>different</b> hoặc <b>forget</b>. Trong lúc nói chuyện, <b>Totally!</b> đứng một mình là hoàn toàn đồng ý."
  },
  {
   "key": "seriamente",
@@ -1857,7 +1857,7 @@
   "example_en": "We need to talk seriously.",
   "example_vi": "Chúng ta cần nói chuyện nghiêm túc.",
   "theme": "modo",
-  "note": "<b>Seriously?</b> đứng một mình nghĩa là thật hả, nói thật đấy à.<br><b>take something seriously</b> là coi trọng điều gì."
+  "note": "<b>Seriously?</b> đứng một mình nghĩa là thật hả, nói thật đấy à. <b>take something seriously</b> là coi trọng điều gì."
  },
  {
   "key": "fortemente",
@@ -1879,7 +1879,7 @@
   "example_en": "The exam is relatively easy.",
   "example_vi": "Bài thi tương đối dễ.",
   "theme": "quantita",
-  "note": "Nhẹ hơn <b>very</b>, như <b>relatively cheap</b>.<br>Hơi trang trọng, nói chuyện thì hay dùng <b>quite</b> hoặc <b>fairly</b>."
+  "note": "Nhẹ hơn <b>very</b>, như <b>relatively cheap</b>. Hơi trang trọng, nói chuyện thì hay dùng <b>quite</b> hoặc <b>fairly</b>."
  },
  {
   "key": "effettivamente",
@@ -1901,7 +1901,7 @@
   "example_en": "I only had a coffee this morning.",
   "example_vi": "Sáng nay tôi chỉ uống một cốc cà phê.",
   "theme": "tempo",
-  "note": "Không dùng giới từ trước <b>this</b>, nên không nói <b>in this morning</b>.<br>Tương tự có <b>this afternoon</b>, <b>this evening</b>."
+  "note": "Không dùng giới từ trước <b>this</b>, nên không nói <b>in this morning</b>. Tương tự có <b>this afternoon</b>, <b>this evening</b>."
  },
  {
   "key": "addio",
@@ -1913,7 +1913,7 @@
   "example_en": "Goodbye, and good luck!",
   "example_vi": "Tạm biệt và chúc may mắn nhé!",
   "theme": "discorso",
-  "note": "Hằng ngày người ta hay nói gọn <b>bye</b> hay <b>see you</b>.<br><b>say goodbye to</b> là chào tạm biệt ai."
+  "note": "Hằng ngày người ta hay nói gọn <b>bye</b> hay <b>see you</b>. <b>say goodbye to</b> là chào tạm biệt ai."
  },
  {
   "key": "recentemente",
@@ -1925,7 +1925,7 @@
   "example_en": "I've been reading a lot recently.",
   "example_vi": "Gần đây tôi đọc sách rất nhiều.",
   "theme": "tempo",
-  "note": "Hay đi với thì hiện tại hoàn thành hoặc quá khứ đơn.<br><b>lately</b> gần nghĩa nhưng ít dùng với quá khứ đơn."
+  "note": "Hay đi với thì hiện tại hoàn thành hoặc quá khứ đơn. <b>lately</b> gần nghĩa nhưng ít dùng với quá khứ đơn."
  },
  {
   "key": "realmente",
@@ -1937,7 +1937,7 @@
   "example_en": "I don't know what he actually thinks.",
   "example_vi": "Tôi không biết thực ra anh ấy nghĩ gì.",
   "theme": "certezza",
-  "note": "<b>actually</b> nghĩa là thực ra, không phải hiện nay, hiện nay là <b>currently</b>.<br>Hay dùng để sửa lời người khác một cách nhẹ nhàng."
+  "note": "<b>actually</b> nghĩa là thực ra, không phải hiện nay, hiện nay là <b>currently</b>. Hay dùng để sửa lời người khác một cách nhẹ nhàng."
  },
  {
   "key": "rapidamente",
@@ -1960,7 +1960,7 @@
   "example_en": "Personally, I prefer the sea.",
   "example_vi": "Riêng tôi thì thích biển hơn.",
   "theme": "modo",
-  "note": "Còn nghĩa là đích thân, như <b>I'll do it personally</b>.<br><b>take it personally</b> là để bụng, coi như nhắm vào mình."
+  "note": "Còn nghĩa là đích thân, như <b>I'll do it personally</b>. <b>take it personally</b> là để bụng, coi như nhắm vào mình."
  },
  {
   "key": "tantissimo",
@@ -1974,7 +1974,7 @@
   "example_en": "I miss you a lot.",
   "example_vi": "Tôi nhớ bạn nhiều lắm.",
   "theme": "quantita",
-  "note": "Có danh từ theo sau thì thêm <b>of</b>, như <b>a lot of friends</b>.<br>Viết tách rời, không viết <b>alot</b>."
+  "note": "Có danh từ theo sau thì thêm <b>of</b>, như <b>a lot of friends</b>. Viết tách rời, không viết <b>alot</b>."
  },
  {
   "key": "letteralmente",
@@ -1984,7 +1984,7 @@
   "example_en": "I'm literally exhausted.",
   "example_vi": "Tôi kiệt sức theo đúng nghĩa đen.",
   "theme": "modo",
-  "note": "Trong văn nói, <b>literally</b> hay được dùng chỉ để nhấn mạnh, kể cả khi không đúng nghĩa đen.<br>Nhiều người cho cách dùng này là sai."
+  "note": "Trong văn nói, <b>literally</b> hay được dùng chỉ để nhấn mạnh, kể cả khi không đúng nghĩa đen. Nhiều người cho cách dùng này là sai."
  },
  {
   "key": "leggermente",
@@ -1994,7 +1994,7 @@
   "example_en": "The soup is slightly salty.",
   "example_vi": "Món súp hơi mặn.",
   "theme": "quantita",
-  "note": "Hay đi với so sánh hơn, như <b>slightly bigger</b>.<br><b>not in the slightest</b> là không chút nào."
+  "note": "Hay đi với so sánh hơn, như <b>slightly bigger</b>. <b>not in the slightest</b> là không chút nào."
  },
  {
   "key": "assai",
@@ -2017,7 +2017,7 @@
   "example_en": "The house is built entirely of wood.",
   "example_vi": "Ngôi nhà được xây hoàn toàn bằng gỗ.",
   "theme": "quantita",
-  "note": "Hay đi với <b>different</b> hoặc <b>agree</b>, như <b>entirely different</b>.<br><b>not entirely</b> là không hoàn toàn."
+  "note": "Hay đi với <b>different</b> hoặc <b>agree</b>, như <b>entirely different</b>. <b>not entirely</b> là không hoàn toàn."
  },
  {
   "key": "maggiormente",
@@ -2029,7 +2029,7 @@
   "example_en": "This is what worries me most.",
   "example_vi": "Đây là điều khiến tôi lo lắng nhất.",
   "theme": "quantita",
-  "note": "Đứng sau động từ hoặc tân ngữ, có <b>the</b> hay không đều được.<br>Phần lớn mọi người là <b>most people</b>, không nói <b>the most people</b>."
+  "note": "Đứng sau động từ hoặc tân ngữ, có <b>the</b> hay không đều được. Phần lớn mọi người là <b>most people</b>, không nói <b>the most people</b>."
  },
  {
   "key": "solitamente",
@@ -2078,7 +2078,7 @@
   "example_en": "Everyone sees things differently.",
   "example_vi": "Mỗi người nhìn nhận sự việc một cách khác nhau.",
   "theme": "modo",
-  "note": "Khác với ai thì dùng <b>from</b>, như <b>differently from me</b>.<br>Người Anh còn nói <b>different to</b>, người Mỹ nói <b>different than</b>."
+  "note": "Khác với ai thì dùng <b>from</b>, như <b>differently from me</b>. Người Anh còn nói <b>different to</b>, người Mỹ nói <b>different than</b>."
  },
  {
   "key": "altrettanto",
@@ -2092,7 +2092,7 @@
   "example_en": "'Nice to meet you.' 'Likewise.'",
   "example_vi": "– Rất vui được gặp anh. – Tôi cũng vậy.",
   "theme": "quantita",
-  "note": "Đáp lời chào hay lời chúc, hơi trang trọng.<br>Thân mật hơn là <b>you too</b> hoặc <b>same here</b>."
+  "note": "Đáp lời chào hay lời chúc, hơi trang trọng. Thân mật hơn là <b>you too</b> hoặc <b>same here</b>."
  },
  {
   "key": "necessariamente",
@@ -2115,7 +2115,7 @@
   "example_en": "To be honest, I don't like it.",
   "example_vi": "Thành thật mà nói, tôi không thích nó.",
   "theme": "discorso",
-  "note": "Hay dùng trước khi nói điều người nghe có thể không thích.<br>Viết tắt trong tin nhắn là <b>tbh</b>."
+  "note": "Hay dùng trước khi nói điều người nghe có thể không thích. Viết tắt trong tin nhắn là <b>tbh</b>."
  },
  {
   "key": "peraltro",
@@ -2150,7 +2150,7 @@
   "example_en": "I was deeply moved by the film.",
   "example_vi": "Tôi vô cùng xúc động vì bộ phim.",
   "theme": "modo",
-  "note": "Hay dùng cho cảm xúc, như <b>deeply sorry</b> hay <b>deeply hurt</b>.<br>Thở sâu là <b>breathe deeply</b> hoặc <b>take a deep breath</b>."
+  "note": "Hay dùng cho cảm xúc, như <b>deeply sorry</b> hay <b>deeply hurt</b>. Thở sâu là <b>breathe deeply</b> hoặc <b>take a deep breath</b>."
  },
  {
   "key": "stavolta",
@@ -2160,7 +2160,7 @@
   "example_en": "This time I'm paying.",
   "example_vi": "Lần này tôi trả tiền.",
   "theme": "tempo",
-  "note": "Không dùng giới từ phía trước.<br><b>next time</b> là lần sau, <b>last time</b> là lần trước."
+  "note": "Không dùng giới từ phía trước. <b>next time</b> là lần sau, <b>last time</b> là lần trước."
  },
  {
   "key": "costantemente",
@@ -2184,7 +2184,7 @@
   "example_en": "I speak slowly so that everyone can understand.",
   "example_vi": "Tôi nói chậm để mọi người đều hiểu được.",
   "theme": "collegare",
-  "note": "Sau <b>so that</b> thường có <b>can</b>, <b>could</b> hoặc <b>will</b>.<br>Đừng nhầm với <b>so</b>, nghĩa là nên."
+  "note": "Sau <b>so that</b> thường có <b>can</b>, <b>could</b> hoặc <b>will</b>. Đừng nhầm với <b>so</b>, nghĩa là nên."
  },
  {
   "key": "qualora",
@@ -2219,7 +2219,7 @@
   "example_en": "Let's discuss this further tomorrow.",
   "example_vi": "Mai chúng ta bàn thêm về chuyện này nhé.",
   "theme": "quantita",
-  "note": "<b>further</b> và <b>farther</b> đều là xa hơn, nhưng chỉ <b>further</b> có nghĩa là thêm.<br>Ở Anh, <b>further education</b> là học tiếp sau 16 tuổi, ngoài đại học."
+  "note": "<b>further</b> và <b>farther</b> đều là xa hơn, nhưng chỉ <b>further</b> có nghĩa là thêm. Ở Anh, <b>further education</b> là học tiếp sau 16 tuổi, ngoài đại học."
  },
  {
   "key": "normalmente",
@@ -2231,7 +2231,7 @@
   "example_en": "Normally I go to work by bike.",
   "example_vi": "Bình thường tôi đi làm bằng xe đạp.",
   "theme": "tempo",
-  "note": "Hay ngụ ý lần này có thể khác.<br>Đứng đầu câu hoặc trước động từ thường."
+  "note": "Hay ngụ ý lần này có thể khác. Đứng đầu câu hoặc trước động từ thường."
  },
  {
   "key": "regolarmente",
@@ -2251,7 +2251,7 @@
   "example_en": "Tom and Anna are twenty and thirty respectively.",
   "example_vi": "Tom và Anna lần lượt hai mươi và ba mươi tuổi.",
   "theme": "modo",
-  "note": "Đứng cuối câu, ghép hai danh sách theo đúng thứ tự.<br>Đừng nhầm với <b>respectfully</b>, nghĩa là một cách kính trọng."
+  "note": "Đứng cuối câu, ghép hai danh sách theo đúng thứ tự. Đừng nhầm với <b>respectfully</b>, nghĩa là một cách kính trọng."
  },
  {
   "key": "tuttora",
@@ -2273,7 +2273,7 @@
   "example_en": "I'm going out regardless of the weather.",
   "example_vi": "Tôi sẽ ra ngoài bất kể thời tiết thế nào.",
   "theme": "modo",
-  "note": "Đứng một mình ở cuối câu thì nghĩa là bất chấp tất cả, như <b>we carried on regardless</b>.<br>Đừng nói <b>irregardless</b>, từ này bị coi là sai."
+  "note": "Đứng một mình ở cuối câu thì nghĩa là bất chấp tất cả, như <b>we carried on regardless</b>. Đừng nói <b>irregardless</b>, từ này bị coi là sai."
  },
  {
   "key": "anziché",
@@ -2308,7 +2308,7 @@
   "example_en": "She's moving back to Vietnam for good.",
   "example_vi": "Cô ấy sắp về hẳn Việt Nam.",
   "theme": "tempo",
-  "note": "Chữ <b>good</b> ở đây không liên quan đến nghĩa tốt.<br>Hay đi với <b>leave</b>, <b>move</b> hoặc <b>quit</b>."
+  "note": "Chữ <b>good</b> ở đây không liên quan đến nghĩa tốt. Hay đi với <b>leave</b>, <b>move</b> hoặc <b>quit</b>."
  },
  {
   "key": "continuamente",
@@ -2321,7 +2321,7 @@
   "example_en": "My brother interrupts me all the time.",
   "example_vi": "Em trai tôi lúc nào cũng ngắt lời tôi.",
   "theme": "tempo",
-  "note": "Hay dùng để phàn nàn.<br>Khác <b>always</b>, nó đứng cuối câu."
+  "note": "Hay dùng để phàn nàn. Khác <b>always</b>, nó đứng cuối câu."
  },
  {
   "key": "improvvisamente",
@@ -2333,7 +2333,7 @@
   "example_en": "Suddenly, the lights went out.",
   "example_vi": "Bỗng nhiên đèn tắt phụt.",
   "theme": "tempo",
-  "note": "Viết hai chữ <b>d</b>.<br>Trong lúc nói chuyện, người ta cũng nói <b>all of a sudden</b>."
+  "note": "Viết hai chữ <b>d</b>. Trong lúc nói chuyện, người ta cũng nói <b>all of a sudden</b>."
  },
  {
   "key": "apparentemente",
@@ -2342,7 +2342,7 @@
   "vi": "nghe nói, hình như",
   "example_en": "Apparently, he's moving to Spain.",
   "example_vi": "Nghe nói anh ấy sắp chuyển sang Tây Ban Nha.",
-  "note": "<b>apparently</b> thường dùng khi kể lại điều mình nghe được.<br>Nghĩa là hình như, không phải rõ ràng là.",
+  "note": "<b>apparently</b> thường dùng khi kể lại điều mình nghe được. Nghĩa là hình như, không phải rõ ràng là.",
   "theme": "certezza"
  },
  {
@@ -2353,7 +2353,7 @@
   "example_en": "It isn't red, but rather orange.",
   "example_vi": "Nó không phải màu đỏ mà là màu cam.",
   "theme": "unire",
-  "note": "Đi sau một vế phủ định, như <b>not A but rather B</b>.<br>Trong lúc nói chuyện, người ta hay bỏ <b>rather</b>."
+  "note": "Đi sau một vế phủ định, như <b>not A but rather B</b>. Trong lúc nói chuyện, người ta hay bỏ <b>rather</b>."
  },
  {
   "key": "sostanzialmente",
@@ -2366,7 +2366,7 @@
   "example_en": "Basically, we agree.",
   "example_vi": "Về cơ bản là chúng ta đồng ý với nhau.",
   "theme": "discorso",
-  "note": "Đọc là <b>BAY-sik-lee</b>, phần <b>-ally</b> chỉ đọc như <b>-ly</b>.<br>Trong văn nói, nó hay là từ đệm, nhiều khi không thêm nghĩa gì."
+  "note": "Đọc là <b>BAY-sik-lee</b>, phần <b>-ally</b> chỉ đọc như <b>-ly</b>. Trong văn nói, nó hay là từ đệm, nhiều khi không thêm nghĩa gì."
  },
  {
   "key": "precedentemente",
@@ -2389,7 +2389,7 @@
   "example_en": "Here you can speak freely.",
   "example_vi": "Ở đây bạn có thể nói chuyện thoải mái.",
   "theme": "modo",
-  "note": "Nghĩa là không bị ngăn cản, không phải miễn phí.<br>Miễn phí là <b>free</b> hoặc <b>for free</b>."
+  "note": "Nghĩa là không bị ngăn cản, không phải miễn phí. Miễn phí là <b>free</b> hoặc <b>for free</b>."
  },
  {
   "key": "ampiamente",
@@ -2399,7 +2399,7 @@
   "example_en": "English is widely spoken here.",
   "example_vi": "Ở đây tiếng Anh được sử dụng rộng rãi.",
   "theme": "quantita",
-  "note": "Thường dùng theo nghĩa bóng, như <b>widely known</b> là được nhiều người biết.<br>Mở rộng thật thì dùng <b>wide</b>, như <b>open wide</b>."
+  "note": "Thường dùng theo nghĩa bóng, như <b>widely known</b> là được nhiều người biết. Mở rộng thật thì dùng <b>wide</b>, như <b>open wide</b>."
  },
  {
   "key": "pienamente",
@@ -2424,7 +2424,7 @@
   "example_en": "The people here are mostly students.",
   "example_vi": "Người ở đây phần lớn là sinh viên.",
   "theme": "quantita",
-  "note": "Nghĩa là phần lớn, chủ yếu, không phải nhiều nhất.<br>Nhiều nhất là <b>most</b>."
+  "note": "Nghĩa là phần lớn, chủ yếu, không phải nhiều nhất. Nhiều nhất là <b>most</b>."
  },
  {
   "key": "innanzitutto",
@@ -2436,7 +2436,7 @@
   "example_en": "First of all, thank you for coming.",
   "example_vi": "Trước hết, cảm ơn các bạn đã đến.",
   "theme": "discorso",
-  "note": "Dùng để nêu ý đầu tiên, sau đó có thể là <b>secondly</b> hoặc <b>then</b>.<br>Đừng nhầm với <b>at first</b>, nghĩa là lúc đầu."
+  "note": "Dùng để nêu ý đầu tiên, sau đó có thể là <b>secondly</b> hoặc <b>then</b>. Đừng nhầm với <b>at first</b>, nghĩa là lúc đầu."
  },
  {
   "key": "altamente",
@@ -2446,7 +2446,7 @@
   "example_en": "This restaurant is highly recommended.",
   "example_vi": "Nhà hàng này được đánh giá rất cao.",
   "theme": "quantita",
-  "note": "Thường dùng theo nghĩa bóng, như <b>highly unlikely</b> là rất khó xảy ra.<br>Bay cao thì dùng <b>high</b>, như <b>fly high</b>."
+  "note": "Thường dùng theo nghĩa bóng, như <b>highly unlikely</b> là rất khó xảy ra. Bay cao thì dùng <b>high</b>, như <b>fly high</b>."
  },
  {
   "key": "precisamente",
@@ -2458,7 +2458,7 @@
   "example_en": "Where do you live, precisely?",
   "example_vi": "Chính xác thì bạn sống ở đâu?",
   "theme": "modo",
-  "note": "Đáp một mình <b>Precisely!</b> nghĩa là chính xác, đúng thế.<br>Trang trọng hơn <b>exactly</b>."
+  "note": "Đáp một mình <b>Precisely!</b> nghĩa là chính xác, đúng thế. Trang trọng hơn <b>exactly</b>."
  },
  {
   "key": "giustamente",
@@ -2468,7 +2468,7 @@
   "example_en": "She's rightly proud of her son.",
   "example_vi": "Cô ấy tự hào về con trai là đúng thôi.",
   "theme": "certezza",
-  "note": "Nghĩa là có lý, chính đáng, còn làm đúng cách thì dùng <b>right</b>, như <b>do it right</b>.<br><b>and rightly so</b> là và như thế là đúng."
+  "note": "Nghĩa là có lý, chính đáng, còn làm đúng cách thì dùng <b>right</b>, như <b>do it right</b>. <b>and rightly so</b> là và như thế là đúng."
  },
  {
   "key": "eventualmente",
@@ -2514,7 +2514,7 @@
   "vi": "rất nhiều, vô cùng",
   "example_en": "I like this city very much.",
   "example_vi": "Tôi rất thích thành phố này.",
-  "note": "<b>very much</b> đứng sau tân ngữ, không đứng giữa động từ và tân ngữ.<br>Không nói <b>I very like it</b>.",
+  "note": "<b>very much</b> đứng sau tân ngữ, không đứng giữa động từ và tân ngữ. Không nói <b>I very like it</b>.",
   "theme": "quantita"
  },
  {
@@ -2537,7 +2537,7 @@
   "example_en": "It's a politically difficult choice.",
   "example_vi": "Đó là một lựa chọn khó khăn về mặt chính trị.",
   "theme": "modo",
-  "note": "Trọng âm dời sang âm thứ hai, <b>po-LIT-i-cal-ly</b>, khác với <b>POL-i-tics</b>.<br><b>politically correct</b> là tránh lời lẽ có thể xúc phạm người khác."
+  "note": "Trọng âm dời sang âm thứ hai, <b>po-LIT-i-cal-ly</b>, khác với <b>POL-i-tics</b>. <b>politically correct</b> là tránh lời lẽ có thể xúc phạm người khác."
  },
  {
   "key": "ugualmente",
@@ -2547,7 +2547,7 @@
   "example_en": "They're equally good.",
   "example_vi": "Cả hai đều tốt như nhau.",
   "theme": "modo",
-  "note": "Chia đều là <b>share equally</b>.<br>Đứng đầu câu, <b>equally</b> còn nghĩa là đồng thời, cũng vậy."
+  "note": "Chia đều là <b>share equally</b>. Đứng đầu câu, <b>equally</b> còn nghĩa là đồng thời, cũng vậy."
  },
  {
   "key": "onestamente",
@@ -2560,7 +2560,7 @@
   "example_en": "Honestly, I don't know what to say.",
   "example_vi": "Thật lòng mà nói, tôi không biết phải nói gì.",
   "theme": "discorso",
-  "note": "Chữ <b>h</b> không đọc, nên từ này bắt đầu bằng âm <b>o</b>.<br><b>Honestly!</b> đứng một mình còn là lời than, kiểu thật là quá đáng."
+  "note": "Chữ <b>h</b> không đọc, nên từ này bắt đầu bằng âm <b>o</b>. <b>Honestly!</b> đứng một mình còn là lời than, kiểu thật là quá đáng."
  },
  {
   "key": "difficilmente",
@@ -2570,7 +2570,7 @@
   "example_en": "He's unlikely to arrive on time.",
   "example_vi": "Anh ấy khó mà đến đúng giờ.",
   "theme": "certezza",
-  "note": "<b>unlikely</b> là tính từ, nên đi với <b>be</b> hay <b>seem</b>, như <b>It seems unlikely</b>.<br>Theo sau là <b>to</b> và động từ, như <b>He's unlikely to come</b>."
+  "note": "<b>unlikely</b> là tính từ, nên đi với <b>be</b> hay <b>seem</b>, như <b>It seems unlikely</b>. Theo sau là <b>to</b> và động từ, như <b>He's unlikely to come</b>."
  },
  {
   "key": "comunemente",
@@ -2604,7 +2604,7 @@
   "example_en": "Cats don't like dogs, and vice versa.",
   "example_vi": "Mèo không thích chó và ngược lại.",
   "theme": "modo",
-  "note": "Thường đứng cuối câu, sau <b>and</b> hoặc <b>or</b>.<br>Chữ <b>vice</b> đọc một hoặc hai âm tiết đều được."
+  "note": "Thường đứng cuối câu, sau <b>and</b> hoặc <b>or</b>. Chữ <b>vice</b> đọc một hoặc hai âm tiết đều được."
  },
  {
   "key": "unicamente",
@@ -2617,7 +2617,7 @@
   "example_en": "He did it solely for the money.",
   "example_vi": "Anh ta làm vậy chỉ vì tiền.",
   "theme": "quantita",
-  "note": "Trang trọng hơn <b>only</b>.<br><b>solely responsible</b> là một mình chịu trách nhiệm."
+  "note": "Trang trọng hơn <b>only</b>. <b>solely responsible</b> là một mình chịu trách nhiệm."
  },
  {
   "key": "tecnicamente",
@@ -2627,7 +2627,7 @@
   "example_en": "Technically, you're right.",
   "example_vi": "Về lý mà nói thì bạn đúng.",
   "theme": "modo",
-  "note": "Chữ <b>ch</b> đọc như <b>k</b>, <b>TEK-ni-cal-ly</b>.<br>Hay dùng khi điều gì đúng về lý nhưng thực tế thì khác."
+  "note": "Chữ <b>ch</b> đọc như <b>k</b>, <b>TEK-ni-cal-ly</b>. Hay dùng khi điều gì đúng về lý nhưng thực tế thì khác."
  },
  {
   "key": "originariamente",
@@ -2651,7 +2651,7 @@
   "example_en": "Well, I'm not sure.",
   "example_vi": "Ừm, tôi cũng không chắc nữa.",
   "theme": "discorso",
-  "note": "Lịch sự và mềm hơn <b>I don't know</b>.<br>Có thể nối tiếp bằng <b>if</b> hoặc từ để hỏi, như <b>I'm not sure where it is</b>."
+  "note": "Lịch sự và mềm hơn <b>I don't know</b>. Có thể nối tiếp bằng <b>if</b> hoặc từ để hỏi, như <b>I'm not sure where it is</b>."
  },
  {
   "key": "pubblicamente",
@@ -2664,7 +2664,7 @@
   "example_en": "He apologised publicly.",
   "example_vi": "Anh ấy đã công khai xin lỗi.",
   "theme": "modo",
-  "note": "Viết <b>publicly</b>, không phải <b>publically</b>.<br>Trái nghĩa là <b>privately</b>."
+  "note": "Viết <b>publicly</b>, không phải <b>publically</b>. Trái nghĩa là <b>privately</b>."
  },
  {
   "key": "fortunatamente",
@@ -2676,7 +2676,7 @@
   "example_en": "Fortunately, it isn't raining.",
   "example_vi": "May là trời không mưa.",
   "theme": "certezza",
-  "note": "Thân mật hơn có <b>luckily</b>.<br>Trái nghĩa là <b>unfortunately</b>."
+  "note": "Thân mật hơn có <b>luckily</b>. Trái nghĩa là <b>unfortunately</b>."
  },
  {
   "key": "ebbene",
@@ -2711,7 +2711,7 @@
   "example_en": "I'm physically tired, but happy.",
   "example_vi": "Tôi mệt về thể xác nhưng vui.",
   "theme": "modo",
-  "note": "Chữ <b>ph</b> đọc như <b>f</b>, <b>FIZ-i-cal-ly</b>.<br>Trái nghĩa là <b>mentally</b>, về tinh thần."
+  "note": "Chữ <b>ph</b> đọc như <b>f</b>, <b>FIZ-i-cal-ly</b>. Trái nghĩa là <b>mentally</b>, về tinh thần."
  },
  {
   "key": "tranquillamente",
@@ -2724,7 +2724,7 @@
   "example_en": "He always speaks calmly.",
   "example_vi": "Anh ấy lúc nào cũng nói năng điềm tĩnh.",
   "theme": "modo",
-  "note": "Chữ <b>l</b> không đọc, nên <b>calm</b> đọc gần như <b>kahm</b>.<br>Bình tĩnh nào là <b>calm down</b>."
+  "note": "Chữ <b>l</b> không đọc, nên <b>calm</b> đọc gần như <b>kahm</b>. Bình tĩnh nào là <b>calm down</b>."
  },
  {
   "key": "notevolmente",
@@ -2737,7 +2737,7 @@
   "example_en": "Prices are rising considerably.",
   "example_vi": "Giá cả đang tăng đáng kể.",
   "theme": "quantita",
-  "note": "Hay đi với so sánh hơn, như <b>considerably cheaper</b>.<br>Đừng nhầm với <b>considerately</b>, nghĩa là chu đáo."
+  "note": "Hay đi với so sánh hơn, như <b>considerably cheaper</b>. Đừng nhầm với <b>considerately</b>, nghĩa là chu đáo."
  },
  {
   "key": "legalmente",
@@ -2747,7 +2747,7 @@
   "example_en": "You can park here legally.",
   "example_vi": "Bạn có thể đỗ xe ở đây một cách hợp pháp.",
   "theme": "modo",
-  "note": "Trái nghĩa là <b>illegally</b>.<br><b>legally binding</b> là có giá trị pháp lý."
+  "note": "Trái nghĩa là <b>illegally</b>. <b>legally binding</b> là có giá trị pháp lý."
  },
  {
   "key": "storicamente",
@@ -2757,7 +2757,7 @@
   "example_en": "Historically, this has been a city of merchants.",
   "example_vi": "Trong lịch sử, đây vốn là thành phố của các thương nhân.",
   "theme": "tempo",
-  "note": "Trọng âm ở âm thứ hai, <b>his-TOR-i-cal-ly</b>, khác với <b>HIS-to-ry</b>.<br><b>historic</b> là có ý nghĩa lịch sử, còn <b>historical</b> là thuộc về lịch sử."
+  "note": "Trọng âm ở âm thứ hai, <b>his-TOR-i-cal-ly</b>, khác với <b>HIS-to-ry</b>. <b>historic</b> là có ý nghĩa lịch sử, còn <b>historical</b> là thuộc về lịch sử."
  },
  {
   "key": "tipicamente",
@@ -2767,7 +2767,7 @@
   "example_en": "It's a typically British breakfast.",
   "example_vi": "Đó là một bữa sáng đặc trưng kiểu Anh.",
   "theme": "modo",
-  "note": "Chữ <b>y</b> đọc như <b>i</b> ngắn, <b>TIP-i-cal-ly</b>, khác với <b>type</b>.<br>Nói <b>Typical!</b> một mình là than lại thế nữa rồi."
+  "note": "Chữ <b>y</b> đọc như <b>i</b> ngắn, <b>TIP-i-cal-ly</b>, khác với <b>type</b>. Nói <b>Typical!</b> một mình là than lại thế nữa rồi."
  },
  {
   "key": "puramente",
@@ -2791,7 +2791,7 @@
   "example_en": "The sign says it explicitly.",
   "example_vi": "Tấm biển ghi rõ điều đó.",
   "theme": "modo",
-  "note": "Trái nghĩa là <b>implicitly</b>, nghĩa là ngầm.<br><b>explicit</b> còn dùng cho nội dung người lớn."
+  "note": "Trái nghĩa là <b>implicitly</b>, nghĩa là ngầm. <b>explicit</b> còn dùng cho nội dung người lớn."
  },
  {
   "key": "attentamente",
@@ -2824,7 +2824,7 @@
   "example_en": "It's a potentially dangerous situation.",
   "example_vi": "Đây là một tình huống tiềm ẩn nguy hiểm.",
   "theme": "certezza",
-  "note": "Trọng âm ở âm thứ hai, <b>po-TEN-tial-ly</b>.<br>Hay đứng trước tính từ chỉ rủi ro, như <b>potentially serious</b>."
+  "note": "Trọng âm ở âm thứ hai, <b>po-TEN-tial-ly</b>. Hay đứng trước tính từ chỉ rủi ro, như <b>potentially serious</b>."
  },
  {
   "key": "nettamente",
@@ -2866,7 +2866,7 @@
   "example_en": "She actively takes part in every lesson.",
   "example_vi": "Cô ấy tích cực tham gia mọi buổi học.",
   "theme": "modo",
-  "note": "<b>actively involved</b> là tham gia tích cực.<br>Trái nghĩa là <b>passively</b>."
+  "note": "<b>actively involved</b> là tham gia tích cực. Trái nghĩa là <b>passively</b>."
  },
  {
   "key": "pochissimo",
@@ -2876,7 +2876,7 @@
   "example_en": "I sleep very little.",
   "example_vi": "Tôi ngủ rất ít.",
   "theme": "quantita",
-  "note": "<b>very little</b> là rất ít, mang ý tiêu cực, còn <b>a little</b> là một ít, mang ý tích cực.<br>Với danh từ đếm được thì dùng <b>very few</b>."
+  "note": "<b>very little</b> là rất ít, mang ý tiêu cực, còn <b>a little</b> là một ít, mang ý tích cực. Với danh từ đếm được thì dùng <b>very few</b>."
  },
  {
   "key": "frequentemente",
@@ -2888,7 +2888,7 @@
   "example_en": "This mistake happens frequently.",
   "example_vi": "Lỗi này xảy ra thường xuyên.",
   "theme": "tempo",
-  "note": "Trang trọng hơn <b>often</b>.<br>Câu hỏi thường gặp là <b>frequently asked questions</b>, viết tắt <b>FAQ</b>."
+  "note": "Trang trọng hơn <b>often</b>. Câu hỏi thường gặp là <b>frequently asked questions</b>, viết tắt <b>FAQ</b>."
  },
  {
   "key": "pressoché",
@@ -2903,7 +2903,7 @@
   "example_en": "It's pretty much impossible.",
   "example_vi": "Việc đó gần như là không thể.",
   "theme": "quantita",
-  "note": "Thân mật, chỉ dùng trong lúc nói chuyện.<br><b>pretty</b> ở đây nghĩa là khá, không phải xinh."
+  "note": "Thân mật, chỉ dùng trong lúc nói chuyện. <b>pretty</b> ở đây nghĩa là khá, không phải xinh."
  },
  {
   "key": "formalmente",
@@ -2923,7 +2923,7 @@
   "example_en": "Presumably the train will arrive at ten.",
   "example_vi": "Chắc hẳn tàu sẽ đến lúc mười giờ.",
   "theme": "certezza",
-  "note": "Dùng khi đoán dựa trên điều mình đã biết.<br>Trọng âm ở âm thứ hai, <b>pre-ZYOO-ma-bly</b>."
+  "note": "Dùng khi đoán dựa trên điều mình đã biết. Trọng âm ở âm thứ hai, <b>pre-ZYOO-ma-bly</b>."
  },
  {
   "key": "pesantemente",
@@ -2933,7 +2933,7 @@
   "example_en": "It's been raining heavily for hours.",
   "example_vi": "Trời mưa to suốt mấy tiếng rồi.",
   "theme": "modo",
-  "note": "Còn dùng cho thói quen nặng, như <b>drink heavily</b> là uống rượu nhiều.<br>Mưa to là <b>heavy rain</b>, không nói <b>strong rain</b>."
+  "note": "Còn dùng cho thói quen nặng, như <b>drink heavily</b> là uống rượu nhiều. Mưa to là <b>heavy rain</b>, không nói <b>strong rain</b>."
  },
  {
   "key": "largamente",
@@ -2958,7 +2958,7 @@
   "example_en": "The temperature is gradually dropping.",
   "example_vi": "Nhiệt độ đang giảm dần.",
   "theme": "tempo",
-  "note": "Trọng âm ở âm đầu, <b>GRAD-u-al-ly</b>.<br>Hay đi với động từ chỉ thay đổi, như <b>gradually improve</b>."
+  "note": "Trọng âm ở âm đầu, <b>GRAD-u-al-ly</b>. Hay đi với động từ chỉ thay đổi, như <b>gradually improve</b>."
  },
  {
   "key": "dopotutto",
@@ -2968,7 +2968,7 @@
   "example_en": "After all, it's only a game.",
   "example_vi": "Xét cho cùng thì đó cũng chỉ là một trò chơi.",
   "theme": "discorso",
-  "note": "Còn nghĩa là rốt cuộc thì, trái với dự định, như <b>he came after all</b>.<br>Không dùng để nêu ý cuối cùng, lúc đó dùng <b>finally</b>."
+  "note": "Còn nghĩa là rốt cuộc thì, trái với dự định, như <b>he came after all</b>. Không dùng để nêu ý cuối cùng, lúc đó dùng <b>finally</b>."
  },
  {
   "key": "indubbiamente",
@@ -2992,7 +2992,7 @@
   "vi": "đủ",
   "example_en": "The room isn't big enough.",
   "example_vi": "Căn phòng không đủ rộng.",
-  "note": "<b>enough</b> đứng sau tính từ nhưng đứng trước danh từ.<br>Phần <b>gh</b> đọc như <b>f</b>, <b>i-NUFF</b>.",
+  "note": "<b>enough</b> đứng sau tính từ nhưng đứng trước danh từ. Phần <b>gh</b> đọc như <b>f</b>, <b>i-NUFF</b>.",
   "theme": "quantita"
  },
  {
@@ -3003,7 +3003,7 @@
   "example_en": "He helps me indirectly.",
   "example_vi": "Anh ấy giúp tôi một cách gián tiếp.",
   "theme": "modo",
-  "note": "Chữ <b>i</b> thứ hai đọc như <b>i</b> hoặc <b>ai</b>, cả hai đều đúng.<br>Trái nghĩa là <b>directly</b>."
+  "note": "Chữ <b>i</b> thứ hai đọc như <b>i</b> hoặc <b>ai</b>, cả hai đều đúng. Trái nghĩa là <b>directly</b>."
  },
  {
   "key": "duramente",
@@ -3039,7 +3039,7 @@
   "example_en": "Overall, it was a good trip.",
   "example_vi": "Nhìn chung, đó là một chuyến đi tốt đẹp.",
   "theme": "quantita",
-  "note": "Đứng đầu câu để nhận xét chung.<br>Ở Anh, <b>overalls</b> còn là bộ quần áo bảo hộ lao động."
+  "note": "Đứng đầu câu để nhận xét chung. Ở Anh, <b>overalls</b> còn là bộ quần áo bảo hộ lao động."
  },
  {
   "key": "tradizionalmente",
@@ -3064,7 +3064,7 @@
   "example_en": "I'll come, provided you drive.",
   "example_vi": "Tôi sẽ đi, miễn là bạn lái xe.",
   "theme": "collegare",
-  "note": "Trang trọng hơn <b>as long as</b>, cũng nói <b>providing</b>.<br>Sau nó dùng thì hiện tại để nói về tương lai."
+  "note": "Trang trọng hơn <b>as long as</b>, cũng nói <b>providing</b>. Sau nó dùng thì hiện tại để nói về tương lai."
  },
  {
   "key": "francamente",
@@ -3076,7 +3076,7 @@
   "example_en": "Frankly, I'm not interested.",
   "example_vi": "Nói thẳng ra là tôi không quan tâm.",
   "theme": "discorso",
-  "note": "Đứng đầu câu, báo trước một lời nói thẳng có thể làm người nghe phật lòng.<br>Cũng nói <b>to be frank</b>."
+  "note": "Đứng đầu câu, báo trước một lời nói thẳng có thể làm người nghe phật lòng. Cũng nói <b>to be frank</b>."
  },
  {
   "key": "eccome",
@@ -3089,7 +3089,7 @@
   "example_en": "'Are you hungry?' 'You bet!'",
   "example_vi": "– Bạn có đói không? – Còn phải hỏi!",
   "theme": "certezza",
-  "note": "Thân mật, chỉ dùng với người quen.<br><b>bet</b> là cá cược, ý như bạn cứ đặt cược đi, chắc chắn mà."
+  "note": "Thân mật, chỉ dùng với người quen. <b>bet</b> là cá cược, ý như bạn cứ đặt cược đi, chắc chắn mà."
  },
  {
   "key": "ripetutamente",
@@ -3114,7 +3114,7 @@
   "example_en": "This book is written specifically for children.",
   "example_vi": "Cuốn sách này được viết riêng cho trẻ em.",
   "theme": "modo",
-  "note": "Trọng âm ở âm thứ hai, <b>spe-CIF-i-cal-ly</b>.<br><b>more specifically</b> là nói cụ thể hơn."
+  "note": "Trọng âm ở âm thứ hai, <b>spe-CIF-i-cal-ly</b>. <b>more specifically</b> là nói cụ thể hơn."
  },
  {
   "key": "brevemente",
@@ -3146,7 +3146,7 @@
   "example_en": "Strictly speaking, it isn't a restaurant.",
   "example_vi": "Nói cho đúng ra thì đó không phải là nhà hàng.",
   "theme": "modo",
-  "note": "Dùng khi muốn nói đúng theo định nghĩa.<br>Tương tự có <b>generally speaking</b>, nói chung."
+  "note": "Dùng khi muốn nói đúng theo định nghĩa. Tương tự có <b>generally speaking</b>, nói chung."
  },
  {
   "key": "progressivamente",
@@ -3181,7 +3181,7 @@
   "example_en": "The shop is temporarily closed.",
   "example_vi": "Cửa hàng tạm thời đóng cửa.",
   "theme": "tempo",
-  "note": "Trái nghĩa là <b>permanently</b>.<br>Hay gặp trong thông báo, như <b>temporarily unavailable</b>."
+  "note": "Trái nghĩa là <b>permanently</b>. Hay gặp trong thông báo, như <b>temporarily unavailable</b>."
  },
  {
   "key": "possibilmente",
@@ -3204,7 +3204,7 @@
   "example_en": "Unlike my brother, I love the mountains.",
   "example_vi": "Khác với anh trai tôi, tôi rất thích núi.",
   "theme": "modo",
-  "note": "<b>unlike</b> là giới từ, theo sau là danh từ hay đại từ.<br>Đừng nhầm với <b>dislike</b>, nghĩa là không thích."
+  "note": "<b>unlike</b> là giới từ, theo sau là danh từ hay đại từ. Đừng nhầm với <b>dislike</b>, nghĩa là không thích."
  },
  {
   "key": "positivamente",
@@ -3214,7 +3214,7 @@
   "example_en": "Try to think positively!",
   "example_vi": "Hãy cố suy nghĩ tích cực!",
   "theme": "modo",
-  "note": "Trái nghĩa là <b>negatively</b>.<br><b>respond positively</b> là đáp lại tích cực, đồng ý."
+  "note": "Trái nghĩa là <b>negatively</b>. <b>respond positively</b> là đáp lại tích cực, đồng ý."
  },
  {
   "key": "eccetera",
@@ -3228,7 +3228,7 @@
   "example_en": "I'm buying bread, milk, eggs and so on.",
   "example_vi": "Tôi mua bánh mì, sữa, trứng, vân vân.",
   "theme": "unire",
-  "note": "Khi viết có thể dùng <b>etc.</b>, đọc là <b>et cetera</b>.<br>Không đặt <b>and</b> trước <b>etc.</b>"
+  "note": "Khi viết có thể dùng <b>etc.</b>, đọc là <b>et cetera</b>. Không đặt <b>and</b> trước <b>etc.</b>"
  },
  {
   "key": "eccessivamente",
@@ -3265,7 +3265,7 @@
   "example_en": "The city is changing radically.",
   "example_vi": "Thành phố đang thay đổi một cách triệt để.",
   "theme": "modo",
-  "note": "Hình ảnh đằng sau là thay đổi đến tận rễ.<br>Hay đi với <b>change</b> hoặc <b>different</b>."
+  "note": "Hình ảnh đằng sau là thay đổi đến tận rễ. Hay đi với <b>change</b> hoặc <b>different</b>."
  },
  {
   "key": "inutilmente",
@@ -3290,7 +3290,7 @@
   "example_en": "I looked for my keys in vain.",
   "example_vi": "Tôi tìm chìa khóa mãi mà vô ích.",
   "theme": "modo",
-  "note": "Thường đứng cuối câu.<br>Tính từ <b>vain</b> đứng riêng lại nghĩa là tự phụ, hay ngắm mình."
+  "note": "Thường đứng cuối câu. Tính từ <b>vain</b> đứng riêng lại nghĩa là tự phụ, hay ngắm mình."
  },
  {
   "key": "evviva",
@@ -3304,7 +3304,7 @@
   "example_en": "Hooray, it's Friday!",
   "example_vi": "Hoan hô, thứ Sáu rồi!",
   "theme": "discorso",
-  "note": "Cũng viết <b>hurray</b> hoặc <b>hurrah</b>.<br>Ba lần hoan hô là <b>hip hip hooray</b>."
+  "note": "Cũng viết <b>hurray</b> hoặc <b>hurrah</b>. Ba lần hoan hô là <b>hip hip hooray</b>."
  },
  {
   "key": "minimamente",
@@ -3316,7 +3316,7 @@
   "example_en": "It doesn't interest me in the slightest.",
   "example_vi": "Tôi chẳng hề quan tâm mảy may đến chuyện đó.",
   "theme": "quantita",
-  "note": "Chỉ dùng trong câu phủ định, thường ở cuối câu.<br>Nghĩa như <b>at all</b> nhưng mạnh hơn."
+  "note": "Chỉ dùng trong câu phủ định, thường ở cuối câu. Nghĩa như <b>at all</b> nhưng mạnh hơn."
  },
  {
   "key": "malgrado",
@@ -3328,7 +3328,7 @@
   "example_en": "In spite of the cold, I'm going for a walk.",
   "example_vi": "Mặc cho trời lạnh, tôi vẫn đi dạo.",
   "theme": "collegare",
-  "note": "Nghĩa như <b>despite</b>, nhưng có <b>of</b>.<br>Theo sau là danh từ hoặc <b>-ing</b>, không phải một mệnh đề."
+  "note": "Nghĩa như <b>despite</b>, nhưng có <b>of</b>. Theo sau là danh từ hoặc <b>-ing</b>, không phải một mệnh đề."
  },
  {
   "key": "semmai",
@@ -3350,7 +3350,7 @@
   "example_en": "He arrives punctually at nine.",
   "example_vi": "Anh ấy đến đúng chín giờ.",
   "theme": "tempo",
-  "note": "Thân mật hơn là <b>on time</b>.<br>Người đúng giờ là <b>punctual</b>."
+  "note": "Thân mật hơn là <b>on time</b>. Người đúng giờ là <b>punctual</b>."
  },
  {
   "key": "via-avv",
@@ -3360,7 +3360,7 @@
   "example_en": "I'm going away tomorrow.",
   "example_vi": "Mai tôi đi xa.",
   "theme": "luogo",
-  "note": "Đi sau động từ, như <b>go away</b> là đi đi, <b>throw away</b> là vứt đi.<br>Cách bao xa cũng dùng <b>away</b>, như <b>two miles away</b>."
+  "note": "Đi sau động từ, như <b>go away</b> là đi đi, <b>throw away</b> là vứt đi. Cách bao xa cũng dùng <b>away</b>, như <b>two miles away</b>."
  },
  {
   "key": "stanotte",
@@ -3370,7 +3370,7 @@
   "example_en": "I didn't sleep well last night.",
   "example_vi": "Đêm qua tôi ngủ không ngon.",
   "theme": "tempo",
-  "note": "Không thêm <b>in</b> hay <b>at</b> phía trước.<br>Tương tự có <b>last week</b>, <b>last year</b>."
+  "note": "Không thêm <b>in</b> hay <b>at</b> phía trước. Tương tự có <b>last week</b>, <b>last year</b>."
  },
  {
   "key": "gentilmente",
@@ -3380,7 +3380,7 @@
   "example_en": "Would you kindly close the door?",
   "example_vi": "Phiền anh đóng giúp cửa được không ạ?",
   "theme": "modo",
-  "note": "Trong lời đề nghị, <b>kindly</b> nghe rất trang trọng, đôi khi hơi gắt.<br>Nó còn nghĩa là tử tế, như <b>speak kindly</b>."
+  "note": "Trong lời đề nghị, <b>kindly</b> nghe rất trang trọng, đôi khi hơi gắt. Nó còn nghĩa là tử tế, như <b>speak kindly</b>."
  },
  {
   "key": "malissimo",
@@ -3438,7 +3438,7 @@
   "example_en": "That's plainly wrong.",
   "example_vi": "Điều đó sai rành rành.",
   "theme": "modo",
-  "note": "Còn nghĩa là giản dị, như <b>dressed plainly</b>.<br><b>to put it plainly</b> là nói thẳng ra."
+  "note": "Còn nghĩa là giản dị, như <b>dressed plainly</b>. <b>to put it plainly</b> là nói thẳng ra."
  },
  {
   "key": "accuratamente",

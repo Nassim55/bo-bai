@@ -65,8 +65,10 @@ const notes = ev(`[...NOUN_ITEMS.map(n => ['n', n.noun, n.note]), ...[...verbDat
 const bare = notes.filter(([, , n]) => !n || !n.trim()).map(([k, w]) => `${k}|${w}`);
 ok(bare.length === 0, `every word has a note (${bare.length} without: ${bare.slice(0, 4).join(', ')})`);
 const plain = n => n.replace(/<br>/g, ' ').replace(/<\/?(b|em)>/g, '');
-const loud = notes.filter(([, , n]) => n && (/[:"“”«»]/.test(plain(n)) || (n.match(/<br>/g) || []).length > 1)).map(([k, w]) => `${k}|${w}`);
-ok(loud.length === 0, `notes are plain: no colons or quote marks, one line break at most (${loud.slice(0, 4).join(', ')})`);
+const loud = notes.filter(([, , n]) => n && (/[:"“”«»]/.test(plain(n)) || /<br>/.test(n))).map(([k, w]) => `${k}|${w}`);
+ok(loud.length === 0, `notes are plain: no colons or quote marks, no line break: the sentences run on, the tip too, as Il Mazzo (${loud.slice(0, 4).join(', ')})`);
+const bioBr = ev("BIOCHEM_ITEMS.filter(n => /<br>/.test(n.note || '')).map(n => n.noun)");
+ok(bioBr.length === 0, `Biochemistry's notes run on too (${bioBr.slice(0, 4).join(', ')})`);
 const told = notes.filter(([, , n]) => n && /Latinh|Hy Lạp|Anh cổ|Bắc Âu|nguồn gốc|bắt nguồn/i.test(plain(n))).map(([k, w]) => `${k}|${w}`);
 ok(told.length === 0, `no note repeats where the word comes from (${told.slice(0, 4).join(', ')})`);
 ok(ev("NOUN_ITEMS.find(n => n.noun === 'child').note").includes('<b>children</b>'), 'an irregular plural is in its note');
