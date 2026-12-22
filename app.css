@@ -4389,3 +4389,22 @@
       .container[data-view="game"] #game-area > .card { margin-bottom: 22px; }
     }
   }
+
+  /* Vietnamese hints (Dec 2026, from Il Mazzo's hints in the English): không (phủ định) — the bracket that says which sense is
+     meant sits under its meaning in small plain type, so it can't be read as part of the answer (enCardHTML). Anywhere else it
+     stays in its brackets, softer. */
+  .en-hint { color: var(--ink-soft); }
+  .prompt .en-split, .card .feedback .fb-answer .en-split { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 10px 12px; max-width: 100%; vertical-align: top; }
+  .prompt .en-m, .card .feedback .fb-answer .en-m { display: inline-flex; flex-direction: column; align-items: center; min-width: 0; }
+  .en-sl { display: none; }   /* the comma between meanings, kept for the text; a dot is drawn instead */
+  .en-sep::before { content: ' · '; white-space: pre; color: var(--ink-faded); }
+  .prompt .en-sep::before, .card .feedback .fb-answer .en-sep::before { content: '·'; }   /* the gap spaces it */
+  .prompt .en-hint, .card .feedback .fb-answer .en-hint { display: block; margin-top: 6px; font-family: 'DM Sans', sans-serif; font-style: normal; font-weight: 400;
+    font-size: 16px; line-height: 1.3; letter-spacing: 0; text-align: center; color: var(--ink-soft); }
+  .prompt .en-br, .card .feedback .fb-answer .en-br { display: none; }
+  @media (max-width: 600px) { .prompt .en-hint, .card .feedback .fb-answer .en-hint { font-size: 14px; } }
+  /* the prompt in the corner, once answered: one line again, the hint in its brackets */
+  .card:has(> .feedback:not(.hidden)) .prompt :is(.en-split, .en-m, .en-hint, .en-br) { display: inline; }
+  .card:has(> .feedback:not(.hidden)) .prompt .en-hint { margin: 0; font: inherit; color: var(--ink-faded); }
+  .card:has(> .feedback:not(.hidden)) .prompt .en-sep::before { content: ' · '; }
+

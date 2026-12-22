@@ -1012,6 +1012,51 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     return s.replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
   }
 
+  // A card's Vietnamese on the card (Dec 2026, from Il Mazzo's hints in the English): a bracket that says which sense is
+  // meant — không (phủ định), kem (để ăn), cuối cùng (khi liệt kê) — is drawn under its meaning in small plain type, so it
+  // can't be read as part of the answer. On the card's prompt and answer (`.en-split`, app.css); anywhere else it reads on
+  // one line, the hint in its brackets, softer. A hint closes its meaning. After several meanings it is for them all
+  // (giỏi, tốt (làm việc gì)); on an earlier one, each meaning stands apart with a dot between (vì (đứng đầu câu), do).
+  // Other brackets stay in the line: a word that finishes the phrase (VI_PART: đúng (là), xuống (dưới)), one inside it
+  // (anh (em) rể, (không) … chút nào), an abbreviation (MIC), Pronouns' question before the answer. Checking is untouched.
+  // Null when there's nothing to draw; otherwise HTML whose text is the Vietnamese unchanged (its brackets kept, hidden).
+  const VI_PART = new Set(['bây giờ', 'đây', 'dưới', 'trên', 'mức', 'là', 'thì', 'còn', 'khi', 'đến', 'đi', 'nữa', 'cho', 'cần', 'nói chung']);   // nói chung: Articles' sentences, where it stands beside its noun
+  const EN_HINT = /(\S)(\s*)\(([^()]+)\)([.!?]?)$/;
+  function viHint(part) {   // { word, gap, hint } for a meaning that ends in a hint, or null
+    const m = part.match(EN_HINT);
+    if (!m || VI_PART.has(m[3]) || /^[A-Z]{2,}$/.test(m[3])) return null;
+    return { word: part.slice(0, m.index + 1) + m[4], gap: m[2], hint: m[3] };   // a full stop stays with the sentence
+  }
+  function enMeanings(s) {   // [meaning, separator, meaning, …]: cut at ", ", " / " and " · ", outside brackets
+    const out = [];
+    let depth = 0, from = 0;
+    for (let i = 0; i < s.length; i++) {
+      if (s[i] === '(') depth++;
+      else if (s[i] === ')') depth = Math.max(0, depth - 1);
+      const sep = depth ? '' : [', ', ' / ', ' · '].find(x => s.startsWith(x, i));
+      if (!sep) continue;
+      out.push(s.slice(from, i), sep);
+      from = i + sep.length;
+      i += sep.length - 1;
+    }
+    out.push(s.slice(from));
+    return out;
+  }
+  function enCardHTML(text) {
+    const s = String(text ?? '');
+    let parts = enMeanings(s);
+    if (!parts.some((p, i) => i % 2 === 0 && i < parts.length - 1 && viHint(p))) parts = [s];   // no hint before the last meaning: the line stays whole
+    if (parts.length === 1 && !viHint(s)) return null;
+    return `<span class="en-split">${parts.map((part, i) => {
+      if (i % 2) return `<span class="en-sep"><span class="en-sl">${escapeHTML(part)}</span></span>`;   // a dot, from CSS
+      const h = viHint(part);
+      if (!h) return `<span class="en-m">${escapeHTML(part)}</span>`;
+      return `<span class="en-m">${escapeHTML(h.word)}<span class="en-hint">${escapeHTML(h.gap)}<span class="en-br">(</span>${escapeHTML(h.hint)}<span class="en-br">)</span></span></span>`;
+    }).join('')}</span>`;
+  }
+  const enShown = s => enCardHTML(s) ?? s;   // the card's English as the back shows it (raw, as before, when there's nothing to draw)
+  const enWords = s => enMeanings(String(s ?? '')).map((p, i) => { const h = i % 2 ? null : viHint(p); return h ? h.word : p; }).join('');   // the Vietnamese without its hints: how long it looks
+
   // ===== Themes — groupings for quick deck-building =====
   // → data.js: NOUN_THEMES
 
@@ -12178,14 +12223,15 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (sectionEl) sectionEl.textContent = [card.subject ? SUBJECTS[card.subject].title : '', held ? 'VI → EN · under 80%' : ''].filter(Boolean).join(' · ');
     if (sectionEl) sectionEl.title = held ? 'Its topic opens English → Vietnamese at 80% known Vietnamese → English' : '';
     const hintEl = document.getElementById('pronoun-hint');
+    const setPrompt = text => { const h = !itToEn && enCardHTML(text); if (h) promptEl.innerHTML = h; else promptEl.textContent = text; };   // an English hint under its meaning
     const metaEl = document.getElementById('verb-meta');
     const ans = document.getElementById('answer');
     if (isVerbSubject()) {
       // As in the verb game: keep each meaning of a two-meaning prompt together,
       // show the verb's meaning and the person only for EN → IT conjugations
       const text = itToEn ? card.italian : card.english;
-      promptEl.innerHTML = text.split(' / ').map(m => `<span class="meaning">${escapeHTML(m)}</span>`).join('&nbsp;/ ');
-      promptEl.classList.toggle('long', text.length > 20);
+      promptEl.innerHTML = (!itToEn && enCardHTML(text)) || text.split(' / ').map(m => `<span class="meaning">${escapeHTML(m)}</span>`).join('&nbsp;/ ');
+      promptEl.classList.toggle('long', enWords(text).length > 20);
       const showPerson = !!card.person && !itToEn;
       const pinned = showPerson && gatedVerb === card.noun && !card.subject;   // the infinitive, answered, stays above its forms
       metaEl.innerHTML = !showPerson ? '' : pinned ? `<span class="meta-inf">${escapeHTML(card.noun)}</span> · ${escapeHTML(card.verbMeaning)}` : escapeHTML(card.verbMeaning);
@@ -12197,8 +12243,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     } else if (isPhraseSubject()) {
       const shown = itToEn ? card.italian : card.english;
       const inPlace = card.type === 'pron' && direction === 'it-en' && !!card.sub;   // Pronomi, Al posto del nome: the Italian, the words to replace underlined
-      if (inPlace) promptEl.innerHTML = pronSubHTML(card.sub); else promptEl.textContent = shown;
-      promptEl.classList.toggle('long', (inPlace ? card.sub : shown).length > 18);
+      if (inPlace) promptEl.innerHTML = pronSubHTML(card.sub); else setPrompt(shown);
+      promptEl.classList.toggle('long', (inPlace ? card.sub : enWords(shown)).length > 18);
       // A word-for-word sentence that reads oddly: its natural English underneath
       // (English → Italian only — the other ways round it would give the answer away)
       const natEl = document.getElementById('natural-en');
@@ -12214,7 +12260,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     } else if (isAdjSubject()) {
       // As in the adjectives game: the agreement type sits above the English, and
       // in All forms mode the hint names the gender and number to give
-      promptEl.textContent = itToEn ? card.italian : card.english;
+      setPrompt(itToEn ? card.italian : card.english);
       promptEl.classList.remove('long');
       metaEl.textContent = itToEn ? '' : typeLabel(card.type);
       metaEl.style.display = itToEn ? 'none' : '';
@@ -12222,7 +12268,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       hintEl.textContent = itToEn ? '→ in Vietnamese' : (card.cue || '+ adjective');
       ans.placeholder = itToEn ? 'type the Vietnamese…' : 'type the English adjective…';
     } else {
-      promptEl.textContent = itToEn ? card.italian : card.english;
+      setPrompt(itToEn ? card.italian : card.english);
       promptEl.classList.remove('long');
       metaEl.style.display = 'none';
       hintEl.style.display = '';
@@ -12533,7 +12579,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
 
   // What a skip shows, before the answer is typed out (`lead`: a new word's free look says New noun, New verb…)
   function skipMessage(card, itToEn, lead = 'Skipped') {
-    if (itToEn) return `${lead} — <strong>${card.italian}</strong> means <strong>${card.english}</strong>`;
+    if (itToEn) return `${lead} — <strong>${card.italian}</strong> means <strong>${enShown(card.english)}</strong>`;
     if (isVerbSubject()) return `${lead} — the answer is <strong>${card.italian}</strong> <span class="pron">${card.pron}</span>`;
     if (SUBJECTS[subject].sentences) return `${lead} — the ${SUBJECTS[subject].itemWord} is <strong>${card.italian}</strong>`;
     if (isPhraseSubject()) return `${lead} — the phrase is <strong>${card.italian}</strong>`;
@@ -12625,7 +12671,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const assocHTML = `<div class="assoc assoc-foot" id="assoc-foot"></div>`;   // + Add, at the foot
     const hookHTML = assocHookHTML();   // a saved association, right under the answer
     // In listening mode the meaning is new information, so show it with the answer
-    const meaningHTML = direction === 'listen' ? `<span class="fb-meaning">${escapeHTML(card.english)}</span>` : '';
+    const meaningHTML = direction === 'listen' ? `<span class="fb-meaning">${enCardHTML(card.english) || escapeHTML(card.english)}</span>` : '';
 
     if (result.correct) {
       score++;
@@ -12635,7 +12681,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       fb.className = 'feedback correct';
       const pronHTML = isVerbSubject() ? ` <span class="pron">${card.pron}</span>` : '';
       // Adjectives keep their own "Bravo" and echo the form you typed (piccolo or piccola)
-      const shown = isAdjSubject() && !itToEn ? result.match : (itToEn ? card.english : card.italian);
+      const shown = isAdjSubject() && !itToEn ? result.match : (itToEn ? enShown(card.english) : card.italian);
       fb.innerHTML = `<div class="feedback-body">${isAdjSubject() ? '✓ Well done' : '✓ Correct'}<span class="fb-dash"> — </span><strong>${shown}</strong>${pronHTML}${speakBtnHTML()}${hookHTML}${meaningHTML}${noteHTML}${assocHTML}</div>`;
     } else {
       if (!freeLook) streak = 0;
@@ -12644,7 +12690,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       if (skipped) {
         main = skipMessage(card, itToEn, freeLook ? `New ${SUBJECTS[subject].itemWord}` : 'Skipped');
       } else if (isVerbSubject()) {
-        const answer = itToEn ? card.english : card.italian;
+        const answer = itToEn ? enShown(card.english) : card.italian;
         const pron = ` <span class="pron">${card.pron}</span>`;
         if (result.reason === 'wrong-pronoun') main = `✗ Wrong pronoun — should be <strong>${card.pronounLabel} ${answer}</strong>${pron}`;
         else main = `✗ Not quite — the answer is <strong>${answer}</strong>${pron}`;
@@ -12660,7 +12706,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
         const cue = card.cue ? ` (${card.cue})` : '';
         main = `✗ Not quite — the answer is <strong>${card.italian}</strong>${cue}`;
       } else if (itToEn) {
-        main = `✗ Not quite — <strong>${card.italian}</strong> means <strong>${card.english}</strong>`;
+        main = `✗ Not quite — <strong>${card.italian}</strong> means <strong>${enShown(card.english)}</strong>`;
       } else if (result.reason === 'missing-article') {
         main = `✗ Don't forget the article — <strong>${card.italian}</strong>`;
       } else if (result.reason === 'wrong-article') {   // English course: a/an by the sound, none on an uncountable noun
@@ -12757,7 +12803,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     status.append(verdict, rest);
     const word = el('div', 'fb-word');
     answer.classList.add('fb-answer');
-    const len = answer.textContent.length;
+    const len = answer.textContent.length - [...answer.querySelectorAll('.en-hint')].reduce((n, h) => n + h.textContent.length, 0);   // a hint sits under the words
     if (len > 34) answer.classList.add('fb-longer'); else if (len > 16) answer.classList.add('fb-long');
     const speakBtn = body.querySelector(':scope > .speak-btn');   // right after the answer, or later after a sentence's comparison: it joins the head
     word.append(answer, ...inHead.slice(inHead.indexOf(answer) + 1).filter(n => n !== speakBtn));
@@ -12948,7 +12994,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     fb.className = 'feedback correct';
     const noteHTML = numeriPartsHTML(card) + exampleHTML(card) + noteBlockHTML(card);
     const pronHTML = isVerbSubject() ? ` <span class="pron">${card.pron}</span>` : '';
-    fb.innerHTML = `<div class="feedback-body">✓ Counted as correct — <strong>${card.english}</strong>${pronHTML}${speakBtnHTML()}${assocHookHTML()}${noteHTML}<div class="assoc assoc-foot" id="assoc-foot"></div></div>`;
+    fb.innerHTML = `<div class="feedback-body">✓ Counted as correct — <strong>${enShown(card.english)}</strong>${pronHTML}${speakBtnHTML()}${assocHookHTML()}${noteHTML}<div class="assoc assoc-foot" id="assoc-foot"></div></div>`;
     shapeBack(fb);
     renderAssociation(card);
     wireSpeakBtn(card);
