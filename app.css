@@ -134,6 +134,22 @@
   button.rd:hover::before { transform: scale(1.3); }
   button.rd:focus-visible { outline: none; }
   button.rd:focus-visible::before { box-shadow: 0 0 0 2px var(--cream), 0 0 0 3.5px var(--gold); }
+  @media (hover: hover) { span.rd[data-tip]:hover::before { transform: scale(1.3); } }
+
+  /* A done dot's tag (Dec 21 2026, C of the canvas "Il Mazzo — hovering over the round's dots"): under the dot, the
+     answer and its prompt; on a miss what you typed, struck through, first. showDotTip places it inside the bar. */
+  .rd-tip { position: absolute; z-index: 30; top: 0; left: 0; max-width: min(360px, 100%); padding: 8px 14px 9px; display: flex; flex-direction: column; gap: 5px;
+    background: var(--paper); border: 1px solid rgba(28, 22, 17, 0.18); border-radius: 6px; box-shadow: 0 16px 26px -14px rgba(28, 22, 17, 0.5); pointer-events: none; text-align: left; }
+  .rd-tip[hidden] { display: none; }
+  .rd-tip::before { content: ''; position: absolute; top: -6px; left: calc(var(--tip-x, 50%) - 5px); width: 10px; height: 10px; background: var(--paper);
+    border-left: 1px solid rgba(28, 22, 17, 0.18); border-top: 1px solid rgba(28, 22, 17, 0.18); transform: rotate(45deg); }
+  .rd-tip-head { font: 500 9px/1 'JetBrains Mono', monospace; letter-spacing: 0.16em; text-transform: uppercase; color: #6e604f; }
+  .rd-tip-line { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 10px; row-gap: 2px; }
+  .rd-tip-typed, .rd-tip-ans { font: italic 600 21px/1.15 'Cormorant Garamond', serif; color: var(--ink); }
+  .rd-tip-typed { color: rgb(169, 77, 59); text-decoration-thickness: 1.5px; }   /* the miss dot's red */
+  .rd-tip-to { font-size: 14px; color: #6e604f; }
+  .rd-tip-cue { font-size: 13px; color: var(--ink-soft); }
+  .rd-tip-new { font: 500 9px/1 'JetBrains Mono', monospace; letter-spacing: 0.14em; text-transform: uppercase; color: #7f6128; }
 
   /* A round past the edge (Dec 2026, C of the canvas): the whole round as a rail under the dots (click or drag
      along it; no box for the stretch shown), and on a computer an arrow at each end. drawDots sets .over and .slide. */
@@ -508,37 +524,6 @@
     color: var(--ink-faded);
     font-style: italic;
   }
-
-  /* ===== Translation direction toggle (game controls) ===== */
-  .direction-toggle {
-    display: inline-flex;
-    border: 1px solid rgba(28, 22, 17, 0.18);
-    border-radius: 3px;
-    overflow: hidden;
-  }
-
-  .direction-toggle button {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 0.04em;
-    padding: 4px 9px;
-    background: var(--paper);
-    color: var(--ink-soft);
-    border: none;
-    cursor: pointer;
-  }
-
-  .direction-toggle button + button {
-    border-left: 1px solid rgba(28, 22, 17, 0.18);
-  }
-
-  .direction-toggle button.active {
-    background: var(--ink);
-    color: var(--paper);
-    cursor: default;
-  }
-
-  .direction-toggle button:not(.active):hover { color: var(--ink); }
 
   .override-btn {
     display: block;
@@ -1795,7 +1780,8 @@
   /* Pinned: beside the round, not over it — the round moves over to make room */
   .chart-overlay.pinned { background: transparent; pointer-events: none; }
   .chart-overlay.pinned .chart-sheet { pointer-events: auto; animation: none; box-shadow: -1px 0 0 rgba(28, 22, 17, 0.12), -8px 0 24px rgba(28, 22, 17, 0.06); }
-  @media (min-width: 1000px) { body.chart-docked { padding-right: 440px; } }
+  /* The round stays centred while it clears the 420px sheet by 20px (from 1540px wide); narrower, it moves left only as far as it must */
+  @media (min-width: 1000px) { body.chart-docked { padding-right: clamp(20px, 1560px - 100vw, 440px); } }
   @media (max-width: 999px) {   /* no room beside the card: below the round instead */
     body.chart-docked { flex-wrap: wrap; align-content: flex-start; }
     .chart-overlay.pinned { position: static; flex-basis: 100%; display: block; pointer-events: auto; margin-top: 28px; }
@@ -2141,15 +2127,18 @@
   #controls .trim-slider input[type="range"] { flex: 1; width: auto; min-width: 80px; }
   #controls .trim-name { font: 500 10px 'JetBrains Mono', monospace; letter-spacing: 0.12em; text-transform: uppercase; color: #6f6152; }
   #controls .trim-value { font: 500 12px 'JetBrains Mono', monospace; }
-  #controls .direction-toggle { display: flex; flex: 0 0 220px; }
-  #controls .direction-toggle[hidden] { display: none; }
-  #controls .direction-toggle button { flex: 1; min-height: 38px; }
-  #controls .band-acts { display: flex; flex-wrap: wrap; gap: 6px; }
-  .band-btn { display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 12px; border: 1px solid rgba(28, 22, 17, 0.16); border-radius: 6px;
-    background: var(--paper); color: var(--ink); font: italic 600 17px/1 'Cormorant Garamond', serif; white-space: nowrap; cursor: pointer; }
-  .band-btn:hover { border-color: rgba(28, 22, 17, 0.4); }
+  /* The things to do, a menu (Dec 19 2026, D of the canvas "Il Mazzo — the round menu without the direction"): a row each,
+     its name and a line on what it does, between hairlines */
+  #controls .band-acts { display: flex; flex-direction: column; margin: 0 -8px; }
+  .band-btn { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 0 8px; border: 0; border-top: 1px solid rgba(28, 22, 17, 0.1);
+    background: none; color: var(--ink); text-align: left; cursor: pointer; }
+  .band-btn:hover { background: rgba(28, 22, 17, 0.04); }
+  .band-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
   .band-btn[hidden] { display: none; }
-  .band-btn .chart-glyph { font-style: normal; font-size: 16px; line-height: 1; }
+  .band-btn > svg, .band-btn .chart-glyph { flex: none; width: 17px; }
+  .band-btn .chart-glyph { font-style: normal; font-size: 16px; line-height: 1; text-align: center; }
+  .band-name { flex: none; width: 150px; font: italic 600 18px/1.1 'Cormorant Garamond', serif; }
+  .band-line { min-width: 0; font: 13px/1.35 'DM Sans', sans-serif; color: var(--ink-soft); }
   @media (max-width: 600px) {
     /* a phone's round: the short name (Avverbi); the whole name stays the page's heading for a screen reader */
     .container[data-view="game"] > header .head-name { display: flex; align-items: center; min-width: 0; }
@@ -2166,10 +2155,11 @@
     .container.menu-open[data-round="1"][data-view="game"] #controls { transform: none; transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); }
     .container.own-kb[data-round="1"][data-view="game"] #controls { box-sizing: border-box; min-height: var(--sheet-h, 0px); gap: 16px; }
     .container[data-round="1"][data-view="game"] #controls::before { content: ''; align-self: center; flex: none; width: 36px; height: 4px; border-radius: 2px; background: rgba(28, 22, 17, 0.22); }
-    #controls .direction-toggle { flex: 1 1 100%; }
-    #controls .band-acts { flex-wrap: nowrap; }
-    #controls .band-btn { flex: 1 1 0; min-width: 0; height: auto; min-height: 46px; flex-direction: column; justify-content: center; gap: 3px; padding: 4px; font-size: 14.5px;
-      white-space: normal; text-align: center; line-height: 1.05; }
+    #controls .band-acts { margin: -4px -6px 0; }
+    #controls .band-btn { display: grid; grid-template-columns: 17px minmax(0, 1fr); align-content: center; gap: 3px 12px; min-height: 52px; padding: 4px 8px; }
+    #controls .band-btn > svg, #controls .band-btn .chart-glyph { grid-row: 1 / span 2; align-self: center; }
+    #controls .band-name { width: auto; font-size: 17px; }
+    #controls .band-line { font-size: 12px; }
   }
   @media (prefers-reduced-motion: reduce) { .container[data-round="1"][data-view="game"] #controls, .container[data-round="1"][data-view="game"] .round-veil { transition: none; } }
   /* the card turns over to show its feedback */
@@ -2831,12 +2821,17 @@
 
   /* Le regole (Nov 2026): the section's chart, from a button by its title */
   .title-block .title { display: inline-block; vertical-align: middle; }
-  .rules-btn { display: inline-flex; align-items: center; justify-content: center; vertical-align: 4px; width: 30px; height: 30px; margin-left: 8px; padding: 0; border: 1px solid rgba(28, 22, 17, 0.2); border-radius: 50%;
-    background: transparent; color: var(--ink); cursor: pointer; }   /* Le regole (Dec 2026): a book by the section's name; its title and label say what it is */
-  .rules-btn:hover { border-color: var(--ink); }
+  .rules-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; vertical-align: 4px; width: 30px; height: 30px; margin-left: 8px; padding: 0; border: 0; border-radius: 50%;
+    background: transparent; color: var(--ink-soft); cursor: pointer; }   /* Le regole (Dec 2026): a book by the section's name; its title and label say what it is */
+  /* Smaller and softer (Dec 19 2026, Nassim: at 30px, in full ink, it was too loud): a 24px ring and a 12px book, in
+     the soft ink. The button keeps its 30px (36px on a phone), so the hit area and the line's height don't change. */
+  .rules-btn::before { content: ''; position: absolute; inset: 3px; border: 1px solid rgba(28, 22, 17, 0.16); border-radius: 50%; }
+  .rules-btn svg { width: 12px; height: 12px; }
+  .rules-btn:hover { color: var(--ink); }
+  .rules-btn:hover::before { border-color: var(--ink); }
   .rules-btn[hidden], .container:not([data-view="setup"]) .rules-btn { display: none; }
   .chart-overlay.from-setup .chart-pin { display: none; }
-  @media (max-width: 600px) { .rules-btn { width: 36px; height: 36px; vertical-align: 2px; } }
+  @media (max-width: 600px) { .rules-btn { width: 36px; height: 36px; vertical-align: 2px; } .rules-btn::before { inset: 4px; } .rules-btn svg { width: 14px; height: 14px; } }   /* a 28px ring in a 36px button */
 
   /* The hand (Nov 2026): a card hovered or focused comes to the top; the fan stays inside its sheet and clear of the + Add slot */
   .hand-card { z-index: var(--z, auto); }
@@ -3635,22 +3630,21 @@
      section heading", Pke29ZFqrf31c5aUGgAaBA) =====
      In the setup view the header lines up with the map's rows: the name (24px, Le regole a book beside it) with the
      Practise switch as words under it (nothing in a section without one: then the name and the book are one line) | four of the key's samples over the squares, the rest
-     behind ⓘ | "known" over the % | the buttons' column. One dark rule under it, then the rows; the persons (infinito
+     behind ⓘ | over the % (no "known" there since Dec 19 2026, Nassim: it's plain what the % is) | the buttons' column. One dark rule under it, then the rows; the persons (infinito
      first) are a slim row under the rule. No "La mappa ·" line, no "Il Mazzo ·" subtitle. Narrow, the samples fold into
      ⓘ key; on a phone, the name on the left and ⓘ key on the right. */
-  .head-sub, .head-key, .head-known { display: none; }
+  .head-sub, .head-key { display: none; }
   .container[data-view="setup"] > header { display: block; margin-bottom: 18px; padding-bottom: 0; }
   .container[data-view="setup"][data-map="1"] > header, .container[data-view="setup"]:has(.rc-home) > header { margin-bottom: 0; }
   .container[data-view="setup"] > header .title-block { display: grid; grid-template-columns: minmax(0, max-content) minmax(0, 1fr) 52px 48px; column-gap: 12px; align-items: end; padding: 0 6px 9px 8px; }
-  /* the last column is the map's button column (its 44px card, the row's gaps, less this grid's gap), so "known" sits over the %; one more card while a topic fades */
+  /* the last column is the map's button column (its 44px card, the row's gaps, less this grid's gap), so the key ends where the squares do; one more card while a topic fades */
   .container[data-view="setup"]:has(.map-rows.has-ripassa) > header .title-block { grid-template-columns: minmax(0, max-content) minmax(0, 1fr) 52px 100px; }
   .container[data-view="setup"] > header .title { font-size: 24px; line-height: 1.05; vertical-align: middle; }
   .container[data-view="setup"] > header .subtitle { display: none; }
   .container[data-view="setup"] > header .head-name { display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; }
-  .container[data-view="setup"] > header .head-name .rules-btn { margin-left: 0; }
+  .container[data-view="setup"] > header .head-name .rules-btn { margin-left: -3px; }   /* the ring, inset 3px in its button, 10px from the name */
   .container[data-view="setup"] .head-sub:not([hidden]) { display: block; flex-basis: 100%; margin-top: 3px; }
   .container[data-view="setup"] .head-key:not([hidden]) { display: flex; flex-wrap: nowrap; align-items: center; gap: 4px 10px; container-type: inline-size; padding-bottom: 3px; font: 10px/1.35 'JetBrains Mono', monospace; color: var(--ink-soft); }
-  .container[data-view="setup"] .head-known:not([hidden]) { display: block; padding-bottom: 4px; text-align: center; font: 9.5px 'JetBrains Mono', monospace; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); }
   .head-switch { display: flex; flex-wrap: wrap; align-items: baseline; row-gap: 2px; }
   .head-switch .mode-option { flex: none; padding: 1px 0; border: 0; border-radius: 0; background: none; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 15.5px; letter-spacing: 0; text-transform: lowercase; color: #6f604f; }
   .head-switch .mode-option + .mode-option::before { content: '·'; display: inline-block; margin: 0 8px; color: var(--ink-faded); }
@@ -3687,25 +3681,23 @@
   .head-persons .person-hint:empty { display: none; }
   .container[data-view="setup"] .noun-map { margin-top: 0; padding-top: 0; border-top: 0; }
   .container[data-view="setup"] .noun-map .map-rows, .container[data-view="setup"] .rc-home .map-rows { border-top: 0; }
-  @media (min-width: 601px) {   /* with a Practise switch under the name, the key takes a line of its own under it, "known" beside it */
-    .container[data-view="setup"] > header .title-block:has(.head-sub:not([hidden])) { row-gap: 8px; }
-    .container[data-view="setup"] > header .title-block:has(.head-sub:not([hidden])) > .head-name { grid-column: 1 / 3; }
-    .container[data-view="setup"] > header .title-block:has(.head-sub:not([hidden])) > .head-key { grid-column: 1 / 3; grid-row: 2; }
-    .container[data-view="setup"] > header .title-block:has(.head-sub:not([hidden])) > .head-known { grid-column: 3; grid-row: 2; }
+  @media (min-width: 601px) {   /* the key takes a line of its own under the name (and the switch):
+                                   every section with a key (Dec 2026, Nassim chose A of the canvas "Il Mazzo — the key on a line of its own") */
+    .container[data-view="setup"] > header .title-block:has(.head-key:not([hidden])) { row-gap: 8px; }
+    .container[data-view="setup"] > header .title-block:has(.head-key:not([hidden])) > .head-name { grid-column: 1 / 3; }
+    .container[data-view="setup"] > header .title-block:has(.head-key:not([hidden])) > .head-key { grid-column: 1 / 3; grid-row: 2; align-self: center; padding-bottom: 0; }
   }
-  @media (max-width: 730px), (min-width: 900px) and (max-width: 1112px) {   /* a narrow column: the samples fold into ⓘ key */
+  @media (max-width: 600px) {   /* a phone: the name and ⓘ key share a row, the samples behind it */
     .head-key .hk-samples { display: none; }
     .head-more .hk-word { display: inline; }
   }
-  /* Folded, ⓘ key sits at the left of its column, just after the name (or under it): the key opens rightwards, into
-     the page — hung from its right edge it ran off the window's left side (Dec 2026). A phone keeps ⓘ key at the right. */
-  @media (min-width: 601px) and (max-width: 730px), (min-width: 900px) and (max-width: 1112px) {
-    .head-more-panel { left: -8px; right: auto; }
-  }
+  /* From 601px the key has a line of its own, so its samples show wherever they fit on it: only the container query
+     above folds them, below 380px (until Dec 19 2026 they folded at set widths, ≤730px and 900–1112px, when they shared
+     the name's line). Folded, ⓘ key sits at the line's left: its panel opens rightwards, into the page — hung from its
+     right edge it ran off the window's left side (Dec 2026). A phone keeps ⓘ key at the right. */
   @container (max-width: 380px) { .head-key .head-more-panel { left: -8px; right: auto; } }
   @media (max-width: 600px) {
     .container[data-view="setup"] > header .title-block { grid-template-columns: minmax(0, 1fr) auto; column-gap: 10px; padding: 0 4px 8px; }
-    .container[data-view="setup"] .head-known:not([hidden]) { display: none; }
     .container[data-view="setup"] .head-key:not([hidden]) { container-type: normal; }   /* its column is as wide as its words: a size container would have none */
     .head-persons:not([hidden]) { gap: 6px 12px; padding: 8px 4px; }
   }
@@ -3764,15 +3756,14 @@
   /* IT → EN, locked till 80% (Dec 2026, option B of the canvas "Il Mazzo — locking Italian → English"): a padlock and a
      bar filling to 80% inside the button, which can't be chosen; why, in a pop-out (fixed, on the body) so nothing in the
      dock or the round menu moves. The bar and the lock show only while locked, and for a moment as it opens. */
-  #direction-toggle [data-direction="it-en"], .direction-toggle [data-dir="it-en"] { position: relative; }
+  #direction-toggle [data-direction="it-en"] { position: relative; }
   .lock-ico { display: none; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; fill: none; stroke: currentColor; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
   .lock-bar { display: none; position: absolute; left: 14px; right: 14px; bottom: 5px; height: 3px; border-radius: 2px; background: rgba(28, 22, 17, 0.1); overflow: hidden; }
   .lock-bar i { display: block; height: 100%; width: calc(var(--lock-fill, 0) * 100%); border-radius: inherit; background: #b5703f; }
-  .direction-toggle .lock-bar { left: 8px; right: 8px; bottom: 2px; height: 2px; }
   .locked .lock-ico, .just-opened .lock-ico { display: inline-block; }
   .locked .lock-bar, .just-opened .lock-bar { display: block; }
-  .mode-option.locked, .direction-toggle button.locked { color: #b3a593; cursor: not-allowed; }
-  .mode-option.locked:hover, .direction-toggle button.locked:hover { color: #9c8b77; }
+  .mode-option.locked { color: #b3a593; cursor: not-allowed; }
+  .mode-option.locked:hover { color: #9c8b77; }
   .locked.nudge { color: var(--terracotta); animation: lock-nudge 0.42s ease-out; }
   @keyframes lock-nudge { 0%, 100% { transform: none; } 20% { transform: translateX(-3px); } 40% { transform: translateX(3px); } 60% { transform: translateX(-2px); } 80% { transform: translateX(2px); } }
   .just-opened { color: var(--olive) !important; }
@@ -4359,6 +4350,33 @@
   #answer.interim ~ .kb-mirror .kb-line { color: var(--ink-faded); font-style: italic; }
   @media (prefers-reduced-motion: reduce) { .kb-new, .kb-caret, #answer.retype-miss ~ .kb-mirror { animation: none; } }
 
+  /* English → Vietnamese under the squares (Dec 2026, as Il Mazzo): a bare 4px line — known that way, to work on, not tried —
+     its numbers in its title. A locked topic keeps the line's space, nothing drawn, so a both-ways map's rows are one height.
+     The strip is as wide as its squares (shrink to fit, up to the column), so the line under a short topic is too. */
+  .map-head .map-strip { justify-self: start; }
+  .map-back-line { flex: 0 0 100%; height: 10px; padding: 3px 0; box-sizing: border-box; }   /* 10px to hover, 4px drawn */
+  .map-back-line.open { background: linear-gradient(90deg, rgb(128, 130, 70) 0 var(--k), rgb(205, 150, 128) var(--k) var(--w), rgba(28, 22, 17, 0.1) var(--w)) content-box; }
+  .map-key .mk-line { width: 16px; height: 4px; background: linear-gradient(90deg, rgb(128, 130, 70) 0 55%, rgb(205, 150, 128) 55% 80%, rgba(28, 22, 17, 0.14) 80%); }
+
+  /* ===== Shuffle in the card's corner (Dec 21 2026, as Il Mazzo's Mescola: F of the canvas *Il Mazzo — Mescola on the card screen*, with the round menu's
+     circling arrows) =====
+     Top left, opposite №, in the corner's own grey type: the mark and the word on a computer, the mark alone on a phone (the word
+     stays for screen readers). Not on the back, where the question takes that corner. A streak moves along to make room. */
+  .card-shuffle { top: 10px; left: 12px; display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border: 0; border-radius: 4px;
+    background: none; color: var(--ink-faded); font: 500 10px/1 'JetBrains Mono', monospace; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; }
+  .card-shuffle svg { width: 12px; height: 12px; flex: none; }
+  .card-shuffle:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; color: var(--ink); }
+  @media (hover: hover) { .card-shuffle:hover { color: var(--ink); background: rgba(28, 22, 17, 0.06); } }
+  .card.card-peek > .card-shuffle, .card:has(> .feedback:not(.hidden)) > .card-shuffle { display: none; }
+  #game-area > .card > .streak-flag { left: 118px; }
+  #game-area > .card:has(> .feedback:not(.hidden)) > .streak-flag { left: 22px; }
+  @media (max-width: 600px) {
+    .card-shuffle { top: 4px; left: 6px; width: 40px; height: 40px; padding: 0; justify-content: center; }
+    .card-shuffle svg { width: 15px; height: 15px; }
+    .card-shuffle-word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    #game-area > .card > .streak-flag { left: 50px; }
+  }
+
   /* ===== The card as a playing card (Dec 13 2026, as Il Mazzo: Nassim chose C1 of the canvas *Il Mazzo — the card as real card*) =====
      A plain face with no frame (Nassim dropped C1's linen, whose crossed lines read as little squares, then both of its
      printed frame lines) and, in a round, the next two cards of the deck lying askew beneath it. The corner marks stay
@@ -4407,4 +4425,3 @@
   .card:has(> .feedback:not(.hidden)) .prompt :is(.en-split, .en-m, .en-hint, .en-br) { display: inline; }
   .card:has(> .feedback:not(.hidden)) .prompt .en-hint { margin: 0; font: inherit; color: var(--ink-faded); }
   .card:has(> .feedback:not(.hidden)) .prompt .en-sep::before { content: ' · '; }
-

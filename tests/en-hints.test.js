@@ -27,7 +27,7 @@ ok(B.ev("enCardHTML('<b>x</b> (<i>y</i>)')").includes('&lt;b&gt;x') && !/<[bi]>/
 ok(B.errors.length === 0 && B.warns.length === 0, 'no errors or warnings');
 
 // ---- On the card: the prompt, and the answer after a miss ----
-B = boot({ 'flipcards-subject': 'nouns' });
+B = boot({ 'bo-bai:flipcards-subject': 'nouns' });
 B.ev("selectedNouns = new Set(['ice cream', 'butter']); updateReadout();");
 B.d.getElementById('start-btn').click();
 const at = k => B.ev(`index = deck.findIndex(c => c.noun === ${JSON.stringify(k)}); render();`);

@@ -4636,7 +4636,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     'hands free': ['rảnh tay', 'Bộ Bài reads your hand aloud, the English then the Vietnamese, on a loop. Nothing to type: for a walk or the washing-up.'],
     exit: ['thoát', 'Back to your cards.'],
     repeats: ['số lần lặp', 'How many times each card is said, the English then the Vietnamese. Tap for one more; after 10, back to 1.'],
-    'this round': ['vòng này', 'How many cards, which way; shuffle, pick or save this deck.'],
+    'this round': ['vòng này', 'How many cards; choose from this deck, or save it.'],
     shuffle: ['xáo bài', 'Deal this deck again, in a new order.'],
     choose: ['chọn', 'Pick which of this deck’s cards to practise.'],
     save: ['lưu', 'Keep this exact deck, to pick up from To do next time.'],
@@ -5312,20 +5312,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       (THEMES || []).forEach(t => { if (t.sub && hand.has(t.sub)) hand.add(t.key); });   // a topic with rows inside: its rows
       held.push(...lockHolding(s, shut, hand));
     });
-    return lockOf(held);
-  }
-  function roundLock() {   // the round's own cards (the round menu's switch): locked if any of them isn't open
-    if (window.MAZZO_IT_EN_OPEN) return LOCK_OPEN;
-    const shut = new Map();
-    for (const c of deck) {
-      const s = c.subject || subject;
-      if (!bothWays(s)) continue;
-      if (!shut.has(s)) shut.set(s, { keys: openKeys(s), words: new Set() });
-      const x = shut.get(s);
-      if (!x.keys.has(c.noun)) x.words.add(c.noun);
-    }
-    const held = [];
-    for (const [s, x] of shut) if (x.words.size) held.push(...lockHolding(s, [...x.words], s === subject && !reviewMode ? new Set(syncDeckTopics()) : new Set()));
     return lockOf(held);
   }
   function lockWhy(L) {   // a locked button's why, in words (its aria-label; under the option in a phone's list)
@@ -6441,7 +6427,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (!btn) return;
     const k = chartKey();
     btn.hidden = !k;
-    if (k) btn.innerHTML = `<span class="chart-glyph" aria-hidden="true">▦</span> <span class="band-word">${CHART_TITLES[k]}</span>`;   // reads ▦ Title; on a phone the ▦ sits over the word like the band's icons
+    if (k) btn.innerHTML = `<span class="chart-glyph" aria-hidden="true">▦</span><span class="band-name">${CHART_TITLES[k]}</span><span class="band-line">This card’s chart, as in Le regole</span>`;   // a row of the round's menu, as its others
     syncPinnedChart();
   }
   // Pinned (Nov 2026): the drawer stays open beside the round instead of over it — no
@@ -7943,9 +7929,10 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // The section's heading (Dec 2026, Nassim chose D2 of the canvas "Il Mazzo — a quieter section heading",
   // Pke29ZFqrf31c5aUGgAaBA): in the setup view the header is the map's column heads — the name (and Le regole, a book
   // beside it), under it the Practise switch as words (or a short description where there's no switch), the key's
-  // four samples over the squares (the rest behind its ⓘ), "known" over the %. No "La mappa ·" line, no "Il Mazzo ·".
+  // four samples on a line of their own under those (the rest behind its ⓘ). No "La mappa ·" line, no "Il Mazzo ·".
+  // No "known" over the % either (Dec 19 2026, Nassim: it's plain what the % is).
   function renderSectionHead(cfg, modeOptions, currentMode) {
-    const sub = document.getElementById('head-sub'), key = document.getElementById('head-key'), known = document.getElementById('head-known');
+    const sub = document.getElementById('head-sub'), key = document.getElementById('head-key');
     if (!sub) return;
     // the Practise switch under the name; a section without one has nothing there (Dec 2026, Nassim: the short
     // descriptions added nothing), so its name and the book sit on one line
@@ -7955,7 +7942,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     sub.hidden = !modeOptions;
     const keyed = !!(cfg.map || cfg.racconti);
     key.innerHTML = keyed ? headKeyHTML(subject) : '';
-    key.hidden = known.hidden = !keyed;
+    key.hidden = !keyed;
   }
   function headKeyHTML(s) {
     return `<span class="hk-samples">`
@@ -8601,7 +8588,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       const n = byKey.get(k), s = st[k], seen = s && s.seen > 0 ? s.seen : 0, wrong = seen ? Math.min(s.wrong || 0, seen) : 0;
       const ks = knowState(srs[k], s), last = lastRightOf(srs, back, k), age = last === null ? 0 : Math.max(0, now - last);
       return { key: k, it: n ? n.it : k, en: n ? n.en : '', seen, wrong, rate: seen ? wrong / seen : null, kpct: ks.pct, known: ks.known, why: ks.why,
-               knownBack: back ? knowState(back.srs[k], back.st[k]).known : null, last, age, fade: ks.known && seen ? mapFade(age) : 0 };
+               knownBack: back ? knowState(back.srs[k], back.st[k]).known : null, triedBack: back ? !!(back.st[k] && back.st[k].seen > 0) : null,
+               last, age, fade: ks.known && seen ? mapFade(age) : 0 };
     });
     // The known first — fresh, then fading, the least faded first (Dec 2026) — then the rest green to red (Nov 2026).
     const fadeDays = c => (c.known && c.fade ? c.age : 0);
@@ -8610,11 +8598,11 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const fresh = cells.filter(c => !c.seen && !c.known);
     const seen = tried.reduce((x, c) => x + c.seen, 0), wrong = tried.reduce((x, c) => x + c.wrong, 0);
     const known = cells.filter(c => c.known).length, fading = cells.filter(c => c.fade > 0);
-    const backKnown = back ? cells.filter(c => c.knownBack).length : null;
+    const backKnown = back ? cells.filter(c => c.knownBack).length : null, backTried = back ? cells.filter(c => c.triedBack && !c.knownBack).length : null;
     const need = unlockNeed(cells.length), done = cells.length > 0 && known === cells.length && (!back || backKnown === cells.length) && !fading.length;
     const lasts = cells.map(c => c.last).filter(x => x !== null);
     return { t, cells: [...tried, ...fresh], tried, fresh, seen, wrong, rate: seen ? wrong / seen : null,
-             known, backKnown, pct: cells.length ? Math.round(known / cells.length * 100) : 0,
+             known, backKnown, backTried, pct: cells.length ? Math.round(known / cells.length * 100) : 0,
              need, ways: bothWays(s0) ? (known >= need ? 'open' : 'locked') : null, toGo: Math.max(0, need - known),
              done, freshTill: done && lasts.length ? Math.min(...lasts) + MAP_FRESH : null,
              fading, ripassa: fading.length >= Math.max(5, Math.ceil(known / 4)),   // a quarter of what you know (at least 5 words) is fading: Ripassa takes the row's button
@@ -8659,17 +8647,26 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   }
   // under a topic's name: only completo (Dec 2026, Nassim: the ⇄ / fading line added nothing — the squares, the panel and Ripassa say it)
   function mapNotesHTML(x) { return x.done ? '<span class="map-notes map-done-note">complete · for now</span>' : ''; }
+  // English → Vietnamese under the squares (Dec 2026, as Il Mazzo): a bare line, no words — known, to work on (tried, not
+  // yet known), not tried — its numbers on hover. Only once a topic is open; a locked one keeps the line's space empty, so
+  // every row of a both-ways map is one height. Vietnamese → English is untouched.
+  const mapBackTitle = x => `English → Vietnamese: ${x.backKnown} known · ${x.backTried} to work on · ${x.cells.length - x.backKnown - x.backTried} not tried`;
+  function mapBackLineHTML(x) {
+    if (!x.ways || x.backKnown === null || !x.cells.length) return '';
+    if (x.ways !== 'open') return '<span class="map-back-line"></span>';
+    const n = x.cells.length, k = x.backKnown / n * 100, w = (x.backKnown + x.backTried) / n * 100, f = v => `${+v.toFixed(2)}%`;
+    return `<span class="map-back-line open" style="--k: ${f(k)}; --w: ${f(w)}" title="${escapeHTML(mapBackTitle(x))}"></span>`;
+  }
   const mapRipassaHTML = (x, label) => `<button type="button" class="map-add map-ripassa" data-gloss="review" data-map-ripassa="${x.t.key}" title="Practise the ${x.fading.length} fading words of ${escapeHTML(label)} — your deck stays as it is"><span class="map-card" data-n="${x.fading.length}" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></span><span class="vh">Review · ${x.fading.length}</span></button>`;
   const mapNotKnown = x => x.cells.filter(c => !c.known);
-  function mapWaysBoxHTML(x) {   // the topic's panel: completo with its date, Italian → English open, or how far to it
+  function mapWaysBoxHTML(x) {   // the topic's panel: complete with its date, or English → Vietnamese open
     if (x.done) return `<div class="map-ways-box done"><span class="map-score map-done" aria-hidden="true">${stampSVG(x.freshTill)}</span><div><div class="mwb-head">Complete, for now</div>`
       + `<p>All ${x.cells.length} known${mapBothWords(x)}${x.freshTill !== null ? ` · till about <strong>${mapDayLabel(x.freshTill)}</strong>` : ''}</p></div></div>`;
     if (!x.ways || (SUBJECTS[subject].themes || []).some(o => o.sub === x.t.key)) return '';   // a topic with rows inside: its rows decide
     // one line each (Dec 2026, Nassim: the panel was wordy); How it's scored and the lock's pop-out explain the rest
-    if (x.ways === 'open') return `<div class="map-ways-box open"><div class="mwb-head">⇄ EN → VI open${x.backKnown !== null ? ` · ${x.backKnown} of ${x.cells.length} known that way` : ''}</div></div>`;
-    return x.tried.length ? `<div class="map-ways-box"><div class="mwb-head">⇄ EN → VI opens with ${x.toGo} more known</div></div>` : '';
+    return x.ways === 'open' ? `<div class="map-ways-box open"><div class="mwb-head">⇄ EN → VI open${x.backKnown !== null ? ` · ${x.backKnown} of ${x.cells.length} known that way` : ''}</div></div>` : '';   // a locked topic says nothing (Dec 2026, as Il Mazzo): the key says when it opens
   }
-  const mapKeyMoreHTML = s => `${bothWays(s) ? '<span class="mk mk-ways">⇄ EN → VI opens at 80%</span>' : ''}<span class="mk"><span class="mk-stamp">${stampSVG(null)}</span>complete, for now</span>`;
+  const mapKeyMoreHTML = s => `${bothWays(s) ? '<span class="mk mk-ways"><span class="mk-line" aria-hidden="true"></span>EN → VI opens at 80%</span>' : ''}<span class="mk"><span class="mk-stamp">${stampSVG(null)}</span>complete, for now</span>`;
   // How it's scored as two tables (Dec 17 2026, Nassim: the paragraphs were wordy and unclear): what known needs, then the map's marks
   const howTable = rows => `<table class="how-table"><tbody>${rows.filter(Boolean).map(([k, v]) => `<tr><th scope="row">${k}</th><td>${v}</td></tr>`).join('')}</tbody></table>`;
   const mapHowHTML = s => {
@@ -8690,7 +8687,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
             ['%', `how much of the topic is known${both ? ', Vietnamese → English' : ''}`],
             ['Fading', `known, but not right for a week${both ? ' either way round' : ''} · faint after three · any right answer makes it fresh`],
             ['↻ Review', 'shows when a quarter of a topic’s known words are fading · a round of just those'],
-            both && ['⇄ EN → VI', 'opens for a topic at 80% known Vietnamese → English · your hand’s switch unlocks when every topic in it is open · those answers keep words fresh, not the %'],
+            both && ['⇄ EN → VI', 'opens for a topic at 80% known Vietnamese → English · your hand’s switch unlocks when every topic in it is open · those answers keep words fresh, not the % · the line under an open topic’s squares: known that way, to work on, not tried'],
             ['Postmark', `every word known${both ? ' both ways' : ''}, none fading · dated till the first would fade`],
             verbs && ['Verbs', 'Infinitives only scores the verb, a square each · Conjugations scores every form on its own (<em>I speak</em>, <em>she speaks</em>…), not counted for the verb'],
           ])}`;
@@ -9253,9 +9250,9 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       return `
         <div class="map-row${isOpen ? ' open' : ''}${subs ? ' map-parent' : ''}${x.t.sub ? ' map-sub' : ''}${x.done ? ' done' : ''}" data-topic="${x.t.key}"${x.t.group ? ` data-group="${x.t.group}"` : ''}${x.t.sub ? ` data-sub="${x.t.sub}"` : ''}>
           <div class="map-line">
-          <button type="button" class="map-head" aria-expanded="${isOpen}" aria-label="${escapeHTML(`${x.t.label}, ${x.t.en}: ${x.known} of ${x.cells.length}${unit} known (${mapTopicPct(x)})${x.done ? ', completo per ora' : ''}, ${x.tried.length} practised${x.fading.length ? `, ${x.fading.length} fading` : ''}${!subs && x.ways === 'open' ? ', English → Vietnamese open' : ''}${inDeck ? `, ${inDeck} in your deck` : ''}`)}">
+          <button type="button" class="map-head" aria-expanded="${isOpen}" aria-label="${escapeHTML(`${x.t.label}, ${x.t.en}: ${x.known} of ${x.cells.length}${unit} known (${mapTopicPct(x)})${x.done ? ', complete for now' : ''}, ${x.tried.length} practised${x.fading.length ? `, ${x.fading.length} fading` : ''}${!subs && x.ways === 'open' ? `, English → Vietnamese open${x.backKnown !== null ? `, ${x.backKnown} known that way` : ''}` : ''}${inDeck ? `, ${inDeck} in your deck` : ''}`)}">
             <span class="map-name"><span class="map-it">${x.t.label}</span><span class="map-en">${x.t.en}<span class="map-n"> · ${x.cells.length}${unit}</span></span>${mapNotesHTML(x)}${inDeck ? `<span class="map-indeck">● ${inDeck} in your deck</span>` : ''}</span>
-            ${subs ? `<span class="map-strip map-subs-note" aria-hidden="true">${['', 'one', 'two', 'three', 'four', 'five', 'six'][subs] || subs} patterns ↓</span>` : none ? '<span class="map-strip map-subs-note" aria-hidden="true">no cards yet</span>' : `<span class="map-strip${grouped ? ' map-forms' : ''}" aria-hidden="true">${strip(x)}</span>`}
+            ${subs ? `<span class="map-strip map-subs-note" aria-hidden="true">${['', 'one', 'two', 'three', 'four', 'five', 'six'][subs] || subs} patterns ↓</span>` : none ? '<span class="map-strip map-subs-note" aria-hidden="true">no cards yet</span>' : `<span class="map-strip${grouped ? ' map-forms' : ''}" aria-hidden="true">${strip(x)}${mapBackLineHTML(x)}</span>`}
             ${mapScoreHTML(x)}
           </button>
           ${x.ripassa ? mapRipassaHTML(x, x.t.label) : ''}<button type="button" class="map-add${added ? ' in' : ''}" data-map-toggle="${x.t.key}" aria-pressed="${added}"${none ? ' disabled' : ''} title="${added ? `Take ${escapeHTML(x.t.label)} out of your deck` : `Put all ${x.t.nouns.length} of ${escapeHTML(x.t.label)} in your deck`}"><span class="map-card" data-n="${x.t.nouns.length}" aria-hidden="true"></span><span class="vh">${added ? '✓ In deck' : subs ? '＋ Add all' : '＋ Add'}</span></button>
@@ -10919,6 +10916,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     <div class="card">
       <div class="card-corner streak-flag" id="streak-display"></div>
       <div class="card-corner right">№ <span id="cardnum">001</span></div>
+      <button type="button" class="card-corner card-shuffle" id="reshuffle-btn" data-gloss="shuffle"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg><span class="card-shuffle-word">Shuffle</span></button>
       <div class="card-corner card-section" id="card-section"></div>
       <div class="card-new" id="card-new" hidden></div>
       <div class="verb-meta" id="verb-meta" style="display: none"></div>
@@ -11049,7 +11047,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // caches; when they differ, a banner offers to reload. Checked a few seconds after opening, whenever the
   // page comes back into view, and every ten minutes while in view (where there's a service worker — a real
   // browser; the tests call checkForUpdate themselves).
-  const BUILD = '2026-12-17T19:08Z';
+  const BUILD = '2026-12-22T20:57Z';
   let updateDismissed = false;
   async function checkForUpdate() {
     if (updateDismissed || !/^https?:$/.test(location.protocol) || typeof fetch !== 'function') return;
@@ -11380,6 +11378,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   const dotsPrev = document.getElementById('rd-prev'), dotsNext = document.getElementById('rd-next');
   const DOT_SLOT = 18, DOT_ARROWS = 80;   // a computer's dot slot; both arrows with their gaps
   let dotsFrom = -1, dotsLast = [], dotsAt = '', dotsView = null, dotsSeen = -1, dotsFit = 0, dotsRailBg = '';
+  let dotTip = null, dotTipAt = -1;   // the tag under a hovered dot, and whose (showDotTip)
   function dotsLayout(n, slide) {   // which dots to draw: [from, to), and whether the round runs past the edge
     if (slide) return { from: 0, to: n };
     const full = dotsBar ? dotsBar.clientWidth : 0;
@@ -11392,17 +11391,18 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const words = { ok: 'right', miss: 'missed', free: 'seen' };
     const st = dotState(i), e = roundLog[i];
     const cls = `rd${st ? ` rd-${st}` : ''}${i === index && answered ? ' rd-here' : ''}${i === peekAt ? ' rd-peek' : ''}`;
+    const tip = words[st] && deck[i] ? ` data-tip="${i}"` : '';   // a done card: its tag on hover (dotTipHTML)
     if (canPeek && i !== index && e && e.back && e.key === (deck[i] && deck[i].key)) {
-      return `<button type="button" class="${cls}" data-dot="${i}" aria-pressed="${i === peekAt}" aria-label="Card ${i + 1}, ${words[st]}: see its answer again"></button>`;
+      return `<button type="button" class="${cls}" data-dot="${i}"${tip} aria-pressed="${i === peekAt}" aria-label="Card ${i + 1}, ${words[st]}: see its answer again"></button>`;
     }
     if (canPeek && i === index && peekAt >= 0) return `<button type="button" class="${cls}" data-dot="${i}" aria-label="Back to card ${i + 1}, the one you're on"></button>`;   // looking back: your card's ring takes you home
-    return `<span class="${cls}" aria-hidden="true"></span>`;
+    return `<span class="${cls}"${tip} aria-hidden="true"></span>`;
   }
   function drawDots() {
     if (!dotsEl) return;
     const n = deck.length, slide = !!(dotsSlideQuery && dotsSlideQuery.matches), canPeek = container.dataset.view === 'game';
     if (index !== dotsSeen) { dotsView = null; dotsSeen = index; }   // a new card: back to following it
-    const L = dotsLayout(n, slide);
+    const L = dotsLayout(n, slide), moved = L.from !== dotsFrom;
     dotsEl.classList.toggle('slide', slide);
     if (dotsBar) dotsBar.classList.toggle('slide', slide);
     const next = [];
@@ -11417,6 +11417,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (slide && at !== dotsAt) dotsToCurrent(dotsAt.startsWith(`${index - 1}/${n}/`));   // a new card: bring its dot into view (gliding from the last)
     dotsAt = at;
     drawRail(n, slide ? dotsEl.scrollWidth > dotsEl.clientWidth + 1 : !!L.over);
+    if (dotTipAt >= 0) { if (moved) hideDotTip(); else showDotTip(dotTipAt); }   // the dot's tag follows a redraw; a paged row drops it
   }
   const RAIL_COLOUR = { ok: DOT_OK, miss: DOT_MISS, free: 'var(--gold)', now: 'var(--ink)', '': 'rgba(28, 22, 17, 0.14)' };
   function drawRail(n, over) {   // the whole round, a sliver a card
@@ -11516,6 +11517,73 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const i = Number(dot.dataset.dot);
     if (i === peekAt || i === index) closePeek(true); else openPeek(i);
   });
+  // Hovering over a done dot (Dec 21 2026, Nassim chose C of the canvas "Il Mazzo — hovering over the round's dots",
+  // LyD5k18PiRDoMmFnzqw4Jm, over a plain tag, a small copy of the back, a line under the dots and a lens): a tag under
+  // it with the answer and, smaller, the card's prompt; on a miss, what you typed struck through first (a skip says so);
+  // a new word's free look says new. A mouse shows it, or a keyboard's focus; a finger taps as before. The card you're
+  // on and those to come show nothing. What you typed lives in roundLog only, for the round: nothing is saved.
+  function dotTipHTML(i) {
+    const st = dotState(i), c = deck[i];
+    if (!c || !st || st === 'now') return '';
+    const e = roundLog[i], logged = !!(e && e.key === c.key);
+    const dir = cardDir(c);   // a resumed round logged nothing: the way the card would ask
+    const itEn = logged && e.itEn !== undefined ? e.itEn : (dir === 'it-en' && c.type !== 'pron') || (dir === 'listen' && !!c.num);
+    const it = String(c.italian || ''), en = enWords(c.english).trim();
+    const ans = itEn ? en : it, cue = itEn ? it : en, itAttr = ' lang="en-GB"';
+    let head = '', typed = '';
+    if (st === 'miss' && logged && e.skip) head = 'skipped';
+    else if (st === 'miss' && logged && e.typed) {
+      head = 'you wrote';
+      typed = `<s class="rd-tip-typed"${itEn ? '' : itAttr}>${escapeHTML(e.typed)}</s><span class="rd-tip-to">→</span>`;
+    }
+    const sj = SUBJECTS[c.subject || subject], fresh = st === 'free' ? `<span class="rd-tip-new">new ${escapeHTML((sj && sj.itemWord) || 'word')}</span>` : '';
+    return (head ? `<span class="rd-tip-head">${head}</span>` : '')
+      + `<span class="rd-tip-line">${typed}<span class="rd-tip-ans"${itEn ? '' : itAttr}>${escapeHTML(ans)}</span>`
+      + (cue ? `<span class="rd-tip-cue"${itEn ? itAttr : ''}>${escapeHTML(cue)}</span>` : '') + `${fresh}</span>`;
+  }
+  function showDotTip(i) {
+    const html = dotsBar ? dotTipHTML(i) : '';
+    const dot = html && dotsEl.querySelector(`[data-tip="${i}"]`);
+    if (!dot) { hideDotTip(); return; }
+    if (!dotTip) {
+      dotTip = document.createElement('div');
+      dotTip.className = 'rd-tip';
+      dotTip.id = 'rd-tip';
+      dotTip.setAttribute('aria-hidden', 'true');   // the dot's own label says right or missed
+      dotsBar.append(dotTip);
+    }
+    if (dotTip.dataset.html !== html) { dotTip.innerHTML = html; dotTip.dataset.html = html; }
+    dotTip.style.left = '0px';   // measured at full width, then placed under the dot, inside the bar
+    dotTip.hidden = false;
+    dotTipAt = i;
+    const b = dotsBar.getBoundingClientRect(), r = dot.getBoundingClientRect(), w = dotTip.offsetWidth;
+    const cx = r.left + r.width / 2 - b.left, left = Math.max(0, Math.min(cx - w / 2, b.width - w));
+    dotTip.style.left = `${Math.round(left)}px`;
+    dotTip.style.top = `${Math.round(r.bottom - b.top + 6)}px`;
+    dotTip.style.setProperty('--tip-x', `${Math.round(cx - left)}px`);
+  }
+  function hideDotTip() {
+    dotTipAt = -1;
+    if (dotTip) dotTip.hidden = true;
+  }
+  if (dotsEl) {
+    const tipOf = e => (e.target && e.target.closest ? e.target.closest('[data-tip]') : null);
+    dotsEl.addEventListener('pointerover', e => {
+      if (e.pointerType !== 'mouse') return;
+      const t = tipOf(e);
+      if (t) showDotTip(Number(t.dataset.tip)); else hideDotTip();
+    });
+    dotsEl.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') hideDotTip(); });
+    dotsEl.addEventListener('pointerdown', hideDotTip);   // a click opens the whole back; a finger never shows it
+    dotsEl.addEventListener('focusin', e => {   // the keyboard's focus, not a click's or a tap's
+      const t = tipOf(e);
+      let keys = false;
+      try { keys = !!t && t.matches(':focus-visible'); } catch (_) { /* an old browser: no tag */ }
+      if (keys) showDotTip(Number(t.dataset.tip));
+    });
+    dotsEl.addEventListener('focusout', hideDotTip);
+    dotsEl.addEventListener('scroll', hideDotTip, { passive: true });   // a phone's row slid away from it
+  }
   gameArea.addEventListener('input', e => { if (peekAt >= 0 && e.target.id === 'answer') closePeek(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && peekAt >= 0) { e.preventDefault(); closePeek(true); } });
   window.addEventListener('resize', () => { if (container.dataset.view === 'game' || container.dataset.view === 'complete') drawDots(); });
@@ -11544,6 +11612,39 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     };
     (window.requestAnimationFrame || (f => setTimeout(f, 16)))(go);   // after the next card is drawn: no dropped first frame
   }
+  // Shuffle (Il Mazzo's Mescola), in the card's top-left corner (Dec 21 2026, F of the canvas "Il Mazzo — Mescola on the card screen", with the round
+  // menu's circling arrows, which Nassim chose over five other marks): the same deck dealt again from card 1, as the band's Mescola
+  // did. The round restarts at once (startGame); only the picture moves, a cut of the deck in a little over half a second: the
+  // face you had slides off one way and under, the new first card the other way and back on top. None with reduced motion.
+  function shuffleRound() {
+    const old = gameArea.querySelector('.card:not(.card-ghost):not(.card-peek)');
+    const still = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const ghost = old && !still && typeof old.animate === 'function' ? old.cloneNode(true) : null;
+    const at = ghost && { left: `${old.offsetLeft}px`, top: `${old.offsetTop}px`, width: `${old.offsetWidth}px`, height: `${old.offsetHeight}px` };
+    startGame();
+    const card = gameArea.querySelector('.card:not(.card-ghost):not(.card-peek)');
+    if (!ghost || !card) return;
+    ghost.removeAttribute('id');
+    ghost.querySelectorAll('[id]').forEach(el => el.removeAttribute('id'));
+    ghost.classList.add('card-ghost');
+    ghost.setAttribute('aria-hidden', 'true');
+    ghost.inert = true;
+    Object.assign(ghost.style, at, { position: 'absolute', margin: '0', zIndex: '3', pointerEvents: 'none', willChange: 'transform, opacity' });
+    gameArea.appendChild(ghost);
+    const timing = { duration: 560, easing: 'cubic-bezier(0.45, 0, 0.25, 1)' };
+    ghost.animate([   // the old face: out to the left, then under the new card as they close, fading
+      { transform: 'none', opacity: 1, zIndex: 3 },
+      { transform: 'translate(-18%, 5px) rotate(-5deg)', opacity: 1, zIndex: 3, offset: 0.46 },
+      { transform: 'translate(-17%, 5px) rotate(-4.5deg)', opacity: 1, zIndex: 1, offset: 0.5 },
+      { transform: 'translate(0, 4px) rotate(-1deg)', opacity: 0, zIndex: 1 },
+    ], { ...timing, fill: 'forwards' }).finished.then(() => ghost.remove(), () => ghost.remove());
+    card.animate([   // the new first card: out to the right from under it, then back in on top
+      { transform: 'none', zIndex: 2 },
+      { transform: 'translate(18%, -3px) rotate(4deg)', zIndex: 2, offset: 0.46 },
+      { transform: 'none', zIndex: 2 },
+    ], timing);
+  }
+  gameArea.addEventListener('click', e => { if (e.target.closest && e.target.closest('#reshuffle-btn')) shuffleRound(); });
   document.addEventListener('click', e => {   // the header's Salta (phones)
     if (e.target.closest && e.target.closest('#skip-top')) {
       const s = document.getElementById('skip-btn');
@@ -11672,53 +11773,40 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     handBarObserver.observe(table);
   }
   // The round's band (Dec 2026, Nassim chose A·3·2 of the canvas "Il Mazzo — a simpler round menu", Yaf2dwGCmWqhnr8sycj6Xk):
-  // under the header, opened by the sliders mark — how many cards, which way, and four things to do. The way out is Esci, in the header.
+  // under the header, opened by the sliders mark — how many cards, then the things to do. The way out is Esci, in the header.
+  // A menu since Dec 19 2026 (D of the canvas "Il Mazzo — the round menu without the direction", 6dEHKLKRBDgVHhUN3REXzB):
+  // no EN → IT switch (the way is chosen on the setup page), and each action a row with a line on what it does.
+  // Mescola left it on Dec 21 2026 for the card's top-left corner (`shuffleRound`).
   const BAND_ICONS = {
-    mix: '<path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/>',
     pick: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>',
     save: '<path d="M7 3h10v18l-5-4-5 4z"/>',
   };
-  const bandIcon = k => `<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${BAND_ICONS[k]}</svg>`;
+  const SAVED_LINE = 'Kept for next time, on the home page';
+  const bandIcon = k => `<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${BAND_ICONS[k]}</svg>`;
   function showGameControls() {
     hideLockPop();
     container.dataset.round = '1';
     controlsEl.innerHTML = `
-      <div class="band-row">
-        <div class="game-trim" id="game-trim"></div>
-        <span class="direction-toggle" role="group" aria-label="Translation direction"${reviewMode ? ' hidden' : ''}>
-          <button type="button" data-dir="en-it" class="${direction === 'en-it' ? 'active' : ''}" aria-pressed="${direction === 'en-it'}">VI → EN</button>
-          <button type="button" data-dir="it-en" class="${direction === 'it-en' ? 'active' : ''}" aria-pressed="${direction === 'it-en'}">${bothWays(subject) ? LOCK_INNER('EN → VI') : 'EN → VI'}</button>
-        </span>
-      </div>
+      <div class="band-row"><div class="game-trim" id="game-trim"></div></div>
       <div class="band-acts">
-        <button type="button" class="band-btn" id="reshuffle-btn" data-gloss="shuffle" title="Deal this deck again, in a new order">${bandIcon('mix')}<span>Shuffle</span></button>
-        ${reviewMode ? '' : `<button type="button" class="band-btn" id="game-focus-btn" data-gloss="choose" title="Pick which cards to practise">${bandIcon('pick')}<span>Choose</span></button>`}
-        <button type="button" class="band-btn" id="save-deck-btn" data-gloss="save" title="Keep this exact deck — pick it up from the home page next time">${bandIcon('save')}<span class="band-word">${savedLive ? '✓ Saved' : 'Save'}</span></button>
+        ${reviewMode ? '' : `<button type="button" class="band-btn" id="game-focus-btn" data-gloss="choose">${bandIcon('pick')}<span class="band-name">Choose</span><span class="band-line">Pick which cards to practise</span></button>`}
+        <button type="button" class="band-btn" id="save-deck-btn" data-gloss="save">${bandIcon('save')}<span class="band-name band-word">${savedLive ? '✓ Saved' : 'Save'}</span><span class="band-line">${savedLive ? SAVED_LINE : 'Keep this deck, on the home page next time'}</span></button>
         <button type="button" class="band-btn chart-btn" id="chart-btn" hidden></button>
       </div>
     `;
-    document.getElementById('reshuffle-btn').addEventListener('click', () => startGame());
     document.getElementById('save-deck-btn').addEventListener('click', e => {
-      const word = e.currentTarget.querySelector('.band-word');
+      const word = e.currentTarget.querySelector('.band-word'), line = e.currentTarget.querySelector('.band-line');
       if (!saveDeckNow()) { word.textContent = 'Couldn\'t save'; return; }
       savedLive = true;
       const last = lastDeck();
       if (last && roundId && last.id === roundId) forgetLastDeck();   // this round is Il mazzo salvato now: not twice in Da fare
-      word.textContent = '✓ Saved — on the home page';
-      setTimeout(() => { const w = document.querySelector('#save-deck-btn .band-word'); if (w) w.textContent = '✓ Saved'; }, 2600);
+      word.textContent = '✓ Saved';
+      line.textContent = SAVED_LINE;
     });
     document.getElementById('chart-btn').addEventListener('click', openChart);
     updateChartBtn();
     const focusBtn = document.getElementById('game-focus-btn');
     if (focusBtn) focusBtn.addEventListener('click', () => openFocusModal('game'));
-    const roundIt = controlsEl.querySelector('.direction-toggle [data-dir="it-en"]'), roundL = !reviewMode && bothWays(subject) && (flipBase || direction) !== 'it-en' ? roundLock() : null;
-    paintLock(roundIt, roundL);   // IT → EN, locked till 80%: a card of this round under 80% keeps it shut
-    controlsEl.querySelectorAll('.direction-toggle button').forEach(btn => {
-      btn.addEventListener('click', () => {
-        if (btn.classList.contains('locked')) tapLock(btn); else setDirection(btn.dataset.dir);
-      });
-    });
-    wireLockPop(roundIt);
     refreshDeckSliders();
   }
 
@@ -12480,7 +12568,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   let mustRetype = false;
   function retypeCheck() {
     const ans = document.getElementById('answer'), hint = document.getElementById('retype-hint');
-    if (ans.value.trim() && checkCard(ans.value, currentCard(), direction === 'it-en').correct) {
+    if (ans.value.trim() && checkCard(ans.value, currentCard(), answersEnglish(currentCard())).correct) {
       if (ownKb()) { retypeDone(); return; }   // a phone: the whole back first, then Avanti
       mustRetype = false;
       if (verbGate) { gatedVerb = verbGate.noun; verbGate = null; render(); return; }   // the infinitive, typed: on to its forms
@@ -12513,7 +12601,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   }
   gameArea.addEventListener('input', e => {
     if (!e.target || e.target.id !== 'answer' || !answered || !mustRetype || !ownKb() || container.dataset.view !== 'game') return;
-    if (e.target.value.trim() && checkCard(e.target.value, currentCard(), direction === 'it-en').correct) retypeDone();
+    if (e.target.value.trim() && checkCard(e.target.value, currentCard(), answersEnglish(currentCard())).correct) retypeDone();
   });
 
   // Nothing typed — most often an Enter by accident: the box shakes and asks for an
@@ -12662,7 +12750,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       recordAnswer(card.noun, result.correct, card);
       if (result.correct) roundMissed.delete(card.key); else roundMissed.set(card.key, card);
     }
-    roundLog[index] = { key: card.key, miss: !result.correct && !freeLook, free: freeLook, back: null };
+    // typed, skip and itEn are for the dot's tag (dotTipHTML): what you wrote, and which way the card asked
+    roundLog[index] = { key: card.key, miss: !result.correct && !freeLook, free: freeLook, back: null, typed: raw.trim(), skip: skipped, itEn: itToEn };
     drawDots();
 
     // Teaching notes now show on every answer, right or wrong, so the history
@@ -12735,7 +12824,9 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     wireSpeakBtn(card);
     if (audioPrefs.auto) speakCard(card);
     if (result.correct && saidAloud) (fb.querySelector('.fb-status') || fb.querySelector('.feedback-body')).insertAdjacentHTML('beforeend', '<div class="said-aloud">🎙 Said aloud</div>');
-    if (!result.correct) {   // type it right before the next card
+    // Type it right before the next card — when the answer is Italian: the retype is there for the Italian spelling, so an
+    // English (or digits) answer just shows, and Avanti moves on (Dec 19 2026, Nassim)
+    if (!result.correct && !itToEn) {
       mustRetype = true;
       lockAnswer(ans, false);
       ans.value = '';
@@ -13088,7 +13179,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   }
   const NUMERI_SHORT = { 'en-it': 'In lettere', 'it-en': 'In cifre', listen: 'A orecchio' };
   const dirShort = () => (SUBJECTS[subject].numeri ? NUMERI_SHORT[direction] || NUMERI_SHORT['en-it'] : SUBJECTS[subject].pronomi ? PRON_SHORT[direction] || PRON_SHORT['en-it'] : DIR_LABELS[mapDir(subject)].short);   // the map's and I progressi's: English → Italian where Italian → English is earned
-  function setDirection(dir) {
+  function setDirection(dir) {   // the round's direction, dealt again: the band's switch went (Dec 19 2026); the tests still turn a round with it
     unflip();
     if (dir === direction) return;
     direction = dir;

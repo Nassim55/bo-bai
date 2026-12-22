@@ -346,3 +346,36 @@ Nassim asked for Il Mazzo's recent changes here, all but the iPhone app's. Il Ma
 **Not brought**, as their English is a card already: *vetro* (glass), *sughero* (cork), *ferie* (holiday), *soggiorno* (living room), *televisore* (television), *minestra* (soup, after *zuppa*), *stoffa* (cloth: *rag*'s and *fabric*'s other answer). *torto* (the wrong) neither: in English it's mostly an adjective.
 
 Checked against data.js before: every old noun, note, origin line and weight is the same, the old order is kept, and topics only gained words.
+
+## 2026-12-22 · Il Mazzo's changes of 17–22 Dec, brought over
+
+Nassim asked for some of Il Mazzo's latest features here (its commits after `9f812fe`, up to `4e0f155`). Il Mazzo's `docs/decisions.md` has the why of each; what differs here:
+
+| Change | Here |
+|---|---|
+| The round's two circles: its menu and Exit (a ×) side by side at the right; a phone shows the section's short name | *Daily review* → *Review*. Tests: `round-menu` |
+| My English's two totals are the two directions | *Vietnamese → English*, then *English → Vietnamese*; *VI → EN* and *EN → VI* on a phone. Tests: `italiano` |
+| Hints under the word | See below. Tests: `en-hints` |
+| A line under an open topic's squares: known English → Vietnamese, to work on, not tried | As Il Mazzo, 4px. Tests: `round-menu` |
+| No *opens with N more known* in a locked topic's panel; no *known* over the %; the key on a line of its own | As Il Mazzo |
+| After a miss, only an English answer is typed again | English → Vietnamese shows the answer and moves on: the typing is for the English spelling |
+| The round's menu: no direction switch, the actions a list with a line each | *Choose*, *Save*. The direction is chosen before the round |
+| Shuffle in the card's top-left corner, with a short cut of the deck | Tests: `card-shuffle` |
+| A done dot's tag on hover, with what you typed on a miss | Tests: `round-dots` |
+
+**Hints, written for Vietnamese.** Il Mazzo reworded its English to *(as in …)* and draws only those. Here no prompt changed; the rule (`viHint`, `VI_PART`) reads the brackets as they are:
+
+- A bracket that closes its meaning is a hint, drawn under it in small plain type: *không (phủ định)*, *kem (để ăn)*. 144 nouns have one.
+- After several meanings it is for them all (*giỏi, tốt (làm việc gì)*). On an earlier one, each meaning stands apart with a dot between (*vì (đứng đầu câu), do*). Other commas stay commas.
+- These stay in the line: a word that finishes the phrase (*đúng (là)*, *xuống (dưới)*, listed in `VI_PART`), a bracket inside the phrase (*anh (em) rể*, *(không) … chút nào*), an abbreviation (*MIC*), Pronouns' questions, and Articles' *(nói chung)*.
+- A new small word whose bracket finishes the phrase goes in `VI_PART`.
+
+**Left out.**
+
+| Change | Why |
+|---|---|
+| Scenes out of the Words menu | In Il Mazzo they open from Il percorso, which is hidden here: they would be out of reach |
+| Grammar in four sections | Il Mazzo's four were drawn for its Italian sections; Bộ Bài's six (Articles, Say it with be…) need a grouping of their own. Nassim to decide |
+| Questo e quello (*this, that, all, some…*) | Italian cards; it would need an English deck written for it |
+| The menus in English | They already are |
+| Racconti's *per Varese* note, the billing kill switch | No stories here; the switch guards the Google project Il Mazzo's server uses |
