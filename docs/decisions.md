@@ -375,7 +375,27 @@ Nassim asked for some of Il Mazzo's latest features here (its commits after `9f8
 | Change | Why |
 |---|---|
 | Scenes out of the Words menu | In Il Mazzo they open from Il percorso, which is hidden here: they would be out of reach |
-| Grammar in four sections | Il Mazzo's four were drawn for its Italian sections; Bộ Bài's six (Articles, Say it with be…) need a grouping of their own. Nassim to decide |
+| Grammar in four sections | Il Mazzo's four were drawn for its Italian sections; Bộ Bài's six (Articles, Say it with be…) need a grouping of their own. Done the same day: next entry |
 | Questo e quello (*this, that, all, some…*) | Italian cards; it would need an English deck written for it |
 | The menus in English | They already are |
 | Racconti's *per Varese* note, the billing kill switch | No stories here; the switch guards the Google project Il Mazzo's server uses |
+
+## 2026-12-22 · Four grammar sections
+
+**Decision.** Nassim chose to join the six grammar sections into four, as Il Mazzo did (its `4e0f155`), with the grouping suggested in chat (no canvas). The two new names were mine, after Il Mazzo's *My, this, some* and *Expressions*.
+
+| Section | Was | Cards |
+|---|---|---|
+| A, the, my (`determiners`, `#/a-the-my`) | Articles + Possessives | 167 in 12 topics |
+| Pronouns | the same | 82 in 6 topics |
+| Prepositions | the same | 99 in 6 topics |
+| Expressions (`expressions`, `#/expressions`) | Say it with be + Phrases | 134 in 12 topics |
+
+- **Built as Present simple is**: `parts`, no stores of their own. Every card keeps its record in the store it had, and no saved key was renamed. `RETIRED` sends the old addresses, the last section, a kept hand (`loadHand`) and a kept round (`resumeDeck`) to the joined section.
+- On the map each old section is a group, under its old name. The pairs share no card, key or Vietnamese prompt; the start-up check now watches the joined lists too.
+- **Phrases is on the map** for the first time, so it gains a history (`frasi-…:hist`, in backups and sync) and its theme chips and weakest list are gone. No section had either any more, so their code went, with the Italian backwards verbs' chooser (`mpFacet`), as in Il Mazzo.
+- Il Mazzo's `partWays` and `furtherOn` came with the engine; nothing here uses them yet.
+- **My English's grammar patterns** follow the sections, 36 of them. The list still had Il Mazzo's Italian rows: Articles as one row called *Al contrario*, verbs in *-are* and *-ire*, 296 invariable adjectives, and no prepositions. Now each grammar topic is a pattern under its section, with regular and irregular verbs, and numbers. Articles had also counted as one nameless word in the totals; it doesn't now.
+- Tests: `grammar-sections`.
+
+**For the native speaker to check:** *cách diễn đạt* (Expressions), *mạo từ và sở hữu* (A, the, my).

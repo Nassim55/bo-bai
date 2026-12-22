@@ -4,7 +4,7 @@ British English flashcards for a Vietnamese speaker, served by GitHub Pages at h
 
 ## Read the code's names the other way round
 
-The engine was written for Italian. In the code, `it` / `italian` is the language learnt (**English** here) and `en` / `english` is the learner's own (**Vietnamese** here). Direction `'en-it'` is Vietnamese → English (the default); `'it-en'` is English → Vietnamese. Section keys keep Il Mazzo's names (`mipiace` is Articles, `sidice` is Say it with be, `participi` is Past simple, `presente` is Present simple, `avverbi` is Small words) because stores and routes hang off them.
+The engine was written for Italian. In the code, `it` / `italian` is the language learnt (**English** here) and `en` / `english` is the learner's own (**Vietnamese** here). Direction `'en-it'` is Vietnamese → English (the default); `'it-en'` is English → Vietnamese. Section keys keep Il Mazzo's names (`mipiace` is Articles, `sidice` is Say it with be, `participi` is Past simple, `presente` is Present simple, `avverbi` is Small words) because stores and routes hang off them. Two grammar sections are joined: `determiners` (*A, the, my*) is `mipiace` + `possessives`, and `expressions` is `sidice` + `phrases`. They have `parts` and no stores of their own; the old sections stay in `SUBJECTS` for their data and stores, and `RETIRED` sends their addresses, hands and rounds on.
 
 ## Content
 

@@ -597,16 +597,26 @@ const syncWire = {
     return parts[0];
   }
   const storeParts = subj => SUBJECTS[subj].parts || [subj];
+  // Dec 22 2026: the joined grammar sections work the same way. Two things here are Il Mazzo's, kept so the engines match;
+  // no section of Bộ Bài needs them yet: a card both parts have is written to both, and read from whichever is further
+  // on; and a part may keep to one direction (partWays).
+  const inPart = (p, key) => { return (partKeys[p] || (partKeys[p] = new Set(SUBJECTS[p].items.map(n => n.noun)))).has(key); };
+  const partDir = (subj, p, dir) => (dir === 'it-en' && (SUBJECTS[subj].partWays || {})[p]) || dir;
+  const furtherOn = (a, b) => (syncIsObj(a) && syncIsObj(b) && ((b.b || 0) > (a.b || 0) || (b.seen || 0) > (a.seen || 0)) ? b : a);
   function mergeParts(subj, read) {   // each word from its own part's store (a stray copy elsewhere never wins)
     const out = {};
-    for (const p of SUBJECTS[subj].parts) for (const [k, v] of Object.entries(read(p))) if (!(k in out) || partOf(subj, k) === p) out[k] = v;
+    for (const p of SUBJECTS[subj].parts) for (const [k, v] of Object.entries(read(p))) {
+      if (!(k in out)) out[k] = v;
+      else if (partOf(subj, k) === p) out[k] = v;
+      else if (inPart(p, k)) out[k] = furtherOn(out[k], v);
+    }
     return out;
   }
   function splitParts(subj, all, read, write) {   // each word back to its part; what a store holds for other words stays
     for (const p of SUBJECTS[subj].parts) {
       const cur = read(p), before = JSON.stringify(cur);
-      for (const k of Object.keys(cur)) if (partOf(subj, k) === p && !(k in all)) delete cur[k];
-      for (const [k, v] of Object.entries(all)) if (partOf(subj, k) === p) cur[k] = v;
+      for (const k of Object.keys(cur)) if ((partOf(subj, k) === p || inPart(p, k)) && !(k in all)) delete cur[k];
+      for (const [k, v] of Object.entries(all)) if (partOf(subj, k) === p || inPart(p, k)) cur[k] = v;
       if (JSON.stringify(cur) !== before) write(p, cur);   // a part with nothing new isn't written
     }
   }
@@ -631,7 +641,7 @@ const syncWire = {
   }
 
   function saveStats() {
-    if (SUBJECTS[subject].parts) { splitParts(subject, stats, p => readStats(p, direction), (p, st) => writeStats(p, direction, st)); return; }
+    if (SUBJECTS[subject].parts) { splitParts(subject, stats, p => readStats(p, partDir(subject, p, direction)), (p, st) => writeStats(p, partDir(subject, p, direction), st)); return; }
     try {
       let data = stats;
       if (SUBJECTS[subject].statsFormat === 'verb') {
@@ -694,17 +704,17 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   }
   function srsKey(subj, dir) { return `${SUBJECTS[subj].statsKeys[dir]}:srs`; }
   function loadSrs(subj, dir) {
-    if (SUBJECTS[subj].parts) return mergeParts(subj, p => loadSrs(p, dir));
+    if (SUBJECTS[subj].parts) return mergeParts(subj, p => loadSrs(p, partDir(subj, p, dir)));
     try { const o = JSON.parse(lsGet(srsKey(subj, dir)) || '{}'); return o && typeof o === 'object' ? o : {}; }
     catch (e) { return {}; }
   }
   function saveSrs(subj, dir, srs) {
-    if (SUBJECTS[subj].parts) { splitParts(subj, srs, p => loadSrs(p, dir), (p, o) => saveSrs(p, dir, o)); return; }
+    if (SUBJECTS[subj].parts) { splitParts(subj, srs, p => loadSrs(p, partDir(subj, p, dir)), (p, o) => saveSrs(p, partDir(subj, p, dir), o)); return; }
     try { mzStore.setItem(srsKey(subj, dir), JSON.stringify(srs)); syncTouched(); } catch (e) { /* storage full */ }
   }
   // Any section's progress, in the common { seen, wrong } shape
   function readStats(subj, dir) {
-    if (SUBJECTS[subj].parts) return mergeParts(subj, p => readStats(p, dir));
+    if (SUBJECTS[subj].parts) return mergeParts(subj, p => readStats(p, partDir(subj, p, dir)));
     try {
       const parsed = JSON.parse(lsGet(SUBJECTS[subj].statsKeys[dir]) || '{}') || {};
       if (SUBJECTS[subj].statsFormat !== 'verb') return parsed;
@@ -1249,7 +1259,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   function activeNumbers() {
     const keys = PREP_NUMBERS.map(x => x[0]);
     if (!(SUBJECTS[subject] && SUBJECTS[subject].numberSwitch)) return keys;
-    const saved = verbPersonsSaved()[numberKey()];
+    const all = verbPersonsSaved(), parts = SUBJECTS[subject].parts || [];
+    const saved = all[numberKey()] || parts.map(p => all[SUBJECTS[p].numberKey]).find(Array.isArray);   // a joined section: its part's choice until it has its own
     const list = Array.isArray(saved) ? keys.filter(k => saved.includes(k)) : keys;
     return list.length ? list : keys;
   }
@@ -3154,12 +3165,16 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
              note: mipiaceVerbNote(tg.lemma) + `<span class="literal-label">Word for word</span> <em>${literal}</em>`,
              phrase: { key, it, en, itAlts: sentenceAccepted(person, it, alts).filter(s => s !== it), enAlts: [], reg: 'neutral' } };
   });
-  const MIPIACE_THEMES = MP_BACKWARDS.map(([v, means]) => ({ key: v.replace(/ /g, '-'), label: v, en: means, nouns: MIPIACE_ITEMS.filter(n => n.lemma === v).map(n => n.noun) }));
-  // The rows to choose by, besides the verbs: who is pleased, what pleases, what kind of sentence
-  const MP_CHI = [['mi', 'mi', 'me'], ['ti', 'ti', 'you'], ['lui', 'gli', 'him'], ['lei', 'le', 'her'], ['Lei', 'Le', 'you, formal'],
-                  ['ci', 'ci', 'us'], ['vi', 'vi', 'you all'], ['loro', 'gli', 'them'], ['nome', 'a Marco', 'someone named'], ['nessuno', 'nessuno', 'Basta così']];
-  const MP_COSA = [['una', 'una cosa', 'piace'], ['piu', 'più cose', 'piacciono'], ['fare', 'fare', 'piace + infinitive'], ['persona', 'una persona', 'mi piaci']];
-  const MP_FRASE = [['affermative', 'affermazioni', 'statements'], ['negative', 'non…', 'negatives'], ['domande', 'domande', 'questions'], ['a-me', 'a me, a te', 'short replies']];
+  // The map's rows (Dec 22 2026, in Pronouns): the twenty verbs as eight topics, the rarer ones together by what they mean
+  const MP_TOPICS = [
+    ['piacere', 'Piacere', 'to like', ['piacere']], ['mancare', 'Mancare', 'to miss', ['mancare']],
+    ['servire-bastare', 'Servire, bastare', 'need, be enough, be left', ['servire', 'occorrere', 'bastare', 'restare', 'rimanere']],
+    ['interessare-importare', 'Interessare, importare', 'be interested, care, mind', ['interessare', 'importare', 'dispiacere']],
+    ['sembrare-parere', 'Sembrare, parere', 'to seem, to think', ['sembrare', 'parere']],
+    ['succedere-toccare', 'Succedere, toccare', 'happen, be your turn', ['succedere', 'capitare', 'toccare', 'spettare']],
+    ['andare-stare-bene', 'Andare, stare bene', 'fancy, suit, had better', ['andare', 'stare bene', 'convenire']],
+    ['fare-male', 'Fare male', 'to hurt', ['fare male']]];
+  const MIPIACE_THEMES = MP_TOPICS.map(([key, label, en, lemmas]) => ({ key, group: 'contrario', label, en, nouns: MIPIACE_ITEMS.filter(n => lemmas.includes(n.lemma)).map(n => n.noun) }));
   const MIPIACE_ORDER = MIPIACE_ITEMS.map(n => n.noun);
   // ===== Preposizioni (Oct 2026) — the old preposizioni game, rebuilt inside Il Mazzo =====
   // Two kinds of card: fusion drills (di + il libro → del libro, the English after) and
@@ -3631,8 +3646,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   });
   const PRON_THEMES = PRON_THEME_DEFS.map(([key, group, label, en]) => ({ key, group, label, en, nouns: PRON_ITEMS.filter(n => n.level === key).map(n => n.noun) }));
   const PRON_ORDER = PRON_ITEMS.map(n => n.noun);
-  const PRON_MODES = { 'en-it': "Dall'inglese — the English, you write the Italian", 'it-en': 'Al posto del nome — a pronoun in place of the underlined words' };
-  const PRON_SHORT = { 'en-it': "Dall'inglese", 'it-en': 'Al posto del nome' };
+  const PRON_MODES = { 'en-it': 'From the English — you write the Italian', 'it-en': 'In place of the noun — a pronoun for the underlined words' };
+  const PRON_SHORT = { 'en-it': 'From the English', 'it-en': 'In place of the noun' };
   const PRON_TABLE = [['io', 'mi', 'mi'], ['tu', 'ti', 'ti'], ['lui', 'lo', 'gli'], ['lei', 'la', 'le'], ['Lei', 'La', 'Le'], ['noi', 'ci', 'ci'], ['voi', 'vi', 'vi'], ['loro', 'li · le', 'gli']];
   // "Vedo [Marco]." → the words in brackets underlined, the rest as it is
   const pronSubHTML = sub => escapeHTML(sub).replace(/\[([^\]]+)\]/, '<span class="pron-sub">$1</span>');
@@ -4246,8 +4261,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     // Verbs like piacere, drilled: natural English in, the Italian turned round out (the
     // word for word after); Why explains a slip. Sentence cards, like Scrittura's.
     mipiace: {
-      kind: 'phrase', sentences: true, panel: 'mipiace', doneWord: 'sentences', chipOrder: 'level', facets: true,
-      switchLabel: 'Verbi al contrario', title: 'Verbi al contrario', subtitle: 'Bộ Bài · Verbs that work backwards',
+      kind: 'phrase', sentences: true, panel: 'mipiace', map: true, doneWord: 'sentences', chipOrder: 'level',
+      switchLabel: 'Backwards verbs', title: 'Backwards verbs', subtitle: 'Bộ Bài · Verbs that work backwards',
       setupTitle: 'Choose your sentences',
       setupSub: 'In English the person does the verb — <em>I like coffee</em>. With these verbs the thing does it, and the person goes in the pronoun: <em>mi piace il caffè</em>, the coffee pleases me. Each card gives the natural English; you write the Italian the other way round. The word for word shows after you answer, and <em>Why</em> explains any slip.',
       itemWord: 'sentence', itemWords: 'sentences',
@@ -4301,7 +4316,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       kind: 'phrase', sentences: true, panel: 'pronomi', map: true, pronomi: true, doneWord: 'phrases', chipOrder: 'level', themeGroups: PRON_GROUPS,   // Nov 2026: two ways to play on the switch
       switchLabel: 'Pronomi', title: 'Pronomi', subtitle: 'Bộ Bài · I Pronomi',
       setupTitle: 'Choose your pronouns',
-      setupSub: "Me, him, there, some: <em>lo vedo</em>, <em>gli scrivo</em>, <em>ci vado</em>, <em>ne voglio due</em>. <em>Dall'inglese</em>: see the English, write the Italian. <em>Al posto del nome</em>: put a pronoun in place of the underlined words.",
+      setupSub: "Me, him, there, some: <em>lo vedo</em>, <em>gli scrivo</em>, <em>ci vado</em>, <em>ne voglio due</em>. <b>From the English</b>: see the English, write the Italian. <b>In place of the noun</b>: put a pronoun in place of the underlined words.",
       itemWord: 'phrase', itemWords: 'phrases',
       items: PRON_ITEMS, themes: PRON_THEMES, frequency: PRON_ORDER,
       statsKeys: { 'en-it': 'pronomi-stats-v1', 'it-en': 'pronomi-stats-sub-v1', listen: 'pronomi-stats-listen-v1' }, statsFormat: 'noun',
@@ -4329,8 +4344,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       assocKey: 'sidice-assoc-v1'
     },
     phrases: {
-      kind: 'phrase', panel: 'phrases', doneWord: 'phrases', chipOrder: 'frequency',
-      switchLabel: 'Frasi', title: 'Frasi', subtitle: 'Bộ Bài · Frasi di Tutti i Giorni',
+      kind: 'phrase', panel: 'phrases', map: true, doneWord: 'phrases', chipOrder: 'frequency',
+      switchLabel: 'Phrases', title: 'Phrases', subtitle: 'Bộ Bài · Frasi di Tutti i Giorni',
       setupTitle: 'Choose your phrases',
       setupSub: 'Fifty phrases Italians use every day, chosen by cross-checking native teachers\' and language publishers\' lists with research on spoken Italian. Type the Italian — punctuation and accents don\'t matter, and other correct Italian counts too.',
       itemWord: 'phrase', itemWords: 'phrases',
@@ -4428,6 +4443,23 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       name(s, title, subtitle, setupSub, { kind: 'phrase', panel: null, map: true, chipOrder: 'frequency', items, themes: enGrammarThemes(g), frequency: items.map(n => n.noun),
                                           itemWord: 'phrase', itemWords: 'phrases', doneWord: 'phrases', setupTitle: 'Choose your phrases' });
     }
+    // Dec 22 2026 (Nassim, after Il Mazzo's four grammar sections): two pairs joined, as Present simple joins the verb
+    // lists. Each part stays a section for its data, its stores and rounds saved before, but leaves the menus (RETIRED);
+    // on the map it is a group of the joined section, under its old name
+    const join = (s, title, subtitle, setupSub, groups, first = groups.map(g => g[0])) => {
+      const parts = groups.map(g => g[0]);
+      SUBJECTS[s] = {
+        kind: 'phrase', panel: null, map: true, chipOrder: 'frequency', parts, themeGroups: groups,
+        switchLabel: title, title, subtitle: `Bộ Bài · ${subtitle}`, setupTitle: 'Choose your phrases', setupSub,
+        itemWord: 'phrase', itemWords: 'phrases', doneWord: 'phrases',
+        items: parts.flatMap(p => SUBJECTS[p].items), themes: parts.flatMap(p => SUBJECTS[p].themes.map(t => ({ ...t, group: p }))),
+        frequency: first.flatMap(p => SUBJECTS[p].frequency)
+      };
+    };
+    join('determiners', 'A, the, my', 'articles and possessives', 'The small words before a noun. Vietnamese has no articles; English nearly always needs one: <em>a book</em>, <em>the book</em>. And the owner comes first: <em>my book</em>, <em>Lan’s book</em>.',
+         [['mipiace', 'Articles', 'a, an, the'], ['possessives', 'Possessives', 'my, his, Lan’s, mine']]);
+    join('expressions', 'Expressions', 'what people say', 'What British people say every day. Many of these need <em>be</em> where Vietnamese has none: <em>tôi đói</em> is <em>I’m hungry</em>. Capitals, punctuation and short forms (<em>I’m</em> or <em>I am</em>) don’t matter.',
+         [['sidice', 'Say it with be', 'I’m hungry, it’s cold'], ['phrases', 'Phrases', 'everyday English']], ['phrases', 'sidice']);
   }
   // Bộ Bài: the past and the grammar decks, checked like the rest (the tests fail on any warning)
   (function validateEnglish() {
@@ -4441,7 +4473,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       if (dupPrompts.length) console.warn(`[${name}] a Vietnamese prompt twice:`, dupPrompts);
       if (order.length !== keys.length || order.some(k => !keys.includes(k))) console.warn(`[${name}] the order is out of step with the cards`);
     };
-    for (const s of ['participi', 'mipiace', 'possessives', 'pronomi', 'prepositions', 'sidice', 'biochem']) check(s, SUBJECTS[s].items, SUBJECTS[s].themes, SUBJECTS[s].frequency);
+    for (const s of ['participi', 'mipiace', 'possessives', 'pronomi', 'prepositions', 'sidice', 'determiners', 'expressions', 'biochem']) check(s, SUBJECTS[s].items, SUBJECTS[s].themes, SUBJECTS[s].frequency);
     // Biochemistry's terms are words Nouns doesn't have, each with a note
     const everyday = new Set(NOUN_ITEMS.map(n => n.it.toLowerCase()));
     const inNouns = BIOCHEM_ITEMS.filter(n => everyday.has(n.it.toLowerCase())).map(n => n.it), noNote = BIOCHEM_ITEMS.filter(n => !n.note).map(n => n.it);
@@ -4548,6 +4580,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     prepositions: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' },
     sidice: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' },
     phrases: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' },
+    determiners: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' },
+    expressions: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' },
     racconti: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' },
     biochem: { selected: new Set(), capValue: '', capMode: 'random', direction: 'en-it' }
   };
@@ -4581,26 +4615,34 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // ===== The sections, in three families (Nov 2026): the banner picks a family, then one of its sections =====
   // Bộ Bài: the sections, in English (the language learnt), with Vietnamese lines. Racconti (the Italian stories)
   // has no English story yet, so it stays out of the menus. Grammatica's sections keep Il Mazzo's keys (their stores
-  // and routes hang off them) but are English decks now: mipiace is Articles, sidice is Say it with be.
+  // and routes hang off them) but are English decks now: mipiace is Articles, sidice is Say it with be. Since 22 Dec 2026
+  // Articles and Possessives are one section (determiners), and so are Say it with be and Phrases (expressions).
   const FAMILIES = [
     { key: 'parole', name: 'Words', en: 'từ vựng', color: 'var(--olive)', sections: ['nouns', 'biochem', 'adjectives', 'presente', 'participi', 'avverbi', 'numeri'],
       folds: [{ key: 'verbi', name: 'Verbs', sections: ['presente', 'participi'] }],
       pages: { nouns: 'scene' } },   // Dec 2026: Scenes, a page (not a section), listed after Nouns
-    { key: 'grammatica', name: 'Grammar', en: 'ngữ pháp', color: 'var(--terracotta)', sections: ['mipiace', 'possessives', 'pronomi', 'prepositions', 'sidice', 'phrases'] },
+    { key: 'grammatica', name: 'Grammar', en: 'ngữ pháp', color: 'var(--terracotta)', sections: ['determiners', 'pronomi', 'prepositions', 'expressions'] },
   ];
   const SECTION_DESC = {
     nouns: 'Danh từ, với a, an và the', biochem: 'Hóa sinh: từ dược liệu đến sản phẩm', adjectives: 'Tính từ: big, bigger, biggest', numeri: 'Đếm số, từ không đến một triệu', avverbi: 'Từ nhỏ: trạng từ và liên từ',
     possessives: 'Sở hữu: my, his, Lan’s, mine', pronomi: 'Đại từ: I và me, she và her', prepositions: 'Giới từ: in, on, at, to',
+    determiners: 'Mạo từ và sở hữu: a, the, my, Lan’s', expressions: 'Câu nói hằng ngày: I’m hungry, see you later',
     verbs: 'Động từ có quy tắc', irregular: 'Be, have, do, go và động từ khuyết thiếu',
     presente: 'Thì hiện tại đơn: I speak, she speaks', participi: 'Thì quá khứ đơn: I spoke, I went', mipiace: 'Mạo từ: a, an, the hay không có gì', sidice: 'Khi tiếng Anh cần be: I’m hungry',
     phrases: 'Câu nói hằng ngày', sentences: 'Ghép câu', dialoghi: 'Hội thoại', racconti: 'Truyện ngắn',
   };
   const NAV_LABEL = {};   // the menus' and the section pill's names: the sections' own
-  const SECTION_SHORT = { nouns: 'Nouns', biochem: 'Biochemistry', verbs: 'Regular verbs', irregular: 'Irregular verbs', presente: 'Present', participi: 'Past', mipiace: 'Articles', adjectives: 'Adjectives', numeri: 'Numbers',
+  const SECTION_SHORT = { nouns: 'Nouns', biochem: 'Biochemistry', verbs: 'Regular verbs', irregular: 'Irregular verbs', presente: 'Present', participi: 'Past', mipiace: 'Articles', determiners: 'A, the, my', expressions: 'Expressions', adjectives: 'Adjectives', numeri: 'Numbers',
                           avverbi: 'Small words', possessives: 'Possessives', pronomi: 'Pronouns', prepositions: 'Prepositions', sidice: 'With be', phrases: 'Phrases', sentences: 'Sentences', racconti: 'Stories' };
   // Sections that have left the menus (Dec 2026) open their successor: the two verb lists are Presente now (their
   // data and stores stay: Presente reads them)
-  const RETIRED = { verbs: 'presente', irregular: 'presente' };
+  // — and, since Dec 22 2026, four grammar sections are two: A, the, my and Expressions
+  const RETIRED = { verbs: 'presente', irregular: 'presente', mipiace: 'determiners', possessives: 'determiners', sidice: 'expressions', phrases: 'expressions' };
+  for (const s of ['determiners', 'expressions']) {   // the joined sections: every card of their parts, in a row; every row in a group, once
+    const c = SUBJECTS[s], keys = c.themes.map(t => t.key), groups = new Set(c.themeGroups.map(g => g[0])), have = new Set(c.items.map(n => n.noun)), rows = new Set(c.themes.flatMap(t => t.nouns));
+    const lost = c.parts.flatMap(p => SUBJECTS[p].items).map(n => n.noun).filter(k => !have.has(k) || !rows.has(k) || !c.frequency.includes(k));
+    if (lost.length || have.size !== c.items.length || new Set(keys).size !== keys.length || c.themes.some(t => !groups.has(t.group))) console.warn(`[${s}] a card lost or twice, or a topic twice or in no group:`, lost);
+  }
   const familyOf = s => FAMILIES.find(f => f.sections.includes(s));
   const navLabel = s => NAV_LABEL[s] || SUBJECTS[s].switchLabel;
 
@@ -4664,8 +4706,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   {   // the sections, by the names their heading shows (not the menu: Nassim, no slips there)
     const SECTION_EN = { nouns: 'danh từ', biochem: 'hóa sinh', adjectives: 'tính từ', presente: 'thì hiện tại đơn', participi: 'thì quá khứ đơn',
       avverbi: 'từ nhỏ', numeri: 'số đếm', possessives: 'sở hữu', pronomi: 'đại từ', prepositions: 'giới từ',
-      mipiace: 'mạo từ', sidice: 'dùng be', phrases: 'câu nói', racconti: 'truyện' };
-    for (const [s, en] of Object.entries(SECTION_EN)) GLOSS[glossKey(SUBJECTS[s].title)] = [en, SECTION_DESC[s]];
+      mipiace: 'mạo từ', sidice: 'dùng be', phrases: 'câu nói', determiners: 'mạo từ và sở hữu', expressions: 'cách diễn đạt', racconti: 'truyện' };
+    for (const [s, en] of Object.entries(SECTION_EN)) GLOSS[glossKey(SUBJECTS[s].title)] = [en, SECTION_DESC[s], ...(s === 'determiners' ? ['a, the, my'] : [])];
   }
   const glossAttr = text => { const k = glossKey(text); return GLOSS[k] ? ` data-gloss="${escapeHTML(k)}"` : ''; };
   // The section's name in the header, and the short one a phone's round shows beside the round's circle (Dec 2026, as
@@ -5093,69 +5135,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     });
   }
 
-  // ===== Verbi al contrario: one way to choose (Nov 2026) =====
-  // Every tap chooses sentences. Within a row, any of those tapped; across rows, all of
-  // them: mi and più cose is just the Mi piacciono… sentences. Nothing tapped, nothing
-  // chosen. Select all, Random, Weakest and Clear all start again from scratch.
-  const mpFacet = { lemma: new Set(), chi: new Set(), cosa: new Set(), frase: new Set() };
-  const mpField = { lemma: n => [n.lemma], chi: n => n.chi, cosa: n => n.cosa, frase: n => n.frase };
-  const mpMatches = (n, skip) => Object.keys(mpFacet).every(g => g === skip || !mpFacet[g].size || mpField[g](n).some(k => mpFacet[g].has(k)));
-  const mpAnyChosen = () => Object.values(mpFacet).some(s => s.size);
-  const mpCount = (g, k) => MIPIACE_ITEMS.filter(n => mpField[g](n).includes(k) && mpMatches(n, g)).length;
-  function mpChooseHTML() {
-    const chip = (g, [k, label, sub]) => {
-      const on = mpFacet[g].has(k), n = mpCount(g, k);
-      return `<button type="button" class="mp-chip${on ? ' on' : ''}${n ? '' : ' none'}" data-mpg="${g}" data-mpk="${k}" aria-pressed="${on}">`
-        + `<span class="mp-label">${label}</span> <span class="mp-sub">${sub}</span> <span class="mp-count">${n}</span></button>`;
-    };
-    const row = (g, title, en, list) => `<div class="mp-row-label">${title} <span>· ${en}</span></div><div class="mp-chips">${list.map(x => chip(g, x)).join('')}</div>`;
-    return `
-      <div class="mp-head"><div class="theme-eyebrow">↳ Choose your sentences</div>${mpAnyChosen() ? '<button type="button" class="ghost" id="mp-clear">clear</button>' : ''}</div>
-      <p class="mp-how">Tap anything to choose its sentences. Taps in different rows narrow each other: <em>mi</em> and <em>più cose</em> is just the <em>Mi piacciono…</em> sentences.</p>
-      <div class="mp-row-label">I verbi al contrario <span>· the backwards verbs you'll meet most, roughly the most common first</span></div>
-      <div class="mp-verbs">${MP_BACKWARDS.map(([v, means, says, eg]) => {
-        const on = mpFacet.lemma.has(v), n = mpCount('lemma', v);
-        return `<button type="button" class="mp-verb${on ? ' on' : ''}${n ? '' : ' none'}" data-mpg="lemma" data-mpk="${v}" aria-pressed="${on}">`
-          + `<span class="mpv-head"><span class="mpv-it">${v}</span> <span class="mp-count">${n}</span></span> `
-          + `<span class="mpv-en">${means}</span> <span class="mpv-lit">literally, ${says}</span> <span class="mpv-eg">${eg}</span></button>`;
-      }).join('')}</div>
-      ${row('chi', 'Chi', 'who is pleased', MP_CHI)}
-      ${row('cosa', 'Che cosa', 'what pleases', MP_COSA)}
-      ${row('frase', 'La frase', 'what kind of sentence', MP_FRASE)}`;
-  }
-  function wireMipiaceFacets() {
-    const box = document.getElementById('mp-choose');
-    if (!box) return;
-    const refresh = () => { box.innerHTML = mpChooseHTML(); };
-    box.addEventListener('click', e => {
-      const b = e.target.closest('[data-mpg]');
-      if (e.target.closest('#mp-clear')) Object.values(mpFacet).forEach(s => s.clear());
-      else if (b) { const s = mpFacet[b.dataset.mpg]; if (s.has(b.dataset.mpk)) s.delete(b.dataset.mpk); else s.add(b.dataset.mpk); }
-      else return;
-      selectedNouns.clear();
-      if (mpAnyChosen()) MIPIACE_ITEMS.forEach(n => { if (mpMatches(n)) selectedNouns.add(n.noun); });
-      deckTopics = null;   // the taps choose the words afresh: each whole verb among them is a card of its own (after a clear they fell into Parole scelte)
-      document.querySelectorAll('#verb-grid .verb-chip').forEach(c => c.classList.toggle('unselected', !selectedNouns.has(c.dataset.noun)));
-      updateReadout();
-      refresh();
-    });
-    for (const id of ['select-all', 'clear-all', 'random-20', 'random-50', 'weakest-10', 'weakest-20']) {
-      const el = document.getElementById(id);
-      if (el) el.addEventListener('click', () => { Object.values(mpFacet).forEach(s => s.clear()); refresh(); });
-    }
-  }
-  // The hand changed outside the chooser (Dec 2026): ✕ on one of its cards, or clear. A verb taken out is untapped; if the
-  // taps then no longer choose what's in the hand, they start again from nothing — before, they stayed lit over an empty
-  // hand, and the next tap brought the cleared sentences back. Runs with Al contrario's words (inSection, or its page).
-  function mpFacetFollow(removed) {
-    const th = removed && MIPIACE_THEMES.find(t => t.key === removed);
-    if (th) mpFacet.lemma.delete(th.label);
-    const chosen = mpAnyChosen() ? MIPIACE_ITEMS.filter(n => mpMatches(n)).map(n => n.noun) : [];
-    if (chosen.length !== selectedNouns.size || chosen.some(k => !selectedNouns.has(k))) Object.values(mpFacet).forEach(s => s.clear());
-    const box = document.getElementById('mp-choose');
-    if (box) box.innerHTML = mpChooseHTML();
-  }
-
   // ===== Each section's chart: on its setup screen, and on demand in a round =====
   // The setup's one line: what to do, and the one rule that matters (the longer story is in Settings & more)
   const SETUP_LINES = {
@@ -5163,7 +5142,9 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     biochem: 'Add whole topics from the map to your hand. <em>A</em>, <em>an</em> or <em>the</em> may come first, but it must be the right one.',
     verbs: 'Add the 50 most common from the map to your hand, then the next 50 — every person, or just the infinitive.',
     irregular: 'Add the 25 most common from the map to your hand, then the next 25 — every person, or just the infinitive.',
-    mipiace: 'Tap a verb or a pattern below to choose its sentences.',
+    determiners: 'Add whole groups below to your hand.',
+    expressions: 'Add whole groups below to your hand.',
+    mipiace: 'Add whole groups below to your hand.',
     adjectives: 'Add the 50 most common from the map to your hand, then the next 50 — the dictionary form, or all four forms.',
     avverbi: 'Add the 50 most common from the map to your hand, then the next 50. Accents don\'t count.',
     possessives: 'Add whole groups below to your hand.',
@@ -5563,14 +5544,11 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     selectedNouns.clear();
     deckTopics = [];
     handSeq = [];
-    Object.values(mpFacet).forEach(s => s.clear());   // Al contrario's taps go with its sentences
-    const mpBox = document.getElementById('mp-choose');
-    if (mpBox) mpBox.innerHTML = mpChooseHTML();
     syncChipsToDeck();
     updateReadout();
   }
   // Your hand, kept on this device (Dec 2026, Nassim: it emptied on every reload): each section's words and the topics
-  // you added, the fan's order and Al contrario's taps. saveHand() runs from updateReadout, which every change to the
+  // you added, and the fan's order. saveHand() runs from updateReadout, which every change to the
   // hand goes through — mapPractise's and Racconti's one-round picks included, so their put-back is saved too — never
   // while another section is swapped in (inSection) or in a mixed round, whose cards set the section card by card.
   // loadHand() runs once at start-up and after a restore. Per device, not synced; in backups.
@@ -5584,8 +5562,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       const top = s === subject ? deckTopics : st.topics;
       sections[s] = { w: [...sel], t: Array.isArray(top) ? top : null };
     }
-    const mp = Object.fromEntries(Object.entries(mpFacet).filter(([, v]) => v.size).map(([k, v]) => [k, [...v]]));
-    return Object.keys(sections).length ? { sections, seq: handSeq, mp } : null;
+    return Object.keys(sections).length ? { sections, seq: handSeq } : null;
   }
   function saveHand() {
     if (otherSection || reviewMode || !subject) return;
@@ -5598,6 +5575,15 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     let v = null;
     try { v = JSON.parse(mzStore.getItem(HAND_KEY) || 'null'); } catch (e) { /* unreadable: the hand starts empty */ }
     if (!v || typeof v !== 'object' || !v.sections || typeof v.sections !== 'object') { handWritten = null; return; }   // none saved (a backup without one): what's in hand is written at the next change
+    const was = v.sections;   // a hand kept before two sections were joined: its cards go to the section they're in now
+    for (const [from, to] of Object.entries(RETIRED)) {
+      const a = was[from], b = was[to] || { w: [], t: [] };
+      if (!a || !Array.isArray(a.w)) continue;
+      const keep = Array.isArray(a.t) && Array.isArray(b.t) && a.t.every(k => SUBJECTS[to].themes.some(th => th.key === k));   // a topic that's gone (dispiacere): worked out from the words
+      was[to] = { w: [...(Array.isArray(b.w) ? b.w : []), ...a.w], t: keep ? [...b.t, ...a.t] : null };
+      delete was[from];
+    }
+    if (Array.isArray(v.seq)) v.seq = v.seq.map(at => { const i = String(at).indexOf(':'), to = i > 0 && RETIRED[String(at).slice(0, i)]; return to ? to + String(at).slice(i) : at; });
     for (const [s, st] of Object.entries(subjectState)) {
       const x = v.sections[s], cfg = SUBJECTS[s];
       const own = cfg && x && Array.isArray(x.w) ? new Map(cfg.items.map(n => [String(n.noun), n.noun])) : new Map();   // words still in the deck
@@ -5610,9 +5596,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       const i = typeof at === 'string' ? at.indexOf(':') : -1, s = i > 0 ? at.slice(0, i) : '';
       return !!SUBJECTS[s] && (SUBJECTS[s].themes || []).some(th => th.key === at.slice(i + 1));
     });
-    Object.entries(mpFacet).forEach(([k, set]) => { set.clear(); (v.mp && Array.isArray(v.mp[k]) ? v.mp[k] : []).forEach(x => set.add(String(x))); });
     if (subject) { selectedNouns = subjectState[subject].selected; deckTopics = subjectState[subject].topics; }
-    if (mpAnyChosen()) inSection('mipiace', () => mpFacetFollow(null));   // taps that no longer match its words let go
     handWritten = JSON.stringify(v);
   }
   // The fan fits its room (Nov 2026): if the usual overlap would spill the cards past the fan's edge or under
@@ -5653,8 +5637,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     // the hand sits at the window's foot (Dec 2026): what it's built from is above it. An empty hand is a card you
     // can press (The empty hand, Dec 2026): its label short, the longer hint its tooltip; handAddTap goes up there
     const slotText = { add: true,
-      label: cfg.map ? 'Add a topic' : cfg.racconti ? 'Add a story' : cfg.facets ? 'Choose sentences' : cfg.themes && cfg.themes.length ? 'Add a group' : 'Add a topic',
-      hint: cfg.map ? (mapPrefs().hidden ? 'Show the map above to add a topic' : 'Tap ＋ Add on a topic above') : cfg.racconti ? 'Tap ＋ Add on a story above' : cfg.facets ? 'Tap anything above to choose its sentences' : (cfg.themes && cfg.themes.length ? 'Tap a group above to add it' : 'Add topics in any section') };
+      label: cfg.map ? 'Add a topic' : cfg.racconti ? 'Add a story' : cfg.themes && cfg.themes.length ? 'Add a group' : 'Add a topic',
+      hint: cfg.map ? (mapPrefs().hidden ? 'Show the map above to add a topic' : 'Tap ＋ Add on a topic above') : cfg.racconti ? 'Tap ＋ Add on a story above' : (cfg.themes && cfg.themes.length ? 'Tap a group above to add it' : 'Add topics in any section') };
     drawFan(fan, items.map(it => it.loose
       ? { s: it.s, loose: true, label: 'Words picked', en: 'picked one by one', n: it.loose, foot: ` ${escapeHTML(it.loose === 1 ? SUBJECTS[it.s].itemWord : SUBJECTS[it.s].itemWords)}`, remove: '__loose', removeLabel: `Take the single ${SUBJECTS[it.s].itemWords} out`, attrs: ` data-section="${it.s}"` }
       : { s: it.s, label: it.label, en: it.en, n: it.have < it.n ? `${it.have}/${it.n}` : it.n, pct: it.pct, cls: it.done ? 'hand-done' : '', stamp: it.done ? stampSVG(it.till, 'hand-stamp') : '',
@@ -5810,7 +5794,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   function handAddTap() {
     const area = document.getElementById('game-area'), cfg = SUBJECTS[subject];
     if (!area || !cfg) return;
-    const sel = cfg.map ? '[data-map-toggle]:not(.in)' : cfg.racconti ? '[data-rc-toggle]:not(.in)' : cfg.facets ? '.mp-chip:not(.none)' : '#theme-chips [data-theme]';
+    const sel = cfg.map ? '[data-map-toggle]:not(.in)' : cfg.racconti ? '[data-rc-toggle]:not(.in)' : '#theme-chips [data-theme]';
     const adds = [...area.querySelectorAll(sel)].filter(b => !b.closest('[hidden]'));
     const first = adds[0];
     if (!first) return;
@@ -5834,7 +5818,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
           const inTopics = new Set(syncDeckTopics().map(themeByKey).filter(Boolean).flatMap(th => th.nouns));
           [...selectedNouns].forEach(k => { if (!inTopics.has(k)) selectedNouns.delete(k); });
         } else topicsOut([which]);
-        if (s === 'mipiace') mpFacetFollow(which);
       });
       if (s === subject) syncChipsToDeck();
       updateReadout();
@@ -6309,19 +6292,17 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
         </div>
       </aside>
       `,
-    mipiace: where => `
+    mipiace: () => `
       <aside class="endings phrases-panel" aria-label="Verbs like piacere">
         <h3 class="endings-title">Come piacere</h3>
         <div class="endings-sub">Verbs that work backwards</div>
 
-        ${where === 'setup' ? '' : `
         <div class="endings-note mp-verb-table">
           <div class="en-label">I verbi al contrario · the backwards verbs</div>
           <p>In English the person does the verb (<em>I like</em>); with these, the thing does it, and the person goes in the pronoun.</p>
           ${MP_BACKWARDS.map(([v, means, says, eg]) => `
           <div class="mpv-row"><span class="mpv-it">${v}</span> — <span class="mpv-en">${means}</span><span class="mpv-lit">literally, ${says} · <em>${eg}</em></span></div>`).join('')}
         </div>
-        `}
 
         <div class="eg eg-tulei">
           <div class="eg-class">stressed</div>
@@ -6696,9 +6677,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       w.refs.push({ subj, keys, need });
     };
     for (const [s, kind] of Object.entries(IT_WORD_SECTIONS)) for (const n of SUBJECTS[s].items) add(n.noun, kind, s, [n.noun]);
-    const lemmas = {};
-    for (const n of SUBJECTS.mipiace.items) (lemmas[n.lemma] = lemmas[n.lemma] || []).push(n.noun);
-    for (const [l, keys] of Object.entries(lemmas)) add(l, 'verbs', 'mipiace', keys, Math.ceil(keys.length / 2));
     for (const [w, v] of Object.entries(IT_NUMBER_WORDS)) add(w, 'number words', 'numeri', [`n${v}`]);
     return (itWordsCache = [...byId.values()]);
   }
@@ -6716,15 +6694,11 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   function italianoPatterns(read) {
     const S = SUBJECTS, list = [];
     const add = (group, label, subj, keys) => { if (keys.length) list.push({ group, label, subj, keys }); };
-    for (const [end, label] of [['are', 'Verbi in -are'], ['ere', 'Verbi in -ere'], ['ire', 'Verbi in -ire']]) add('Verbi', label, 'verbs', S.verbs.items.filter(n => n.noun.endsWith(end)).map(n => n.noun));
-    add('Verbi', 'Irregolari', 'irregular', S.irregular.items.map(n => n.noun));
-    add('Verbi', 'Al contrario', 'mipiace', S.mipiace.items.map(n => n.noun));
-    for (const [ty, label] of [['4', 'In -o, -a, -i, -e'], ['2', 'In -e, -i'], ['inv', 'Invariabili']]) add('Aggettivi', label, 'adjectives', S.adjectives.items.filter(n => n.adj && n.adj.type === ty).map(n => n.noun));
-    for (const th of S.possessives.themes) add('Possessivi', th.label, 'possessives', th.nouns);
-    for (const th of S.pronomi.themes) add('Pronomi', th.label, 'pronomi', th.nouns);
-    for (const th of S.sidice.themes) add('Si dice così', th.label, 'sidice', th.nouns);
-    for (const [g, label] of PREP_GROUPS) add('Preposizioni', label, 'prepositions', [...new Set(S.prepositions.themes.filter(th => th.group === g).flatMap(th => th.nouns))]);   // once each: da + persona's rows sit inside it
-    for (const th of S.numeri.themes) add('Numeri', th.label, 'numeri', th.nouns);
+    // Bộ Bài (Dec 22 2026): the grammar decks' topics under their sections' names, joined ones together. English adjectives
+    // have no pattern (they never change), and everyday phrases aren't one either
+    add('Verbs', 'Regular verbs', 'verbs', S.verbs.items.map(n => n.noun));
+    add('Verbs', 'Irregular verbs', 'irregular', S.irregular.items.map(n => n.noun));
+    for (const part of ['mipiace', 'possessives', 'pronomi', 'prepositions', 'sidice', 'numeri']) for (const th of S[part].themes) add(S[RETIRED[part] || part].title, th.label, part, th.nouns);
     return list.map(pt => {
       const r = read(pt.subj, 'en-it'), known = pt.keys.filter(r.known).length;
       return { ...pt, known, total: pt.keys.length, state: known / pt.keys.length >= 0.8 ? 'solid' : known || pt.keys.some(r.seen) ? 'learning' : 'new' };
@@ -6766,7 +6740,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   }
   function itWordFace(w) {   // a word's Italian and English, from a section that teaches it — the verb before its noun (potere)
     const ref = w.refs.find(r => r.subj === 'verbs' || r.subj === 'irregular') || w.refs[0];
-    if (ref.subj === 'mipiace') { const b = MP_BACKWARDS.find(x => x[0] === w.id); return { it: w.id, en: b ? b[1] : '' }; }
     const n = SUBJECTS[ref.subj].items.find(x => x.noun === ref.keys[0]);
     return { it: n ? n.it : w.id, en: n ? n.en : '' };
   }
@@ -7779,7 +7752,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // A round or A spasso can't be rebuilt from an address: opened from a link, Forward or a reload, you get the page
   // under it. Tests: tests/routing.test.js.
   const ROUTE_SLUG = { nouns: 'nouns', biochem: 'biochemistry', adjectives: 'adjectives', presente: 'present', participi: 'past', avverbi: 'small-words', numeri: 'numbers',
-    possessives: 'possessives', pronomi: 'pronouns', prepositions: 'prepositions', mipiace: 'articles', sidice: 'be', phrases: 'phrases', racconti: 'stories' };
+    possessives: 'possessives', pronomi: 'pronouns', prepositions: 'prepositions', mipiace: 'articles', sidice: 'be', phrases: 'phrases', determiners: 'a-the-my', expressions: 'expressions', racconti: 'stories' };
   const ROUTE_SECTION = Object.fromEntries(Object.entries(ROUTE_SLUG).map(([s, slug]) => [slug, s]));
   const ROUTE_PAGES = ['giro', 'a-spasso', 'regole', 'leggi', 'scrivi'];   // never a topic's key or a story's id (the routing suite checks)
   let routeReady = false, routeQuiet = 0, routeSeen = null, routeBack = null, routeBackTimer = null;
@@ -7937,7 +7910,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     // the Practise switch under the name; a section without one has nothing there (Dec 2026, Nassim: the short
     // descriptions added nothing), so its name and the book sit on one line
     sub.innerHTML = modeOptions
-      ? `<div class="head-switch" id="mode-toggle" role="group" aria-label="Practise">${modeOptions.map(([k, label]) => `<button type="button" class="mode-option${currentMode === k ? ' active' : ''}" data-mode="${k}" aria-pressed="${currentMode === k}"${glossAttr(label)}>${label}</button>`).join('')}</div>`
+      ? `<div class="head-switch" id="mode-toggle" role="group" aria-label="Practise">${modeOptions.map(([k, label]) => `<button type="button" class="mode-option${currentMode === k ? ' active' : ''}" data-mode="${k}" aria-pressed="${currentMode === k}"${glossAttr(label)}>${label}</button>`).join('')}</div>${cfg.headNote ? `<p class="head-note">${cfg.headNote}</p>` : ''}`
       : '';
     sub.hidden = !modeOptions;
     const keyed = !!(cfg.map || cfg.racconti);
@@ -8083,7 +8056,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       <div class="setup-body">
       <div class="setup-main">
 
-      ${cfg.facets ? `<div class="theme-row" id="theme-row"><div class="mp-choose" id="mp-choose">${mpChooseHTML()}</div><div id="theme-chips" hidden></div></div>` : `
       <div class="theme-row" id="theme-row"${cfg.map ? ' hidden' : ''}>
         <div class="theme-eyebrow">↳ Pick by theme</div>
         <div class="theme-chips${cfg.themeGroups ? ' grouped' : ''}" id="theme-chips">
@@ -8093,7 +8065,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
               <div class="theme-group-chips">${THEMES.filter(t => t.group === g).map(themeChipHTML).join('')}</div>
             </div>`).join('') : THEMES.map(themeChipHTML).join('')}
         </div>
-      </div>`}
+      </div>
 
       ${cfg.map ? `<section class="noun-map" id="noun-map" aria-label="The map: your ${cfg.itemWords} by topic">${mapHTML}</section>
       <details class="grid-fold" id="grid-fold" hidden><summary>Every ${cfg.itemWord}, one by one <span>(${gridItems().length})</span></summary>` : ''}
@@ -8104,8 +8076,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       </div>
       <div class="verb-grid" id="verb-grid"${cfg.map ? ' data-lazy="1"' : ''}>${cfg.map ? '' : gridChipsHTML()}</div>${cfg.map ? '</details>' : ''}
       </div>
-      ${cfg.panel && !cfg.map ? '<div class="setup-side">' : ''}
-      ${cfg.panel && !cfg.map ? `<aside class="endings weak-panel" id="weak-panel" aria-label="Your weakest ${cfg.itemWords}"></aside></div>` : ''}
       </div>
       <footer class="setup-foot" aria-label="Your progress and the voice" hidden>
         <div class="setup-meta" id="setup-meta"></div>
@@ -8116,7 +8086,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     wireSubjectToggle();
 
     if (isVerbs || cfg.participi) wirePersonPicker();
-    wireMipiaceFacets();
 
     // ===== Verbs: practice mode and direction (as in the verb game's setup) =====
     if (modeOptions) {
@@ -8386,7 +8355,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   function renderSetupMeta() {
     const el = document.getElementById('setup-meta');
     if (!el) return;
-    renderWeakPanel();
     renderRipasso();
     renderAudioRow();
     const entries = Object.values(stats);
@@ -8415,7 +8383,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       const which = DIR_LABELS[direction].long;
       if (confirm(`Reset all ${which} ${SUBJECTS[subject].itemWord} practice history? This cannot be undone.`)) {
         stats = {};
-        const parts = storeParts(subject);
+        const parts = storeParts(subject).filter(sp => partDir(subject, sp, direction) === direction);   // never a direction a part doesn't play
         parts.forEach(sp => writeStats(sp, direction, {}));
         try { parts.forEach(sp => { mzStore.removeItem(srsKey(sp, direction)); mzStore.removeItem(histKey(sp, direction)); }); } catch (e) { /* ignore */ }
         syncMarkReset(parts.flatMap(sp => [SUBJECTS[sp].statsKeys[direction], srsKey(sp, direction), ...(SUBJECTS[sp].map ? [histKey(sp, direction)] : [])]));
@@ -8525,7 +8493,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   const ALL_KEYS = { has: () => true };
   function openKeys(s) {   // the words Italian → English plays that way: every word of a topic 80% known English → Italian
     const cfg = SUBJECTS[s];
-    if (!bothWays(s)) return ALL_KEYS;
+    if (!bothWays(s)) { const w = SUBJECTS[s].partWays; return w ? { has: k => !w[partOf(s, k)] } : ALL_KEYS; }   // a part that keeps to one direction isn't turned
     if (window.MAZZO_IT_EN_OPEN) return ALL_KEYS;   // the test harness: suites that drill Italian → English answers find every topic open
     if (!cfg.themes) return new Set();
     const srs = loadSrs(s, 'en-it'), st = readStats(s, 'en-it'), known = new Set();
@@ -8731,7 +8699,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // no daily record before Nov 2026, so the lines over time start then.
   const histKey = (subj, dir) => `${SUBJECTS[subj].statsKeys[dir]}:hist`;
   function loadHist(subj, dir) {
-    if (SUBJECTS[subj].parts) return sumHist(SUBJECTS[subj].parts.map(p => loadHist(p, dir)));
+    if (SUBJECTS[subj].parts) return sumHist(SUBJECTS[subj].parts.map(p => loadHist(p, partDir(subj, p, dir))));
     try { const o = JSON.parse(lsGet(histKey(subj, dir)) || '{}'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; }
   }
   function sumHist(hs) {   // the parts' days added up: that day's answers, and each part's known and practised as it last stood
@@ -8751,7 +8719,9 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   function knowCounts(subj, dir) {   // { k: known, p: practised }
     const srs = loadSrs(subj, dir), st = readStats(subj, dir);
     let k = 0, p = 0;
+    const up = RETIRED[subj];
     for (const n of SUBJECTS[subj].items) {
+      if (up && partOf(up, n.noun) !== subj) continue;   // a card two parts share counts once, for the first
       if (st[n.noun] && st[n.noun].seen > 0) p++;
       if (knowState(srs[n.noun], st[n.noun]).known) k++;
     }
@@ -8964,11 +8934,11 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     // Today's counts; a first visit starts the history. The forms' record counts every person (the chart's key too): with only some chosen, the chart says so
     let now = { k: known, p: tried };
     for (const sp of storeParts(store)) {   // Presente: each part keeps its own record
-      const h = loadHist(sp, dir), c = cfg.parts || fp ? knowCounts(sp, dir) : now;
+      const way = fp ? dir : partDir(subject, sp, dir), h = loadHist(sp, way), c = cfg.parts || fp ? knowCounts(sp, way) : now;
       if (fp) now = c;
       if (!Object.keys(h).length || (h[t] && (h[t].k !== c.k || h[t].p !== c.p))) {
         h[t] = { n: 0, r: 0, ...(h[t] || {}), ...c };
-        saveHist(sp, dir, h);
+        saveHist(sp, way, h);
       }
     }
     const someForms = fp && fp.pick.length < personOrder.length;
@@ -9461,39 +9431,6 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       .filter(x => x.s.wrong > 0)
       .sort((a, b) => (score(b.s) - score(a.s)) || (b.s.wrong - a.s.wrong) || a.n.noun.localeCompare(b.n.noun))
       .slice(0, limit);
-  }
-
-  function renderWeakPanel() {
-    const box = document.getElementById('weak-panel');
-    if (!box) return;
-    const list = weakestRanked(10);
-    const dir = DIR_LABELS[direction].short;
-    const count = list.length > 1 ? `${list.length} ` : '';
-    box.innerHTML = `
-      <h3 class="endings-title">Da ripassare</h3>
-      <div class="endings-sub">Your ${count}weakest · ${dir}</div>
-      ${list.length ? `
-        <ol class="weak-list">
-          ${list.map((x, i) => {
-            const pct = Math.round(x.s.wrong / x.s.seen * 100);
-            return `<li class="weak-row" style="--rate: ${pct}%">
-              <span class="weak-rank">${i + 1}</span>
-              <span class="weak-verb"><span class="weak-it">${escapeHTML(x.n.it)}</span><span class="weak-en">${escapeHTML(x.n.en)}</span></span>
-              <span class="weak-stat">${x.s.wrong}/${x.s.seen} err<span class="weak-pct">${pct}%</span></span>
-            </li>`;
-          }).join('')}
-        </ol>
-        <div class="weak-foot"><button type="button" class="ghost" id="weak-select">select these ${list.length}</button></div>
-      ` : `<p class="weak-empty">No mistakes logged yet${direction !== 'en-it' ? (direction === 'listen' ? ' in listening' : ' in this direction') : ''}. Your weakest ${SUBJECTS[subject].itemWords} will gather here as you play.</p>`}
-    `;
-    const btn = document.getElementById('weak-select');
-    if (btn) btn.addEventListener('click', () => {
-      selectedNouns = new Set(list.map(x => x.n.noun));
-      deckTopics = null;
-      gameArea.querySelectorAll('.verb-chip').forEach(c => c.classList.toggle('unselected', !selectedNouns.has(c.dataset.noun)));
-      updateReadout();
-    });
-    fitSidebar();
   }
 
   // The side column sticks while you scroll the verb grid. When it's taller than
@@ -11047,7 +10984,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   // caches; when they differ, a banner offers to reload. Checked a few seconds after opening, whenever the
   // page comes back into view, and every ten minutes while in view (where there's a service worker — a real
   // browser; the tests call checkForUpdate themselves).
-  const BUILD = '2026-12-22T20:57Z';
+  const BUILD = '2026-12-22T21:06Z';
   let updateDismissed = false;
   async function checkForUpdate() {
     if (updateDismissed || !/^https?:$/.test(location.protocol) || typeof fetch !== 'function') return;
@@ -11536,7 +11473,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       head = 'you wrote';
       typed = `<s class="rd-tip-typed"${itEn ? '' : itAttr}>${escapeHTML(e.typed)}</s><span class="rd-tip-to">→</span>`;
     }
-    const sj = SUBJECTS[c.subject || subject], fresh = st === 'free' ? `<span class="rd-tip-new">new ${escapeHTML((sj && sj.itemWord) || 'word')}</span>` : '';
+    const sj = SUBJECTS[c.subject || subject], fresh = st === 'free' ? `<span class="rd-tip-new">new ${escapeHTML((sj && SUBJECTS[partOf(c.subject || subject, c.noun)].itemWord) || 'word')}</span>` : '';
     return (head ? `<span class="rd-tip-head">${head}</span>` : '')
       + `<span class="rd-tip-line">${typed}<span class="rd-tip-ans"${itEn ? '' : itAttr}>${escapeHTML(ans)}</span>`
       + (cue ? `<span class="rd-tip-cue"${itEn ? itAttr : ''}>${escapeHTML(cue)}</span>` : '') + `${fresh}</span>`;
@@ -12133,8 +12070,9 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       Object.assign(subjectState[subject], { selected: selectedNouns, topics: deckTopics, capValue, capMode, direction });
       reviewReturn = subject;   // leaving goes back to where you are now
       reviewMode = true;
-    } else if (subject !== s.subject) {
-      applySubject(s.subject);
+    } else {   // a round kept before the grammar sections were joined goes on in the one it's in now; an old verb round, in its own
+      const home = SUBJECTS[s.subject].kind === 'phrase' && RETIRED[s.subject] || s.subject;
+      if (subject !== home) applySubject(home);
     }
     direction = s.direction || direction;
     verbMode = s.verbMode || verbMode;
@@ -12302,14 +12240,14 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     if (verbGate) card = verbGate;   // the verb's infinitive first
     cardFresh = !verbGate && freshCard(card);   // never answered: says so, and its Salta is free
     const newTag = document.getElementById('card-new');
-    if (newTag) { newTag.hidden = !cardFresh; newTag.textContent = cardFresh ? `new ${SUBJECTS[subject].itemWord}` : ''; }
+    if (newTag) { newTag.hidden = !cardFresh; newTag.textContent = cardFresh ? `new ${cardSection(card).itemWord}` : ''; }
     setSkipLabels(cardFresh);
     const itToEn = answersEnglish(deck[index]);
     const promptEl = document.getElementById('prompt');
     const sectionEl = document.getElementById('card-section');
     const held = flipBase === 'it-en' && direction === 'en-it';   // Italian → English chosen, this word's topic not yet at 80%
-    if (sectionEl) sectionEl.textContent = [card.subject ? SUBJECTS[card.subject].title : '', held ? 'VI → EN · under 80%' : ''].filter(Boolean).join(' · ');
-    if (sectionEl) sectionEl.title = held ? 'Its topic opens English → Vietnamese at 80% known Vietnamese → English' : '';
+    if (sectionEl) sectionEl.textContent = [card.subject ? SUBJECTS[card.subject].title : '', held && bothWays(card.subject || subject) ? 'VI → EN · under 80%' : ''].filter(Boolean).join(' · ');
+    if (sectionEl) sectionEl.title = held && bothWays(card.subject || subject) ? 'Its topic opens English → Vietnamese at 80% known Vietnamese → English' : '';
     const hintEl = document.getElementById('pronoun-hint');
     const setPrompt = text => { const h = !itToEn && enCardHTML(text); if (h) promptEl.innerHTML = h; else promptEl.textContent = text; };   // an English hint under its meaning
     const metaEl = document.getElementById('verb-meta');
@@ -12666,10 +12604,11 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   }
 
   // What a skip shows, before the answer is typed out (`lead`: a new word's free look says New noun, New verb…)
+  const cardSection = card => SUBJECTS[partOf(subject, card.noun)];   // the card's own part of a joined section (Phrases' cards aren't sentences)
   function skipMessage(card, itToEn, lead = 'Skipped') {
     if (itToEn) return `${lead} — <strong>${card.italian}</strong> means <strong>${enShown(card.english)}</strong>`;
     if (isVerbSubject()) return `${lead} — the answer is <strong>${card.italian}</strong> <span class="pron">${card.pron}</span>`;
-    if (SUBJECTS[subject].sentences) return `${lead} — the ${SUBJECTS[subject].itemWord} is <strong>${card.italian}</strong>`;
+    if (cardSection(card).sentences) return `${lead} — the ${cardSection(card).itemWord} is <strong>${card.italian}</strong>`;
     if (isPhraseSubject()) return `${lead} — the phrase is <strong>${card.italian}</strong>`;
     if (isAdjSubject()) return `${lead} — the answer is <strong>${card.italian}</strong>${card.cue ? ` (${card.cue})` : ''}`;
     return `${lead} — the answer is <strong>${card.italian}</strong>`;
@@ -12777,7 +12716,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       fb.className = freeLook ? 'feedback fresh' : 'feedback incorrect';
       let main, whyHTML = '';
       if (skipped) {
-        main = skipMessage(card, itToEn, freeLook ? `New ${SUBJECTS[subject].itemWord}` : 'Skipped');
+        main = skipMessage(card, itToEn, freeLook ? `New ${cardSection(card).itemWord}` : 'Skipped');
       } else if (isVerbSubject()) {
         const answer = itToEn ? enShown(card.english) : card.italian;
         const pron = ` <span class="pron">${card.pron}</span>`;
@@ -12787,8 +12726,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
         main = `✗ Not quite — the answer is <strong>${card.italian}</strong>`;
         const why = participioWhy(raw, card);
         if (why) whyHTML = `<div class="feedback-note pp-why">${why}</div>`;
-      } else if (SUBJECTS[subject].sentences && !itToEn) {
-        main = `✗ Not quite — the ${SUBJECTS[subject].itemWord} is <strong>${card.italian}</strong>${sentenceDiffHTML(raw, card)}`;
+      } else if (cardSection(card).sentences && !itToEn) {
+        main = `✗ Not quite — the ${cardSection(card).itemWord} is <strong>${card.italian}</strong>${sentenceDiffHTML(raw, card)}`;
       } else if (isPhraseSubject() && !itToEn) {
         main = `✗ Not quite — the phrase is <strong>${card.italian}</strong>`;
       } else if (isAdjSubject() && !itToEn) {
@@ -12812,14 +12751,14 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       const overrideHTML = showOverride
         ? `<button type="button" class="ghost override-btn" id="override-btn">✓ I was right — count it</button>`
         : '';
-      const wroteHTML = !skipped && raw.trim() && !(SUBJECTS[subject].sentences && !itToEn) ? `<div class="fb-wrote">you wrote <s>${escapeHTML(raw.trim())}</s></div>` : '';
+      const wroteHTML = !skipped && raw.trim() && !(cardSection(card).sentences && !itToEn) ? `<div class="fb-wrote">you wrote <s>${escapeHTML(raw.trim())}</s></div>` : '';
       fb.innerHTML = `<div class="feedback-body">${main}${speakBtnHTML()}${hookHTML}${meaningHTML}${wroteHTML}${overrideHTML}${whyHTML}${noteHTML}${assocHTML}</div>`;
       if (showOverride) {
         document.getElementById('override-btn').addEventListener('click', () => acceptOverride(card, prevStreak));
       }
     }
     shapeBack(fb);
-    if (!result.correct && !skipped && raw.trim() && !itToEn && !SUBJECTS[subject].sentences) markAnswer(fb, raw);   // your letters, inside the answer
+    if (!result.correct && !skipped && raw.trim() && !itToEn && !cardSection(card).sentences) markAnswer(fb, raw);   // your letters, inside the answer
     renderAssociation(card);
     wireSpeakBtn(card);
     if (audioPrefs.auto) speakCard(card);

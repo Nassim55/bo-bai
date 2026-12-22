@@ -13,8 +13,10 @@ A copy of [Il Mazzo](https://github.com/Nassim55/il-mazzo) (Italian flashcards),
 | Past simple | 235 verbs | I spoke (the pronoun is optional; I have spoken also counts) |
 | Small words | 290 | always, still, because… with an example on the back |
 | Numbers | 0 – 1,000,000 | British: one hundred and five |
-| Articles, Possessives, Pronouns, Prepositions, Say it with be | 432 phrases | the English phrase |
-| Phrases | 50 | everyday English |
+| A, the, my | 167 phrases in 12 topics | articles and possessives: an apple, my book, Lan's book |
+| Pronouns | 82 phrases in 6 topics | I love her, it's raining |
+| Prepositions | 99 phrases in 6 topics | on Monday, at school, good at |
+| Expressions | 134 phrases in 12 topics | I'm hungry, it's cold, there is, and everyday phrases |
 
 Scenes, beside Nouns in the menu, is a picture full of things to click and name in English: the kitchen has 133, each a noun of the deck, and naming one counts as a review of its card.
 
