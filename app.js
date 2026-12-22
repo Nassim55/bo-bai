@@ -4585,7 +4585,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     'first nouns': ['danh từ đầu tiên', 'The hundred nouns used most in everyday English.'],
     'regular present': ['hiện tại có quy tắc', 'The present simple of the 50 commonest regular verbs.'],
     'irregular present': ['hiện tại bất quy tắc', 'The present simple of be, have, do, go and the modal verbs.'],
-    'my english': ['tiếng Anh của tôi', 'How much you know so far: the words you understand and can say, how much of everyday English they cover, and this week. Each tile opens the details.'],
+    'my english': ['tiếng Anh của tôi', 'How much you know so far: the words you know Vietnamese → English and English → Vietnamese, how much of everyday English they cover, and this week. Each tile opens the details.'],
     'the rules': ['quy tắc', 'How this section’s words work, in tables and short notes.'],
     'my hand': ['bài trên tay tôi', 'The topics you’ve picked, held as cards. Start plays them together, from any section.'],
     'hands free': ['rảnh tay', 'Bộ Bài reads your hand aloud, the English then the Vietnamese, on a loop. Nothing to type: for a walk or the washing-up.'],
@@ -4623,6 +4623,19 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     for (const [s, en] of Object.entries(SECTION_EN)) GLOSS[glossKey(SUBJECTS[s].title)] = [en, SECTION_DESC[s]];
   }
   const glossAttr = text => { const k = glossKey(text); return GLOSS[k] ? ` data-gloss="${escapeHTML(k)}"` : ''; };
+  // The section's name in the header, and the short one a phone's round shows beside the round's circle (Dec 2026, as
+  // Il Mazzo: Adverbs and small words → Small words; My hand stays whole)
+  const TITLE_SHORT = { 'Daily review': 'Review' };
+  function shortTitle(t) {
+    const sect = Object.keys(SUBJECTS).find(k => SUBJECTS[k].title === t && SECTION_SHORT[k]);
+    return sect ? SECTION_SHORT[sect] : (TITLE_SHORT[t] || t);
+  }
+  function setAppTitle(t) {
+    const el = document.getElementById('app-title'), short = document.getElementById('app-title-short');
+    el.textContent = t;
+    glossMark(el);
+    if (short) { short.textContent = shortTitle(t); glossMark(short); }
+  }
   function glossMark(el) {
     if (!el) return;
     const k = glossKey(el.textContent);
@@ -4767,8 +4780,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     container.dataset.map = cfg.map ? '1' : '0';   // the word sections: the map, with its panel beside it
     mapOpen = null;   // topics are per section
     bioForm = null; bioDraft = {}; bioMsg = null; bioConfirm = null;   // and so are their forms
-    document.getElementById('app-title').textContent = cfg.title;
-    glossMark(document.getElementById('app-title'));
+    setAppTitle(cfg.title);
     document.getElementById('app-subtitle').textContent = cfg.subtitle;
     document.title = `Bộ Bài · ${cfg.title}`;
     totalEl.textContent = nounData.length;
@@ -4852,8 +4864,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     sessionFocused = false;
     sessionIsReview = false;
     deck = sessionMaxDeck.slice();
-    document.getElementById('app-title').textContent = labels.title;
-    glossMark(document.getElementById('app-title'));
+    setAppTitle(labels.title);
     document.getElementById('app-subtitle').textContent = labels.subtitle;
     document.title = labels.doc;
     startGame();   // the session is set, so this shuffles these cards and starts
@@ -6705,7 +6716,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     return used.size;
   }
   // The trend, from each word section's day-by-day history (known per section and direction): understood ≈ the
-  // sum over sections of the best direction, can say = English → Italian. Days are today()'s day numbers.
+  // sum over sections of the best direction, s = Vietnamese → English, ie = English → Vietnamese. Days are today()'s day numbers.
   function italianoSeries(days) {
     const secs = ['nouns', 'adjectives', 'avverbi', 'verbs', 'irregular'], hs = {};
     let first = null;
@@ -6718,7 +6729,8 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     return { first, points: days.map(day => {
       const by = {};   // each section's understood that day (This week's view splits the week's gain by kind)
       for (const s of secs) by[s] = Math.max(...IT_DIRS.map(d => at(s, d, day)));
-      return { day, by, u: secs.reduce((a, s) => a + by[s], 0), s: secs.reduce((a, s) => a + at(s, 'en-it', day), 0) };
+      const dir = d => secs.reduce((a, s) => a + at(s, d, day), 0);
+      return { day, by, u: secs.reduce((a, s) => a + by[s], 0), s: dir('en-it'), ie: dir('it-en') };
     }) };
   }
   function itWordFace(w) {   // a word's Italian and English, from a section that teaches it — the verb before its noun (potere)
@@ -6733,16 +6745,18 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     const read = italianoReader(), words = italianoWords();
     const ok = (ref, dirs) => ref.keys.filter(k => dirs.some(d => read(ref.subj, d).known(k))).length >= ref.need;
     const und = words.filter(w => w.refs.some(r => ok(r, IT_DIRS))), say = words.filter(w => w.refs.some(r => ok(r, ['en-it'])));
+    const itEn = words.filter(w => w.refs.some(r => ok(r, ['it-en']))), saySet = new Set(say.map(w => w.id)), itEnSet = new Set(itEn.map(w => w.id));
     const weight = w => IT_WEIGHTS[w.id] || 0, undSet = new Set(und.map(w => w.id));
     const ranked = [...words].sort((a, b) => weight(b) - weight(a) || a.id.localeCompare(b.id));
     const now = today(), weeks = n => Array.from({ length: n }, (_, i) => now - 7 * (n - 1 - i));
     const trend = italianoSeries(weeks(12)), pts = trend.points;
     const patterns = italianoPatterns(read);
     return {
-      understood: und.length, say: say.length, total: words.length,
+      understood: und.length, say: say.length, itEn: itEn.length, total: words.length,
+      onlyEnIt: say.filter(w => !itEnSet.has(w.id)).length, onlyItEn: itEn.filter(w => !saySet.has(w.id)).length,   // known one way, not yet the other
       cover: und.reduce((a, w) => a + weight(w), 0) / IT_EVERYDAY, ceiling: words.reduce((a, w) => a + weight(w), 0) / IT_EVERYDAY,
       milestones: [500, 1000, 2000].map(n => ({ n, known: ranked.slice(0, n).filter(w => undSet.has(w.id)).length })),
-      kinds: IT_KINDS.map(([k, color]) => ({ k, color, n: und.filter(w => w.kind === k).length, say: say.filter(w => w.kind === k).length, total: words.filter(w => w.kind === k).length })),
+      kinds: IT_KINDS.map(([k, color]) => ({ k, color, n: und.filter(w => w.kind === k).length, say: say.filter(w => w.kind === k).length, itEn: itEn.filter(w => w.kind === k).length, total: words.filter(w => w.kind === k).length })),
       next: ranked.filter(w => !undSet.has(w.id) && weight(w) > 0).slice(0, 10).map(w => ({ ...itWordFace(w), share: weight(w) / IT_EVERYDAY })),   // the commonest words not yet understood
       used: italianoUsed(read), patterns, solid: patterns.filter(x => x.state === 'solid').length,
       trend: pts, first: trend.first, week: pts[11].u - pts[10].u, month: pts[11].u - pts[7].u, weekSay: pts[11].s - pts[10].s,
@@ -6777,8 +6791,10 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       + `<span class="it-val">${now ? `<span class="it-num">${now.known}<span class="it-of">/${now.total}</span></span> Tappa ${now.n}` : 'Every stage passed'}</span></button>`;
     el.innerHTML = `<div class="it-tile it-lead"><span class="it-label" data-gloss="my english">My English</span></div>` + door + (fresh
       ? `<span class="it-empty">Your words will gather here as you practise — every section, each word counted once.</span>`
-      : tile(`it-words${s.understood >= 1000 ? ' it-long' : ''}`, 'understood', 'Understood', total(s.understood, 'u'))
-        + tile(`it-words${s.say >= 1000 ? ' it-long' : ''}`, 'say', 'You can say', total(s.say, 's'))
+      // The two totals are the two directions (Dec 2026, as Il Mazzo): Vietnamese → English, then English → Vietnamese; a
+      // phone's caption reads VI → EN, as the direction switch does.
+      : tile(`it-words${s.say >= 1000 ? ' it-long' : ''}`, 'en-it', 'Vi<span class="it-cap-more">etnamese</span> → En<span class="it-cap-more">glish</span>', total(s.say, 's'))
+        + tile(`it-words${s.itEn >= 1000 ? ' it-long' : ''}`, 'it-en', 'En<span class="it-cap-more">glish</span> → Vi<span class="it-cap-more">etnamese</span>', total(s.itEn, 'ie'))
         + tile('it-cover', 'cover', 'Everyday<span class="it-cap-more"> English</span>', `<span class="it-num">${itPct(s.cover)}</span><span class="it-bar" aria-hidden="true"><span style="width: ${(s.cover * 100).toFixed(1)}%"></span><i style="left: ${(s.ceiling * 100).toFixed(1)}%"></i></span>`,
           `Every word in Bộ Bài would take you to ${itPct(s.ceiling)}`)
         + tile('it-week', 'week', 'This week', `<span class="it-num it-up">${s.week >= 0 ? '+' : ''}${s.week}</span><svg class="it-spark" width="64" height="24" viewBox="0 0 64 24" aria-hidden="true"><path d="${itSpark(spark, 64, 24)}" fill="none" stroke="var(--olive)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>`)
@@ -6789,7 +6805,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   }
   // Each tile opens its own view (Dec 2026, Nassim: every tile opened the same page): the sheet's tabs carry the
   // tiles' captions, it opens on the tile you tapped, and each view tells that one figure in full.
-  const IT_VIEWS = [['understood', 'Understood'], ['say', 'You can say'], ['cover', 'Everyday English'], ['week', 'This week'], ['gram', 'Grammar patterns']];
+  const IT_VIEWS = [['en-it', 'Vietnamese → English'], ['it-en', 'English → Vietnamese'], ['cover', 'Everyday English'], ['week', 'This week'], ['gram', 'Grammar patterns']];
   let italianoFrom = null;   // the tile that opened the full view: focus goes back to it
   // A row: its name, a bar (frac of it filled, in color), the count; track < 1 draws the bar that much of the column's width
   const itRow = (label, frac, count, { cls = '', color = '', title = '', track = 1 } = {}) => `<div class="it-row${cls ? ` ${cls}` : ''}"${title ? ` title="${title}"` : ''}><span class="it-row-name">${label}</span><span class="it-bar" aria-hidden="true"${track < 1 ? ` style="width: ${(Math.max(0, track) * 100).toFixed(1)}%"` : ''}><span style="width: ${(Math.max(0, Math.min(1, frac)) * 100).toFixed(1)}%${color ? `; background: ${color}` : ''}"></span></span><span class="it-count">${count}</span></div>`;
@@ -6802,21 +6818,19 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
   const itSigned = n => `${n >= 0 ? '+' : ''}${itFmt(n)}`;
   const itShare = x => `${(x * 100).toFixed(x >= 0.01 ? 1 : 2)}%`;
   const IT_VIEW_HTML = {
-    understood: s => `
-      <div class="it-big"><span class="it-num">${itFmt(s.understood)}</span><span>words you understand, of ${itFmt(s.total)} in Bộ Bài</span></div>
-      <p class="it-line">Known in any direction — Vietnamese → English, English → Vietnamese or by ear. A word counts once, however many sections teach it.</p>
-      <h3>By kind</h3>
-      <div class="it-rows">${itKindRows(s.kinds, 'n')}</div>
-      <p class="it-line"><span class="it-strong">${itFmt(s.used)}</span> used in a sentence you got right.</p>`,
-    say: s => {
-      const gap = s.understood - s.say;
-      return `
-      <div class="it-big"><span class="it-num">${itFmt(s.say)}</span><span>words you can say, of ${itFmt(s.total)} in Bộ Bài</span></div>
-      <p class="it-line">Known Vietnamese → English: given the English, you bring the Italian yourself — harder than recognising it.</p>
+    'en-it': s => `
+      <div class="it-big"><span class="it-num">${itFmt(s.say)}</span><span>words you know Vietnamese → English, of ${itFmt(s.total)} in Bộ Bài</span></div>
+      <p class="it-line">Given the Vietnamese, you bring the English yourself — the harder way round. A word counts once, however many sections teach it.</p>
       <h3>By kind</h3>
       <div class="it-rows">${itKindRows(s.kinds, 'say')}</div>
-      <p class="it-line">${gap ? `<span class="it-strong">${itFmt(gap)}</span> more you understand but can't say yet — practise them Vietnamese → English.` : 'Every word you understand, you can say.'}</p>`;
-    },
+      <p class="it-line">${s.onlyItEn ? `<span class="it-strong">${itFmt(s.onlyItEn)}</span> more you know English → Vietnamese but not yet this way — practise them Vietnamese → English.` : 'Every word you know English → Vietnamese, you know this way too.'}</p>
+      <p class="it-line"><span class="it-strong">${itFmt(s.used)}</span> used in a sentence you got right.</p>`,
+    'it-en': s => `
+      <div class="it-big"><span class="it-num">${itFmt(s.itEn)}</span><span>words you know English → Vietnamese, of ${itFmt(s.total)} in Bộ Bài</span></div>
+      <p class="it-line">Given the English, you know what it means: the words you'd understand when you meet them. A word counts once, however many sections teach it.</p>
+      <h3>By kind</h3>
+      <div class="it-rows">${itKindRows(s.kinds, 'itEn')}</div>
+      <p class="it-line">${s.onlyEnIt ? `<span class="it-strong">${itFmt(s.onlyEnIt)}</span> more you know Vietnamese → English but not yet this way — practise them English → Vietnamese.` : 'Every word you know Vietnamese → English, you know this way too.'}</p>`,
     cover: s => `
       <div class="it-big"><span class="it-num">${itPct(s.cover)}</span><span>of everyday English</span></div>
       <span class="it-bar it-cover-bar" aria-hidden="true"><span style="width: ${(s.cover * 100).toFixed(1)}%"></span><i style="left: ${(s.ceiling * 100).toFixed(1)}%"></i></span>
@@ -6903,7 +6917,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     });
     // Escape closes it wherever the focus is: a click on the sheet's text drops the focus to the page (Dec 2026)
     document.addEventListener('keydown', italianoEsc, true);
-    showItalianoView(IT_VIEW_HTML[italianoFrom] ? italianoFrom : 'understood');
+    showItalianoView(IT_VIEW_HTML[italianoFrom] ? italianoFrom : IT_VIEWS[0][0]);
     ov.querySelector('#it-close').focus({ preventScroll: true });
   }
   function italianoEsc(e) {
@@ -7835,7 +7849,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
       }
       else if (r.page === 'italiano' && !document.getElementById('signin-gate')) {   // never over the landing page
         const v = document.getElementById('it-view');
-        if (!v) openItaliano(r.view || 'understood');
+        if (!v) openItaliano(r.view || IT_VIEWS[0][0]);
         else if (r.view && v.dataset.view !== r.view) showItalianoView(r.view);
       }
     } finally {
@@ -12003,8 +12017,7 @@ const RIPASSO_DOSE = 30;   // a day's Ripasso (Nov 2026): the rest of a backlog 
     sessionIsReview = !!s.isReview;
     sessionPickMode = s.pickMode || 'random';
     if (s.review && s.labels) {
-      document.getElementById('app-title').textContent = s.labels.title;
-      glossMark(document.getElementById('app-title'));
+      setAppTitle(s.labels.title);
       document.getElementById('app-subtitle').textContent = s.labels.subtitle;
       document.title = s.labels.doc;
     }

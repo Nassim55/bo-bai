@@ -7,8 +7,8 @@ ok(errors.length === 0 && warns.length === 0, 'loads cleanly');
 // Stand-in figures, a learner some weeks in (the counts themselves are Il Mazzo's engine, tested there)
 ev(`(() => {
   const s = italianoFigures(), u = [0, 40, 95, 150, 210, 280, 360, 430, 520, 600, 652, 756];
-  const kinds = s.kinds.map((k, i) => ({ ...k, n: Math.round(k.total * [0.3, 0.6, 0.4, 0.2, 0][i]), say: Math.round(k.total * [0.25, 0.5, 0.3, 0.1, 0][i]) }));
-  window.__fig = { ...s, understood: 756, say: 640, week: 104, kinds, trend: s.trend.map((x, i) => ({ ...x, u: u[i], s: Math.round(u[i] * 0.85) })) };
+  const kinds = s.kinds.map((k, i) => ({ ...k, n: Math.round(k.total * [0.3, 0.6, 0.4, 0.2, 0][i]), say: Math.round(k.total * [0.25, 0.5, 0.3, 0.1, 0][i]), itEn: Math.round(k.total * [0.1, 0.2, 0.2, 0.05, 0][i]) }));
+  window.__fig = { ...s, understood: 756, say: 640, itEn: 310, onlyEnIt: 390, onlyItEn: 60, week: 104, kinds, trend: s.trend.map((x, i) => ({ ...x, u: u[i], s: Math.round(u[i] * 0.85), ie: Math.round(u[i] * 0.4) })) };
   italianoKept = () => window.__fig;
   renderItalianoStrip();
 })()`);
@@ -16,10 +16,10 @@ const s = ev('window.__fig');
 const words = () => [...d.querySelectorAll('#italiano-strip .it-words')];
 const points = el => (el.getAttribute('d').match(/[ML]/g) || []).length;
 ok(words().length === 2 && words().every(t => { const p = t.querySelector('svg.it-spark[aria-hidden="true"] path'); return p && points(p) === 12 && p.getAttribute('stroke') === 'var(--olive)'; }),
-   'Understood and You can say: a line each over twelve weeks, olive like This week\'s');
+   'the two directions: a line each over twelve weeks, olive like This week\'s');
 ok(points(d.querySelector('#italiano-strip .it-week svg.it-spark path')) === 8, 'This week keeps its eight weeks');
-ok(/^Understood756 words$/.test(words()[0].textContent) && /^You can say640 words$/.test(words()[1].textContent) && !d.querySelector('#italiano-strip .it-long'),
-   'the tiles still read as before');
+ok(/^Vietnamese → English640 words$/.test(words()[0].textContent) && /^English → Vietnamese310 words$/.test(words()[1].textContent) && !d.querySelector('#italiano-strip .it-long'),
+   'the two totals are the two directions, Vietnamese → English first (Dec 2026, as Il Mazzo)');
 // On a phone, two rows (Dec 2026, from Il Mazzo; Nassim chose A of the canvas "the figures on a phone"): the totals
 // side by side, then the other three under short captions; nothing to swipe, and the card keeps a foot under it.
 // jsdom applies no media queries, so read the phone's rules
@@ -31,19 +31,22 @@ ok(phoneProp('#setup-top .it-strip', 'grid-template-columns') === 'repeat(6, min
    'a phone: the strip is two rows — the totals over the other three — with no swipe, and 14px of card under it');
 ok(phoneProp('#setup-top .it-cap-more', 'display') === 'none' && phoneProp('#setup-top .it-week .it-spark', 'display') === 'none' && phoneProp('#setup-top .it-dots', 'display') === 'none'
    && phoneProp('#setup-top .it-cover .it-bar', 'display') === 'none' && !phoneProp('#setup-top .it-words .it-spark', 'display')
-   && d.querySelectorAll('#italiano-strip .it-cap-more').length === 2,
-   'a phone: Everyday, This week and Grammar show numbers only under short captions; the totals keep their lines');
-ev("window.__fig.understood = 1234; renderItalianoStrip();");
+   && [...d.querySelectorAll('#italiano-strip .it-cap-more')].map(x => x.textContent).join('|') === 'etnamese|glish|glish|etnamese| English| patterns',
+   'a phone: the totals read VI → EN and EN → VI; Everyday, This week and Grammar show numbers only under short captions; the totals keep their lines');
+ev("window.__fig.say = 1234; renderItalianoStrip();");
 ok(d.querySelectorAll('#italiano-strip .it-words.it-long').length === 1, 'a four-figure total is marked long (its line gives way sooner)');
 
 // By kind, to one scale
 const view = () => d.getElementById('it-view');
 const most = Math.max(...s.kinds.map(k => k.total)), pc = x => `${parseFloat((x * 100).toFixed(1))}%`;   // as the style reads it back
 const bars = () => [...view().querySelectorAll('.it-row')].map(r => { const b = r.querySelector('.it-bar'); return { track: b.style.width, fill: b.firstElementChild.style.width }; });
-for (const [tile, key] of [['understood', 'n'], ['say', 'say']]) {
+for (const [tile, key] of [['en-it', 'say'], ['it-en', 'itEn']]) {
   d.querySelector(`#italiano-strip [data-it-tile="${tile}"]`).click();
   ok(bars().length === s.kinds.length && bars().every((b, i) => { const k = s.kinds[i]; return b.track === (k.total === most ? '' : pc(k.total / most)) && b.fill === pc(k[key] / k.total); }),
-     `${tile} by kind: each bar as long as its kind is big (${bars().map(b => b.track || '100%').join(', ')}), filled by the words known`);
+     `${tile === 'en-it' ? 'Vietnamese → English' : 'English → Vietnamese'} by kind: each bar as long as its kind is big (${bars().map(b => b.track || '100%').join(', ')}), filled by the words known`);
+  ok(tile === 'en-it' ? /words you know Vietnamese → English, of/.test(view().textContent) && /60 more you know English → Vietnamese but not yet this way/.test(view().textContent)
+      : /^\s*310\s*words you know English → Vietnamese, of/.test(view().textContent) && /390 more you know Vietnamese → English but not yet this way/.test(view().textContent),
+     'and it says how many are known only the other way');
   d.getElementById('it-close').click();
 }
 
